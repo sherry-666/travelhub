@@ -70,16 +70,13 @@ if (process.env.JOB === "images") {
     await log(`IMG_CITY ${city} ${picks.length}`);
   }
 } else {
+  // images2: print each picked file's description, categories and date (text only), to check what it shows.
   const picks = JSON.parse(readFileSync(new URL("./image-picks.json", import.meta.url), "utf8"));
-  for (const [city, title] of Object.entries(picks)) {
-    const d = await get(params({ action: "query", titles: title, iiurlwidth: "1200", ...IIPROP }));
-    const p = d?.query?.pages?.[0];
-    if (!p?.imageinfo) { await log(`IMG_META ${JSON.stringify({ key: city, title, error: "not found" })}`); continue; }
-    const m = meta(p);
-    await log(`IMG_META ${JSON.stringify({ key: city, ...m })}`);
-    const buf = await get(m.thumb, "buf");
-    if (buf) await chunks(city, buf); else await log(`IMG_META ${JSON.stringify({ key: city, error: "download failed" })}`);
-    await sleep(1000);
+  for (const [key, title] of Object.entries(picks)) {
+    const d = await get(params({ action: "query", titles: title, prop: "imageinfo|categories", cllimit: "30", iiprop: "extmetadata|size", iiextmetadatafilter: "ImageDescription|DateTimeOriginal|LicenseShortName|Artist" }));
+    const p = d?.query?.pages?.[0]; const m = p?.imageinfo?.[0]?.extmetadata || {};
+    await log(`IMG_DESC ${JSON.stringify({ key, title, desc: strip(m.ImageDescription?.value).slice(0, 400), date: strip(m.DateTimeOriginal?.value), cats: (p?.categories || []).map((c) => c.title.replace("Category:", "")).slice(0, 15) })}`);
+    await sleep(500);
   }
 }
 await log("IMG_END");
