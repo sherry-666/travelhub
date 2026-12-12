@@ -4,5 +4,9 @@
   { "id": "shaanxi", "wikidataId": null, "name": { "en": "Shaanxi", "es": "Shaanxi", "fr": "Shaanxi", "zh": "陕西省" } },
   { "id": "sichuan", "wikidataId": null, "name": { "en": "Sichuan", "es": "Sichuan", "fr": "Sichuan", "zh": "四川省" } },
   { "id": "chongqing", "wikidataId": null, "name": { "en": "Chongqing Municipality", "es": "Municipio de Chongqing", "fr": "Municipalité de Chongqing", "zh": "重庆市" } },
-  { "id": "yunnan", "wikidataId": null, "name": { "en": "Yunnan", "es": "Yunnan", "fr": "Yunnan", "zh": "云南省" } }
+  { "id": "yunnan", "wikidataId": null, "name": { "en": "Yunnan", "es": "Yunnan", "fr": "Yunnan", "zh": "云南省" } },
+  { "id": "guizhou", "wikidataId": null, "name": { "en": "Guizhou", "es": "Guizhou", "fr": "Guizhou", "zh": "贵州省" } },
+  { "id": "zhejiang", "wikidataId": null, "name": { "en": "Zhejiang", "es": "Zhejiang", "fr": "Zhejiang", "zh": "浙江省" } },
+  { "id": "guangdong", "wikidataId": null, "name": { "en": "Guangdong", "es": "Guangdong", "fr": "Guangdong", "zh": "广东省" } },
+  { "id": "hubei", "wikidataId": null, "name": { "en": "Hubei", "es": "Hubei", "fr": "Hubei", "zh": "湖北省" } }
 ]

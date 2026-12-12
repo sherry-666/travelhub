@@ -1056,7 +1056,8 @@
    "en": "Stilt-house style buildings stacked on the cliff above the Jialing River, lit up at night.",
    "es": "Edificios de estilo palafito apilados en el acantilado sobre el río Jialing, iluminados de noche.",
    "fr": "Des bâtiments de style maisons sur pilotis empilés sur la falaise au-dessus de la Jialing, illuminés le soir."
-  }
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/chongqing/hongyadong-commercial-street-10558957/"
  },
  {
   "id": "jiefangbei",
@@ -1136,7 +1137,8 @@
    "en": "The monorail line 2 station inside a residential building, with a viewing platform below.",
    "es": "La estación de la línea 2 de monorraíl dentro de un edificio de viviendas, con un mirador debajo.",
    "fr": "La station de la ligne 2 du monorail à l'intérieur d'un immeuble d'habitation, avec une plateforme d'observation en contrebas."
-  }
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/chongqing/liziba-station-lookout-platform-90499682/"
  },
  {
   "id": "ciqikou",
@@ -1215,7 +1217,8 @@
    "en": "The point where the Jialing joins the Yangtze, under the Raffles City towers; river cruises leave from here.",
    "es": "El punto donde el Jialing se une al Yangtsé, bajo las torres de Raffles City; de aquí salen los cruceros fluviales.",
    "fr": "Le point où la Jialing rejoint le Yangtsé, au pied des tours Raffles City ; les croisières partent d'ici."
-  }
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/chongqing/chaotianmen-square-78161/"
  },
  {
   "id": "nanshan-viewpoint",
@@ -1373,5 +1376,1934 @@
    "fr": "Des nouilles de riz rouge qu’on mange à la main, avec du poulet noir et une salade de feuilles de thé ; une formule à 30 RMB dans la vidéo. Le nom lu dans la vidéo n’est pas encore confirmé."
   },
   "address": "斑色路与金塔大街交叉口南50米路西"
+ },
+ {
+  "id": "wuhan-hubu-alley",
+  "cityId": "wuhan",
+  "type": "food-street",
+  "lat": 30.5928,
+  "lng": 114.3055,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "户部巷",
+  "name": {
+   "en": "Hubu Alley",
+   "es": "Hubu Alley",
+   "fr": "Hubu Alley"
+  },
+  "aliases": [
+   "Hubu Alley",
+   "户部巷"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A pedestrian snack street near the Yangtze, known for Wuhan breakfast foods like doupi and hot dry noodles.",
+   "es": "Una calle peatonal de tentempiés junto al Yangtsé, conocida por los desayunos de Wuhan como el doupi y los fideos secos calientes.",
+   "fr": "Une rue piétonne d’en-cas près du Yangtsé, connue pour les petits-déjeuners de Wuhan comme le doupi et les nouilles sèches chaudes."
+  },
+  "tripUrl": "https://us.trip.com/moments/poi-hubu-lane-10524156/"
+ },
+ {
+  "id": "wuhan-sanxian-doupi",
+  "cityId": "wuhan",
+  "type": "restaurant",
+  "lat": 30.5928,
+  "lng": 114.3055,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "老武汉三鲜豆皮",
+  "name": {
+   "en": "Old Wuhan Sanxian Doupi",
+   "es": "Old Wuhan Sanxian Doupi",
+   "fr": "Old Wuhan Sanxian Doupi"
+  },
+  "aliases": [
+   "Old Wuhan Sanxian Doupi",
+   "老武汉三鲜豆皮"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A snack shop on Hubu Alley serving doupi: tofu skin over sticky rice with pork. The name is read from the video and not yet confirmed.",
+   "es": "Un local de Hubu Alley que sirve doupi: piel de tofu sobre arroz glutinoso con cerdo. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une échoppe de Hubu Alley qui sert du doupi : peau de tofu sur riz gluant au porc. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "wuhan-minzu-crafts",
+  "cityId": "wuhan",
+  "type": "shop",
+  "lat": 30.5928,
+  "lng": 114.3055,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "民族工艺坊",
+  "name": {
+   "en": "Minzu Arts and Crafts Workshop",
+   "es": "Minzu Arts and Crafts Workshop",
+   "fr": "Minzu Arts and Crafts Workshop"
+  },
+  "aliases": [
+   "Minzu Arts and Crafts Workshop",
+   "民族工艺坊"
+  ],
+  "visitTime": "20 min",
+  "summary": {
+   "en": "A souvenir shop on Hubu Alley. The name is read from the video and not yet confirmed.",
+   "es": "Una tienda de recuerdos en Hubu Alley. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une boutique de souvenirs dans Hubu Alley. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "wuhan-yellow-crane-tower",
+  "cityId": "wuhan",
+  "type": "landmark",
+  "lat": 30.5928,
+  "lng": 114.3055,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "黄鹤楼",
+  "name": {
+   "en": "Yellow Crane Tower",
+   "es": "Torre de la Grulla Amarilla",
+   "fr": "Tour de la Grue jaune"
+  },
+  "aliases": [
+   "Yellow Crane Tower",
+   "黄鹤楼"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "Wuhan’s best-known tower, rebuilt on Snake Hill, with wide views over the Yangtze. Entry needs a ticket.",
+   "es": "La torre más conocida de Wuhan, reconstruida en la colina de la Serpiente, con amplias vistas del Yangtsé. La entrada es de pago.",
+   "fr": "La tour la plus connue de Wuhan, reconstruite sur la colline du Serpent, avec une large vue sur le Yangtsé. L’entrée est payante."
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/wuhan/yellow-crane-tower-77593/"
+ },
+ {
+  "id": "wuhan-yellow-crane-post-office",
+  "cityId": "wuhan",
+  "type": "shop",
+  "lat": 30.5928,
+  "lng": 114.3055,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "黄鹤楼邮局",
+  "name": {
+   "en": "Yellow Crane Tower Post Office",
+   "es": "Yellow Crane Tower Post Office",
+   "fr": "Yellow Crane Tower Post Office"
+  },
+  "aliases": [
+   "Yellow Crane Tower Post Office",
+   "黄鹤楼邮局"
+  ],
+  "visitTime": "20 min",
+  "summary": {
+   "en": "A post office shop inside the Yellow Crane Tower park that sells postcards. The name is read from the video and not yet confirmed.",
+   "es": "Una oficina de correos con tienda dentro del parque de la Torre de la Grulla Amarilla, con postales. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un bureau de poste-boutique dans le parc de la Tour de la Grue jaune, qui vend des cartes postales. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "wuhan-cai-lin-ji",
+  "cityId": "wuhan",
+  "type": "restaurant",
+  "lat": 30.5928,
+  "lng": 114.3055,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "蔡林记",
+  "name": {
+   "en": "Cai Lin Ji",
+   "es": "Cai Lin Ji",
+   "fr": "Cai Lin Ji"
+  },
+  "aliases": [
+   "Cai Lin Ji",
+   "蔡林记"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A long-running hot dry noodle chain; in the video, a branch near Hankou Railway Station. Which branch it is isn’t confirmed.",
+   "es": "Una cadena veterana de fideos secos calientes; en el vídeo, un local cerca de la estación de tren de Hankou. No está confirmado qué local es.",
+   "fr": "Une chaîne historique de nouilles sèches chaudes ; dans la vidéo, une adresse près de la gare de Hankou. L’adresse exacte n’est pas confirmée."
+  }
+ },
+ {
+  "id": "wuhan-hankou-riverside",
+  "cityId": "wuhan",
+  "type": "waterfront",
+  "lat": 30.5928,
+  "lng": 114.3055,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "汉口江滩",
+  "name": {
+   "en": "Hankou Riverside Park",
+   "es": "Parque ribereño de Hankou",
+   "fr": "Parc des berges de Hankou"
+  },
+  "aliases": [
+   "Hankou Riverside Park",
+   "汉口江滩"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A long park along the Yangtze in Hankou, with reed beds and a riverside promenade.",
+   "es": "Un largo parque junto al Yangtsé en Hankou, con cañaverales y un paseo ribereño.",
+   "fr": "Un long parc au bord du Yangtsé à Hankou, avec des roselières et une promenade."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/wuhan/hankou-riverbank-92372/"
+ },
+ {
+  "id": "wuhan-k-coffee",
+  "cityId": "wuhan",
+  "type": "cafe",
+  "lat": 30.5928,
+  "lng": 114.3055,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "肯德基 K Coffee",
+  "name": {
+   "en": "KFC K Coffee",
+   "es": "KFC K Coffee",
+   "fr": "KFC K Coffee"
+  },
+  "aliases": [
+   "KFC K Coffee",
+   "肯德基 K Coffee"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A small KFC coffee kiosk on the riverside promenade in Hankou. The name is read from the video and not yet confirmed.",
+   "es": "Un pequeño quiosco de café de KFC en el paseo ribereño de Hankou. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un petit kiosque à café KFC sur la promenade des berges de Hankou. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "shenzhen-civic-center",
+  "cityId": "shenzhen",
+  "type": "landmark",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "深圳市民中心",
+  "name": {
+   "en": "Shenzhen Civic Center",
+   "es": "Centro Cívico de Shenzhen",
+   "fr": "Centre civique de Shenzhen"
+  },
+  "aliases": [
+   "Shenzhen Civic Center",
+   "深圳市民中心"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The civic building with a wing-shaped roof on Citizen Square, at the heart of Futian.",
+   "es": "El edificio cívico con tejado en forma de ala en la plaza Ciudadana, en el centro de Futian.",
+   "fr": "Le bâtiment civique au toit en forme d’aile, sur la place des Citoyens, au cœur de Futian."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shenzhen/shenzhen-civic-center-18126806/"
+ },
+ {
+  "id": "shenzhen-huaqiang-electronic-world",
+  "cityId": "shenzhen",
+  "type": "shop",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "华强电子世界",
+  "name": {
+   "en": "Huaqiang Electronic World",
+   "es": "Huaqiang Electronic World",
+   "fr": "Huaqiang Electronic World"
+  },
+  "aliases": [
+   "Huaqiang Electronic World",
+   "华强电子世界"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "A huge electronics market in Huaqiangbei; in the video, robot dogs, a passenger drone and a chess-playing robot. The name is read from the video and not yet confirmed.",
+   "es": "Un enorme mercado de electrónica en Huaqiangbei; en el vídeo, perros robot, un dron de pasajeros y un robot que juega al ajedrez. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un immense marché d’électronique à Huaqiangbei ; dans la vidéo, des chiens robots, un drone de passagers et un robot qui joue aux échecs. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "shenzhen-ferris-wheel-shop",
+  "cityId": "shenzhen",
+  "type": "shop",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "摩天轮文创店",
+  "name": {
+   "en": "Bay Glory Ferris Wheel Gift Shop",
+   "es": "Bay Glory Ferris Wheel Gift Shop",
+   "fr": "Bay Glory Ferris Wheel Gift Shop"
+  },
+  "aliases": [
+   "Bay Glory Ferris Wheel Gift Shop",
+   "摩天轮文创店"
+  ],
+  "visitTime": "20 min",
+  "summary": {
+   "en": "A gift shop on the waterfront plaza by the Bay Glory ferris wheel. The name is read from the video and not yet confirmed.",
+   "es": "Una tienda de regalos en la plaza junto a la noria Bay Glory. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une boutique de souvenirs sur l’esplanade de la grande roue Bay Glory. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "shenzhen-futian-shangri-la",
+  "cityId": "shenzhen",
+  "type": "hotel",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "深圳福田香格里拉",
+  "name": {
+   "en": "Futian Shangri-La",
+   "es": "Futian Shangri-La",
+   "fr": "Futian Shangri-La"
+  },
+  "aliases": [
+   "Futian Shangri-La",
+   "深圳福田香格里拉"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A Futian hotel where, in the video, a robot barista makes the coffee. The name is read from the video and not yet confirmed.",
+   "es": "Un hotel de Futian donde, en el vídeo, un robot barista prepara el café. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un hôtel de Futian où, dans la vidéo, un robot barista prépare le café. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "shenzhen-ping-an-finance-centre",
+  "cityId": "shenzhen",
+  "type": "landmark",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "平安金融中心",
+  "name": {
+   "en": "Ping An Finance Centre",
+   "es": "Ping An Finance Centre",
+   "fr": "Ping An Finance Centre"
+  },
+  "aliases": [
+   "Ping An Finance Centre",
+   "平安金融中心"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Shenzhen’s tallest skyscraper. It has an observation deck, but in the video it is only seen from the street.",
+   "es": "El rascacielos más alto de Shenzhen. Tiene mirador, pero en el vídeo solo se ve desde la calle.",
+   "fr": "Le plus haut gratte-ciel de Shenzhen. Il a un observatoire, mais dans la vidéo on le voit seulement depuis la rue."
+  },
+  "tripUrl": "https://au.trip.com/travel-guide/attraction/shenzhen/ping-an-finance-center-free-sky-46835160/"
+ },
+ {
+  "id": "shenzhen-talent-park",
+  "cityId": "shenzhen",
+  "type": "park",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "深圳人才公园",
+  "name": {
+   "en": "Shenzhen Talent Park",
+   "es": "Parque del Talento de Shenzhen",
+   "fr": "Parc des Talents de Shenzhen"
+  },
+  "aliases": [
+   "Shenzhen Talent Park",
+   "深圳人才公园"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A bayside park in Nanshan; in the video, Meituan drones drop food orders at a kiosk here. The name is read from the video and not yet confirmed.",
+   "es": "Un parque junto a la bahía en Nanshan; en el vídeo, drones de Meituan entregan pedidos de comida en un quiosco. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un parc au bord de la baie à Nanshan ; dans la vidéo, des drones Meituan livrent des repas à une borne. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "shenzhen-fuhua-1st-road",
+  "cityId": "shenzhen",
+  "type": "street",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "福华一路",
+  "name": {
+   "en": "Fuhua 1st Road",
+   "es": "Fuhua 1st Road",
+   "fr": "Fuhua 1st Road"
+  },
+  "aliases": [
+   "Fuhua 1st Road",
+   "福华一路"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A street in the Futian business district, lit up by skyscrapers at night. The name is read from the video and not yet confirmed.",
+   "es": "Una calle del distrito de negocios de Futian, iluminada por los rascacielos de noche. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une rue du quartier d’affaires de Futian, éclairée par les gratte-ciel la nuit. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chongqing-kuixinglou-square",
+  "cityId": "chongqing",
+  "type": "square",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "魁星楼广场",
+  "name": {
+   "en": "Kuixinglou Square",
+   "es": "Kuixinglou Square",
+   "fr": "Kuixinglou Square"
+  },
+  "aliases": [
+   "Kuixinglou Square",
+   "魁星楼广场"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A plaza that looks like ground level but sits about 20 floors above the street below. The name is read from the video and not yet confirmed.",
+   "es": "Una plaza que parece a pie de calle pero está unos 20 pisos por encima de la calle de abajo. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une place qui semble au niveau du sol mais se trouve à une vingtaine d’étages au-dessus de la rue en contrebas. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chongqing-tianjin-tangbao",
+  "cityId": "chongqing",
+  "type": "restaurant",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "天津汤包",
+  "name": {
+   "en": "Tianjin Soup Dumplings",
+   "es": "Tianjin Soup Dumplings",
+   "fr": "Tianjin Soup Dumplings"
+  },
+  "aliases": [
+   "Tianjin Soup Dumplings",
+   "天津汤包"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A small bun stall in an underground passage. The name is read from the video and not yet confirmed.",
+   "es": "Un pequeño puesto de bollos en un pasaje subterráneo. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un petit stand de brioches vapeur dans un passage souterrain. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chongqing-jiangnan-siyu",
+  "cityId": "chongqing",
+  "type": "shop",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "江南丝语",
+  "name": {
+   "en": "Jiangnan Siyu",
+   "es": "Jiangnan Siyu",
+   "fr": "Jiangnan Siyu"
+  },
+  "aliases": [
+   "Jiangnan Siyu",
+   "江南丝语"
+  ],
+  "visitTime": "20 min",
+  "summary": {
+   "en": "A shop selling scented hand creams in tins. The name is read from the video and not yet confirmed.",
+   "es": "Una tienda de cremas de manos perfumadas en lata. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une boutique de crèmes pour les mains parfumées, en boîte. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chongqing-chaowan-forest",
+  "cityId": "chongqing",
+  "type": "shop",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "潮玩森林",
+  "name": {
+   "en": "Chaowan Forest",
+   "es": "Chaowan Forest",
+   "fr": "Chaowan Forest"
+  },
+  "aliases": [
+   "Chaowan Forest",
+   "潮玩森林"
+  ],
+  "visitTime": "20 min",
+  "summary": {
+   "en": "An underground gift shop behind a panda-themed entrance; fruit and flower tea to taste in the video. The name is read from the video and not yet confirmed.",
+   "es": "Una tienda de regalos subterránea tras una entrada decorada con pandas; en el vídeo dan a probar té de frutas y flores. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une boutique de souvenirs souterraine derrière une entrée décorée de pandas ; dans la vidéo, on y goûte un thé aux fruits et aux fleurs. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chongqing-heritage-shaobing",
+  "cityId": "chongqing",
+  "type": "restaurant",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "非遗烧饼",
+  "name": {
+   "en": "Heritage Shaobing Stall",
+   "es": "Heritage Shaobing Stall",
+   "fr": "Heritage Shaobing Stall"
+  },
+  "aliases": [
+   "Heritage Shaobing Stall",
+   "非遗烧饼"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A sidewalk stall baking crispy beef flatbreads. The name is read from the video and not yet confirmed.",
+   "es": "Un puesto callejero de panes planos crujientes de ternera. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un stand de rue qui cuit des galettes croustillantes au bœuf. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chongqing-exploration-deck",
+  "cityId": "chongqing",
+  "type": "viewpoint",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "探索舱·云端乐园",
+  "name": {
+   "en": "Exploration Deck at Raffles City",
+   "es": "Mirador Exploration Deck de Raffles City",
+   "fr": "Exploration Deck de Raffles City"
+  },
+  "aliases": [
+   "Exploration Deck at Raffles City",
+   "探索舱·云端乐园"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "The glass-floored sky bridge on top of Raffles City, with an open-air skywalk.",
+   "es": "El puente acristalado en lo alto de Raffles City, con un paseo al aire libre.",
+   "fr": "La passerelle au sol vitré au sommet de Raffles City, avec une promenade en plein air."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/chongqing/exploration-deck-viewing-gallery-78586000/"
+ },
+ {
+  "id": "chengdu-hongshi-kaozhuang",
+  "cityId": "chengdu",
+  "type": "restaurant",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "洪氏烤庄",
+  "name": {
+   "en": "Hongshi Roast Manor",
+   "es": "Hongshi Roast Manor",
+   "fr": "Hongshi Roast Manor"
+  },
+  "aliases": [
+   "Hongshi Roast Manor",
+   "洪氏烤庄"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A late-night grilled fish place on the edge of Chengdu, near a university. The name is read from the video and not yet confirmed.",
+   "es": "Un local nocturno de pescado a la brasa en las afueras de Chengdu, cerca de una universidad. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une adresse de poisson grillé ouverte tard, en périphérie de Chengdu, près d’une université. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chengdu-feng-xiaozhang-hotpot",
+  "cityId": "chengdu",
+  "type": "restaurant",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "冯校长老火锅",
+  "name": {
+   "en": "Feng Xiaozhang Old Hotpot",
+   "es": "Feng Xiaozhang Old Hotpot",
+   "fr": "Feng Xiaozhang Old Hotpot"
+  },
+  "aliases": [
+   "Feng Xiaozhang Old Hotpot",
+   "冯校长老火锅"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A beef tallow hotpot place; in the video there is a queue after 1 am. The name is read from the video and not yet confirmed.",
+   "es": "Un local de hotpot con sebo de ternera; en el vídeo hay cola pasada la 1 de la madrugada. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une adresse de fondue au suif de bœuf ; dans la vidéo, on fait la queue après 1 h du matin. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chengdu-minghong-tihua",
+  "cityId": "chengdu",
+  "type": "restaurant",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "明红蹄花",
+  "name": {
+   "en": "Minghong Trotters",
+   "es": "Minghong Trotters",
+   "fr": "Minghong Trotters"
+  },
+  "aliases": [
+   "Minghong Trotters",
+   "明红蹄花"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "An all-night shop for braised pork trotters and trotter soup. The name is read from the video and not yet confirmed.",
+   "es": "Un local abierto toda la noche de manitas de cerdo guisadas y su sopa. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une adresse ouverte toute la nuit pour les pieds de porc braisés et leur bouillon. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chengdu-pangge-noodles",
+  "cityId": "chengdu",
+  "type": "restaurant",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "胖哥面馆",
+  "name": {
+   "en": "Pangge Noodle Restaurant",
+   "es": "Pangge Noodle Restaurant",
+   "fr": "Pangge Noodle Restaurant"
+  },
+  "aliases": [
+   "Pangge Noodle Restaurant",
+   "胖哥面馆"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A 24-hour noodle shop; knife-shaved noodles with minced pork in the video. The name is read from the video and not yet confirmed.",
+   "es": "Un local de fideos abierto 24 horas; en el vídeo, fideos cortados a cuchillo con cerdo picado. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une adresse de nouilles ouverte 24 h/24 ; dans la vidéo, des nouilles taillées au couteau au porc haché. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "chengdu-huobao-diaolong",
+  "cityId": "chengdu",
+  "type": "restaurant",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "火爆吊龙",
+  "name": {
+   "en": "Huobao Diaolong",
+   "es": "Huobao Diaolong",
+   "fr": "Huobao Diaolong"
+  },
+  "aliases": [
+   "Huobao Diaolong",
+   "火爆吊龙"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A sidewalk lunch place for mapo tofu, twice-cooked pork and stir-fried beef. The name is read from the video and not yet confirmed.",
+   "es": "Un local de comidas en la acera con tofu mapo, cerdo dos veces cocinado y ternera salteada. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une cantine en terrasse pour le tofu mapo, le porc deux fois cuit et le bœuf sauté. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-shoubao-nuomifan",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "手包糯米饭",
+  "name": {
+   "en": "Hand-Wrapped Sticky Rice",
+   "es": "Hand-Wrapped Sticky Rice",
+   "fr": "Hand-Wrapped Sticky Rice"
+  },
+  "aliases": [
+   "Hand-Wrapped Sticky Rice",
+   "手包糯米饭"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A breakfast stall wrapping sticky rice with pickled radish, chili, peanuts and fish mint root. The name is read from the video and not yet confirmed.",
+   "es": "Un puesto de desayuno que envuelve arroz glutinoso con rábano encurtido, chile, cacahuetes y raíz de menta de pescado. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un stand de petit-déjeuner qui roule du riz gluant avec radis mariné, piment, cacahuètes et racine de houttuynia. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-wufan-youtiao",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "无矾油条（青山小区总店）",
+  "name": {
+   "en": "Alum-Free Youtiao",
+   "es": "Alum-Free Youtiao",
+   "fr": "Alum-Free Youtiao"
+  },
+  "aliases": [
+   "Alum-Free Youtiao",
+   "无矾油条（青山小区总店）"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Fried dough sticks wrapped in a thin pancake with sweet bean sauce and chili. The name is read from the video and not yet confirmed.",
+   "es": "Churros chinos envueltos en una crepe fina con salsa dulce de soja y chile. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Des beignets youtiao roulés dans une crêpe fine avec sauce de soja sucrée et piment. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-danjia-fagao",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "但家三十年老店正宗红糖碗饵发糕店",
+  "name": {
+   "en": "Danjia Brown Sugar Rice Cake",
+   "es": "Danjia Brown Sugar Rice Cake",
+   "fr": "Danjia Brown Sugar Rice Cake"
+  },
+  "aliases": [
+   "Danjia Brown Sugar Rice Cake",
+   "但家三十年老店正宗红糖碗饵发糕店"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A 30-year-old shop steaming brown sugar rice cakes in huge steamers. The name is read from the video and not yet confirmed.",
+   "es": "Una tienda de 30 años que cuece pasteles de arroz con azúcar moreno en enormes vaporeras. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une boutique trentenaire qui cuit des gâteaux de riz au sucre brun dans d’immenses paniers vapeur. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-shengji-huajiaoji",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "盛记鲜花椒鸡",
+  "name": {
+   "en": "Shengji Peppercorn Chicken",
+   "es": "Shengji Peppercorn Chicken",
+   "fr": "Shengji Peppercorn Chicken"
+  },
+  "aliases": [
+   "Shengji Peppercorn Chicken",
+   "盛记鲜花椒鸡"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Chicken tossed with fresh Sichuan peppercorn oil, chili and herbs. The name is read from the video and not yet confirmed.",
+   "es": "Pollo aliñado con aceite de pimienta de Sichuan fresca, chile y hierbas. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Du poulet mélangé à l’huile de poivre du Sichuan frais, au piment et aux herbes. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-chenji-roubing",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "陈记绿色肉饼王",
+  "name": {
+   "en": "Chenji Meat Cake King",
+   "es": "Chenji Meat Cake King",
+   "fr": "Chenji Meat Cake King"
+  },
+  "aliases": [
+   "Chenji Meat Cake King",
+   "陈记绿色肉饼王"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A giant deep-fried pork and scallion meat cake with numbing sauce. The name is read from the video and not yet confirmed.",
+   "es": "Una enorme torta frita de cerdo y cebolleta con salsa que adormece la boca. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une énorme galette frite au porc et à la ciboule, avec une sauce qui engourdit. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-weiding-larou",
+  "cityId": "guiyang",
+  "type": "market",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "味鼎腊肉",
+  "name": {
+   "en": "Weiding Cured Meat",
+   "es": "Weiding Cured Meat",
+   "fr": "Weiding Cured Meat"
+  },
+  "aliases": [
+   "Weiding Cured Meat",
+   "味鼎腊肉"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A family stall selling Guizhou cured pork, sausage and blood tofu. The name is read from the video and not yet confirmed.",
+   "es": "Un puesto familiar de cerdo curado, salchichas y tofu de sangre de Guizhou. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un stand familial de porc fumé, saucisses et tofu au sang du Guizhou. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-zunyi-tofu",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "遵义乡下豆腐店",
+  "name": {
+   "en": "Zunyi Countryside Tofu",
+   "es": "Zunyi Countryside Tofu",
+   "fr": "Zunyi Countryside Tofu"
+  },
+  "aliases": [
+   "Zunyi Countryside Tofu",
+   "遵义乡下豆腐店"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Fresh steamed tofu and fried tofu balls with fish mint and chili. The name is read from the video and not yet confirmed.",
+   "es": "Tofu fresco al vapor y bolas de tofu frito con menta de pescado y chile. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Du tofu frais à la vapeur et des boulettes de tofu frit avec houttuynia et piment. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-pengji-chili",
+  "cityId": "guiyang",
+  "type": "shop",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "彭记辣椒专卖店",
+  "name": {
+   "en": "Pengji Chili Store",
+   "es": "Pengji Chili Store",
+   "fr": "Pengji Chili Store"
+  },
+  "aliases": [
+   "Pengji Chili Store",
+   "彭记辣椒专卖店"
+  ],
+  "visitTime": "20 min",
+  "summary": {
+   "en": "A chili shop where you can taste house-made chili crisps and chili oils. The name is read from the video and not yet confirmed.",
+   "es": "Una tienda de chiles donde se prueban crujientes y aceites de chile caseros. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une boutique de piments où l’on goûte des croustillants et des huiles pimentées maison. Le nom lu dans la vidéo n’est pas encore confirmé."
+  },
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "guiyang-adu-chawu",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "阿杜茶屋",
+  "name": {
+   "en": "A Du Tea House",
+   "es": "A Du Tea House",
+   "fr": "A Du Tea House"
+  },
+  "aliases": [
+   "A Du Tea House",
+   "阿杜茶屋"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Braised pork trotter sliced from a big spiced pot in the video. The name is read from the video and not yet confirmed.",
+   "es": "En el vídeo, manita de cerdo guisada cortada de una gran olla especiada. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Dans la vidéo, un pied de porc braisé tranché dans une grande marmite épicée. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-ershun-beef",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "耳顺牛肉汤锅",
+  "name": {
+   "en": "Ershun Beef Soup Pot",
+   "es": "Ershun Beef Soup Pot",
+   "fr": "Ershun Beef Soup Pot"
+  },
+  "aliases": [
+   "Ershun Beef Soup Pot",
+   "耳顺牛肉汤锅"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Sour and spicy pickled chili beef with rice noodles. The name is read from the video and not yet confirmed.",
+   "es": "Fideos de arroz con ternera al chile encurtido, ácida y picante. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Des nouilles de riz au bœuf et piment mariné, acidulées et pimentées. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-kuaihe-mipi",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "快合烤米皮",
+  "name": {
+   "en": "Kuaihe Grilled Rice Noodles",
+   "es": "Kuaihe Grilled Rice Noodles",
+   "fr": "Kuaihe Grilled Rice Noodles"
+  },
+  "aliases": [
+   "Kuaihe Grilled Rice Noodles",
+   "快合烤米皮"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Grilled rice noodle rolls with chili oil and herbs. The name is read from the video and not yet confirmed.",
+   "es": "Rollos de fideo de arroz a la plancha con aceite de chile y hierbas. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Des rouleaux de nouilles de riz grillés à l’huile pimentée et aux herbes. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-zhengxin-mantou",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "贵阳正新街厕所馒头",
+  "name": {
+   "en": "Zhengxin Street Mantou",
+   "es": "Zhengxin Street Mantou",
+   "fr": "Zhengxin Street Mantou"
+  },
+  "aliases": [
+   "Zhengxin Street Mantou",
+   "贵阳正新街厕所馒头"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Toasted buns stuffed with egg, sausage and fish mint root, a kind of Guizhou burger. The shop’s nickname is “toilet mantou”. The name is read from the video and not yet confirmed.",
+   "es": "Bollos tostados rellenos de huevo, salchicha y raíz de menta de pescado, una especie de hamburguesa de Guizhou. El apodo del local es “mantou del baño”. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Des petits pains grillés garnis d’œuf, de saucisse et de racine de houttuynia, une sorte de burger du Guizhou. Le surnom de l’échoppe est « mantou des toilettes ». Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-quanji-ciba",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "权记锅巴糍粑",
+  "name": {
+   "en": "Quanji Guoba Ciba",
+   "es": "Quanji Guoba Ciba",
+   "fr": "Quanji Guoba Ciba"
+  },
+  "aliases": [
+   "Quanji Guoba Ciba",
+   "权记锅巴糍粑"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Roasted sticky rice wrapped around chicken floss, pork crackling, sesame and brown sugar. The name is read from the video and not yet confirmed.",
+   "es": "Arroz glutinoso tostado que envuelve hilo de pollo, chicharrón, sésamo y azúcar moreno. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Du riz gluant grillé roulé autour de filaments de poulet, de couenne croustillante, de sésame et de sucre brun. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-wanglin-mianshi",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "王林面食",
+  "name": {
+   "en": "Wanglin Mianshi",
+   "es": "Wanglin Mianshi",
+   "fr": "Wanglin Mianshi"
+  },
+  "aliases": [
+   "Wanglin Mianshi",
+   "王林面食"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A busy bun stall; a giant bun with pork, red bean paste and sugar in the video. The name is read from the video and not yet confirmed.",
+   "es": "Un puesto de bollos muy concurrido; en el vídeo, un bollo enorme de cerdo, pasta de judía roja y azúcar. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un stand de brioches très fréquenté ; dans la vidéo, une énorme brioche au porc, à la pâte de haricot rouge et au sucre. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-qiu-yangyuba",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "邱师傅脆皮洋芋粑",
+  "name": {
+   "en": "Master Qiu Crispy Potato Cake",
+   "es": "Master Qiu Crispy Potato Cake",
+   "fr": "Master Qiu Crispy Potato Cake"
+  },
+  "aliases": [
+   "Master Qiu Crispy Potato Cake",
+   "邱师傅脆皮洋芋粑"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Fried mashed potato with chili and fish mint, wrapped in egg. The name is read from the video and not yet confirmed.",
+   "es": "Puré de patata frito con chile y menta de pescado, envuelto en huevo. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "De la purée de pommes de terre frite au piment et à la houttuynia, enveloppée d’œuf. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-zhaoyi-tofu",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "赵姨老贵阳恋爱豆腐果",
+  "name": {
+   "en": "Auntie Zhao Lian’ai Tofu",
+   "es": "Auntie Zhao Lian’ai Tofu",
+   "fr": "Auntie Zhao Lian’ai Tofu"
+  },
+  "aliases": [
+   "Auntie Zhao Lian’ai Tofu",
+   "赵姨老贵阳恋爱豆腐果"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Grilled fermented tofu stuffed with fish mint and chili sauce. The name is read from the video and not yet confirmed.",
+   "es": "Tofu fermentado a la brasa relleno de salsa de menta de pescado y chile. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Du tofu fermenté grillé, farci d’une sauce à la houttuynia et au piment. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-shichang-mama-chili",
+  "cityId": "guiyang",
+  "type": "shop",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "市场妈妈纯手工辣椒面",
+  "name": {
+   "en": "Shichang Mama Chili Flakes",
+   "es": "Shichang Mama Chili Flakes",
+   "fr": "Shichang Mama Chili Flakes"
+  },
+  "aliases": [
+   "Shichang Mama Chili Flakes",
+   "市场妈妈纯手工辣椒面"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Handmade chili flakes and fried whole chili snacks. The name is read from the video and not yet confirmed.",
+   "es": "Copos de chile hechos a mano y chiles enteros fritos para picar. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Du piment en flocons fait main et des piments entiers frits à grignoter. Le nom lu dans la vidéo n’est pas encore confirmé."
+  },
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "guiyang-weining-larou",
+  "cityId": "guiyang",
+  "type": "market",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "威宁土猪腊肉",
+  "name": {
+   "en": "Weining Pork Larou",
+   "es": "Weining Pork Larou",
+   "fr": "Weining Pork Larou"
+  },
+  "aliases": [
+   "Weining Pork Larou",
+   "威宁土猪腊肉"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A stall selling smoked cured pork; the vendor cleans each slab with a blowtorch. The name is read from the video and not yet confirmed.",
+   "es": "Un puesto de cerdo ahumado y curado; el vendedor limpia cada pieza con un soplete. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un stand de porc fumé ; le vendeur nettoie chaque morceau au chalumeau. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-babashang-renjia",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "坝坝上人家",
+  "name": {
+   "en": "Babashang Renjia",
+   "es": "Babashang Renjia",
+   "fr": "Babashang Renjia"
+  },
+  "aliases": [
+   "Babashang Renjia",
+   "坝坝上人家"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Laziji chicken fried with fermented bean paste and lots of dried chili in a big wok. The name is read from the video and not yet confirmed.",
+   "es": "Pollo laziji frito en un gran wok con pasta de soja fermentada y mucho chile seco. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Du poulet laziji sauté au grand wok avec pâte de soja fermentée et beaucoup de piment séché. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "guiyang-liu-sanmei-naohua",
+  "cityId": "guiyang",
+  "type": "restaurant",
+  "lat": 26.647,
+  "lng": 106.6302,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "刘三妹烤脑花",
+  "name": {
+   "en": "Liu Sanmei Grilled Brains",
+   "es": "Liu Sanmei Grilled Brains",
+   "fr": "Liu Sanmei Grilled Brains"
+  },
+  "aliases": [
+   "Liu Sanmei Grilled Brains",
+   "刘三妹烤脑花"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Griddled pork brain wrapped in cabbage, and grilled pork intestines. The name is read from the video and not yet confirmed.",
+   "es": "Sesos de cerdo a la plancha envueltos en col, e intestinos de cerdo a la brasa. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "De la cervelle de porc à la plancha enveloppée de chou, et des intestins de porc grillés. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "baoshan-conggang-coffee",
+  "cityId": "baoshan",
+  "type": "shop",
+  "lat": 25.112,
+  "lng": 99.1618,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "丛岗咖啡生产加工厂",
+  "name": {
+   "en": "Conggang Coffee Workshop",
+   "es": "Conggang Coffee Workshop",
+   "fr": "Conggang Coffee Workshop"
+  },
+  "aliases": [
+   "Conggang Coffee Workshop",
+   "丛岗咖啡生产加工厂"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A coffee processing workshop; coffee husks are roasted and brewed as tea in the video. The name is read from the video and not yet confirmed.",
+   "es": "Un taller de procesado de café; en el vídeo tuestan la cáscara del café y la preparan como té. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un atelier de transformation du café ; dans la vidéo, on torréfie les cosses de café pour en faire une infusion. Le nom lu dans la vidéo n’est pas encore confirmé."
+  },
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "baoshan-jindai-renjia",
+  "cityId": "baoshan",
+  "type": "restaurant",
+  "lat": 25.112,
+  "lng": 99.1618,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "白龙潭金傣人家餐馆",
+  "name": {
+   "en": "Bailongtan Jindai Renjia",
+   "es": "Bailongtan Jindai Renjia",
+   "fr": "Bailongtan Jindai Renjia"
+  },
+  "aliases": [
+   "Bailongtan Jindai Renjia",
+   "白龙潭金傣人家餐馆"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A Dai restaurant serving a big peacock banquet with grilled fish and edible flowers. The name is read from the video and not yet confirmed.",
+   "es": "Un restaurante dai que sirve un gran banquete del pavo real con pescado a la brasa y flores comestibles. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un restaurant dai qui sert un grand banquet du paon avec poisson grillé et fleurs comestibles. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "baoshan-gaoligong",
+  "cityId": "baoshan",
+  "type": "mountain",
+  "lat": 25.112,
+  "lng": 99.1618,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "高黎贡山",
+  "name": {
+   "en": "Gaoligong Mountains",
+   "es": "Montes Gaoligong",
+   "fr": "Monts Gaoligong"
+  },
+  "aliases": [
+   "Gaoligong Mountains",
+   "高黎贡山"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A mountain range and nature reserve above the Nujiang valley. In the video, foraging for wild olives, mushrooms and cardamom on the Lujiangba side.",
+   "es": "Una cordillera y reserva natural sobre el valle del Nujiang. En el vídeo, recolectan aceitunas silvestres, setas y cardamomo en la vertiente de Lujiangba.",
+   "fr": "Une chaîne de montagnes et réserve naturelle au-dessus de la vallée de la Nujiang. Dans la vidéo, cueillette d’olives sauvages, de champignons et de cardamome côté Lujiangba."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/tengchong/gaoligongshan-national-nature-reserve-24649787/"
+ },
+ {
+  "id": "baoshan-huke-coffee-manor",
+  "cityId": "baoshan",
+  "type": "hotel",
+  "lat": 25.112,
+  "lng": 99.1618,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "乎壳咖啡庄园酒店",
+  "name": {
+   "en": "Huke Coffee Manor Hotel",
+   "es": "Huke Coffee Manor Hotel",
+   "fr": "Huke Coffee Manor Hotel"
+  },
+  "aliases": [
+   "Huke Coffee Manor Hotel",
+   "乎壳咖啡庄园酒店"
+  ],
+  "visitTime": "Overnight",
+  "summary": {
+   "en": "A hotel on a coffee estate above the Lujiangba valley, with pour-over coffee and an infinity pool. The name is read from the video and not yet confirmed.",
+   "es": "Un hotel en una finca cafetera sobre el valle de Lujiangba, con café de filtro y piscina infinita. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un hôtel sur un domaine caféier au-dessus de la vallée de Lujiangba, avec café filtre et piscine à débordement. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "mengzi-wuji-guoqiao",
+  "cityId": "mengzi",
+  "type": "restaurant",
+  "lat": 23.3962,
+  "lng": 103.3753,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "吴记榴乡菊花过桥米线",
+  "name": {
+   "en": "Wuji Chrysanthemum Crossing-the-Bridge Noodles",
+   "es": "Wuji Chrysanthemum Crossing-the-Bridge Noodles",
+   "fr": "Wuji Chrysanthemum Crossing-the-Bridge Noodles"
+  },
+  "aliases": [
+   "Wuji Chrysanthemum Crossing-the-Bridge Noodles",
+   "吴记榴乡菊花过桥米线"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Crossing-the-bridge rice noodles with chrysanthemum, as a full banquet set or a simple bowl. The name is read from the video and not yet confirmed.",
+   "es": "Fideos de arroz “cruzando el puente” con crisantemo, en menú completo o en un cuenco sencillo. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Des nouilles de riz « qui traversent le pont » au chrysanthème, en formule banquet ou en bol simple. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "mengzi-heshi-juanfen",
+  "cityId": "mengzi",
+  "type": "restaurant",
+  "lat": 23.3962,
+  "lng": 103.3753,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "何氏新蒙缘木姜子蘸水卷粉店",
+  "name": {
+   "en": "He’s Mujiangzi Juanfen",
+   "es": "He’s Mujiangzi Juanfen",
+   "fr": "He’s Mujiangzi Juanfen"
+  },
+  "aliases": [
+   "He’s Mujiangzi Juanfen",
+   "何氏新蒙缘木姜子蘸水卷粉店"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Rolled rice noodles dipped in a citrusy mujiangzi sauce, plus papaya seed jelly. The name is read from the video and not yet confirmed.",
+   "es": "Rollos de fideo de arroz mojados en una salsa cítrica de mujiangzi, con gelatina de semillas de papaya. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Des rouleaux de nouilles de riz trempés dans une sauce citronnée au mujiangzi, avec une gelée de graines de papaye. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "mengzi-hani-renjia",
+  "cityId": "mengzi",
+  "type": "restaurant",
+  "lat": 23.3962,
+  "lng": 103.3753,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "哈尼人家",
+  "name": {
+   "en": "Hani Renjia",
+   "es": "Hani Renjia",
+   "fr": "Hani Renjia"
+  },
+  "aliases": [
+   "Hani Renjia",
+   "哈尼人家"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Hani food: grilled pork belly, dipping chicken, lichen salad and rapeseed cakes. The name is read from the video and not yet confirmed.",
+   "es": "Comida hani: panceta a la brasa, pollo para mojar, ensalada de liquen y tortas de colza. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Cuisine hani : poitrine de porc grillée, poulet à tremper, salade de lichen et galettes de colza. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "taizhou-qiantou-mantou",
+  "cityId": "taizhou",
+  "type": "restaurant",
+  "lat": 28.6564,
+  "lng": 121.4208,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "乾头馅馒头",
+  "name": {
+   "en": "Qiantou Stuffed Mantou",
+   "es": "Qiantou Stuffed Mantou",
+   "fr": "Qiantou Stuffed Mantou"
+  },
+  "aliases": [
+   "Qiantou Stuffed Mantou",
+   "乾头馅馒头"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Wenling qiangao: a thin wrap stuffed with braised pork and vegetables. The name is read from the video and not yet confirmed.",
+   "es": "Qiangao de Wenling: una fina envoltura rellena de cerdo guisado y verduras. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Le qiangao de Wenling : une fine galette farcie de porc braisé et de légumes. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "taizhou-beishan-market",
+  "cityId": "taizhou",
+  "type": "market",
+  "lat": 28.6564,
+  "lng": 121.4208,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "北山菜场",
+  "name": {
+   "en": "Beishan Market",
+   "es": "Beishan Market",
+   "fr": "Beishan Market"
+  },
+  "aliases": [
+   "Beishan Market",
+   "北山菜场"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A wet market; small bottles of fresh ginger juice in the video. The name is read from the video and not yet confirmed.",
+   "es": "Un mercado de productos frescos; en el vídeo, botellitas de zumo de jengibre fresco. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un marché frais ; dans la vidéo, de petites bouteilles de jus de gingembre frais. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "taizhou-tianranxiang-ginger",
+  "cityId": "taizhou",
+  "type": "restaurant",
+  "lat": 28.6564,
+  "lng": 121.4208,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "天然香姜汁店",
+  "name": {
+   "en": "Tianranxiang Ginger Juice Shop",
+   "es": "Tianranxiang Ginger Juice Shop",
+   "fr": "Tianranxiang Ginger Juice Shop"
+  },
+  "aliases": [
+   "Tianranxiang Ginger Juice Shop",
+   "天然香姜汁店"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Steamed egg with ginger juice, walnuts and brown sugar, and a pork and lychee ginger soup. The name is read from the video and not yet confirmed.",
+   "es": "Huevo al vapor con zumo de jengibre, nueces y azúcar moreno, y una sopa de jengibre con cerdo y lichi. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un œuf vapeur au jus de gingembre, noix et sucre brun, et une soupe au gingembre, porc et litchi. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "taizhou-pangzi-seafood-noodles",
+  "cityId": "taizhou",
+  "type": "restaurant",
+  "lat": 28.6564,
+  "lng": 121.4208,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "胖子特色海鲜面馆",
+  "name": {
+   "en": "Pangzi Seafood Noodles",
+   "es": "Pangzi Seafood Noodles",
+   "fr": "Pangzi Seafood Noodles"
+  },
+  "aliases": [
+   "Pangzi Seafood Noodles",
+   "胖子特色海鲜面馆"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Seafood noodles you build yourself; in the video, a 300 RMB bowl with crab, mantis shrimp and yellow croaker. The name is read from the video and not yet confirmed.",
+   "es": "Fideos con marisco a elegir; en el vídeo, un cuenco de 300 RMB con cangrejo, galeras y corvina amarilla. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Des nouilles aux fruits de mer à composer soi-même ; dans la vidéo, un bol à 300 RMB avec crabe, squille et courbine jaune. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "taizhou-renyi",
+  "cityId": "taizhou",
+  "type": "restaurant",
+  "lat": 28.6564,
+  "lng": 121.4208,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "仁益饭店",
+  "name": {
+   "en": "Renyi Restaurant",
+   "es": "Renyi Restaurant",
+   "fr": "Renyi Restaurant"
+  },
+  "aliases": [
+   "Renyi Restaurant",
+   "仁益饭店"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "You pick raw ingredients at the counter; braised daikon, ginger broth noodles and Bombay duck fish in the video. The name is read from the video and not yet confirmed.",
+   "es": "Se eligen los ingredientes crudos en el mostrador; en el vídeo, rábano guisado, fideos en caldo de jengibre y pez lagarto. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "On choisit les produits crus au comptoir ; dans la vidéo, daïkon braisé, nouilles au bouillon de gingembre et bombay duck. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "dali-sifang-renjia",
+  "cityId": "dali",
+  "type": "restaurant",
+  "lat": 25.6065,
+  "lng": 100.2676,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "四方人家",
+  "name": {
+   "en": "Sifang Renjia",
+   "es": "Sifang Renjia",
+   "fr": "Sifang Renjia"
+  },
+  "aliases": [
+   "Sifang Renjia",
+   "四方人家"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Jasmine flower scrambled eggs and salted egg yolk potatoes in the video. The name is read from the video and not yet confirmed.",
+   "es": "En el vídeo, huevos revueltos con flor de jazmín y patatas con yema salada. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Dans la vidéo, œufs brouillés aux fleurs de jasmin et pommes de terre au jaune d’œuf salé. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "dali-wojia-cafe",
+  "cityId": "dali",
+  "type": "cafe",
+  "lat": 25.6065,
+  "lng": 100.2676,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "我家",
+  "name": {
+   "en": "Wo Jia Café",
+   "es": "Wo Jia Café",
+   "fr": "Wo Jia Café"
+  },
+  "aliases": [
+   "Wo Jia Café",
+   "我家"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A countryside café looking out over fields. The name is read from the video and not yet confirmed.",
+   "es": "Un café rural con vistas a los campos. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un café de campagne avec vue sur les champs. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "dali-fengyue-seaview-inn",
+  "cityId": "dali",
+  "type": "hotel",
+  "lat": 25.6065,
+  "lng": 100.2676,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "枫悦海景客栈",
+  "name": {
+   "en": "Fengyue Seaview Inn",
+   "es": "Fengyue Seaview Inn",
+   "fr": "Fengyue Seaview Inn"
+  },
+  "aliases": [
+   "Fengyue Seaview Inn",
+   "枫悦海景客栈"
+  ],
+  "visitTime": "Overnight",
+  "summary": {
+   "en": "A guesthouse by Erhai Lake with balconies and a pool. The name is read from the video and not yet confirmed.",
+   "es": "Una casa de huéspedes junto al lago Erhai con balcones y piscina. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une maison d’hôtes au bord du lac Erhai, avec balcons et piscine. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "dali-daoqi-baiguo",
+  "cityId": "dali",
+  "type": "restaurant",
+  "lat": 25.6065,
+  "lng": 100.2676,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "岛七白果馆",
+  "name": {
+   "en": "Daoqi Ginkgo Restaurant",
+   "es": "Daoqi Ginkgo Restaurant",
+   "fr": "Daoqi Ginkgo Restaurant"
+  },
+  "aliases": [
+   "Daoqi Ginkgo Restaurant",
+   "岛七白果馆"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A local restaurant; in the video they order by copying characters from the menu. The name is read from the video and not yet confirmed.",
+   "es": "Un restaurante local; en el vídeo piden copiando los caracteres de la carta. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un restaurant local ; dans la vidéo, ils commandent en recopiant les caractères du menu. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "kunming-stone-forest",
+  "cityId": "kunming",
+  "type": "nature",
+  "lat": 25.0389,
+  "lng": 102.7183,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "石林",
+  "name": {
+   "en": "Stone Forest",
+   "es": "Bosque de Piedra",
+   "fr": "Forêt de pierre"
+  },
+  "aliases": [
+   "Stone Forest",
+   "石林"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "Tall limestone pillars in Shilin County, about 90 km from Kunming; electric carts run around the site.",
+   "es": "Altos pilares de caliza en el condado de Shilin, a unos 90 km de Kunming; hay carritos eléctricos por el recinto.",
+   "fr": "De hauts piliers calcaires dans le district de Shilin, à environ 90 km de Kunming ; des voiturettes électriques font le tour du site."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shilin/stone-forest-scenic-area-82204"
+ },
+ {
+  "id": "lijiang-tim-hortons-yulong",
+  "cityId": "lijiang",
+  "type": "cafe",
+  "lat": 26.8721,
+  "lng": 100.2299,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "天好咖啡 Tim Hortons",
+  "name": {
+   "en": "Tim Hortons (Jade Dragon Snow Mountain)",
+   "es": "Tim Hortons (Jade Dragon Snow Mountain)",
+   "fr": "Tim Hortons (Jade Dragon Snow Mountain)"
+  },
+  "aliases": [
+   "Tim Hortons (Jade Dragon Snow Mountain)",
+   "天好咖啡 Tim Hortons"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A Tim Hortons in the tourist center of the Jade Dragon Snow Mountain scenic area. The name is read from the video and not yet confirmed.",
+   "es": "Un Tim Hortons en el centro de visitantes de la zona de la montaña nevada del Dragón de Jade. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un Tim Hortons au centre d’accueil du site de la montagne enneigée du Dragon de jade. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "lijiang-blue-moon-valley",
+  "cityId": "lijiang",
+  "type": "nature",
+  "lat": 26.8721,
+  "lng": 100.2299,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "蓝月谷",
+  "name": {
+   "en": "Blue Moon Valley",
+   "es": "Valle de la Luna Azul",
+   "fr": "Vallée de la Lune bleue"
+  },
+  "aliases": [
+   "Blue Moon Valley",
+   "蓝月谷"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Turquoise pools and terraced falls below Jade Dragon Snow Mountain, with boardwalks.",
+   "es": "Pozas turquesa y cascadas en terrazas bajo la montaña nevada del Dragón de Jade, con pasarelas.",
+   "fr": "Des bassins turquoise et des cascades en terrasses sous la montagne enneigée du Dragon de jade, avec des passerelles."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/yulong/blue-moon-valley-91410/"
+ },
+ {
+  "id": "lijiang-impressions",
+  "cityId": "lijiang",
+  "type": "show",
+  "lat": 26.8721,
+  "lng": 100.2299,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "印象丽江",
+  "name": {
+   "en": "Impressions of Lijiang",
+   "es": "Impresiones de Lijiang",
+   "fr": "Impressions de Lijiang"
+  },
+  "aliases": [
+   "Impressions of Lijiang",
+   "印象丽江"
+  ],
+  "visitTime": "1.5 h",
+  "summary": {
+   "en": "An outdoor show by Zhang Yimou with hundreds of local performers, staged in front of Jade Dragon Snow Mountain.",
+   "es": "Un espectáculo al aire libre de Zhang Yimou con cientos de artistas locales, con la montaña nevada del Dragón de Jade de fondo.",
+   "fr": "Un spectacle en plein air de Zhang Yimou avec des centaines d’artistes locaux, devant la montagne enneigée du Dragon de jade."
+  },
+  "tags": [
+   "culture"
+  ],
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/yulong/impressions-of-lijiang-performance-10758688/"
+ },
+ {
+  "id": "lijiang-zhongluo-apples",
+  "cityId": "lijiang",
+  "type": "shop",
+  "lat": 26.8721,
+  "lng": 100.2299,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "中罗奔马招牌苹果",
+  "name": {
+   "en": "Zhongluo Benma Apples",
+   "es": "Zhongluo Benma Apples",
+   "fr": "Zhongluo Benma Apples"
+  },
+  "aliases": [
+   "Zhongluo Benma Apples",
+   "中罗奔马招牌苹果"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A roadside stall on a mountain road selling fresh and dried apples. The name is read from the video and not yet confirmed.",
+   "es": "Un puesto en una carretera de montaña que vende manzanas frescas y secas. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un stand au bord d’une route de montagne qui vend des pommes fraîches et séchées. Le nom lu dans la vidéo n’est pas encore confirmé."
+  },
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "lijiang-cliff-stone-town-inn",
+  "cityId": "lijiang",
+  "type": "hotel",
+  "lat": 26.8721,
+  "lng": 100.2299,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "悬崖上的石头城",
+  "name": {
+   "en": "Cliff Stone Town Guesthouse",
+   "es": "Cliff Stone Town Guesthouse",
+   "fr": "Cliff Stone Town Guesthouse"
+  },
+  "aliases": [
+   "Cliff Stone Town Guesthouse",
+   "悬崖上的石头城"
+  ],
+  "visitTime": "Overnight",
+  "summary": {
+   "en": "A cliffside guesthouse in Baoshan Stone Village, with a terrace over the Jinsha River. The name is read from the video and not yet confirmed.",
+   "es": "Una casa de huéspedes en el acantilado de la aldea de piedra de Baoshan, con terraza sobre el río Jinsha. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une maison d’hôtes à flanc de falaise dans le village de pierre de Baoshan, avec une terrasse sur le Jinsha. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "lijiang-baoshan-stone-village",
+  "cityId": "lijiang",
+  "type": "neighborhood",
+  "lat": 26.8721,
+  "lng": 100.2299,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "宝山石头城",
+  "name": {
+   "en": "Baoshan Stone Village",
+   "es": "Aldea de piedra de Baoshan",
+   "fr": "Village de pierre de Baoshan"
+  },
+  "aliases": [
+   "Baoshan Stone Village",
+   "宝山石头城"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "An old Naxi village built on a rock outcrop above the Jinsha River, with stone paths and terraced fields.",
+   "es": "Una antigua aldea naxi construida sobre una roca encima del río Jinsha, con caminos de piedra y bancales.",
+   "fr": "Un vieux village naxi bâti sur un éperon rocheux au-dessus du Jinsha, avec des chemins de pierre et des cultures en terrasses."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/lijiang/baoshan-stone-city-78638/"
+ },
+ {
+  "id": "shangri-la-tiger-leaping-gorge",
+  "cityId": "shangri-la",
+  "type": "nature",
+  "lat": 27.8269,
+  "lng": 99.7065,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "虎跳峡",
+  "name": {
+   "en": "Tiger Leaping Gorge",
+   "es": "Garganta del Salto del Tigre",
+   "fr": "Gorges du Saut du Tigre"
+  },
+  "aliases": [
+   "Tiger Leaping Gorge",
+   "虎跳峡"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A deep gorge on the Jinsha River; on this side, long escalators and stairs lead down to the rapids.",
+   "es": "Una profunda garganta del río Jinsha; por este lado, largas escaleras mecánicas y escalones bajan hasta los rápidos.",
+   "fr": "Une gorge profonde sur le Jinsha ; de ce côté, de longs escalators et escaliers descendent jusqu’aux rapides."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shangri-la/tiger-leaping-gorge-10558694"
+ },
+ {
+  "id": "shanghai-3-warehouse",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "三号仓库",
+  "name": {
+   "en": "3 Warehouse",
+   "es": "3 Warehouse",
+   "fr": "3 Warehouse"
+  },
+  "aliases": [
+   "3 Warehouse",
+   "三号仓库"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A restaurant with a futuristic interior; roast duck and abalone rice in the video. The name is read from the video and not yet confirmed.",
+   "es": "Un restaurante de interior futurista; en el vídeo, pato asado y arroz con abulón. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un restaurant au décor futuriste ; dans la vidéo, canard rôti et riz à l’ormeau. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "shanghai-greenhouse-garden",
+  "cityId": "shanghai",
+  "type": "garden",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "上海温室花园",
+  "name": {
+   "en": "Shanghai Greenhouse Garden",
+   "es": "Jardín de invernaderos de Shanghái",
+   "fr": "Jardin des serres de Shanghai"
+  },
+  "aliases": [
+   "Shanghai Greenhouse Garden",
+   "上海温室花园"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "Huge greenhouses with desert plants, giant salamanders, aquariums and canopy walkways.",
+   "es": "Enormes invernaderos con plantas del desierto, salamandras gigantes, acuarios y pasarelas entre las copas.",
+   "fr": "D’immenses serres avec plantes du désert, salamandres géantes, aquariums et passerelles dans la canopée."
+  },
+  "tags": [
+   "nature"
+  ],
+  "tripUrl": "https://my.trip.com/travel-guide/attraction/shanghai/shanghai-greenhouse-garden-148886229"
+ },
+ {
+  "id": "shanghai-intercontinental-wonderland",
+  "cityId": "shanghai",
+  "type": "hotel",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "上海佘山世茂洲际酒店",
+  "name": {
+   "en": "InterContinental Shanghai Wonderland",
+   "es": "InterContinental Shanghai Wonderland",
+   "fr": "InterContinental Shanghai Wonderland"
+  },
+  "aliases": [
+   "InterContinental Shanghai Wonderland",
+   "上海佘山世茂洲际酒店"
+  ],
+  "visitTime": "Overnight",
+  "summary": {
+   "en": "A hotel built into a flooded quarry in Sheshan, with underwater rooms and a cliff light show in the evening. The name is read from the video and not yet confirmed.",
+   "es": "Un hotel construido dentro de una cantera inundada en Sheshan, con habitaciones bajo el agua y un espectáculo de luces en el acantilado por la noche. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un hôtel construit dans une carrière inondée à Sheshan, avec des chambres sous l’eau et un spectacle de lumière sur la falaise le soir. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
  }
 ]

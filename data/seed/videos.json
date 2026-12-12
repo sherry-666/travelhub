@@ -300,5 +300,175 @@
   ],
   "tripId": null,
   "status": "published"
+ },
+ {
+  "id": "ken-wuhan-first-impressions",
+  "youtubeVideoId": "eSqscdsPYRM",
+  "creatorId": "ken-abroad",
+  "language": "en",
+  "title": "My 1st Impressions Of Wuhan, China 🇨🇳 (What's It Like Today?)",
+  "durationSec": 2164,
+  "publishedAt": "2024-12-20T00:00:00Z",
+  "cityIds": [
+   "wuhan"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "ken-shenzhen-advanced-city",
+  "youtubeVideoId": "g-CC97DVBbo",
+  "creatorId": "ken-abroad",
+  "language": "en",
+  "title": "My 1st Time In The World’s Most Advanced City - Shenzhen, China",
+  "durationSec": 2216,
+  "publishedAt": "2026-02-20T00:00:00Z",
+  "cityIds": [
+   "shenzhen"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "ken-chongqing-confusing-city",
+  "youtubeVideoId": "iBq5OZYC66k",
+  "creatorId": "ken-abroad",
+  "language": "en",
+  "title": "My 1st Time In China’s Most Confusing City (Chongqing)",
+  "durationSec": 3655,
+  "publishedAt": "2026-02-27T00:00:00Z",
+  "cityIds": [
+   "chongqing"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "foodranger-chengdu-3am-street-food",
+  "youtubeVideoId": "dwbHAdauKpg",
+  "creatorId": "the-food-ranger",
+  "language": "en",
+  "title": "I Tried 3am Street Food in China",
+  "durationSec": 1753,
+  "publishedAt": "2026-12-06T00:00:00Z",
+  "cityIds": [
+   "chengdu"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "foodranger-guiyang-breakfasts",
+  "youtubeVideoId": "VBcwjyBzAdo",
+  "creatorId": "the-food-ranger",
+  "language": "en",
+  "title": "I Tried China's Most Insane Breakfasts!",
+  "durationSec": 1212,
+  "publishedAt": "2026-05-12T00:00:00Z",
+  "cityIds": [
+   "guiyang"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "foodranger-guiyang-13-street-foods",
+  "youtubeVideoId": "_SoZEcucEXg",
+  "creatorId": "the-food-ranger",
+  "language": "en",
+  "title": "I Ranked 13 Chinese Street Foods on a $100 Budget!",
+  "durationSec": 1458,
+  "publishedAt": "2026-04-05T00:00:00Z",
+  "cityIds": [
+   "guiyang"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "blondie-baoshan-mountain-supermarket",
+  "youtubeVideoId": "YOFFJAsyG2Q",
+  "creatorId": "blondie-in-china",
+  "language": "en",
+  "title": "China's WILDEST supermarket is a...mountain?",
+  "durationSec": 1374,
+  "publishedAt": "2026-12-11T00:00:00Z",
+  "cityIds": [
+   "baoshan"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "blondie-mengzi-parents-yunnan",
+  "youtubeVideoId": "V13HstqwaXs",
+  "creatorId": "blondie-in-china",
+  "language": "en",
+  "title": "I took my parents to YUNNAN!! (China's most delicious province??)",
+  "durationSec": 1298,
+  "publishedAt": "2026-11-12T00:00:00Z",
+  "cityIds": [
+   "mengzi"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "blondie-taizhou-food",
+  "youtubeVideoId": "gD9bpTVWlkg",
+  "creatorId": "blondie-in-china",
+  "language": "en",
+  "title": "Chinese foodies will HATE me for showing you this place...",
+  "durationSec": 1387,
+  "publishedAt": "2026-06-12T00:00:00Z",
+  "cityIds": [
+   "taizhou"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "jetlag-yunnan-favorite-province",
+  "youtubeVideoId": "gp8w2q82jiU",
+  "creatorId": "jetlag-warriors",
+  "language": "en",
+  "title": "This is why Yunnan is our FAVORITE province in China! 🇨🇳",
+  "durationSec": 1971,
+  "publishedAt": "2026-07-12T00:00:00Z",
+  "cityIds": [
+   "dali",
+   "kunming"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "jetlag-rural-china-lijiang",
+  "youtubeVideoId": "7VTkzkFmPqU",
+  "creatorId": "jetlag-warriors",
+  "language": "en",
+  "title": "The REAL Rural China (real village life, no tourists)",
+  "durationSec": 2025,
+  "publishedAt": "2026-06-12T00:00:00Z",
+  "cityIds": [
+   "lijiang",
+   "shangri-la"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "jetlag-shanghai-futuristic",
+  "youtubeVideoId": "C1XK7JAGM8w",
+  "creatorId": "jetlag-warriors",
+  "language": "en",
+  "title": "Places that prove China is the WORLD'S MOST FUTURISTIC country! 🇨🇳",
+  "durationSec": 1559,
+  "publishedAt": "2026-05-12T00:00:00Z",
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": null,
+  "status": "published"
  }
 ]

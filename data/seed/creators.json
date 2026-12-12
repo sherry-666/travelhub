@@ -77,5 +77,32 @@
   "tint": "#C2410C",
   "youtubeChannelId": null,
   "bio": "English-language travel videos from around China."
+ },
+ {
+  "id": "the-food-ranger",
+  "name": "The Food Ranger",
+  "language": "en",
+  "initials": "FR",
+  "tint": "#B45309",
+  "youtubeChannelId": null,
+  "bio": "Street food videos from across China, often late at night."
+ },
+ {
+  "id": "jetlag-warriors",
+  "name": "JetLag Warriors",
+  "language": "en",
+  "initials": "JW",
+  "tint": "#6D28D9",
+  "youtubeChannelId": null,
+  "bio": "A family travel channel with road trips around China."
+ },
+ {
+  "id": "ken-abroad",
+  "name": "Ken Abroad",
+  "language": "en",
+  "initials": "KA",
+  "tint": "#0F766E",
+  "youtubeChannelId": null,
+  "bio": "First-impression travel vlogs from Chinese cities."
  }
 ]

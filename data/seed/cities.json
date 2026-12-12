@@ -101,5 +101,175 @@
     "bestTime": { "en": "November to April, the dry season", "es": "De noviembre a abril, la estación seca", "fr": "De novembre à avril, la saison sèche" },
     "daysSuggested": "1–2",
     "tripUrl": "https://us.trip.com/travel-guide/destination/mangshi-2199/"
+  },
+  {
+    "id": "wuhan", "provinceId": "hubei", "wikidataId": null, "zh": "武汉", "seal": "汉",
+    "lng": 114.3055, "lat": 30.5928, "zoom": 11, "tint": "#1F4FA8",
+    "name": { "en": "Wuhan", "es": "Wuhan", "fr": "Wuhan" },
+    "tagline": {
+      "en": "A big river city in central China, known for hot dry noodles and the Yellow Crane Tower.",
+      "es": "Una gran ciudad fluvial del centro de China, conocida por sus fideos secos calientes y la Torre de la Grulla Amarilla.",
+      "fr": "Une grande ville fluviale du centre de la Chine, connue pour ses nouilles sèches chaudes et la Tour de la Grue jaune."
+    },
+    "intro": {
+      "en": "Wuhan sits where the Han River joins the Yangtze. Travelers come for the Yellow Crane Tower, breakfast snacks on Hubu Alley, East Lake and the long riverside parks in Hankou.",
+      "es": "Wuhan está donde el río Han se une al Yangtsé. Los viajeros vienen por la Torre de la Grulla Amarilla, los desayunos de Hubu Alley, el lago del Este y los largos parques ribereños de Hankou.",
+      "fr": "Wuhan se trouve au confluent de la rivière Han et du Yangtsé. On y vient pour la Tour de la Grue jaune, les petits-déjeuners de Hubu Alley, le lac de l’Est et les longs parcs des berges de Hankou."
+    },
+    "bestTime": { "en": "March to May, and October to November", "es": "De marzo a mayo, y de octubre a noviembre", "fr": "De mars à mai, et d’octobre à novembre" },
+    "daysSuggested": "2"
+  },
+  {
+    "id": "shenzhen", "provinceId": "guangdong", "wikidataId": null, "zh": "深圳", "seal": "鹏",
+    "lng": 114.0579, "lat": 22.5431, "zoom": 11, "tint": "#2C5DB5",
+    "name": { "en": "Shenzhen", "es": "Shenzhen", "fr": "Shenzhen" },
+    "tagline": {
+      "en": "China’s tech city, next to Hong Kong.",
+      "es": "La ciudad tecnológica de China, junto a Hong Kong.",
+      "fr": "La ville tech de la Chine, à côté de Hong Kong."
+    },
+    "intro": {
+      "en": "Shenzhen grew from a small town into one of China’s biggest cities in about 40 years. Visitors come for the electronics markets of Huaqiangbei, drone deliveries and robotaxis, the Futian skyline and the parks along the bay.",
+      "es": "Shenzhen pasó de ser un pueblo a una de las mayores ciudades de China en unos 40 años. Los visitantes vienen por los mercados de electrónica de Huaqiangbei, las entregas con drones y los robotaxis, los rascacielos de Futian y los parques junto a la bahía.",
+      "fr": "Shenzhen est passée d’une petite ville à l’une des plus grandes villes de Chine en une quarantaine d’années. On y vient pour les marchés d’électronique de Huaqiangbei, les livraisons par drone et les robotaxis, les tours de Futian et les parcs au bord de la baie."
+    },
+    "bestTime": { "en": "October to April", "es": "De octubre a abril", "fr": "D’octobre à avril" },
+    "daysSuggested": "2"
+  },
+  {
+    "id": "guiyang", "provinceId": "guizhou", "wikidataId": null, "zh": "贵阳", "seal": "筑",
+    "lng": 106.6302, "lat": 26.647, "zoom": 11, "tint": "#3F74C0",
+    "name": { "en": "Guiyang", "es": "Guiyang", "fr": "Guiyang" },
+    "tagline": {
+      "en": "Guizhou’s capital, a city of sour, spicy street food.",
+      "es": "La capital de Guizhou, una ciudad de comida callejera ácida y picante.",
+      "fr": "La capitale du Guizhou, une ville de cuisine de rue acidulée et pimentée."
+    },
+    "intro": {
+      "en": "Guiyang sits on a plateau in Guizhou and stays mild in summer. Food is the reason to come: breakfast stalls, fish mint root, chili crisps, cured pork and busy night markets.",
+      "es": "Guiyang está en una meseta de Guizhou y tiene veranos suaves. La comida es el motivo del viaje: puestos de desayuno, raíz de menta de pescado, crujientes de chile, cerdo curado y animados mercados nocturnos.",
+      "fr": "Guiyang se trouve sur un plateau du Guizhou et reste douce l’été. On y vient pour manger : stands de petit-déjeuner, racine de houttuynia, croustillants au piment, porc fumé et marchés de nuit animés."
+    },
+    "bestTime": { "en": "April to October; summers stay mild", "es": "De abril a octubre; los veranos son suaves", "fr": "D’avril à octobre ; les étés restent doux" },
+    "daysSuggested": "2"
+  },
+  {
+    "id": "taizhou", "provinceId": "zhejiang", "wikidataId": null, "zh": "台州", "seal": "台",
+    "lng": 121.4208, "lat": 28.6564, "zoom": 11, "tint": "#1A4596",
+    "name": { "en": "Taizhou", "es": "Taizhou", "fr": "Taizhou" },
+    "tagline": {
+      "en": "A coastal city in Zhejiang, known for seafood and ginger dishes.",
+      "es": "Una ciudad costera de Zhejiang, conocida por el marisco y los platos con jengibre.",
+      "fr": "Une ville côtière du Zhejiang, connue pour ses fruits de mer et ses plats au gingembre."
+    },
+    "intro": {
+      "en": "Taizhou is on the Zhejiang coast between Ningbo and Wenzhou. Its food leans on fresh seafood, ginger broths and local snacks such as Wenling’s stuffed wraps. The old city wall of Linhai and Mount Tiantai are nearby.",
+      "es": "Taizhou está en la costa de Zhejiang, entre Ningbo y Wenzhou. Su cocina se basa en el marisco fresco, los caldos de jengibre y tentempiés locales como los rollos rellenos de Wenling. Cerca están la antigua muralla de Linhai y el monte Tiantai.",
+      "fr": "Taizhou est sur la côte du Zhejiang, entre Ningbo et Wenzhou. Sa cuisine mise sur les fruits de mer, les bouillons au gingembre et des en-cas locaux comme les galettes farcies de Wenling. La vieille muraille de Linhai et le mont Tiantai sont tout près."
+    },
+    "bestTime": { "en": "April to June, and September to November", "es": "De abril a junio, y de septiembre a noviembre", "fr": "D’avril à juin, et de septembre à novembre" },
+    "daysSuggested": "2"
+  },
+  {
+    "id": "kunming", "provinceId": "yunnan", "wikidataId": null, "zh": "昆明", "seal": "春",
+    "lng": 102.7183, "lat": 25.0389, "zoom": 11, "tint": "#5C88CC",
+    "name": { "en": "Kunming", "es": "Kunming", "fr": "Kunming" },
+    "tagline": {
+      "en": "Yunnan’s mild “Spring City”, and the way to the Stone Forest.",
+      "es": "La templada “Ciudad de la Primavera” de Yunnan, y el camino al Bosque de Piedra.",
+      "fr": "La douce « Ville du printemps » du Yunnan, et la porte de la Forêt de pierre."
+    },
+    "intro": {
+      "en": "Kunming is mild all year and is the usual start of a Yunnan trip. Dianchi Lake, the Western Hills and the flower markets are in town, and the Stone Forest is a day trip away.",
+      "es": "Kunming tiene un clima suave todo el año y suele ser el inicio de un viaje por Yunnan. En la ciudad están el lago Dianchi, las Colinas del Oeste y los mercados de flores, y el Bosque de Piedra queda a una excursión de un día.",
+      "fr": "Kunming est douce toute l’année et sert souvent de point de départ au Yunnan. Le lac Dianchi, les collines de l’Ouest et les marchés aux fleurs sont en ville, et la Forêt de pierre se visite à la journée."
+    },
+    "bestTime": { "en": "All year; March to May for flowers", "es": "Todo el año; de marzo a mayo para las flores", "fr": "Toute l’année ; de mars à mai pour les fleurs" },
+    "daysSuggested": "2"
+  },
+  {
+    "id": "dali", "provinceId": "yunnan", "wikidataId": null, "zh": "大理", "seal": "洱",
+    "lng": 100.2676, "lat": 25.6065, "zoom": 11, "tint": "#24539F",
+    "name": { "en": "Dali", "es": "Dali", "fr": "Dali" },
+    "tagline": {
+      "en": "An old town between Erhai Lake and the Cangshan Mountains.",
+      "es": "Un casco antiguo entre el lago Erhai y los montes Cangshan.",
+      "fr": "Une vieille ville entre le lac Erhai et les monts Cangshan."
+    },
+    "intro": {
+      "en": "Dali is the home of the Bai people. Travelers stay in the old town or by Erhai Lake, ride along the lakeshore and eat Bai dishes made with flowers, goat cheese and wild mushrooms.",
+      "es": "Dali es la tierra del pueblo bai. Los viajeros se alojan en el casco antiguo o junto al lago Erhai, recorren la orilla y prueban platos bai con flores, queso de cabra y setas silvestres.",
+      "fr": "Dali est le pays des Bai. On loge dans la vieille ville ou au bord du lac Erhai, on longe la rive et on goûte une cuisine bai faite de fleurs, de fromage de chèvre et de champignons sauvages."
+    },
+    "bestTime": { "en": "March to May, and September to November", "es": "De marzo a mayo, y de septiembre a noviembre", "fr": "De mars à mai, et de septembre à novembre" },
+    "daysSuggested": "2–4"
+  },
+  {
+    "id": "lijiang", "provinceId": "yunnan", "wikidataId": null, "zh": "丽江", "seal": "丽",
+    "lng": 100.2299, "lat": 26.8721, "zoom": 11, "tint": "#1A4596",
+    "name": { "en": "Lijiang", "es": "Lijiang", "fr": "Lijiang" },
+    "tagline": {
+      "en": "A Naxi old town below Jade Dragon Snow Mountain.",
+      "es": "Un casco antiguo naxi bajo la montaña nevada del Dragón de Jade.",
+      "fr": "Une vieille ville naxi au pied de la montagne enneigée du Dragon de jade."
+    },
+    "intro": {
+      "en": "Lijiang’s old town, with its canals and wooden houses, is a UNESCO World Heritage Site. Jade Dragon Snow Mountain, Blue Moon Valley and old villages such as Baoshan Stone Village are within reach.",
+      "es": "El casco antiguo de Lijiang, con sus canales y casas de madera, es Patrimonio de la Humanidad. Cerca están la montaña nevada del Dragón de Jade, el valle de la Luna Azul y aldeas antiguas como la aldea de piedra de Baoshan.",
+      "fr": "La vieille ville de Lijiang, avec ses canaux et ses maisons en bois, est inscrite au patrimoine mondial. La montagne enneigée du Dragon de jade, la vallée de la Lune bleue et de vieux villages comme le village de pierre de Baoshan sont à portée."
+    },
+    "bestTime": { "en": "March to May, and September to November", "es": "De marzo a mayo, y de septiembre a noviembre", "fr": "De mars à mai, et de septembre à novembre" },
+    "daysSuggested": "3–4"
+  },
+  {
+    "id": "shangri-la", "provinceId": "yunnan", "wikidataId": null, "zh": "香格里拉", "seal": "香",
+    "lng": 99.7065, "lat": 27.8269, "zoom": 11, "tint": "#4A79C4",
+    "name": { "en": "Shangri-La", "es": "Shangri-La", "fr": "Shangri-La" },
+    "tagline": {
+      "en": "A Tibetan town on the high plateau of northwest Yunnan.",
+      "es": "Una ciudad tibetana en la alta meseta del noroeste de Yunnan.",
+      "fr": "Une ville tibétaine sur le haut plateau du nord-ouest du Yunnan."
+    },
+    "intro": {
+      "en": "Shangri-La sits at about 3,300 m. It has the large Songzanlin Monastery, an old town and wide grasslands, and Tiger Leaping Gorge lies on the road from Lijiang. Take the altitude slowly.",
+      "es": "Shangri-La está a unos 3.300 m. Tiene el gran monasterio de Songzanlin, un casco antiguo y amplias praderas, y la garganta del Salto del Tigre está en la carretera desde Lijiang. Conviene tomarse la altitud con calma.",
+      "fr": "Shangri-La se trouve à environ 3 300 m. On y trouve le grand monastère de Songzanlin, une vieille ville et de vastes prairies, et les gorges du Saut du Tigre sont sur la route depuis Lijiang. Prenez l’altitude en douceur."
+    },
+    "bestTime": { "en": "May to October", "es": "De mayo a octubre", "fr": "De mai à octobre" },
+    "daysSuggested": "2–3"
+  },
+  {
+    "id": "baoshan", "provinceId": "yunnan", "wikidataId": null, "zh": "保山", "seal": "保",
+    "lng": 99.1618, "lat": 25.112, "zoom": 11, "tint": "#2F7A5B",
+    "name": { "en": "Baoshan", "es": "Baoshan", "fr": "Baoshan" },
+    "tagline": {
+      "en": "Coffee country in western Yunnan, below the Gaoligong Mountains.",
+      "es": "Tierra de café en el oeste de Yunnan, bajo los montes Gaoligong.",
+      "fr": "Le pays du café dans l’ouest du Yunnan, au pied des monts Gaoligong."
+    },
+    "intro": {
+      "en": "Baoshan is in western Yunnan, near the Nujiang River. The warm Lujiangba valley grows coffee, and the Gaoligong Mountains above it are a large nature reserve with forest trails and wild food.",
+      "es": "Baoshan está en el oeste de Yunnan, cerca del río Nujiang. En el cálido valle de Lujiangba se cultiva café, y los montes Gaoligong, encima, son una gran reserva natural con senderos de bosque y comida silvestre.",
+      "fr": "Baoshan est dans l’ouest du Yunnan, près de la rivière Nujiang. La chaude vallée de Lujiangba produit du café, et les monts Gaoligong au-dessus forment une grande réserve naturelle avec sentiers forestiers et cueillette sauvage."
+    },
+    "bestTime": { "en": "October to April", "es": "De octubre a abril", "fr": "D’octobre à avril" },
+    "daysSuggested": "2–3"
+  },
+  {
+    "id": "mengzi", "provinceId": "yunnan", "wikidataId": null, "zh": "蒙自", "seal": "蒙",
+    "lng": 103.3753, "lat": 23.3962, "zoom": 12, "tint": "#2C5DB5",
+    "name": { "en": "Mengzi", "es": "Mengzi", "fr": "Mengzi" },
+    "tagline": {
+      "en": "A southern Yunnan city said to be the home of crossing-the-bridge rice noodles.",
+      "es": "Una ciudad del sur de Yunnan considerada la cuna de los fideos “cruzando el puente”.",
+      "fr": "Une ville du sud du Yunnan, berceau dit-on des nouilles « qui traversent le pont »."
+    },
+    "intro": {
+      "en": "Mengzi is the seat of Honghe Prefecture in southern Yunnan. It is known for crossing-the-bridge rice noodles, pomegranates and Hani and Yi food, and the old Bisezhai station of the Yunnan–Vietnam railway is nearby.",
+      "es": "Mengzi es la capital de la prefectura de Honghe, en el sur de Yunnan. Es conocida por los fideos “cruzando el puente”, las granadas y la comida hani e yi, y cerca está la antigua estación de Bisezhai del ferrocarril Yunnan–Vietnam.",
+      "fr": "Mengzi est le chef-lieu de la préfecture de Honghe, dans le sud du Yunnan. Elle est connue pour ses nouilles « qui traversent le pont », ses grenades et la cuisine hani et yi, et l’ancienne gare de Bisezhai de la ligne Yunnan–Vietnam est toute proche."
+    },
+    "bestTime": { "en": "October to May", "es": "De octubre a mayo", "fr": "D’octobre à mai" },
+    "daysSuggested": "1–2"
   }
 ]

@@ -1289,5 +1289,993 @@
   "source": "gemini",
   "confidence": 0.6,
   "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-wuhan-first-impressions",
+  "poiId": "wuhan-hubu-alley",
+  "seq": 1,
+  "startSec": 33,
+  "note": {
+   "en": "Arrives at Hubu Alley, the pedestrian snack street"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-wuhan-first-impressions",
+  "poiId": "wuhan-sanxian-doupi",
+  "seq": 2,
+  "startSec": 54,
+  "note": {
+   "en": "Tries Wuhan doupi: tofu skin over sticky rice and pork"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-wuhan-first-impressions",
+  "poiId": "wuhan-minzu-crafts",
+  "seq": 3,
+  "startSec": 287,
+  "note": {
+   "en": "Looks for postcards in a souvenir shop"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-wuhan-first-impressions",
+  "poiId": "wuhan-yellow-crane-tower",
+  "seq": 4,
+  "startSec": 592,
+  "note": {
+   "en": "Buys a ticket and climbs the Yellow Crane Tower for the views"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-wuhan-first-impressions",
+  "poiId": "wuhan-yellow-crane-post-office",
+  "seq": 5,
+  "startSec": 726,
+  "note": {
+   "en": "Buys Yellow Crane Tower postcards at the park’s post office"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-wuhan-first-impressions",
+  "poiId": "wuhan-cai-lin-ji",
+  "seq": 6,
+  "startSec": 1288,
+  "note": {
+   "en": "Tries hot dry noodles near Hankou Railway Station"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-wuhan-first-impressions",
+  "poiId": "wuhan-hankou-riverside",
+  "seq": 7,
+  "startSec": 1835,
+  "note": {
+   "en": "Walks the reed beds along the Yangtze"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-wuhan-first-impressions",
+  "poiId": "wuhan-k-coffee",
+  "seq": 8,
+  "startSec": 2021,
+  "note": {
+   "en": "Coffee at a KFC kiosk on the riverside promenade"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-shenzhen-advanced-city",
+  "poiId": "shenzhen-civic-center",
+  "seq": 1,
+  "startSec": 0,
+  "note": {
+   "en": "Starts at Citizen Square in front of the Civic Center"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-shenzhen-advanced-city",
+  "poiId": "shenzhen-huaqiang-electronic-world",
+  "seq": 2,
+  "startSec": 703,
+  "note": {
+   "en": "Robot dogs, a passenger drone and chess with an AI robot"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-shenzhen-advanced-city",
+  "poiId": "shenzhen-ferris-wheel-shop",
+  "seq": 3,
+  "startSec": 1315,
+  "note": {
+   "en": "Buys a drink by QR code payment near the Bay Glory ferris wheel"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-shenzhen-advanced-city",
+  "poiId": "shenzhen-futian-shangri-la",
+  "seq": 4,
+  "startSec": 1570,
+  "note": {
+   "en": "A cappuccino made by a robot barista"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-shenzhen-advanced-city",
+  "poiId": "shenzhen-ping-an-finance-centre",
+  "seq": 5,
+  "startSec": 1720,
+  "note": {
+   "en": "Looks up at Shenzhen’s tallest building from the street"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-shenzhen-advanced-city",
+  "poiId": "shenzhen-talent-park",
+  "seq": 6,
+  "startSec": 1768,
+  "note": {
+   "en": "Watches Meituan drones deliver food orders"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-shenzhen-advanced-city",
+  "poiId": "shenzhen-fuhua-1st-road",
+  "seq": 7,
+  "startSec": 1874,
+  "note": {
+   "en": "Walks the lit-up Futian business district at night"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "chongqing-kuixinglou-square",
+  "seq": 1,
+  "startSec": 0,
+  "note": {
+   "en": "A plaza that turns out to be 20 floors above the street"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "chongqing-tianjin-tangbao",
+  "seq": 2,
+  "startSec": 637,
+  "note": {
+   "en": "Buys a sweet bun in an underground passage"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "liziba",
+  "seq": 3,
+  "startSec": 1080,
+  "note": {
+   "en": "Rides metro line 2 to Liziba, then watches the monorail pass through the building from the viewing platform"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "hongyadong",
+  "seq": 4,
+  "startSec": 1688,
+  "note": {
+   "en": "Sees Hongyadong lit up after sunset"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "chongqing-jiangnan-siyu",
+  "seq": 5,
+  "startSec": 2189,
+  "note": {
+   "en": "Buys a tin of scented hand cream as a gift"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "chaotianmen",
+  "seq": 6,
+  "startSec": 2494,
+  "note": {
+   "en": "Watches a drone show over the river at Chaotianmen"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "chongqing-chaowan-forest",
+  "seq": 7,
+  "startSec": 2754,
+  "note": {
+   "en": "Tries fruit and flower tea in an underground gift shop"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "chongqing-heritage-shaobing",
+  "seq": 8,
+  "startSec": 3062,
+  "note": {
+   "en": "A crispy beef flatbread from a sidewalk stall"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ken-chongqing-confusing-city",
+  "poiId": "chongqing-exploration-deck",
+  "seq": 9,
+  "startSec": 3182,
+  "note": {
+   "en": "Glass floor and open-air skywalk on top of Raffles City"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-chengdu-3am-street-food",
+  "poiId": "chengdu-hongshi-kaozhuang",
+  "seq": 1,
+  "startSec": 22,
+  "note": {
+   "en": "Charcoal-grilled catfish with spicy vegetables and black tofu"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-chengdu-3am-street-food",
+  "poiId": "chengdu-feng-xiaozhang-hotpot",
+  "seq": 2,
+  "startSec": 224,
+  "note": {
+   "en": "Queues at 1:15 am for beef tallow hotpot and spicy rabbit head"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-chengdu-3am-street-food",
+  "poiId": "chengdu-minghong-tihua",
+  "seq": 3,
+  "startSec": 605,
+  "note": {
+   "en": "Braised pork trotters, trotter soup and cold dishes"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-chengdu-3am-street-food",
+  "poiId": "chengdu-pangge-noodles",
+  "seq": 4,
+  "startSec": 1289,
+  "note": {
+   "en": "Knife-shaved noodles with minced pork gravy"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-chengdu-3am-street-food",
+  "poiId": "chengdu-huobao-diaolong",
+  "seq": 5,
+  "startSec": 1509,
+  "note": {
+   "en": "Mapo tofu, twice-cooked pork and stir-fried beef on the sidewalk"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-shoubao-nuomifan",
+  "seq": 1,
+  "startSec": 24,
+  "note": {
+   "en": "A sticky rice ball with pickled radish, chili, peanuts and fish mint root"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-wufan-youtiao",
+  "seq": 2,
+  "startSec": 131,
+  "note": {
+   "en": "A fresh youtiao wrapped in a thin pancake"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-danjia-fagao",
+  "seq": 3,
+  "startSec": 225,
+  "note": {
+   "en": "Brown sugar rice cakes from a giant steamer"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-shengji-huajiaoji",
+  "seq": 4,
+  "startSec": 313,
+  "note": {
+   "en": "Half a chicken in fresh Sichuan peppercorn oil"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-chenji-roubing",
+  "seq": 5,
+  "startSec": 475,
+  "note": {
+   "en": "An enormous deep-fried pork meat cake"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-weiding-larou",
+  "seq": 6,
+  "startSec": 599,
+  "note": {
+   "en": "Cured pork belly, sausage and blood tofu"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-zunyi-tofu",
+  "seq": 7,
+  "startSec": 794,
+  "note": {
+   "en": "Fresh steamed tofu and fried tofu balls"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-pengji-chili",
+  "seq": 8,
+  "startSec": 880,
+  "note": {
+   "en": "Tastes chili crisps and buys two big jars of chili oil"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-adu-chawu",
+  "seq": 9,
+  "startSec": 981,
+  "note": {
+   "en": "Braised pork trotter from a big spiced pot"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-breakfasts",
+  "poiId": "guiyang-ershun-beef",
+  "seq": 10,
+  "startSec": 1082,
+  "note": {
+   "en": "Sour and spicy pickled chili beef rice noodles"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-kuaihe-mipi",
+  "seq": 1,
+  "startSec": 37,
+  "note": {
+   "en": "Grilled rice noodle rolls with chili oil"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-zhengxin-mantou",
+  "seq": 2,
+  "startSec": 120,
+  "note": {
+   "en": "A toasted bun with egg, sausage and fish mint root"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-quanji-ciba",
+  "seq": 3,
+  "startSec": 318,
+  "note": {
+   "en": "Roasted sticky rice with chicken floss and brown sugar"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-wanglin-mianshi",
+  "seq": 4,
+  "startSec": 451,
+  "note": {
+   "en": "A giant bun with pork, red bean and sugar"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-qiu-yangyuba",
+  "seq": 5,
+  "startSec": 654,
+  "note": {
+   "en": "Fried mashed potato wrapped in egg"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-zhaoyi-tofu",
+  "seq": 6,
+  "startSec": 757,
+  "note": {
+   "en": "Grilled fermented tofu with fish mint sauce"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-shichang-mama-chili",
+  "seq": 7,
+  "startSec": 836,
+  "note": {
+   "en": "Buys jars of fried whole chili snacks"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-weining-larou",
+  "seq": 8,
+  "startSec": 910,
+  "note": {
+   "en": "Smoked cured pork, cleaned with a blowtorch"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-babashang-renjia",
+  "seq": 9,
+  "startSec": 1038,
+  "note": {
+   "en": "Laziji chicken from a huge wok"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "foodranger-guiyang-13-street-foods",
+  "poiId": "guiyang-liu-sanmei-naohua",
+  "seq": 10,
+  "startSec": 1203,
+  "note": {
+   "en": "Griddled pork brain in cabbage and grilled intestines"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-baoshan-mountain-supermarket",
+  "poiId": "baoshan-conggang-coffee",
+  "seq": 1,
+  "startSec": 228,
+  "note": {
+   "en": "Watches coffee husks being roasted and tries coffee husk tea"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-baoshan-mountain-supermarket",
+  "poiId": "baoshan-jindai-renjia",
+  "seq": 2,
+  "startSec": 438,
+  "note": {
+   "en": "A Dai peacock banquet with grilled fish and edible flowers"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-baoshan-mountain-supermarket",
+  "poiId": "baoshan-gaoligong",
+  "seq": 3,
+  "startSec": 596,
+  "note": {
+   "en": "Forages for wild olives, porcini, cardamom and ant nests"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-baoshan-mountain-supermarket",
+  "poiId": "baoshan-huke-coffee-manor",
+  "seq": 4,
+  "startSec": 1267,
+  "note": {
+   "en": "Pour-over coffee and an infinity pool above the Lujiangba valley"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-mengzi-parents-yunnan",
+  "poiId": "mengzi-wuji-guoqiao",
+  "seq": 1,
+  "startSec": 131,
+  "note": {
+   "en": "Chrysanthemum crossing-the-bridge rice noodles, banquet style and a simple bowl"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-mengzi-parents-yunnan",
+  "poiId": "mengzi-heshi-juanfen",
+  "seq": 2,
+  "startSec": 628,
+  "note": {
+   "en": "Rolled rice noodles in mujiangzi dipping sauce"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-mengzi-parents-yunnan",
+  "poiId": "mengzi-hani-renjia",
+  "seq": 3,
+  "startSec": 852,
+  "note": {
+   "en": "A Hani feast with grilled pork belly and lichen salad"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-taizhou-food",
+  "poiId": "taizhou-qiantou-mantou",
+  "seq": 1,
+  "startSec": 85,
+  "note": {
+   "en": "Wenling qiangao stuffed with braised pork and vegetables"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-taizhou-food",
+  "poiId": "taizhou-beishan-market",
+  "seq": 2,
+  "startSec": 374,
+  "note": {
+   "en": "Fresh ginger juice at the wet market"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-taizhou-food",
+  "poiId": "taizhou-tianranxiang-ginger",
+  "seq": 3,
+  "startSec": 441,
+  "note": {
+   "en": "Ginger steamed egg and pork and lychee ginger soup"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-taizhou-food",
+  "poiId": "taizhou-pangzi-seafood-noodles",
+  "seq": 4,
+  "startSec": 571,
+  "note": {
+   "en": "A 300 RMB bowl of seafood noodles"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-taizhou-food",
+  "poiId": "taizhou-renyi",
+  "seq": 5,
+  "startSec": 884,
+  "note": {
+   "en": "Picks raw ingredients at the counter for a big lunch"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-yunnan-favorite-province",
+  "poiId": "dali-sifang-renjia",
+  "seq": 1,
+  "startSec": 329,
+  "note": {
+   "en": "Jasmine flower eggs and salted egg yolk potatoes"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-yunnan-favorite-province",
+  "poiId": "dali-wojia-cafe",
+  "seq": 2,
+  "startSec": 915,
+  "note": {
+   "en": "Coffee overlooking the fields"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-yunnan-favorite-province",
+  "poiId": "dali-fengyue-seaview-inn",
+  "seq": 3,
+  "startSec": 985,
+  "note": {
+   "en": "A room by Erhai Lake with a balcony and pool"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-yunnan-favorite-province",
+  "poiId": "dali-daoqi-baiguo",
+  "seq": 4,
+  "startSec": 1123,
+  "note": {
+   "en": "Orders dinner by copying characters from the menu"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-yunnan-favorite-province",
+  "poiId": "kunming-stone-forest",
+  "seq": 5,
+  "startSec": 1361,
+  "note": {
+   "en": "Tours the Stone Forest in a small electric cart"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-rural-china-lijiang",
+  "poiId": "lijiang-tim-hortons-yulong",
+  "seq": 1,
+  "startSec": 138,
+  "note": {
+   "en": "Coffee at the scenic area’s tourist center"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-rural-china-lijiang",
+  "poiId": "lijiang-blue-moon-valley",
+  "seq": 2,
+  "startSec": 170,
+  "note": {
+   "en": "Boardwalks along the terraced pools of Blue Moon Valley"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-rural-china-lijiang",
+  "poiId": "lijiang-impressions",
+  "seq": 3,
+  "startSec": 308,
+  "note": {
+   "en": "The outdoor show Impressions of Lijiang"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-rural-china-lijiang",
+  "poiId": "lijiang-zhongluo-apples",
+  "seq": 4,
+  "startSec": 631,
+  "note": {
+   "en": "Fresh and dried apples from a roadside stall"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-rural-china-lijiang",
+  "poiId": "lijiang-cliff-stone-town-inn",
+  "seq": 5,
+  "startSec": 771,
+  "note": {
+   "en": "Dinner on a cliffside terrace over the Jinsha River"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-rural-china-lijiang",
+  "poiId": "lijiang-baoshan-stone-village",
+  "seq": 6,
+  "startSec": 1156,
+  "note": {
+   "en": "Walks the stone paths of an 800-year-old village"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-rural-china-lijiang",
+  "poiId": "shangri-la-tiger-leaping-gorge",
+  "seq": 7,
+  "startSec": 1764,
+  "note": {
+   "en": "Escalators down to the rapids of Tiger Leaping Gorge"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-shanghai-futuristic",
+  "poiId": "shanghai-3-warehouse",
+  "seq": 1,
+  "startSec": 0,
+  "note": {
+   "en": "Roast duck and abalone rice in a futuristic restaurant"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-shanghai-futuristic",
+  "poiId": "shanghai-greenhouse-garden",
+  "seq": 2,
+  "startSec": 663,
+  "note": {
+   "en": "Desert plants, giant salamanders and canopy walkways"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jetlag-shanghai-futuristic",
+  "poiId": "shanghai-intercontinental-wonderland",
+  "seq": 3,
+  "startSec": 984,
+  "note": {
+   "en": "A hotel in a quarry, with an underwater floor and a cliff light show"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
  }
 ]
