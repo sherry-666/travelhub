@@ -1,0 +1,1543 @@
+[
+{
+"id": "hongyadong",
+"terms": [
+"洪崖洞"
+],
+"en": "Hongyadong",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "liziba",
+"terms": [
+"李子坝站"
+],
+"en": "Liziba Station",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "chaotianmen",
+"terms": [
+"朝天门"
+],
+"en": "Chaotianmen",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "mangshi-big-tree-coffee",
+"terms": [
+"大树咖啡"
+],
+"en": "Big Tree Coffee",
+"city": "芒市",
+"bbox": [
+24.054,
+98.189,
+24.854,
+98.989
+],
+"addr": "芒市 仙池路70号",
+"wd": false
+},
+{
+"id": "mangshi-yinjia-breakfast",
+"terms": [
+"银家早点",
+"银家"
+],
+"en": "Yinjia Breakfast",
+"city": "芒市",
+"bbox": [
+24.054,
+98.189,
+24.854,
+98.989
+],
+"addr": "芒市 镇南路",
+"wd": false
+},
+{
+"id": "mangshi-fruit-market",
+"terms": [
+"水果市场"
+],
+"en": "Local fruit market",
+"city": "芒市",
+"bbox": [
+24.054,
+98.189,
+24.854,
+98.989
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "mangshi-husa-achang-noodles",
+"terms": [
+"户撒阿昌过手米线馆",
+"户撒",
+"过手米线"
+],
+"en": "Husa Achang Hand-held Rice Noodles",
+"city": "芒市",
+"bbox": [
+24.054,
+98.189,
+24.854,
+98.989
+],
+"addr": "芒市 斑色路 金塔大街",
+"wd": false
+},
+{
+"id": "wuhan-hubu-alley",
+"terms": [
+"户部巷"
+],
+"en": "Hubu Alley",
+"city": "武汉",
+"bbox": [
+30.243,
+113.956,
+30.943,
+114.655
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "wuhan-sanxian-doupi",
+"terms": [
+"老武汉三鲜豆皮"
+],
+"en": "Old Wuhan Sanxian Doupi",
+"city": "武汉",
+"bbox": [
+30.243,
+113.956,
+30.943,
+114.655
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "wuhan-minzu-crafts",
+"terms": [
+"民族工艺坊"
+],
+"en": "Minzu Arts and Crafts Workshop",
+"city": "武汉",
+"bbox": [
+30.243,
+113.956,
+30.943,
+114.655
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "wuhan-yellow-crane-tower",
+"terms": [
+"黄鹤楼"
+],
+"en": "Yellow Crane Tower",
+"city": "武汉",
+"bbox": [
+30.243,
+113.956,
+30.943,
+114.655
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "wuhan-yellow-crane-post-office",
+"terms": [
+"黄鹤楼邮局"
+],
+"en": "Yellow Crane Tower Post Office",
+"city": "武汉",
+"bbox": [
+30.243,
+113.956,
+30.943,
+114.655
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "wuhan-cai-lin-ji",
+"terms": [
+"蔡林记"
+],
+"en": "Cai Lin Ji",
+"city": "武汉",
+"bbox": [
+30.243,
+113.956,
+30.943,
+114.655
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "wuhan-hankou-riverside",
+"terms": [
+"汉口江滩",
+"荻海"
+],
+"en": "Hankou Riverside Park",
+"city": "武汉",
+"bbox": [
+30.243,
+113.956,
+30.943,
+114.655
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "wuhan-k-coffee",
+"terms": [
+"肯德基 K Coffee",
+"K COFFEE",
+"肯德基"
+],
+"en": "KFC K Coffee",
+"city": "武汉",
+"bbox": [
+30.243,
+113.956,
+30.943,
+114.655
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "shenzhen-civic-center",
+"terms": [
+"深圳市民中心",
+"市民中心"
+],
+"en": "Shenzhen Civic Center",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shenzhen-huaqiang-electronic-world",
+"terms": [
+"华强电子世界"
+],
+"en": "Huaqiang Electronic World",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "shenzhen-ferris-wheel-shop",
+"terms": [
+"摩天轮文创店",
+"湾区之光",
+"摩天轮"
+],
+"en": "Bay Glory Ferris Wheel Gift Shop",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "shenzhen-futian-shangri-la",
+"terms": [
+"深圳福田香格里拉",
+"香格里拉",
+"Shangri-La"
+],
+"en": "Futian Shangri-La",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shenzhen-ping-an-finance-centre",
+"terms": [
+"平安金融中心",
+"平安国际金融中心",
+"Ping An"
+],
+"en": "Ping An Finance Centre",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shenzhen-talent-park",
+"terms": [
+"深圳人才公园",
+"人才公园"
+],
+"en": "Shenzhen Talent Park",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shenzhen-fuhua-1st-road",
+"terms": [
+"福华一路"
+],
+"en": "Fuhua 1st Road",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "chongqing-kuixinglou-square",
+"terms": [
+"魁星楼广场",
+"魁星楼"
+],
+"en": "Kuixinglou Square",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "chongqing-tianjin-tangbao",
+"terms": [
+"天津汤包"
+],
+"en": "Tianjin Soup Dumplings",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "chongqing-jiangnan-siyu",
+"terms": [
+"江南丝语"
+],
+"en": "Jiangnan Siyu",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "chongqing-chaowan-forest",
+"terms": [
+"潮玩森林"
+],
+"en": "Chaowan Forest",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "chongqing-heritage-shaobing",
+"terms": [
+"非遗烧饼"
+],
+"en": "Heritage Shaobing Stall",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "chongqing-exploration-deck",
+"terms": [
+"探索舱·云端乐园",
+"来福士",
+"探索舱",
+"Raffles"
+],
+"en": "Exploration Deck at Raffles City",
+"city": "重庆",
+"bbox": [
+29.213,
+106.202,
+29.913,
+106.902
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "chengdu-hongshi-kaozhuang",
+"terms": [
+"洪氏烤庄"
+],
+"en": "Hongshi Roast Manor",
+"city": "成都",
+"bbox": [
+30.31,
+103.717,
+31.01,
+104.417
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "chengdu-feng-xiaozhang-hotpot",
+"terms": [
+"冯校长老火锅"
+],
+"en": "Feng Xiaozhang Old Hotpot",
+"city": "成都",
+"bbox": [
+30.31,
+103.717,
+31.01,
+104.417
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "chengdu-minghong-tihua",
+"terms": [
+"明红蹄花"
+],
+"en": "Minghong Trotters",
+"city": "成都",
+"bbox": [
+30.31,
+103.717,
+31.01,
+104.417
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "chengdu-pangge-noodles",
+"terms": [
+"胖哥面馆"
+],
+"en": "Pangge Noodle Restaurant",
+"city": "成都",
+"bbox": [
+30.31,
+103.717,
+31.01,
+104.417
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "chengdu-huobao-diaolong",
+"terms": [
+"火爆吊龙"
+],
+"en": "Huobao Diaolong",
+"city": "成都",
+"bbox": [
+30.31,
+103.717,
+31.01,
+104.417
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-shoubao-nuomifan",
+"terms": [
+"手包糯米饭"
+],
+"en": "Hand-Wrapped Sticky Rice",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-wufan-youtiao",
+"terms": [
+"无矾油条"
+],
+"en": "Alum-Free Youtiao",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": "贵阳 青山小区",
+"wd": false
+},
+{
+"id": "guiyang-danjia-fagao",
+"terms": [
+"但家三十年老店正宗红糖碗饵发糕店",
+"但家",
+"但佳源",
+"发糕"
+],
+"en": "Danjia Brown Sugar Rice Cake",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-shengji-huajiaoji",
+"terms": [
+"盛记鲜花椒鸡"
+],
+"en": "Shengji Peppercorn Chicken",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-chenji-roubing",
+"terms": [
+"陈记绿色肉饼王"
+],
+"en": "Chenji Meat Cake King",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-weiding-larou",
+"terms": [
+"味鼎腊肉"
+],
+"en": "Weiding Cured Meat",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-zunyi-tofu",
+"terms": [
+"遵义乡下豆腐店"
+],
+"en": "Zunyi Countryside Tofu",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-pengji-chili",
+"terms": [
+"彭记辣椒专卖店"
+],
+"en": "Pengji Chili Store",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-adu-chawu",
+"terms": [
+"阿杜茶屋"
+],
+"en": "A Du Tea House",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-ershun-beef",
+"terms": [
+"耳顺牛肉汤锅"
+],
+"en": "Ershun Beef Soup Pot",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-kuaihe-mipi",
+"terms": [
+"快合烤米皮"
+],
+"en": "Kuaihe Grilled Rice Noodles",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-zhengxin-mantou",
+"terms": [
+"贵阳正新街厕所馒头",
+"厕所馒头",
+"正新街"
+],
+"en": "Zhengxin Street Mantou",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": "贵阳 正新街",
+"wd": false
+},
+{
+"id": "guiyang-quanji-ciba",
+"terms": [
+"权记锅巴糍粑"
+],
+"en": "Quanji Guoba Ciba",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-wanglin-mianshi",
+"terms": [
+"王林面食"
+],
+"en": "Wanglin Mianshi",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": "贵阳 北新区路",
+"wd": false
+},
+{
+"id": "guiyang-qiu-yangyuba",
+"terms": [
+"邱师傅脆皮洋芋粑"
+],
+"en": "Master Qiu Crispy Potato Cake",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-zhaoyi-tofu",
+"terms": [
+"赵姨老贵阳恋爱豆腐果",
+"恋爱豆腐果",
+"赵姨"
+],
+"en": "Auntie Zhao Lian’ai Tofu",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-shichang-mama-chili",
+"terms": [
+"市场妈妈纯手工辣椒面",
+"市场妈妈"
+],
+"en": "Shichang Mama Chili Flakes",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-weining-larou",
+"terms": [
+"威宁土猪腊肉"
+],
+"en": "Weining Pork Larou",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-babashang-renjia",
+"terms": [
+"坝坝上人家"
+],
+"en": "Babashang Renjia",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "guiyang-liu-sanmei-naohua",
+"terms": [
+"刘三妹烤脑花"
+],
+"en": "Liu Sanmei Grilled Brains",
+"city": "贵阳",
+"bbox": [
+26.297,
+106.28,
+26.997,
+106.98
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "baoshan-conggang-coffee",
+"terms": [
+"丛岗咖啡生产加工厂",
+"丛岗"
+],
+"en": "Conggang Coffee Workshop",
+"city": "保山",
+"bbox": [
+23.812,
+97.862,
+26.412,
+100.462
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "baoshan-jindai-renjia",
+"terms": [
+"白龙潭金傣人家餐馆",
+"金傣人家",
+"白龙潭"
+],
+"en": "Bailongtan Jindai Renjia",
+"city": "保山",
+"bbox": [
+23.812,
+97.862,
+26.412,
+100.462
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "baoshan-gaoligong",
+"terms": [
+"高黎贡山"
+],
+"en": "Gaoligong Mountains",
+"city": "保山",
+"bbox": [
+23.812,
+97.862,
+26.412,
+100.462
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "baoshan-huke-coffee-manor",
+"terms": [
+"乎壳咖啡庄园酒店",
+"乎壳"
+],
+"en": "Huke Coffee Manor Hotel",
+"city": "保山",
+"bbox": [
+23.812,
+97.862,
+26.412,
+100.462
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "mengzi-wuji-guoqiao",
+"terms": [
+"吴记榴乡菊花过桥米线",
+"吴记",
+"榴乡"
+],
+"en": "Wuji Chrysanthemum Crossing-the-Bridge Noodles",
+"city": "蒙自",
+"bbox": [
+23.046,
+103.025,
+23.746,
+103.725
+],
+"addr": "蒙自 锦华路 富春路",
+"wd": false
+},
+{
+"id": "mengzi-heshi-juanfen",
+"terms": [
+"何氏新蒙缘木姜子蘸水卷粉店",
+"新蒙缘",
+"何氏"
+],
+"en": "He’s Mujiangzi Juanfen",
+"city": "蒙自",
+"bbox": [
+23.046,
+103.025,
+23.746,
+103.725
+],
+"addr": "蒙自 人民中路77号",
+"wd": false
+},
+{
+"id": "mengzi-hani-renjia",
+"terms": [
+"哈尼人家"
+],
+"en": "Hani Renjia",
+"city": "蒙自",
+"bbox": [
+23.046,
+103.025,
+23.746,
+103.725
+],
+"addr": "蒙自 护海路",
+"wd": false
+},
+{
+"id": "taizhou-qiantou-mantou",
+"terms": [
+"乾头馅馒头",
+"乾头",
+"馅馒头"
+],
+"en": "Qiantou Stuffed Mantou",
+"city": "台州",
+"bbox": [
+27.856,
+120.621,
+29.456,
+122.221
+],
+"addr": "温岭 太平街道 县前街53号",
+"wd": false
+},
+{
+"id": "taizhou-beishan-market",
+"terms": [
+"北山菜场",
+"北山菜市场"
+],
+"en": "Beishan Market",
+"city": "台州",
+"bbox": [
+27.856,
+120.621,
+29.456,
+122.221
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "taizhou-tianranxiang-ginger",
+"terms": [
+"天然香姜汁店",
+"天然香"
+],
+"en": "Tianranxiang Ginger Juice Shop",
+"city": "台州",
+"bbox": [
+27.856,
+120.621,
+29.456,
+122.221
+],
+"addr": "温岭 星光中路184号",
+"wd": false
+},
+{
+"id": "taizhou-pangzi-seafood-noodles",
+"terms": [
+"胖子特色海鲜面馆",
+"胖子"
+],
+"en": "Pangzi Seafood Noodles",
+"city": "台州",
+"bbox": [
+27.856,
+120.621,
+29.456,
+122.221
+],
+"addr": "温岭 长屿 政和路73号",
+"wd": false
+},
+{
+"id": "taizhou-renyi",
+"terms": [
+"仁益饭店",
+"仁益"
+],
+"en": "Renyi Restaurant",
+"city": "台州",
+"bbox": [
+27.856,
+120.621,
+29.456,
+122.221
+],
+"addr": "椒江区 葭中路 宝龙",
+"wd": false
+},
+{
+"id": "dali-sifang-renjia",
+"terms": [
+"四方人家"
+],
+"en": "Sifang Renjia",
+"city": "大理",
+"bbox": [
+25.107,
+99.768,
+26.107,
+100.768
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "dali-wojia-cafe",
+"terms": [
+"我家"
+],
+"en": "Wo Jia Café",
+"city": "大理",
+"bbox": [
+25.107,
+99.768,
+26.107,
+100.768
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "dali-fengyue-seaview-inn",
+"terms": [
+"枫悦海景客栈",
+"枫悦"
+],
+"en": "Fengyue Seaview Inn",
+"city": "大理",
+"bbox": [
+25.107,
+99.768,
+26.107,
+100.768
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "dali-daoqi-baiguo",
+"terms": [
+"岛七白果馆",
+"岛七",
+"白果"
+],
+"en": "Daoqi Ginkgo Restaurant",
+"city": "大理",
+"bbox": [
+25.107,
+99.768,
+26.107,
+100.768
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "kunming-stone-forest",
+"terms": [
+"石林"
+],
+"en": "Stone Forest",
+"city": "昆明",
+"bbox": [
+24.039,
+101.718,
+26.039,
+103.718
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "lijiang-tim-hortons-yulong",
+"terms": [
+"天好咖啡 Tim Hortons",
+"Tim Hortons",
+"天好咖啡",
+"Tims"
+],
+"en": "Tim Hortons (Jade Dragon Snow Mountain)",
+"city": "丽江",
+"bbox": [
+25.872,
+99.23,
+27.872,
+101.23
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "lijiang-blue-moon-valley",
+"terms": [
+"蓝月谷"
+],
+"en": "Blue Moon Valley",
+"city": "丽江",
+"bbox": [
+25.872,
+99.23,
+27.872,
+101.23
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "lijiang-impressions",
+"terms": [
+"印象丽江",
+"印象·丽江"
+],
+"en": "Impressions of Lijiang",
+"city": "丽江",
+"bbox": [
+25.872,
+99.23,
+27.872,
+101.23
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "lijiang-zhongluo-apples",
+"terms": [
+"中罗奔马招牌苹果"
+],
+"en": "Zhongluo Benma Apples",
+"city": "丽江",
+"bbox": [
+25.872,
+99.23,
+27.872,
+101.23
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "lijiang-cliff-stone-town-inn",
+"terms": [
+"悬崖上的石头城"
+],
+"en": "Cliff Stone Town Guesthouse",
+"city": "丽江",
+"bbox": [
+25.872,
+99.23,
+27.872,
+101.23
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "lijiang-baoshan-stone-village",
+"terms": [
+"宝山石头城",
+"石头城"
+],
+"en": "Baoshan Stone Village",
+"city": "丽江",
+"bbox": [
+25.872,
+99.23,
+27.872,
+101.23
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shangri-la-tiger-leaping-gorge",
+"terms": [
+"虎跳峡"
+],
+"en": "Tiger Leaping Gorge",
+"city": "香格里拉",
+"bbox": [
+26.627,
+98.507,
+29.027,
+100.907
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shanghai-3-warehouse",
+"terms": [
+"三号仓库",
+"3 Warehouse"
+],
+"en": "3 Warehouse",
+"city": "上海",
+"bbox": [
+30.63,
+120.874,
+31.83,
+122.074
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "shanghai-greenhouse-garden",
+"terms": [
+"上海温室花园",
+"温室花园",
+"辰山"
+],
+"en": "Shanghai Greenhouse Garden",
+"city": "上海",
+"bbox": [
+30.63,
+120.874,
+31.83,
+122.074
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shanghai-intercontinental-wonderland",
+"terms": [
+"上海佘山世茂洲际酒店",
+"洲际",
+"深坑",
+"Wonderland"
+],
+"en": "InterContinental Shanghai Wonderland",
+"city": "上海",
+"bbox": [
+30.63,
+120.874,
+31.83,
+122.074
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "hangzhou-west-lake",
+"terms": [
+"西湖"
+],
+"en": "West Lake",
+"city": "杭州",
+"bbox": [
+29.874,
+119.755,
+30.674,
+120.555
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "hangzhou-changqiao",
+"terms": [
+"长桥",
+"长桥公园"
+],
+"en": "Changqiao (Long Bridge)",
+"city": "杭州",
+"bbox": [
+29.874,
+119.755,
+30.674,
+120.555
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "hangzhou-qinghefang",
+"terms": [
+"河坊街",
+"清河坊"
+],
+"en": "Hefang Street (Qinghefang)",
+"city": "杭州",
+"bbox": [
+29.874,
+119.755,
+30.674,
+120.555
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "hangzhou-zhu-bingren-bronze-museum",
+"terms": [
+"朱炳仁铜雕艺术博物馆",
+"朱炳仁"
+],
+"en": "Zhu Bingren Bronze Art Museum",
+"city": "杭州",
+"bbox": [
+29.874,
+119.755,
+30.674,
+120.555
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "hangzhou-longxu-su-stall",
+"terms": [
+"龙须酥"
+],
+"en": "Dragon Beard Candy Stall",
+"city": "杭州",
+"bbox": [
+29.874,
+119.755,
+30.674,
+120.555
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "hangzhou-wangxingji-fans",
+"terms": [
+"王星记"
+],
+"en": "Wangxingji Fans",
+"city": "杭州",
+"bbox": [
+29.874,
+119.755,
+30.674,
+120.555
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "hangzhou-hubin-in77",
+"terms": [
+"湖滨银泰in77",
+"in77",
+"湖滨银泰"
+],
+"en": "Hubin Yintai in77",
+"city": "杭州",
+"bbox": [
+29.874,
+119.755,
+30.674,
+120.555
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "hangzhou-songcheng",
+"terms": [
+"杭州宋城",
+"宋城"
+],
+"en": "Hangzhou Songcheng",
+"city": "杭州",
+"bbox": [
+29.874,
+119.755,
+30.674,
+120.555
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shenzhen-fistar-robotics-league",
+"terms": [
+"华明星机器人俱乐部",
+"华明星",
+"Fistar"
+],
+"en": "Fistar Robotics League (FRL)",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": false
+},
+{
+"id": "shenzhen-galaxy-world",
+"terms": [
+"星河WORLD",
+"星河 WORLD",
+"COCO Park",
+"星河COCO"
+],
+"en": "Galaxy WORLD",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shenzhen-heli-eastern-greater-china",
+"terms": [
+"东部通航",
+"大中华金融中心",
+"大中华国际金融中心"
+],
+"en": "Heli-Eastern helicopter base (Greater China Finance Centre)",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": true
+},
+{
+"id": "shenzhen-mocaup",
+"terms": [
+"深圳市当代艺术与城市规划馆",
+"当代艺术与城市规划",
+"MOCAUP"
+],
+"en": "Shenzhen Museum of Contemporary Art and Urban Planning",
+"city": "深圳",
+"bbox": [
+22.193,
+113.708,
+22.893,
+114.408
+],
+"addr": null,
+"wd": true
+}
+]
