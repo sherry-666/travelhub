@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { StaticPinMap } from '@/components/StaticPinMap';
 import { Avatar, SampleTag } from '@/components/VideoCard';
 import { TagIcons } from '@/components/TagIcons';
-import { isApprox, poiTags, tagsOf } from '@/lib/tags';
+import { isApprox, isNear, poiTags, tagsOf } from '@/lib/tags';
 import { getCity, getCreator, getPoi, getPois, getPoisByCity, getRoute, getVideosAtPoi } from '@/lib/data';
 import { fmt, getDict, href, isFallback, isLocale, mmss, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
@@ -73,6 +73,7 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
             <>
               <StaticPinMap lng={p.lng} lat={p.lat} label={tr(p.name, lang)} />
               <p className="text-[13px] text-muted">{d.poi.coords}: {p.lat.toFixed(4)}, {p.lng.toFixed(4)}</p>
+              {isNear(p) && <p className="text-[13px] text-muted">{d.poi.nearNote}</p>}
             </>
           )}
         </div>

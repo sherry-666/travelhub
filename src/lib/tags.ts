@@ -34,3 +34,11 @@ export const TAG_STYLE: Record<Tag, { bg: string; color: string; path: string }>
  * city centre as lat/lng. Maps must not draw them as exact pins.
  */
 export const isApprox = (p: Pick<Poi, 'coordSource'>) => p.coordSource === 'city-approx';
+
+/**
+ * coordSource values: "osm" / "wikidata" = the place itself in OpenStreetMap or Wikidata;
+ * "osm-area" = centre of a large place (a lake, park, scenic area, street);
+ * "near" = the street or area from the shop's sign or the video, not the door itself;
+ * "city-approx" = only the city is known. All coordinates are WGS-84.
+ */
+export const isNear = (p: Pick<Poi, 'coordSource'>) => p.coordSource === 'near';
