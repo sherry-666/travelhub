@@ -1,0 +1,200 @@
+'use client';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import Link from 'next/link';
+import { MapView, type MapLine, type MapPoint } from './MapView';
+import { fmt, mmss, type Dict } from '@/lib/i18n';
+
+export type RouteStop = {
+  seq: number; poiId: string; name: string; zh: string; lng: number; lat: number;
+  startSec: number; note: string; legToNext: string; sightHref: string;
+};
+
+type YTPlayer = { getCurrentTime(): number; seekTo(s: number, allow: boolean): void; playVideo(): void; destroy(): void };
+declare global {
+  interface Window { YT?: { Player: new (el: HTMLElement, opts: object) => YTPlayer }; onYouTubeIframeAPIReady?: () => void }
+}
+
+/** Load the official YouTube IFrame API once. */
+function loadYT(): Promise<void> {
+  if (window.YT?.Player) return Promise.resolve();
+  return new Promise((resolve) => {
+    const prev = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = () => { prev?.(); resolve(); };
+    if (!document.getElementById('yt-iframe-api')) {
+      const s = document.createElement('script');
+      s.id = 'yt-iframe-api';
+      s.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(s);
+    }
+  });
+}
+
+const SPEEDS = [1, 10, 30];
+
+export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, tint, title }: {
+  d: Dict; youtubeVideoId: string | null; durationSec: number; stops: RouteStop[]; initialT: number; tint: string; title: string;
+}) {
+  const [t, setT] = useState(initialT);
+  const [playing, setPlaying] = useState(false);
+  const [speed, setSpeed] = useState(10);
+  const player = useRef<YTPlayer | null>(null);
+  const ytEl = useRef<HTMLDivElement>(null);
+  const listRef = useRef<HTMLOListElement>(null);
+
+  // Real video: the YouTube player drives the time.
+  useEffect(() => {
+    if (!youtubeVideoId || !ytEl.current) return;
+    let alive = true;
+    let poll: ReturnType<typeof setInterval> | undefined;
+    loadYT().then(() => {
+      if (!alive || !ytEl.current || !window.YT) return;
+      player.current = new window.YT.Player(ytEl.current, {
+        videoId: youtubeVideoId, playerVars: { start: Math.floor(initialT), rel: 0, modestbranding: 1 },
+      });
+      poll = setInterval(() => { const ct = player.current?.getCurrentTime?.(); if (typeof ct === 'number') setT(ct); }, 500);
+    });
+    return () => { alive = false; clearInterval(poll); player.current?.destroy?.(); player.current = null; };
+  }, [youtubeVideoId, initialT]);
+
+  // Sample video: a simulated clock drives the time.
+  useEffect(() => {
+    if (youtubeVideoId || !playing) return;
+    const id = setInterval(() => setT((x) => {
+      const n = x + 0.25 * speed;
+      if (n >= durationSec) { setPlaying(false); return durationSec; }
+      return n;
+    }), 250);
+    return () => clearInterval(id);
+  }, [youtubeVideoId, playing, speed, durationSec]);
+
+  const active = useMemo(() => {
+    let i = 0;
+    stops.forEach((s, k) => { if (s.startSec <= t) i = k; });
+    return i;
+  }, [stops, t]);
+
+  const seek = useCallback((sec: number, play = true) => {
+    setT(sec);
+    if (player.current) { player.current.seekTo(sec, true); if (play) player.current.playVideo(); }
+    else if (play) setPlaying(true);
+  }, []);
+
+  // Keep the active stop visible in the list without stealing focus.
+  useEffect(() => {
+    const li = listRef.current?.querySelector<HTMLElement>(`[data-i="${active}"]`);
+    li?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [active]);
+
+  const points: MapPoint[] = useMemo(() => stops.map((s, i) => ({
+    id: String(i), lng: s.lng, lat: s.lat, number: s.seq, ariaLabel: `${s.seq}. ${s.name}`,
+    color: i <= active ? '#1F4FA8' : '#8FB3E6', active: i === active, tag: s.name,
+  })), [stops, active]);
+  const lines: MapLine[] = useMemo(() => {
+    const c = stops.map((s) => [s.lng, s.lat] as [number, number]);
+    return [
+      { id: 'ahead', coords: c.slice(active), color: '#8FB3E6', width: 3.5, dashed: true },
+      { id: 'done', coords: c.slice(0, active + 1), color: '#1F4FA8', width: 4.5 },
+    ].filter((l) => l.coords.length > 1);
+  }, [stops, active]);
+
+  const cur = stops[active];
+  const pct = (sec: number) => `${Math.min(100, (sec / durationSec) * 100)}%`;
+
+  return (
+    <div className="flex flex-col gap-6">
+      <div className="grid gap-5 lg:grid-cols-[1.1fr_1fr] items-start">
+        <div className="flex flex-col gap-3">
+          {youtubeVideoId ? (
+            <div className="aspect-video rounded-[18px] overflow-hidden bg-ink"><div ref={ytEl} className="w-full h-full" /></div>
+          ) : (
+            <div className="relative aspect-video rounded-[18px] overflow-hidden text-white flex flex-col justify-between p-5" style={{ background: tint }}>
+              <svg viewBox="0 0 400 60" preserveAspectRatio="none" className="absolute bottom-0 left-0 w-full h-16 opacity-40" aria-hidden="true">
+                <path d="M0 30 Q 25 10 50 30 T 100 30 T 150 30 T 200 30 T 250 30 T 300 30 T 350 30 T 400 30" fill="none" stroke="#fff" strokeWidth="2" />
+              </svg>
+              <span className="self-start bg-white/95 text-ink text-xs font-bold px-2 py-1 rounded-md">{d.video.samplePlayer}</span>
+              <div className="relative flex flex-col gap-1">
+                <span className="text-sm opacity-80">{mmss(Math.floor(t))} / {mmss(durationSec)}</span>
+                <span className="font-serif text-[26px] sm:text-[32px] leading-tight">{cur.seq}. {cur.name}</span>
+                <span lang="zh" className="font-hanzi opacity-80">{cur.zh}</span>
+              </div>
+              <div className="relative flex items-center gap-2">
+                <button type="button" onClick={() => setPlaying((p) => !p)} className="h-11 px-5 rounded-full bg-white text-ink font-semibold">
+                  {playing ? `❚❚ ${d.video.pauseSim}` : `▶ ${d.video.playSim}`}
+                </button>
+                <div role="group" aria-label={d.video.speed} className="flex gap-1 bg-black/20 rounded-full p-1">
+                  {SPEEDS.map((s) => (
+                    <button key={s} type="button" aria-pressed={speed === s} onClick={() => setSpeed(s)}
+                      className={`h-9 min-w-11 px-2 rounded-full text-sm font-semibold ${speed === s ? 'bg-white text-ink' : 'text-white'}`}>{s}×</button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Timeline with a tick for every stop. */}
+          <div className="relative h-11 flex items-center">
+            <div className="absolute inset-x-0 h-2 rounded-full bg-line" />
+            <div className="absolute left-0 h-2 rounded-full bg-cobalt" style={{ width: pct(t) }} />
+            {stops.map((s, i) => (
+              <button key={i} type="button" onClick={() => seek(s.startSec)} aria-label={`${fmt(d.video.play, { t: mmss(s.startSec) })}: ${s.name}`}
+                className="absolute -translate-x-1/2 w-6 h-11 flex items-center justify-center" style={{ left: pct(s.startSec) }}>
+                <span className={`w-3.5 h-3.5 rounded-full border-2 border-white shadow ${i <= active ? 'bg-cobalt' : 'bg-mist'}`} />
+              </button>
+            ))}
+            {!youtubeVideoId && (
+              <input type="range" min={0} max={durationSec} step={1} value={Math.floor(t)} aria-label={title}
+                onChange={(e) => seek(Number(e.target.value), false)}
+                className="absolute inset-x-0 opacity-0 h-11 cursor-pointer" style={{ zIndex: 0 }} />
+            )}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3 justify-between">
+            <p className="text-sm text-muted" aria-live="polite">{fmt(d.video.stopOf, { n: active + 1, total: stops.length })}</p>
+            <div className="flex gap-2">
+              <button type="button" disabled={active === 0} onClick={() => seek(stops[active - 1].startSec)}
+                className="h-11 px-4 rounded-full border border-line bg-white font-semibold disabled:opacity-40">← {d.video.prev}</button>
+              <button type="button" disabled={active === stops.length - 1} onClick={() => seek(stops[active + 1].startSec)}
+                className="h-11 px-4 rounded-full bg-cobalt text-white font-semibold disabled:opacity-40">{d.video.next} →</button>
+            </div>
+          </div>
+          {!youtubeVideoId && <p className="text-[13px] text-muted bg-[#FFF8EA] border border-[#F0DDB4] rounded-[14px] p-3">{d.video.samplePlayerNote}</p>}
+        </div>
+
+        <div className="bg-white border border-line rounded-[28px] p-3 flex flex-col gap-2 lg:sticky lg:top-24">
+          <MapView points={points} lines={lines} fitKey="route" label={d.video.routeTitle} className="h-[360px] lg:h-[460px]"
+            onPointClick={(id) => seek(stops[Number(id)].startSec)} />
+          <div className="flex flex-wrap gap-4 text-[13px] text-muted px-1">
+            <span className="flex items-center gap-2"><svg width="26" height="6" aria-hidden="true"><line x1="1" y1="3" x2="25" y2="3" stroke="#1F4FA8" strokeWidth="4" strokeLinecap="round" /></svg>{d.video.watched}</span>
+            <span className="flex items-center gap-2"><svg width="26" height="6" aria-hidden="true"><line x1="1" y1="3" x2="25" y2="3" stroke="#8FB3E6" strokeWidth="3" strokeDasharray="2 5" strokeLinecap="round" /></svg>{d.video.ahead}</span>
+            <span>{d.common.straightLines}</span>
+          </div>
+        </div>
+      </div>
+
+      <section aria-labelledby="route-h" className="flex flex-col gap-3">
+        <h2 id="route-h" className="font-serif text-3xl">{d.video.routeTitle}</h2>
+        <ol ref={listRef} className="flex flex-col">
+          {stops.map((s, i) => (
+            <li key={i} data-i={i} className="grid grid-cols-[44px_1fr] gap-3">
+              <div className="flex flex-col items-center">
+                <span className={`w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold ${i === active ? 'bg-cobalt text-white ring-4 ring-[rgba(31,79,168,.2)]' : i < active ? 'bg-cobalt text-white' : 'bg-white border-2 border-mist text-cobalt'}`}>{s.seq}</span>
+                {i < stops.length - 1 && <span className={`flex-1 w-0.5 my-1 ${i < active ? 'bg-cobalt' : 'border-l-2 border-dashed border-mist'}`} />}
+              </div>
+              <div className={`mb-3 rounded-[18px] border p-4 ${i === active ? 'bg-white border-cobalt' : 'bg-white border-line'}`} aria-current={i === active ? 'step' : undefined}>
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="font-semibold text-[17px]">{s.name} <span lang="zh" className="font-hanzi text-sm text-muted">{s.zh}</span></h3>
+                  <div className="flex gap-2">
+                    <Link href={s.sightHref} className="h-9 px-3 rounded-full border border-line text-sm font-semibold inline-flex items-center no-underline text-ink hover:border-mist">{d.city.sightGuide}</Link>
+                    <button type="button" onClick={() => seek(s.startSec)} className="h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold">▶ {fmt(d.video.play, { t: mmss(s.startSec) })}</button>
+                  </div>
+                </div>
+                {s.note && <p className="text-[15px] text-muted mt-1.5 leading-relaxed">{s.note}</p>}
+                {s.legToNext && i < stops.length - 1 && <p className="text-[13px] text-muted-2 mt-2">→ {s.legToNext}</p>}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </div>
+  );
+}

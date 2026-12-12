@@ -1,0 +1,290 @@
+[
+ {
+  "id": "lena-beijing-3-days",
+  "youtubeVideoId": null,
+  "creatorId": "lena-on-the-line",
+  "language": "en",
+  "title": "Beijing in 3 days: the first-timer route",
+  "durationSec": 1900,
+  "publishedAt": null,
+  "publishedHoursAgo": 200,
+  "cityIds": [
+   "beijing"
+  ],
+  "tripId": "lena-classics",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "lena-xian-2-days",
+  "youtubeVideoId": null,
+  "creatorId": "lena-on-the-line",
+  "language": "en",
+  "title": "Xi'an in 2 days: warriors, walls and night food",
+  "durationSec": 1575,
+  "publishedAt": null,
+  "publishedHoursAgo": 96,
+  "cityIds": [
+   "xian"
+  ],
+  "tripId": "lena-classics",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "lena-chengdu-48-hours",
+  "youtubeVideoId": null,
+  "creatorId": "lena-on-the-line",
+  "language": "en",
+  "title": "48 hours in Chengdu: pandas, teahouses and fire hotpot",
+  "durationSec": 1458,
+  "publishedAt": null,
+  "publishedHoursAgo": 5,
+  "cityIds": [
+   "chengdu"
+  ],
+  "tripId": "lena-classics",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "tbe-shanghai-by-metro",
+  "youtubeVideoId": null,
+  "creatorId": "two-backpacks-east",
+  "language": "en",
+  "title": "Shanghai by metro: 3 days, 9 neighborhoods",
+  "durationSec": 2090,
+  "publishedAt": null,
+  "publishedHoursAgo": 600,
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": "tbe-east-west",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "tbe-zhujiajiao",
+  "youtubeVideoId": null,
+  "creatorId": "two-backpacks-east",
+  "language": "en",
+  "title": "Zhujiajiao water town, then the Bund at night",
+  "durationSec": 980,
+  "publishedAt": null,
+  "publishedHoursAgo": 580,
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": "tbe-east-west",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "tbe-chongqing-unreal",
+  "youtubeVideoId": null,
+  "creatorId": "two-backpacks-east",
+  "language": "en",
+  "title": "Chongqing is unreal: monorails, stairs and hotpot",
+  "durationSec": 1710,
+  "publishedAt": null,
+  "publishedHoursAgo": 420,
+  "cityIds": [
+   "chongqing"
+  ],
+  "tripId": "tbe-east-west",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "mei-sam-xian-food",
+  "youtubeVideoId": null,
+  "creatorId": "mei-and-sam",
+  "language": "en",
+  "title": "What we ate in Xi'an's Muslim Quarter",
+  "durationSec": 1085,
+  "publishedAt": null,
+  "publishedHoursAgo": 30,
+  "cityIds": [
+   "xian"
+  ],
+  "tripId": null,
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "mei-sam-museum-huashan",
+  "youtubeVideoId": null,
+  "creatorId": "mei-and-sam",
+  "language": "en",
+  "title": "Shaanxi History Museum, the Wild Goose Pagoda and Mount Hua",
+  "durationSec": 1300,
+  "publishedAt": null,
+  "publishedHoursAgo": 300,
+  "cityIds": [
+   "xian"
+  ],
+  "tripId": null,
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "pablo-pekin-3-dias",
+  "youtubeVideoId": null,
+  "creatorId": "pablo-viaja-lento",
+  "language": "es",
+  "title": "Pekín en 3 días: la ruta que sí funciona",
+  "durationSec": 1750,
+  "publishedAt": null,
+  "publishedHoursAgo": 150,
+  "cityIds": [
+   "beijing"
+  ],
+  "tripId": "pablo-tren",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "pablo-xian-tren-bala",
+  "youtubeVideoId": null,
+  "creatorId": "pablo-viaja-lento",
+  "language": "es",
+  "title": "Xi'an en tren bala: guerreros y muralla en bici",
+  "durationSec": 1350,
+  "publishedAt": null,
+  "publishedHoursAgo": 60,
+  "cityIds": [
+   "xian"
+  ],
+  "tripId": "pablo-tren",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "pablo-shanghai-48-horas",
+  "youtubeVideoId": null,
+  "creatorId": "pablo-viaja-lento",
+  "language": "es",
+  "title": "Shanghái en 48 horas",
+  "durationSec": 1500,
+  "publishedAt": null,
+  "publishedHoursAgo": 8,
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": "pablo-tren",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "ana-leo-chengdu-3-dias",
+  "youtubeVideoId": null,
+  "creatorId": "ana-y-leo",
+  "language": "es",
+  "title": "Chengdu con pandas y hotpot: guía de 3 días",
+  "durationSec": 1665,
+  "publishedAt": null,
+  "publishedHoursAgo": 720,
+  "cityIds": [
+   "chengdu"
+  ],
+  "tripId": null,
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "ana-leo-leshan",
+  "youtubeVideoId": null,
+  "creatorId": "ana-y-leo",
+  "language": "es",
+  "title": "Excursión al Buda de Leshan desde Chengdu",
+  "durationSec": 990,
+  "publishedAt": null,
+  "publishedHoursAgo": 700,
+  "cityIds": [
+   "chengdu"
+  ],
+  "tripId": null,
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "ana-leo-pekin-ninos",
+  "youtubeVideoId": null,
+  "creatorId": "ana-y-leo",
+  "language": "es",
+  "title": "Pekín con niños: muralla, palacio y patos",
+  "durationSec": 1260,
+  "publishedAt": null,
+  "publishedHoursAgo": 18,
+  "cityIds": [
+   "beijing"
+  ],
+  "tripId": null,
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "camille-chongqing-nuit",
+  "youtubeVideoId": null,
+  "creatorId": "camille-en-route",
+  "language": "fr",
+  "title": "Chongqing la nuit : téléphérique, Hongyadong et escaliers",
+  "durationSec": 1400,
+  "publishedAt": null,
+  "publishedHoursAgo": 50,
+  "cityIds": [
+   "chongqing"
+  ],
+  "tripId": "camille-sud-ouest",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "camille-chengdu-douceur",
+  "youtubeVideoId": null,
+  "creatorId": "camille-en-route",
+  "language": "fr",
+  "title": "Chengdu en douceur : thé, pandas et opéra",
+  "durationSec": 1210,
+  "publishedAt": null,
+  "publishedHoursAgo": 2,
+  "cityIds": [
+   "chengdu"
+  ],
+  "tripId": "camille-sud-ouest",
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "jules-shanghai-concession-bund",
+  "youtubeVideoId": null,
+  "creatorId": "carnets-de-jules",
+  "language": "fr",
+  "title": "Shanghai : de la concession française au Bund",
+  "durationSec": 1195,
+  "publishedAt": null,
+  "publishedHoursAgo": 130,
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": null,
+  "status": "published",
+  "sample": true
+ },
+ {
+  "id": "jules-ciqikou-wulong",
+  "youtubeVideoId": null,
+  "creatorId": "carnets-de-jules",
+  "language": "fr",
+  "title": "Wulong et Ciqikou depuis Chongqing",
+  "durationSec": 1480,
+  "publishedAt": null,
+  "publishedHoursAgo": 250,
+  "cityIds": [
+   "chongqing"
+  ],
+  "tripId": null,
+  "status": "published",
+  "sample": true
+ }
+]

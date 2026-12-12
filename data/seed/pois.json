@@ -1,0 +1,1274 @@
+[
+ {
+  "id": "forbidden-city",
+  "cityId": "beijing",
+  "type": "palace",
+  "lat": 39.9163,
+  "lng": 116.3972,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "故宫",
+  "name": {
+   "en": "Forbidden City",
+   "es": "Ciudad Prohibida",
+   "fr": "Cité interdite"
+  },
+  "aliases": [
+   "Palace Museum",
+   "Gugong",
+   "故宫"
+  ],
+  "visitTime": "3–4 h",
+  "summary": {
+   "en": "The Ming and Qing emperors' palace, with nearly a thousand buildings behind a moat; tickets are timed and must be booked ahead with a passport.",
+   "es": "El palacio de los emperadores Ming y Qing, con casi mil edificios tras un foso; las entradas tienen horario y se reservan con antelación con el pasaporte.",
+   "fr": "Le palais des empereurs Ming et Qing, près d'un millier de bâtiments derrière des douves ; billets horodatés à réserver à l'avance avec le passeport."
+  }
+ },
+ {
+  "id": "tiananmen-square",
+  "cityId": "beijing",
+  "type": "square",
+  "lat": 39.9055,
+  "lng": 116.3976,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "天安门广场",
+  "name": {
+   "en": "Tiananmen Square",
+   "es": "Plaza de Tiananmen",
+   "fr": "Place Tian'anmen"
+  },
+  "aliases": [
+   "Tian'anmen",
+   "天安门广场"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The vast square south of the Forbidden City; expect security checks and a passport check at the entrances.",
+   "es": "La enorme plaza al sur de la Ciudad Prohibida; hay controles de seguridad y de pasaporte en los accesos.",
+   "fr": "L'immense place au sud de la Cité interdite ; contrôles de sécurité et de passeport aux entrées."
+  }
+ },
+ {
+  "id": "jingshan-park",
+  "cityId": "beijing",
+  "type": "park",
+  "lat": 39.9254,
+  "lng": 116.3967,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "景山公园",
+  "name": {
+   "en": "Jingshan Park",
+   "es": "Parque Jingshan",
+   "fr": "Parc Jingshan"
+  },
+  "aliases": [
+   "Coal Hill",
+   "景山公园"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A small hill directly north of the Forbidden City with the classic view over its golden roofs.",
+   "es": "Una pequeña colina justo al norte de la Ciudad Prohibida con la vista clásica de sus tejados dorados.",
+   "fr": "Une petite colline juste au nord de la Cité interdite, avec la vue classique sur ses toits dorés."
+  }
+ },
+ {
+  "id": "temple-of-heaven",
+  "cityId": "beijing",
+  "type": "temple",
+  "lat": 39.8822,
+  "lng": 116.4066,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "天坛",
+  "name": {
+   "en": "Temple of Heaven",
+   "es": "Templo del Cielo",
+   "fr": "Temple du Ciel"
+  },
+  "aliases": [
+   "Tiantan",
+   "天坛"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "A park of imperial altars where locals dance, sing and play cards in the morning around the round Hall of Prayer.",
+   "es": "Un parque de altares imperiales donde por la mañana la gente baila, canta y juega a las cartas junto al Salón de Oración circular.",
+   "fr": "Un parc d'autels impériaux où, le matin, les habitants dansent, chantent et jouent aux cartes autour de la salle des Prières circulaire."
+  }
+ },
+ {
+  "id": "summer-palace",
+  "cityId": "beijing",
+  "type": "palace",
+  "lat": 39.9999,
+  "lng": 116.2755,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "颐和园",
+  "name": {
+   "en": "Summer Palace",
+   "es": "Palacio de Verano",
+   "fr": "Palais d'été"
+  },
+  "aliases": [
+   "Yiheyuan",
+   "颐和园"
+  ],
+  "visitTime": "3–4 h",
+  "summary": {
+   "en": "Lakeside imperial gardens in the northwest with the Long Corridor and boats on Kunming Lake.",
+   "es": "Jardines imperiales junto al lago, en el noroeste, con el Corredor Largo y barcas en el lago Kunming.",
+   "fr": "Jardins impériaux au bord du lac, au nord-ouest, avec la Longue Galerie et des bateaux sur le lac Kunming."
+  }
+ },
+ {
+  "id": "mutianyu",
+  "cityId": "beijing",
+  "type": "great-wall",
+  "lat": 40.4319,
+  "lng": 116.5704,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "慕田峪长城",
+  "name": {
+   "en": "Mutianyu Great Wall",
+   "es": "Gran Muralla en Mutianyu",
+   "fr": "Grande Muraille de Mutianyu"
+  },
+  "aliases": [
+   "Mutianyu",
+   "Great Wall",
+   "慕田峪长城"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A restored, less crowded section of the Great Wall about 1.5 hours from the city, with a cable car up and a toboggan down.",
+   "es": "Un tramo restaurado y menos concurrido de la Gran Muralla, a una hora y media de la ciudad, con teleférico de subida y tobogán de bajada.",
+   "fr": "Une section restaurée et moins fréquentée de la Grande Muraille, à 1 h 30 de la ville, avec téléphérique à la montée et luge à la descente."
+  }
+ },
+ {
+  "id": "nanluoguxiang",
+  "cityId": "beijing",
+  "type": "street",
+  "lat": 39.937,
+  "lng": 116.4033,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "南锣鼓巷",
+  "name": {
+   "en": "Nanluoguxiang",
+   "es": "Nanluoguxiang",
+   "fr": "Nanluoguxiang"
+  },
+  "aliases": [
+   "Nanluo Guxiang",
+   "南锣鼓巷"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A busy restored hutong lane with snack shops; the quieter side lanes show more everyday courtyard life.",
+   "es": "Un hutong restaurado y concurrido lleno de tiendas de aperitivos; las callejuelas laterales muestran la vida cotidiana de los patios.",
+   "fr": "Un hutong restauré et animé plein d'échoppes ; les ruelles latérales, plus calmes, montrent la vie quotidienne des cours."
+  }
+ },
+ {
+  "id": "houhai",
+  "cityId": "beijing",
+  "type": "lake",
+  "lat": 39.9409,
+  "lng": 116.3863,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "后海",
+  "name": {
+   "en": "Houhai Lake",
+   "es": "Lago Houhai",
+   "fr": "Lac Houhai"
+  },
+  "aliases": [
+   "Shichahai",
+   "后海"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A lake ringed by hutongs and bars, good for an evening walk or a pedicab ride.",
+   "es": "Un lago rodeado de hutong y bares, ideal para pasear al atardecer o dar una vuelta en bicitaxi.",
+   "fr": "Un lac entouré de hutong et de bars, idéal pour une balade le soir ou un tour en cyclo-pousse."
+  }
+ },
+ {
+  "id": "lama-temple",
+  "cityId": "beijing",
+  "type": "temple",
+  "lat": 39.9475,
+  "lng": 116.417,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "雍和宫",
+  "name": {
+   "en": "Lama Temple",
+   "es": "Templo Lama",
+   "fr": "Temple des Lamas"
+  },
+  "aliases": [
+   "Yonghegong",
+   "Yonghe Temple",
+   "雍和宫"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "An active Tibetan Buddhist temple known for an 18-metre Maitreya Buddha carved from a single sandalwood tree.",
+   "es": "Un templo budista tibetano en activo, famoso por un Buda Maitreya de 18 metros tallado en un solo tronco de sándalo.",
+   "fr": "Un temple bouddhiste tibétain actif, connu pour son Bouddha Maitreya de 18 mètres sculpté dans un seul tronc de santal."
+  }
+ },
+ {
+  "id": "798-art-district",
+  "cityId": "beijing",
+  "type": "neighborhood",
+  "lat": 39.9841,
+  "lng": 116.495,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "798艺术区",
+  "name": {
+   "en": "798 Art District",
+   "es": "Distrito de Arte 798",
+   "fr": "Quartier d'art 798"
+  },
+  "aliases": [
+   "798",
+   "798艺术区"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "Former factory buildings turned into galleries, cafés and studios in the northeast.",
+   "es": "Antiguas fábricas convertidas en galerías, cafés y estudios, en el noreste.",
+   "fr": "D'anciennes usines transformées en galeries, cafés et ateliers, au nord-est."
+  }
+ },
+ {
+  "id": "wangfujing",
+  "cityId": "beijing",
+  "type": "street",
+  "lat": 39.915,
+  "lng": 116.411,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "王府井",
+  "name": {
+   "en": "Wangfujing",
+   "es": "Wangfujing",
+   "fr": "Wangfujing"
+  },
+  "aliases": [
+   "Wangfujing Street",
+   "王府井"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Beijing's main shopping street, a short walk east of the Forbidden City.",
+   "es": "La principal calle comercial de Pekín, a pocos minutos a pie al este de la Ciudad Prohibida.",
+   "fr": "La grande rue commerçante de Pékin, à quelques minutes à pied à l'est de la Cité interdite."
+  }
+ },
+ {
+  "id": "the-bund",
+  "cityId": "shanghai",
+  "type": "waterfront",
+  "lat": 31.24,
+  "lng": 121.49,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "外滩",
+  "name": {
+   "en": "The Bund",
+   "es": "El Bund",
+   "fr": "Le Bund"
+  },
+  "aliases": [
+   "Bund",
+   "Waitan",
+   "外滩"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "The riverside promenade of 1920s banks and hotels facing the Pudong skyline; best after dark.",
+   "es": "El paseo junto al río con bancos y hoteles de los años veinte frente al skyline de Pudong; mejor de noche.",
+   "fr": "La promenade au bord du fleuve, bordée de banques et d'hôtels des années 1920, face aux tours de Pudong ; plus belle la nuit."
+  }
+ },
+ {
+  "id": "yu-garden",
+  "cityId": "shanghai",
+  "type": "garden",
+  "lat": 31.2272,
+  "lng": 121.4921,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "豫园",
+  "name": {
+   "en": "Yu Garden",
+   "es": "Jardín Yu",
+   "fr": "Jardin Yu"
+  },
+  "aliases": [
+   "Yuyuan",
+   "Yuyuan Garden",
+   "豫园"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A Ming-era classical garden inside a busy bazaar of teahouses and dumpling shops.",
+   "es": "Un jardín clásico de época Ming dentro de un bazar lleno de casas de té y tiendas de dumplings.",
+   "fr": "Un jardin classique de l'époque Ming au cœur d'un bazar animé de maisons de thé et de raviolis."
+  }
+ },
+ {
+  "id": "oriental-pearl-tower",
+  "cityId": "shanghai",
+  "type": "viewpoint",
+  "lat": 31.2397,
+  "lng": 121.4998,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "东方明珠",
+  "name": {
+   "en": "Oriental Pearl Tower",
+   "es": "Torre de la Perla Oriental",
+   "fr": "Tour de la Perle de l'Orient"
+  },
+  "aliases": [
+   "Pearl Tower",
+   "东方明珠"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "The pink-sphered TV tower in Pudong, with a glass-floored observation deck.",
+   "es": "La torre de televisión de esferas rosas en Pudong, con un mirador de suelo de cristal.",
+   "fr": "La tour de télévision aux sphères roses de Pudong, avec une plateforme au sol vitré."
+  }
+ },
+ {
+  "id": "shanghai-tower",
+  "cityId": "shanghai",
+  "type": "viewpoint",
+  "lat": 31.2335,
+  "lng": 121.5055,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "上海中心大厦",
+  "name": {
+   "en": "Shanghai Tower",
+   "es": "Torre de Shanghái",
+   "fr": "Tour de Shanghai"
+  },
+  "aliases": [
+   "Shanghai Center",
+   "上海中心大厦"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "China's tallest building, with one of the world's highest indoor observation decks.",
+   "es": "El edificio más alto de China, con uno de los miradores interiores más altos del mundo.",
+   "fr": "Le plus haut gratte-ciel de Chine, avec l'un des observatoires intérieurs les plus élevés du monde."
+  }
+ },
+ {
+  "id": "nanjing-road",
+  "cityId": "shanghai",
+  "type": "street",
+  "lat": 31.2355,
+  "lng": 121.475,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "南京路步行街",
+  "name": {
+   "en": "Nanjing Road",
+   "es": "Calle Nanjing",
+   "fr": "Rue de Nankin"
+  },
+  "aliases": [
+   "Nanjing East Road",
+   "南京路步行街"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The pedestrian shopping street linking People's Square to the Bund, lit up at night.",
+   "es": "La calle peatonal comercial que une la Plaza del Pueblo con el Bund, iluminada por la noche.",
+   "fr": "La rue piétonne commerçante qui relie la place du Peuple au Bund, illuminée le soir."
+  }
+ },
+ {
+  "id": "tianzifang",
+  "cityId": "shanghai",
+  "type": "neighborhood",
+  "lat": 31.2096,
+  "lng": 121.4691,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "田子坊",
+  "name": {
+   "en": "Tianzifang",
+   "es": "Tianzifang",
+   "fr": "Tianzifang"
+  },
+  "aliases": [
+   "Taikang Road",
+   "田子坊"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A maze of shikumen lane houses filled with small shops, bars and studios.",
+   "es": "Un laberinto de casas shikumen llenas de tiendas pequeñas, bares y estudios.",
+   "fr": "Un dédale de maisons shikumen remplies de petites boutiques, de bars et d'ateliers."
+  }
+ },
+ {
+  "id": "french-concession",
+  "cityId": "shanghai",
+  "type": "neighborhood",
+  "lat": 31.2058,
+  "lng": 121.4386,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "武康路",
+  "name": {
+   "en": "Former French Concession (Wukang Road)",
+   "es": "Antigua Concesión Francesa (calle Wukang)",
+   "fr": "Ancienne concession française (rue Wukang)"
+  },
+  "aliases": [
+   "Wukang Road",
+   "French Concession",
+   "Wukang Mansion",
+   "武康路"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "Plane-tree streets of old villas and cafés; Wukang Road and the Wukang Mansion are the usual photo stop.",
+   "es": "Calles con plátanos, villas antiguas y cafés; la calle Wukang y el edificio Wukang son la parada fotográfica clásica.",
+   "fr": "Des rues bordées de platanes, de villas anciennes et de cafés ; la rue Wukang et l'immeuble Wukang sont l'arrêt photo classique."
+  }
+ },
+ {
+  "id": "jingan-temple",
+  "cityId": "shanghai",
+  "type": "temple",
+  "lat": 31.2231,
+  "lng": 121.4453,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "静安寺",
+  "name": {
+   "en": "Jing'an Temple",
+   "es": "Templo Jing'an",
+   "fr": "Temple Jing'an"
+  },
+  "aliases": [
+   "Jingan Temple",
+   "静安寺"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A gilded Buddhist temple surrounded by shopping malls on West Nanjing Road.",
+   "es": "Un templo budista dorado rodeado de centros comerciales en la calle Nanjing Oeste.",
+   "fr": "Un temple bouddhiste doré entouré de centres commerciaux, rue de Nankin Ouest."
+  }
+ },
+ {
+  "id": "zhujiajiao",
+  "cityId": "shanghai",
+  "type": "water-town",
+  "lat": 31.11,
+  "lng": 121.056,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "朱家角",
+  "name": {
+   "en": "Zhujiajiao Water Town",
+   "es": "Pueblo de agua de Zhujiajiao",
+   "fr": "Village sur l'eau de Zhujiajiao"
+  },
+  "aliases": [
+   "Zhujiajiao",
+   "朱家角"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A canal town with stone bridges about an hour from central Shanghai by metro line 17.",
+   "es": "Un pueblo de canales con puentes de piedra, a una hora del centro de Shanghái en la línea 17 de metro.",
+   "fr": "Une ville de canaux aux ponts de pierre, à une heure du centre de Shanghai par la ligne 17 du métro."
+  }
+ },
+ {
+  "id": "peoples-square",
+  "cityId": "shanghai",
+  "type": "square",
+  "lat": 31.2317,
+  "lng": 121.4726,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "人民广场",
+  "name": {
+   "en": "People's Square",
+   "es": "Plaza del Pueblo",
+   "fr": "Place du Peuple"
+  },
+  "aliases": [
+   "Renmin Square",
+   "人民广场"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The city's central square and metro hub, home to the Shanghai Museum.",
+   "es": "La plaza central de la ciudad y nudo de metro, donde está el Museo de Shanghái.",
+   "fr": "La place centrale de la ville et le nœud du métro, où se trouve le musée de Shanghai."
+  }
+ },
+ {
+  "id": "terracotta-army",
+  "cityId": "xian",
+  "type": "museum",
+  "lat": 34.3853,
+  "lng": 109.2786,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "兵马俑",
+  "name": {
+   "en": "Terracotta Army",
+   "es": "Guerreros de Terracota",
+   "fr": "Armée de terre cuite"
+  },
+  "aliases": [
+   "Terracotta Warriors",
+   "Bingmayong",
+   "兵马俑"
+  ],
+  "visitTime": "3–4 h",
+  "summary": {
+   "en": "Thousands of life-size clay soldiers guarding the first emperor's tomb, about an hour east of the city.",
+   "es": "Miles de soldados de arcilla a tamaño real que custodian la tumba del primer emperador, a una hora al este de la ciudad.",
+   "fr": "Des milliers de soldats d'argile grandeur nature qui gardent le tombeau du premier empereur, à une heure à l'est de la ville."
+  }
+ },
+ {
+  "id": "xian-city-wall",
+  "cityId": "xian",
+  "type": "wall",
+  "lat": 34.2516,
+  "lng": 108.9435,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "西安城墙",
+  "name": {
+   "en": "Xi'an City Wall",
+   "es": "Muralla de Xi'an",
+   "fr": "Remparts de Xi'an"
+  },
+  "aliases": [
+   "City Wall",
+   "South Gate",
+   "Yongningmen",
+   "西安城墙"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "A complete 14-kilometre Ming wall you can cycle around on top in about two hours.",
+   "es": "Una muralla Ming completa de 14 kilómetros que se puede recorrer en bici por arriba en unas dos horas.",
+   "fr": "Une muraille Ming intacte de 14 kilomètres que l'on fait à vélo en deux heures environ."
+  }
+ },
+ {
+  "id": "bell-tower",
+  "cityId": "xian",
+  "type": "landmark",
+  "lat": 34.261,
+  "lng": 108.9423,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "钟楼",
+  "name": {
+   "en": "Bell Tower",
+   "es": "Torre de la Campana",
+   "fr": "Tour de la Cloche"
+  },
+  "aliases": [
+   "Zhonglou",
+   "钟楼"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "The Ming tower at the centre of the old city, lit up at night next to the Drum Tower.",
+   "es": "La torre Ming en el centro de la ciudad antigua, iluminada de noche junto a la Torre del Tambor.",
+   "fr": "La tour Ming au centre de la vieille ville, illuminée le soir à côté de la tour du Tambour."
+  }
+ },
+ {
+  "id": "muslim-quarter",
+  "cityId": "xian",
+  "type": "street",
+  "lat": 34.264,
+  "lng": 108.94,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "回民街",
+  "name": {
+   "en": "Muslim Quarter",
+   "es": "Barrio Musulmán",
+   "fr": "Quartier musulman"
+  },
+  "aliases": [
+   "Huimin Street",
+   "Muslim Street",
+   "回民街"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "Lanes of Hui street food behind the Drum Tower: roujiamo, biangbiang noodles and lamb skewers.",
+   "es": "Callejones de comida callejera hui detrás de la Torre del Tambor: roujiamo, fideos biangbiang y brochetas de cordero.",
+   "fr": "Des ruelles de cuisine de rue hui derrière la tour du Tambour : roujiamo, nouilles biangbiang et brochettes d'agneau."
+  }
+ },
+ {
+  "id": "great-mosque-xian",
+  "cityId": "xian",
+  "type": "mosque",
+  "lat": 34.2637,
+  "lng": 108.9389,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "化觉巷清真大寺",
+  "name": {
+   "en": "Great Mosque of Xi'an",
+   "es": "Gran Mezquita de Xi'an",
+   "fr": "Grande Mosquée de Xi'an"
+  },
+  "aliases": [
+   "Great Mosque",
+   "化觉巷清真大寺"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "One of China's oldest mosques, built in Chinese temple style with gardens and pavilions.",
+   "es": "Una de las mezquitas más antiguas de China, construida al estilo de un templo chino con jardines y pabellones.",
+   "fr": "L'une des plus anciennes mosquées de Chine, construite comme un temple chinois avec jardins et pavillons."
+  }
+ },
+ {
+  "id": "giant-wild-goose-pagoda",
+  "cityId": "xian",
+  "type": "pagoda",
+  "lat": 34.2192,
+  "lng": 108.9592,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "大雁塔",
+  "name": {
+   "en": "Giant Wild Goose Pagoda",
+   "es": "Gran Pagoda de la Oca Salvaje",
+   "fr": "Grande Pagode de l'Oie sauvage"
+  },
+  "aliases": [
+   "Dayanta",
+   "大雁塔"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A Tang-dynasty pagoda south of the walls, with a music fountain show in the evening.",
+   "es": "Una pagoda de la dinastía Tang al sur de la muralla, con un espectáculo de fuentes musicales por la noche.",
+   "fr": "Une pagode de la dynastie Tang au sud des remparts, avec un spectacle de fontaines musicales le soir."
+  }
+ },
+ {
+  "id": "shaanxi-history-museum",
+  "cityId": "xian",
+  "type": "museum",
+  "lat": 34.2244,
+  "lng": 108.9549,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "陕西历史博物馆",
+  "name": {
+   "en": "Shaanxi History Museum",
+   "es": "Museo de Historia de Shaanxi",
+   "fr": "Musée d'histoire du Shaanxi"
+  },
+  "aliases": [
+   "Shaanxi Museum",
+   "陕西历史博物馆"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "One of China's best history museums; free tickets run out early, so book ahead.",
+   "es": "Uno de los mejores museos de historia de China; las entradas gratuitas se agotan pronto, conviene reservar.",
+   "fr": "L'un des meilleurs musées d'histoire de Chine ; les billets gratuits partent vite, mieux vaut réserver."
+  }
+ },
+ {
+  "id": "huashan",
+  "cityId": "xian",
+  "type": "mountain",
+  "lat": 34.4833,
+  "lng": 110.0833,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "华山",
+  "name": {
+   "en": "Mount Hua",
+   "es": "Monte Hua",
+   "fr": "Mont Hua"
+  },
+  "aliases": [
+   "Huashan",
+   "Hua Shan",
+   "华山"
+  ],
+  "visitTime": "Full day",
+  "summary": {
+   "en": "A granite mountain with steep stairways and cable cars, about two hours east of Xi'an by train and bus.",
+   "es": "Una montaña de granito con escaleras empinadas y teleféricos, a unas dos horas al este de Xi'an en tren y autobús.",
+   "fr": "Une montagne de granit aux escaliers vertigineux et aux téléphériques, à deux heures à l'est de Xi'an en train et en bus."
+  }
+ },
+ {
+  "id": "panda-base",
+  "cityId": "chengdu",
+  "type": "nature",
+  "lat": 30.7353,
+  "lng": 104.1456,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "成都大熊猫繁育研究基地",
+  "name": {
+   "en": "Chengdu Research Base of Giant Panda Breeding",
+   "es": "Base de Investigación de Cría del Panda Gigante",
+   "fr": "Base de recherche sur la reproduction du panda géant"
+  },
+  "aliases": [
+   "Panda Base",
+   "Giant Panda Base",
+   "Panda Research Base",
+   "成都大熊猫繁育研究基地"
+  ],
+  "visitTime": "3 h",
+  "summary": {
+   "en": "Hillside enclosures for giant and red pandas; arrive at opening, when the pandas are most active.",
+   "es": "Recintos en la ladera para pandas gigantes y rojos; llega a la apertura, cuando están más activos.",
+   "fr": "Des enclos à flanc de colline pour pandas géants et pandas roux ; arrivez à l'ouverture, quand ils sont le plus actifs."
+  }
+ },
+ {
+  "id": "wenshu-monastery",
+  "cityId": "chengdu",
+  "type": "temple",
+  "lat": 30.6747,
+  "lng": 104.0726,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "文殊院",
+  "name": {
+   "en": "Wenshu Monastery",
+   "es": "Monasterio Wenshu",
+   "fr": "Monastère Wenshu"
+  },
+  "aliases": [
+   "Wenshu Yuan",
+   "文殊院"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A working Buddhist monastery with a vegetarian restaurant and a calm teahouse.",
+   "es": "Un monasterio budista en activo con restaurante vegetariano y una casa de té tranquila.",
+   "fr": "Un monastère bouddhiste actif avec un restaurant végétarien et un salon de thé paisible."
+  }
+ },
+ {
+  "id": "peoples-park-chengdu",
+  "cityId": "chengdu",
+  "type": "park",
+  "lat": 30.658,
+  "lng": 104.057,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "人民公园",
+  "name": {
+   "en": "People's Park",
+   "es": "Parque del Pueblo",
+   "fr": "Parc du Peuple"
+  },
+  "aliases": [
+   "Renmin Park",
+   "Heming Teahouse",
+   "人民公园"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "The city's favourite park, with a lakeside teahouse, ear cleaners and a weekend matchmaking corner.",
+   "es": "El parque favorito de la ciudad, con casa de té junto al lago, limpiadores de oídos y un rincón de citas los fines de semana.",
+   "fr": "Le parc préféré des habitants, avec un salon de thé au bord du lac, des cureurs d'oreilles et un coin des rencontres le week-end."
+  }
+ },
+ {
+  "id": "kuanzhai-alley",
+  "cityId": "chengdu",
+  "type": "street",
+  "lat": 30.6697,
+  "lng": 104.0533,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "宽窄巷子",
+  "name": {
+   "en": "Kuanzhai Alley",
+   "es": "Callejones Kuanzhai",
+   "fr": "Ruelles Kuanzhai"
+  },
+  "aliases": [
+   "Wide and Narrow Alleys",
+   "Kuan Zhai Xiangzi",
+   "宽窄巷子"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Three restored Qing-era lanes of courtyard houses, busiest after 4 pm.",
+   "es": "Tres callejones restaurados de época Qing con casas de patio, más concurridos a partir de las 4 de la tarde.",
+   "fr": "Trois ruelles restaurées de l'époque Qing aux maisons à cour, très fréquentées après 16 h."
+  }
+ },
+ {
+  "id": "jinli",
+  "cityId": "chengdu",
+  "type": "street",
+  "lat": 30.6455,
+  "lng": 104.048,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "锦里",
+  "name": {
+   "en": "Jinli Ancient Street",
+   "es": "Calle antigua de Jinli",
+   "fr": "Rue ancienne de Jinli"
+  },
+  "aliases": [
+   "Jinli Street",
+   "锦里"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A lantern-lit snack street next to Wuhou Shrine, best at dusk.",
+   "es": "Una calle de aperitivos iluminada con farolillos junto al Santuario Wuhou, mejor al atardecer.",
+   "fr": "Une rue gourmande éclairée de lanternes à côté du temple Wuhou, idéale au crépuscule."
+  }
+ },
+ {
+  "id": "wuhou-shrine",
+  "cityId": "chengdu",
+  "type": "temple",
+  "lat": 30.6466,
+  "lng": 104.0474,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "武侯祠",
+  "name": {
+   "en": "Wuhou Shrine",
+   "es": "Santuario Wuhou",
+   "fr": "Temple Wuhou"
+  },
+  "aliases": [
+   "Wuhouci",
+   "武侯祠"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A memorial temple to the Three Kingdoms strategist Zhuge Liang.",
+   "es": "Un templo dedicado al estratega de los Tres Reinos Zhuge Liang.",
+   "fr": "Un temple dédié au stratège des Trois Royaumes, Zhuge Liang."
+  }
+ },
+ {
+  "id": "du-fu-cottage",
+  "cityId": "chengdu",
+  "type": "garden",
+  "lat": 30.6597,
+  "lng": 104.0289,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "杜甫草堂",
+  "name": {
+   "en": "Du Fu Thatched Cottage",
+   "es": "Cabaña de paja de Du Fu",
+   "fr": "Chaumière de Du Fu"
+  },
+  "aliases": [
+   "Du Fu Caotang",
+   "杜甫草堂"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Gardens around a reconstruction of the Tang poet Du Fu's home.",
+   "es": "Jardines alrededor de una reconstrucción de la casa del poeta Tang Du Fu.",
+   "fr": "Des jardins autour d'une reconstitution de la maison du poète Tang Du Fu."
+  }
+ },
+ {
+  "id": "taikoo-li",
+  "cityId": "chengdu",
+  "type": "neighborhood",
+  "lat": 30.654,
+  "lng": 104.083,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "太古里",
+  "name": {
+   "en": "Chunxi Road and Taikoo Li",
+   "es": "Calle Chunxi y Taikoo Li",
+   "fr": "Rue Chunxi et Taikoo Li"
+  },
+  "aliases": [
+   "Taikoo Li",
+   "Chunxi Road",
+   "Daci Temple",
+   "太古里"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "The shopping district around Daci Temple, with the giant climbing panda on the IFS building.",
+   "es": "La zona comercial alrededor del templo Daci, con el panda gigante trepando por el edificio IFS.",
+   "fr": "Le quartier commerçant autour du temple Daci, avec le panda géant qui escalade l'immeuble IFS."
+  }
+ },
+ {
+  "id": "yulin",
+  "cityId": "chengdu",
+  "type": "neighborhood",
+  "lat": 30.629,
+  "lng": 104.059,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "玉林",
+  "name": {
+   "en": "Yulin",
+   "es": "Yulin",
+   "fr": "Yulin"
+  },
+  "aliases": [
+   "Yulin Road",
+   "玉林"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "A residential neighbourhood of small bars and local hotpot restaurants.",
+   "es": "Un barrio residencial de bares pequeños y restaurantes de hotpot locales.",
+   "fr": "Un quartier résidentiel de petits bars et de restaurants de fondue locaux."
+  }
+ },
+ {
+  "id": "leshan-buddha",
+  "cityId": "chengdu",
+  "type": "landmark",
+  "lat": 29.5447,
+  "lng": 103.7729,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "乐山大佛",
+  "name": {
+   "en": "Leshan Giant Buddha",
+   "es": "Buda Gigante de Leshan",
+   "fr": "Grand Bouddha de Leshan"
+  },
+  "aliases": [
+   "Leshan",
+   "Giant Buddha",
+   "乐山大佛"
+  ],
+  "visitTime": "Full day",
+  "summary": {
+   "en": "A 71-metre Buddha carved into a cliff, about an hour from Chengdu by high-speed train.",
+   "es": "Un Buda de 71 metros tallado en un acantilado, a una hora de Chengdu en tren de alta velocidad.",
+   "fr": "Un Bouddha de 71 mètres taillé dans une falaise, à une heure de Chengdu en train rapide."
+  }
+ },
+ {
+  "id": "hongyadong",
+  "cityId": "chongqing",
+  "type": "landmark",
+  "lat": 29.5636,
+  "lng": 106.5793,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "洪崖洞",
+  "name": {
+   "en": "Hongyadong",
+   "es": "Hongyadong",
+   "fr": "Hongyadong"
+  },
+  "aliases": [
+   "Hongya Cave",
+   "洪崖洞"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Stilt-house style buildings stacked on the cliff above the Jialing River, lit up at night.",
+   "es": "Edificios de estilo palafito apilados en el acantilado sobre el río Jialing, iluminados de noche.",
+   "fr": "Des bâtiments de style maisons sur pilotis empilés sur la falaise au-dessus de la Jialing, illuminés le soir."
+  }
+ },
+ {
+  "id": "jiefangbei",
+  "cityId": "chongqing",
+  "type": "square",
+  "lat": 29.5577,
+  "lng": 106.577,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "解放碑",
+  "name": {
+   "en": "Jiefangbei",
+   "es": "Jiefangbei",
+   "fr": "Jiefangbei"
+  },
+  "aliases": [
+   "Liberation Monument",
+   "解放碑"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The pedestrian heart of downtown around the Liberation Monument.",
+   "es": "El corazón peatonal del centro alrededor del Monumento a la Liberación.",
+   "fr": "Le cœur piéton du centre-ville autour du monument de la Libération."
+  }
+ },
+ {
+  "id": "yangtze-cableway",
+  "cityId": "chongqing",
+  "type": "transport",
+  "lat": 29.5562,
+  "lng": 106.5822,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "长江索道",
+  "name": {
+   "en": "Yangtze River Cableway",
+   "es": "Teleférico del río Yangtsé",
+   "fr": "Téléphérique du Yangtsé"
+  },
+  "aliases": [
+   "Yangtze Cable Car",
+   "Cableway",
+   "长江索道"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A cable car crossing the Yangtze, part of the city's public transport; queues are long in the evening.",
+   "es": "Un teleférico que cruza el Yangtsé y forma parte del transporte público; por la tarde hay largas colas.",
+   "fr": "Un téléphérique qui franchit le Yangtsé et fait partie des transports publics ; longues files le soir."
+  }
+ },
+ {
+  "id": "liziba",
+  "cityId": "chongqing",
+  "type": "transport",
+  "lat": 29.5527,
+  "lng": 106.534,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "李子坝站",
+  "name": {
+   "en": "Liziba Station",
+   "es": "Estación de Liziba",
+   "fr": "Station Liziba"
+  },
+  "aliases": [
+   "Liziba",
+   "monorail through building",
+   "李子坝站"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "The monorail line 2 station inside a residential building, with a viewing platform below.",
+   "es": "La estación de la línea 2 de monorraíl dentro de un edificio de viviendas, con un mirador debajo.",
+   "fr": "La station de la ligne 2 du monorail à l'intérieur d'un immeuble d'habitation, avec une plateforme d'observation en contrebas."
+  }
+ },
+ {
+  "id": "ciqikou",
+  "cityId": "chongqing",
+  "type": "water-town",
+  "lat": 29.5795,
+  "lng": 106.45,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "磁器口古镇",
+  "name": {
+   "en": "Ciqikou Ancient Town",
+   "es": "Pueblo antiguo de Ciqikou",
+   "fr": "Vieille ville de Ciqikou"
+  },
+  "aliases": [
+   "Ciqikou",
+   "磁器口古镇"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "A riverside old town of stone lanes, snack stalls and teahouses on metro line 1.",
+   "es": "Un pueblo antiguo junto al río, con callejones de piedra, puestos de comida y casas de té, en la línea 1 de metro.",
+   "fr": "Une vieille ville au bord du fleuve, ruelles pavées, échoppes et maisons de thé, sur la ligne 1 du métro."
+  }
+ },
+ {
+  "id": "eling-park",
+  "cityId": "chongqing",
+  "type": "park",
+  "lat": 29.552,
+  "lng": 106.542,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "鹅岭公园",
+  "name": {
+   "en": "Eling Park",
+   "es": "Parque Eling",
+   "fr": "Parc Eling"
+  },
+  "aliases": [
+   "Eling",
+   "Eling Twin Towers",
+   "鹅岭公园"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A hilltop park with views over both rivers, next to the Eling Twin Towers observation deck.",
+   "es": "Un parque en lo alto de una colina con vistas a los dos ríos, junto al mirador de las torres gemelas de Eling.",
+   "fr": "Un parc perché avec vue sur les deux fleuves, à côté de l'observatoire des tours jumelles d'Eling."
+  }
+ },
+ {
+  "id": "chaotianmen",
+  "cityId": "chongqing",
+  "type": "waterfront",
+  "lat": 29.5675,
+  "lng": 106.5876,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "朝天门",
+  "name": {
+   "en": "Chaotianmen",
+   "es": "Chaotianmen",
+   "fr": "Chaotianmen"
+  },
+  "aliases": [
+   "Raffles City Chongqing",
+   "朝天门"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The point where the Jialing joins the Yangtze, under the Raffles City towers; river cruises leave from here.",
+   "es": "El punto donde el Jialing se une al Yangtsé, bajo las torres de Raffles City; de aquí salen los cruceros fluviales.",
+   "fr": "Le point où la Jialing rejoint le Yangtsé, au pied des tours Raffles City ; les croisières partent d'ici."
+  }
+ },
+ {
+  "id": "nanshan-viewpoint",
+  "cityId": "chongqing",
+  "type": "viewpoint",
+  "lat": 29.5447,
+  "lng": 106.6012,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "南山一棵树观景台",
+  "name": {
+   "en": "Nanshan Viewpoint",
+   "es": "Mirador de Nanshan",
+   "fr": "Belvédère de Nanshan"
+  },
+  "aliases": [
+   "Yikeshu",
+   "One Tree Viewpoint",
+   "南山一棵树观景台"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A hillside viewpoint across the Yangtze with the classic night panorama of the peninsula.",
+   "es": "Un mirador en la ladera, al otro lado del Yangtsé, con la panorámica nocturna clásica de la península.",
+   "fr": "Un belvédère à flanc de colline, de l'autre côté du Yangtsé, avec le panorama nocturne classique de la péninsule."
+  }
+ },
+ {
+  "id": "wulong-karst",
+  "cityId": "chongqing",
+  "type": "nature",
+  "lat": 29.43,
+  "lng": 107.802,
+  "coordSource": "manual-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "武隆天生三桥",
+  "name": {
+   "en": "Wulong Three Natural Bridges",
+   "es": "Tres Puentes Naturales de Wulong",
+   "fr": "Trois ponts naturels de Wulong"
+  },
+  "aliases": [
+   "Wulong",
+   "Three Natural Bridges",
+   "武隆天生三桥"
+  ],
+  "visitTime": "Full day",
+  "summary": {
+   "en": "Giant limestone arches in a deep gorge, about three hours from Chongqing by train and shuttle.",
+   "es": "Enormes arcos de piedra caliza en un desfiladero profundo, a unas tres horas de Chongqing en tren y lanzadera.",
+   "fr": "D'immenses arches calcaires dans une gorge profonde, à environ trois heures de Chongqing en train et navette."
+  }
+ }
+]

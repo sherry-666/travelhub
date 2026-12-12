@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>City guide: Chengdu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Noto+Serif+SC:wght@700&amp;display=swap">
+<style>
+body{margin:0;background:#F5F8FC}
+a{color:#1F4FA8}a:hover{color:#163A7D}
+</style>
+</helmet>
+<div style="background: #F5F8FC; color: #10223F; font-family: 'DM Sans', system-ui, sans-serif; min-height: 100vh">
+<dc-import name="Header" active="city" hint-size="100%,72px"></dc-import>
+<svg aria-hidden="true" viewBox="0 0 1200 40" preserveAspectRatio="none" style="display: block; width: 100%; height: 22px"><path d="M0 20 Q 30 0 60 20 T 120 20 T 180 20 T 240 20 T 300 20 T 360 20 T 420 20 T 480 20 T 540 20 T 600 20 T 660 20 T 720 20 T 780 20 T 840 20 T 900 20 T 960 20 T 1020 20 T 1080 20 T 1140 20 T 1200 20" fill="none" stroke="#1F4FA8" stroke-width="2"></path><path d="M0 30 Q 30 10 60 30 T 120 30 T 180 30 T 240 30 T 300 30 T 360 30 T 420 30 T 480 30 T 540 30 T 600 30 T 660 30 T 720 30 T 780 30 T 840 30 T 900 30 T 960 30 T 1020 30 T 1080 30 T 1140 30 T 1200 30" fill="none" stroke="#9DBBE6" stroke-width="1.5"></path></svg>
+<main style="max-width: 1280px; margin: 0 auto; padding: 0 24px 64px">
+<nav aria-label="Breadcrumb" style="padding: 20px 0 0; font-size: 14px; color: #51607A"><a href="Main.dc.html">Destinations</a> / Sichuan / <span style="color: #10223F">Chengdu</span></nav>
+
+<section style="display: flex; flex-wrap: wrap; gap: 32px; padding: 24px 0 40px">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; gap: 24px">
+<div aria-hidden="true" style="flex: none; width: 88px; height: 176px; background: #1F4FA8; border-radius: 10px; color: #FFFFFF; font-family: 'Noto Serif SC', serif; font-size: 54px; line-height: 1.3; display: flex; flex-direction: column; align-items: center; justify-content: center">成<br>都</div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div>
+<h1 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(44px, 5vw, 64px); line-height: 1; letter-spacing: -0.01em">Chengdu</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #51607A">Sichuan province · Southwest China</p>
+</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #1A3157; max-width: 560px">A slow-paced city of teahouses, pandas and some of China's boldest food. Most travelers spend a morning with the pandas, an afternoon in the old lanes and every evening around a hotpot.</p>
+<dl style="margin: 4px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid #D6E0EE; border-radius: 16px; padding: 12px 14px"><dt style="font-size: 12px; font-weight: 600; color: #51607A; text-transform: uppercase; letter-spacing: 0.06em">Best months</dt><dd style="margin: 4px 0 0; font-weight: 600">Mar–Jun, Sep–Nov</dd></div>
+<div style="background: #FFFFFF; border: 1px solid #D6E0EE; border-radius: 16px; padding: 12px 14px"><dt style="font-size: 12px; font-weight: 600; color: #51607A; text-transform: uppercase; letter-spacing: 0.06em">Stay</dt><dd style="margin: 4px 0 0; font-weight: 600">3 to 4 days</dd></div>
+<div style="background: #FFFFFF; border: 1px solid #D6E0EE; border-radius: 16px; padding: 12px 14px"><dt style="font-size: 12px; font-weight: 600; color: #51607A; text-transform: uppercase; letter-spacing: 0.06em">Pairs well with</dt><dd style="margin: 4px 0 0; font-weight: 600">Chongqing, Xi'an</dd></div>
+</dl>
+</div>
+</div>
+
+<div style="flex: 1 1 520px; min-width: 0">
+<div style="position: relative; width: 100%; aspect-ratio: 800 / 520; border-radius: 24px; overflow: hidden; border: 1px solid #D6E0EE">
+<img src="/_blob/35275de5a4cf8c7f44207b3c89d40844" alt="Map of central Chengdu" style="position: absolute; inset: 0; width: 100%; height: 100%; filter: sepia(0.9) hue-rotate(175deg) saturate(1.6) brightness(1.04); opacity: 0.8">
+<sc-for list="{{ pins }}" as="p" hint-placeholder-count="7">
+<button type="button" onClick="{{ p.pick }}" aria-label="{{ p.name }}" style="position: absolute; left: {{ p.left }}; top: {{ p.top }}; transform: translate(-50%, -50%); width: 44px; height: 44px; border: 0; padding: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ p.on }}" hint-placeholder-val="{{ false }}"><span style="width: 32px; height: 32px; border-radius: 50%; background: #10223F; color: #FFFFFF; font: 700 14px 'DM Sans', sans-serif; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF; box-shadow: 0 2px 8px rgba(0,0,0,0.3)">{{ p.n }}</span></sc-if>
+<sc-if value="{{ p.off }}" hint-placeholder-val="{{ true }}"><span style="width: 26px; height: 26px; border-radius: 50%; background: #1F4FA8; color: #FFFFFF; font: 700 12px 'DM Sans', sans-serif; display: flex; align-items: center; justify-content: center; border: 2px solid #FFFFFF; box-shadow: 0 1px 4px rgba(0,0,0,0.25)">{{ p.n }}</span></sc-if>
+</button>
+</sc-for>
+<div style="position: absolute; left: 12px; bottom: 12px; right: 12px; max-width: 360px; background: #FFFFFF; border-radius: 16px; padding: 12px 14px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); display: flex; align-items: center; gap: 12px">
+<div style="flex: 1; min-width: 0">
+<p style="margin: 0; font-weight: 700; font-size: 15px">{{ sel.n }}. {{ sel.name }} <span style="font-family: 'Noto Serif SC', serif; font-weight: 700; color: #51607A; font-size: 13px">{{ sel.zh }}</span></p>
+<p style="margin: 2px 0 0; font-size: 13px; color: #4A5873">{{ sel.type }} · in {{ sel.vids }} videos</p>
+</div>
+<a href="Attraction.dc.html" style="flex: none; font-size: 14px; font-weight: 600">Details</a>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px">
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 32px; letter-spacing: -0.01em">Chengdu, as {{ count }} videos saw it</h2>
+<div role="group" aria-label="Video language" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ filters }}" as="f" hint-placeholder-count="4">
+<sc-if value="{{ f.on }}" hint-placeholder-val="{{ false }}"><button type="button" aria-pressed="true" onClick="{{ f.pick }}" style="height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #10223F; background: #10223F; color: #FFFFFF; font: 600 14px 'DM Sans', sans-serif; cursor: pointer">{{ f.label }}</button></sc-if>
+<sc-if value="{{ f.off }}" hint-placeholder-val="{{ true }}"><button type="button" aria-pressed="false" onClick="{{ f.pick }}" style="height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #C3D1E6; background: #FFFFFF; color: #10223F; font: 500 14px 'DM Sans', sans-serif; cursor: pointer">{{ f.label }}</button></sc-if>
+</sc-for>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px">
+<sc-for list="{{ videos }}" as="v" hint-placeholder-count="6">
+<a href="Video.dc.html" style="display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #10223F; background: #FFFFFF; border: 1px solid #D6E0EE; border-radius: 22px; padding: 10px 10px 16px">
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 10px; background: {{ v.bg }}; overflow: hidden">
+<svg viewBox="0 0 160 90" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0"><polyline points="{{ v.pts }}" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 4.5"></polyline><polyline points="{{ v.pts }}" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.5"></polyline></svg>
+<span style="position: absolute; left: 10px; top: 10px; background: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">{{ v.lang }}</span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(16,34,63,0.85); color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 4px 8px; border-radius: 6px">{{ v.len }} · {{ v.stops }} stops</span>
+</div>
+<div style="padding: 0 6px; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-weight: 600; font-size: 16px; line-height: 1.35">{{ v.title }}</p>
+<p style="margin: 0; font-size: 14px; color: #51607A">{{ v.creator }} · {{ v.when }}</p>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="padding-top: 56px">
+<h2 style="margin: 0 0 20px; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 32px; letter-spacing: -0.01em">Sights travelers keep filming</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
+<sc-for list="{{ sights }}" as="s" hint-placeholder-count="8">
+<a href="Attraction.dc.html" style="display: flex; gap: 14px; align-items: flex-start; text-decoration: none; color: #10223F; background: #FFFFFF; border: 1px solid #D6E0EE; border-radius: 18px; padding: 16px">
+<span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: {{ s.dot }}; color: #FFFFFF; font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center">{{ s.n }}</span>
+<span style="min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-weight: 700; font-size: 16px">{{ s.name }}</span>
+<span style="font-size: 13px; color: #51607A">{{ s.type }} · {{ s.time }}</span>
+<span style="font-size: 13px; font-weight: 600; color: #3F74C0">In {{ s.vids }} videos</span>
+</span>
+</a>
+</sc-for>
+</div>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1780}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { sel: 1, lang: 'All' }; }
+  renderVals() {
+    const S = [
+      { n: 1, name: 'Giant Panda Base', zh: '大熊猫基地', type: 'Wildlife', time: 'Half day', vids: 31, left: '75%', top: '16.3%' },
+      { n: 2, name: 'Wenshu Monastery', zh: '文殊院', type: 'Temple', time: '1 to 2 hours', vids: 14, left: '51.9%', top: '36.5%' },
+      { n: 3, name: "People's Park", zh: '人民公园', type: 'Park and teahouse', time: '1 to 2 hours', vids: 17, left: '45.6%', top: '51.9%' },
+      { n: 4, name: 'Kuanzhai Alley', zh: '宽窄巷子', type: 'Historic lanes', time: '1 to 2 hours', vids: 22, left: '39.4%', top: '48.1%' },
+      { n: 5, name: 'Jinli Ancient Street', zh: '锦里', type: 'Historic lanes', time: '1 hour', vids: 15, left: '47.5%', top: '63.5%' },
+      { n: 6, name: 'Wuhou Shrine', zh: '武侯祠', type: 'Temple', time: '1 to 2 hours', vids: 9, left: '41%', top: '69%' },
+      { n: 7, name: 'Chunxi Road', zh: '春熙路', type: 'Shopping street', time: '1 to 2 hours', vids: 11, left: '55.5%', top: '52.5%' },
+      { n: 8, name: 'Leshan Giant Buddha', zh: '乐山大佛', type: 'Day trip', time: 'Full day', vids: 12 }
+    ];
+    const pins = S.filter((s) => s.left).map((s) => ({ ...s, on: s.n === this.state.sel, off: s.n !== this.state.sel, pick: () => this.setState({ sel: s.n }) }));
+    const sights = S.map((s) => ({ ...s, dot: s.left ? '#1F4FA8' : '#51607A' }));
+    const sel = S.find((s) => s.n === this.state.sel);
+    const V = [
+      { title: '48 hours in Chengdu: pandas, teahouses and fire hotpot', creator: 'Lena on the Line', when: 'May 2026', lang: 'EN', len: '24:18', stops: 6, bg: '#1F4FA8', pts: '118,14 84,38 72,52 62,48 76,66 88,72' },
+      { title: 'Chengdu en un día: pandas y comida callejera', creator: 'Pablo Viaja Lento', when: 'Apr 2026', lang: 'ES', len: '17:40', stops: 4, bg: '#3F74C0', pts: '120,16 96,30 70,50 80,70' },
+      { title: 'Chengdu, la ville du thé : notre itinéraire de 3 jours', creator: 'Camille en Route', when: 'Mar 2026', lang: 'FR', len: '28:05', stops: 9, bg: '#2A5A9E', pts: '30,30 56,22 80,36 72,52 92,58 110,46 128,60 116,76 84,78' },
+      { title: 'Eating my way through Chengdu (12 dishes)', creator: 'Two Backpacks East', when: 'Jan 2026', lang: 'EN', len: '36:51', stops: 7, bg: '#10223F', pts: '40,60 62,44 84,52 100,36 124,40 132,62 106,72' },
+      { title: 'Leshan Buddha day trip from Chengdu by train', creator: 'Lena on the Line', when: 'Nov 2025', lang: 'EN', len: '15:12', stops: 3, bg: '#4F7FC4', pts: '80,12 76,46 70,80' },
+      { title: 'Ruta de templos y casas de té en Chengdu', creator: 'Ana y Leo por Asia', when: 'Oct 2025', lang: 'ES', len: '21:30', stops: 5, bg: '#16336B', pts: '60,20 84,30 74,50 92,62 70,74' }
+    ];
+    const map = { All: null, English: 'EN', 'Español': 'ES', 'Français': 'FR' };
+    const videos = V.filter((v) => !map[this.state.lang] || v.lang === map[this.state.lang]);
+    const filters = Object.keys(map).map((label) => ({ label, on: label === this.state.lang, off: label !== this.state.lang, pick: () => this.setState({ lang: label }) }));
+    return { pins, sights, sel, videos, filters, count: 38 };
+  }
+}
+</script>
+</body>
+</html>

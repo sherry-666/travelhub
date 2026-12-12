@@ -1,0 +1,80 @@
+# Luxian (路线) — China travel MVP
+
+A website for foreign travelers planning a trip to China. Each city has a guide, its
+sights, and YouTubers' travel videos. Every video is mapped stop by stop, and each
+creator has a map of everywhere they've been. English, Spanish and French.
+
+> **Sample data.** The 7 creators and 18 videos are invented, so no route is attributed
+> to a real YouTuber. The 5 cities and 48 sights are real places with approximate
+> coordinates; opening hours and ticket prices are left blank until checked.
+
+## Run it
+
+Needs Node.js 20.9 or newer.
+
+```bash
+npm install
+npm run dev        # http://localhost:3000 → redirects to /en, /es or /fr
+```
+
+Production build: `npm run build && npm start`.
+
+## What's in it
+
+| Page | Path |
+|---|---|
+| Home: "where people are traveling" map (last 7 days, trips in progress), just uploaded, cities | `/en` |
+| Destinations | `/en/destinations` |
+| City guide: intro, best time, sights map with filmed routes, sights, videos by language | `/en/city/chengdu` |
+| Sight guide: summary, map, videos that stop here (jump to the second) | `/en/sight/panda-base` |
+| Video route: player synced with the map, stop list, previous/next | `/en/video/lena-chengdu-48-hours` |
+| Creator footprint: all places, colored by trip | `/en/creator/lena-on-the-line` |
+| All routes, creators, search (matches English, Spanish, French and Chinese names) | `/en/routes`, `/en/creators`, `/en/search?q=panda` |
+
+Sample videos have no YouTube id, so the video page runs a simulated timeline (play,
+10× / 30×, scrub) to show the map following along. When a video has a real
+`youtubeVideoId`, the page loads YouTube's official embedded player instead and the
+map follows the real playback time.
+
+## Project layout
+
+```
+data/seed/*.json        provinces, cities, sights (POIs), creators, trips, videos, video stops
+src/lib/data.ts         data access (swap for SQL against db/schema.sql later)
+src/lib/i18n.ts         interface text in en / es / fr
+src/app/[lang]/...      pages
+src/components/         map (MapLibre), video route player, cards
+pipeline/               YouTube fetch + route extraction scripts (Python)
+db/schema.sql           Postgres + PostGIS schema for production
+scripts/sample-data/    generators for the sample seed files
+```
+
+## Adding real videos (pipeline)
+
+1. `YOUTUBE_API_KEY=... python3 pipeline/youtube_fetch.py --channel UC...` saves the
+   channel's latest uploads (metadata only; videos are never downloaded).
+2. `python3 pipeline/extract_routes.py --videos data/pipeline/videos_UC....json` reads
+   chapter timestamps and matches them to sights. Add `--llm` to have Claude read the
+   title and description too (`pip install -r pipeline/requirements.txt`, then
+   `ant auth login` or set `ANTHROPIC_API_KEY`). Try it with no keys:
+   `python3 pipeline/extract_routes.py --demo --dry-run`.
+3. Proposed stops are written as `pending`. An editor checks them against the video
+   before they appear on the site (an admin review screen is the next thing to build).
+
+## Keys and services needed before launch
+
+| What | Why | Where it goes |
+|---|---|---|
+| YouTube Data API key | fetch real videos' titles, descriptions, chapters | `YOUTUBE_API_KEY` |
+| Claude API access | extract routes from descriptions | `ANTHROPIC_API_KEY` or `ant auth login` |
+| Map tile provider key | OpenStreetMap's public tiles are for testing only | `NEXT_PUBLIC_TILE_URL` |
+| Postgres + PostGIS | real data store once videos are added regularly | `db/schema.sql` |
+| List of real creator channels | the content itself; ask creators before featuring them | `data/seed/creators.json` / DB |
+
+## Deploying (not done)
+
+The simplest path is Vercel (connect the repository, it detects Next.js) plus a managed
+Postgres with PostGIS (Neon, Supabase). The site also runs on any Node host with
+`npm run build && npm start`. Set `NEXT_PUBLIC_TILE_URL` to a production tile provider first.
+Note that YouTube embeds and most Western map tile servers are blocked inside mainland
+China; the audience here is travelers planning before they go.

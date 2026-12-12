@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Creator footprint: Lena on the Line</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Noto+Serif+SC:wght@700&amp;display=swap">
+<style>
+body{margin:0;background:#F5F8FC}
+a{color:#1F4FA8}a:hover{color:#163A7D}
+</style>
+</helmet>
+<div style="background: #F5F8FC; color: #10223F; font-family: 'DM Sans', system-ui, sans-serif; min-height: 100vh">
+<dc-import name="Header" active="creator" hint-size="100%,72px"></dc-import>
+<svg aria-hidden="true" viewBox="0 0 1200 40" preserveAspectRatio="none" style="display: block; width: 100%; height: 22px"><path d="M0 20 Q 30 0 60 20 T 120 20 T 180 20 T 240 20 T 300 20 T 360 20 T 420 20 T 480 20 T 540 20 T 600 20 T 660 20 T 720 20 T 780 20 T 840 20 T 900 20 T 960 20 T 1020 20 T 1080 20 T 1140 20 T 1200 20" fill="none" stroke="#1F4FA8" stroke-width="2"></path><path d="M0 30 Q 30 10 60 30 T 120 30 T 180 30 T 240 30 T 300 30 T 360 30 T 420 30 T 480 30 T 540 30 T 600 30 T 660 30 T 720 30 T 780 30 T 840 30 T 900 30 T 960 30 T 1020 30 T 1080 30 T 1140 30 T 1200 30" fill="none" stroke="#9DBBE6" stroke-width="1.5"></path></svg>
+<main style="max-width: 1280px; margin: 0 auto; padding: 0 24px 64px">
+<section style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; padding: 36px 0 28px">
+<span aria-hidden="true" style="flex: none; width: 96px; height: 96px; border-radius: 50%; background: #1F4FA8; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 34px">LL</span>
+<div style="flex: 1 1 360px; min-width: 0">
+<h1 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(36px, 4.2vw, 52px); line-height: 1; letter-spacing: -0.01em">Lena on the Line</h1>
+<p style="margin: 10px 0 0; font-size: 16px; color: #4A5873">English · Slow travel by train, mostly western and southwest China</p>
+</div>
+<dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 28px">
+<div><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #51607A">Mapped videos</dt><dd style="margin: 2px 0 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 32px">34</dd></div>
+<div><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #51607A">Cities</dt><dd style="margin: 2px 0 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 32px">{{ cityCount }}</dd></div>
+<div><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #51607A">Trips</dt><dd style="margin: 2px 0 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 32px">3</dd></div>
+</dl>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 2 1 600px; min-width: 0; background: #FFFFFF; border: 1px solid #D6E0EE; border-radius: 28px; padding: 20px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px">
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 24px">Everywhere Lena has filmed</h2>
+<span style="font-size: 13px; color: #51607A">{{ caption }}</span>
+</div>
+<div style="position: relative; width: 100%; aspect-ratio: 520 / 370">
+<img src="/_blob/1a44c8b964584903a191df9a9436b21b" alt="Map of China with the places this creator filmed" style="position: absolute; inset: 0; width: 100%; height: 100%; filter: sepia(1) hue-rotate(180deg) saturate(2.2) brightness(1.05); opacity: 0.6">
+<svg viewBox="0 0 520 370" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<path d="M298.5 202 L256.7 184 L182 144 L123.8 107 L28.7 150" fill="none" stroke="{{ l1.c }}" stroke-width="{{ l1.w }}" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M259.1 238 L256.7 249 L247.6 295 L227.1 289 L227.1 276" fill="none" stroke="{{ l2.c }}" stroke-width="{{ l2.w }}" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M360 146 L325.5 173 L298.5 202 L259.1 238 L278.8 249 L401.8 233 L391.1 242" fill="none" stroke="{{ l3.c }}" stroke-width="{{ l3.w }}" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<sc-for list="{{ pins }}" as="p" hint-placeholder-count="14">
+<span style="position: absolute; left: {{ p.left }}; top: {{ p.top }}; transform: translate(-50%, -50%); display: flex; pointer-events: none">
+<span style="width: {{ p.size }}; height: {{ p.size }}; border-radius: 50%; background: {{ p.c }}; border: 2px solid #FFFFFF; box-shadow: 0 1px 3px rgba(0,0,0,0.25)"></span>
+<sc-if value="{{ p.label }}" hint-placeholder-val="{{ false }}"><span style="position: absolute; {{ p.lpos }} font-size: 12px; font-weight: 600; white-space: nowrap; text-shadow: 0 0 3px #FFFFFF, 0 0 3px #FFFFFF, 0 0 3px #FFFFFF">{{ p.name }}</span></sc-if>
+</span>
+</sc-for>
+</div>
+</div>
+
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 24px">Trips</h2>
+<sc-for list="{{ trips }}" as="t" hint-placeholder-count="4">
+<button type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.pressed }}" style="text-align: left; cursor: pointer; display: flex; gap: 14px; align-items: flex-start; padding: 16px; border-radius: 18px; background: #FFFFFF; border: 2px solid {{ t.border }}; font: inherit; color: #10223F">
+<span aria-hidden="true" style="flex: none; width: 14px; height: 14px; margin-top: 4px; border-radius: 50%; background: {{ t.c }}"></span>
+<span style="min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-weight: 700; font-size: 16px">{{ t.name }}</span>
+<span style="font-size: 14px; color: #4A5873">{{ t.sub }}</span>
+</span>
+</button>
+</sc-for>
+<a href="Video.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 999px; background: #1F4FA8; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px">Watch this trip in order</a>
+</div>
+</div>
+
+<section style="margin-top: 32px">
+<h2 style="margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #51607A">Cities on this map</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ pins }}" as="p" hint-placeholder-count="14">
+<a href="City.dc.html" style="display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #CBD7E8; color: #10223F; text-decoration: none; font-size: 14px; font-weight: 500"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: {{ p.c }}"></span>{{ p.name }}</a>
+</sc-for>
+</div>
+</section>
+
+<section style="margin-top: 40px">
+<h2 style="margin: 0 0 20px; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 28px; letter-spacing: -0.01em">Videos from {{ tripName }}</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
+<sc-for list="{{ videos }}" as="v" hint-placeholder-count="4">
+<a href="Video.dc.html" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #10223F">
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 16px; background: {{ v.bg }}; overflow: hidden">
+<svg viewBox="0 0 160 90" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0"><polyline points="{{ v.pts }}" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 4.5"></polyline></svg>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(16,34,63,0.85); color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 4px 8px; border-radius: 6px">{{ v.len }} · {{ v.stops }} stops</span>
+</div>
+<p style="margin: 0; font-weight: 600; font-size: 15px; line-height: 1.35">{{ v.title }}</p>
+<p style="margin: 0; font-size: 13px; color: #51607A">{{ v.city }} · {{ v.when }}</p>
+</a>
+</sc-for>
+</div>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1780}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { trip: 0 }; }
+  renderVals() {
+    const sel = this.state.trip;
+    const T = [
+      { name: 'All trips', sub: '3 trips · 2025 to 2026', c: '#10223F' },
+      { name: 'The Silk Road by train', sub: "Oct 2025 · Xi'an to Kashgar · 12 videos", c: '#C08A2E' },
+      { name: 'Southwest slow loop', sub: 'Nov 2025 · Chengdu to Lijiang · 10 videos', c: '#6FA0E0' },
+      { name: 'First-timer classics', sub: 'May 2026 · Beijing to Hangzhou · 12 videos', c: '#1F4FA8' }
+    ];
+    const C = [
+      ['Kashgar', 28.7, 150, [1]], ['Urumqi', 123.8, 107, [1]], ['Dunhuang', 182, 144, [1]], ['Lanzhou', 256.7, 184, [1]],
+      ["Xi'an", 298.5, 202, [1, 3]], ['Chengdu', 259.1, 238, [2, 3]], ['Leshan', 256.7, 249, [2]], ['Kunming', 247.6, 295, [2]],
+      ['Dali', 227.1, 289, [2]], ['Lijiang', 227.1, 276, [2]], ['Beijing', 360, 146, [3]], ['Pingyao', 325.5, 173, [3]],
+      ['Chongqing', 278.8, 249, [3]], ['Shanghai', 401.8, 233, [3]], ['Hangzhou', 391.1, 242, [3]]
+    ];
+    const pins = C.map(([name, x, y, tr]) => {
+      const inSel = sel === 0 || tr.includes(sel);
+      const col = sel === 0 ? T[tr[tr.length - 1]].c : (inSel ? T[sel].c : '#AEBBD0');
+      const side = { Chengdu: 'L', Dali: 'L', Lijiang: 'T' }[name] || 'R';
+      return { name, lpos: { L: 'right: calc(100% + 6px); top: 50%; transform: translateY(-50%);', R: 'left: calc(100% + 6px); top: 50%; transform: translateY(-50%);', T: 'bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%);' }[side], left: (x / 5.2).toFixed(1) + '%', top: (y / 3.7).toFixed(1) + '%', c: col, size: inSel ? '14px' : '9px', label: sel !== 0 && inSel };
+    });
+    const line = (k) => ({ c: sel === 0 || sel === k ? T[k].c : '#C9D5E7', w: sel === k ? 4 : (sel === 0 ? 2.5 : 1.5) });
+    const trips = T.map((t, k) => ({ ...t, pressed: k === sel ? 'true' : 'false', border: k === sel ? '#10223F' : '#D6E0EE', pick: () => this.setState({ trip: k }) }));
+    const V = [
+      { trip: 3, title: '48 hours in Chengdu: pandas, teahouses and fire hotpot', city: 'Chengdu', when: 'May 2026', len: '24:18', stops: 6, bg: '#1F4FA8', pts: '118,14 84,38 72,52 62,48 76,66 88,72' },
+      { trip: 3, title: 'Beijing hutongs at sunrise, before the crowds', city: 'Beijing', when: 'May 2026', len: '18:02', stops: 5, bg: '#10223F', pts: '30,30 60,24 74,48 104,44 120,66' },
+      { trip: 1, title: 'Dunhuang: sand dunes and the Mogao Caves', city: 'Dunhuang', when: 'Oct 2025', len: '22:40', stops: 4, bg: '#4F7FC4', pts: '40,70 70,52 98,58 126,30' },
+      { trip: 1, title: 'The Sunday market in Kashgar old town', city: 'Kashgar', when: 'Oct 2025', len: '16:55', stops: 4, bg: '#4F7FC4', pts: '50,20 80,40 70,66 104,72' },
+      { trip: 2, title: 'Dali to Lijiang by train, with a stop at Erhai Lake', city: 'Dali', when: 'Nov 2025', len: '27:10', stops: 6, bg: '#3F74C0', pts: '40,76 52,56 76,50 90,34 112,30 126,14' },
+      { trip: 2, title: 'Leshan Buddha day trip from Chengdu by train', city: 'Leshan', when: 'Nov 2025', len: '15:12', stops: 3, bg: '#3F74C0', pts: '80,12 76,46 70,80' }
+    ];
+    const videos = V.filter((v) => sel === 0 || v.trip === sel);
+    const caption = sel === 0 ? 'Colour shows the trip. Pick a trip to see its route.' : T[sel].sub;
+    return { pins, trips, videos, caption, cityCount: C.length, tripName: sel === 0 ? 'all trips' : T[sel].name, l1: line(1), l2: line(2), l3: line(3) };
+  }
+}
+</script>
+</body>
+</html>

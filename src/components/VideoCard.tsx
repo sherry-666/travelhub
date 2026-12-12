@@ -1,0 +1,53 @@
+import Link from 'next/link';
+import type { Dict } from '@/lib/i18n';
+import { fmt, mmss } from '@/lib/i18n';
+import type { VideoCardData } from '@/lib/view';
+
+export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?: React.ReactNode }) {
+  return (
+    <div className="relative aspect-video rounded-[12px] overflow-hidden" style={{ background: v.tint }}>
+      {v.youtubeVideoId ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={`https://i.ytimg.com/vi/${v.youtubeVideoId}/hqdefault.jpg`} alt="" className="absolute inset-0 w-full h-full object-cover" />
+      ) : (
+        <svg viewBox="0 0 160 90" className="absolute inset-0 w-full h-full" aria-hidden="true">
+          <path d="M0 70 Q 20 60 40 70 T 80 70 T 120 70 T 160 70" fill="none" stroke="rgba(255,255,255,.18)" strokeWidth="1.2" />
+          <path d="M0 78 Q 20 68 40 78 T 80 78 T 120 78 T 160 78" fill="none" stroke="rgba(255,255,255,.12)" strokeWidth="1.2" />
+          <polyline points={v.thumbPts} fill="none" stroke="#fff" strokeWidth="2.2" strokeLinejoin="round" strokeLinecap="round" strokeDasharray="1 4.5" />
+          {v.thumbPts.split(' ').map((p, i) => { const [x, y] = p.split(','); return <circle key={i} cx={x} cy={y} r="2.6" fill="#fff" />; })}
+        </svg>
+      )}
+      <span className="absolute left-2.5 top-2.5 bg-white text-ink text-xs font-bold px-2 py-1 rounded-md">{v.lang.toUpperCase()}</span>
+      {badge}
+      <span className="absolute right-2.5 bottom-2.5 bg-[rgba(16,34,63,.85)] text-white text-xs font-semibold px-2 py-1 rounded-md">
+        {mmss(v.durationSec)} · {fmt(d.common.stops, { n: v.stopCount })}
+      </span>
+    </div>
+  );
+}
+
+export function VideoCard({ v, d, badge, action }: { v: VideoCardData; d: Dict; badge?: React.ReactNode; action?: React.ReactNode }) {
+  return (
+    <article className="flex flex-col gap-2.5 bg-white border border-line rounded-[22px] p-2.5 pb-3.5">
+      <Link href={v.href} className="flex flex-col gap-2.5 no-underline text-ink">
+        <VideoThumb v={v} d={d} badge={badge} />
+        <span className="px-1 font-semibold text-[15px] leading-snug">{v.title}</span>
+      </Link>
+      <div className="px-1 flex items-center justify-between gap-2">
+        <span className="min-w-0 text-[13px] text-muted-2"><Link href={v.creatorHref} className="text-muted-2 no-underline hover:underline">{v.creatorName}</Link> · {v.cityLabel}</span>
+        {action}
+      </div>
+    </article>
+  );
+}
+
+export function Avatar({ initials, tint, size = 44 }: { initials: string; tint: string; size?: number }) {
+  return (
+    <span aria-hidden="true" className="shrink-0 rounded-full text-white flex items-center justify-center font-bold"
+      style={{ width: size, height: size, background: tint, fontSize: size * 0.32 }}>{initials}</span>
+  );
+}
+
+export function SampleTag({ d }: { d: Dict }) {
+  return <span className="inline-flex items-center h-6 px-2 rounded-md bg-[#FFF4DD] text-[#7A5410] text-xs font-semibold" title={d.common.sampleNote}>{d.common.sample}</span>;
+}

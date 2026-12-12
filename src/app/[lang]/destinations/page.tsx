@@ -1,0 +1,25 @@
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { CityTile } from '@/components/CityTile';
+import { getCities } from '@/lib/data';
+import { getDict, isLocale } from '@/lib/i18n';
+
+export async function generateMetadata({ params }: PageProps<'/[lang]/destinations'>): Promise<Metadata> {
+  const { lang } = await params;
+  return { title: getDict(isLocale(lang) ? lang : 'en').lists.destinationsTitle };
+}
+
+export default async function DestinationsPage({ params }: PageProps<'/[lang]/destinations'>) {
+  const { lang } = await params;
+  if (!isLocale(lang)) notFound();
+  const d = getDict(lang);
+  return (
+    <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
+      <h1 className="font-serif text-[44px]">{d.lists.destinationsTitle}</h1>
+      <p className="text-muted -mt-4">{d.lists.destinationsSub}</p>
+      <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+        {getCities().map((c) => <CityTile key={c.id} c={c} lang={lang} d={d} wide />)}
+      </div>
+    </main>
+  );
+}

@@ -1,0 +1,41 @@
+// Shapes mirror the tables in db/schema.sql (see the product plan's data model).
+export const LOCALES = ['en', 'es', 'fr'] as const;
+export type Locale = (typeof LOCALES)[number];
+/** Text in several languages. English is required; es/fr fall back to English. */
+export type I18nText = { en: string; es?: string; fr?: string };
+
+export interface Province { id: string; wikidataId: string | null; name: I18nText & { zh: string } }
+
+export interface City {
+  id: string; provinceId: string; wikidataId: string | null;
+  zh: string; seal: string; lng: number; lat: number; zoom: number; tint: string;
+  name: I18nText; tagline: I18nText; intro: I18nText; bestTime: I18nText; daysSuggested: string;
+}
+
+export interface Poi {
+  id: string; cityId: string; type: string;
+  /** WGS-84. Never store GCJ-02/BD-09 here; convert first and record coordSource. */
+  lat: number; lng: number; coordSource: string;
+  wikidataId: string | null; osmId: string | null;
+  zh: string; name: I18nText; aliases: string[]; visitTime: string; summary: I18nText;
+}
+
+export interface Creator {
+  id: string; name: string; language: Locale; initials: string; tint: string;
+  youtubeChannelId: string | null; bio: string; sample?: boolean;
+}
+
+export interface Trip { id: string; creatorId: string; name: I18nText; inProgress: boolean; color: string }
+
+export interface Video {
+  id: string; youtubeVideoId: string | null; creatorId: string; language: Locale; title: string;
+  durationSec: number; publishedAt: string | null; publishedHoursAgo?: number;
+  cityIds: string[]; tripId: string | null; status: 'published' | 'pending' | 'hidden'; sample?: boolean;
+}
+
+export interface VideoStop {
+  videoId: string; poiId: string; seq: number; startSec: number | null;
+  note: I18nText | null; legToNext: I18nText | null;
+  source: 'chapters' | 'llm' | 'gemini' | 'manual' | 'creator';
+  confidence: number; reviewStatus: 'pending' | 'approved' | 'rejected';
+}

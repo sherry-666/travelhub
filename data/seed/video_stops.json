@@ -1,0 +1,1241 @@
+[
+ {
+  "videoId": "lena-beijing-3-days",
+  "poiId": "tiananmen-square",
+  "seq": 1,
+  "startSec": 70,
+  "note": {
+   "en": "Passport check at the entrance took about 20 minutes"
+  },
+  "legToNext": {
+   "en": "Walk north through the Meridian Gate"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-beijing-3-days",
+  "poiId": "forbidden-city",
+  "seq": 2,
+  "startSec": 200,
+  "note": {
+   "en": "Booked the timed ticket three days ahead"
+  },
+  "legToNext": {
+   "en": "Exit north and cross the road, 5 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-beijing-3-days",
+  "poiId": "jingshan-park",
+  "seq": 3,
+  "startSec": 585,
+  "note": {
+   "en": "The view back over the palace roofs"
+  },
+  "legToNext": {
+   "en": "Taxi, about 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-beijing-3-days",
+  "poiId": "nanluoguxiang",
+  "seq": 4,
+  "startSec": 750,
+  "note": {
+   "en": "Skipped the main lane for the side hutongs"
+  },
+  "legToNext": {
+   "en": "Walk, about 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-beijing-3-days",
+  "poiId": "houhai",
+  "seq": 5,
+  "startSec": 905,
+  "note": {
+   "en": "Sunset walk around the lake"
+  },
+  "legToNext": {
+   "en": "Metro, next morning"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-beijing-3-days",
+  "poiId": "temple-of-heaven",
+  "seq": 6,
+  "startSec": 1120,
+  "note": {
+   "en": "Morning tai chi and singing groups"
+  },
+  "legToNext": {
+   "en": "Tour bus from Dongzhimen, about 1.5 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-beijing-3-days",
+  "poiId": "mutianyu",
+  "seq": 7,
+  "startSec": 1390,
+  "note": {
+   "en": "Cable car up, toboggan down"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-xian-2-days",
+  "poiId": "terracotta-army",
+  "seq": 1,
+  "startSec": 90,
+  "note": {
+   "en": "Pit 1 first, before the tour groups"
+  },
+  "legToNext": {
+   "en": "Bus 306 back to the station, about 1 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-xian-2-days",
+  "poiId": "xian-city-wall",
+  "seq": 2,
+  "startSec": 500,
+  "note": {
+   "en": "Rented bikes at the South Gate"
+  },
+  "legToNext": {
+   "en": "Walk inside the wall, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-xian-2-days",
+  "poiId": "bell-tower",
+  "seq": 3,
+  "startSec": 785,
+  "note": {
+   "en": "Lit up after dark"
+  },
+  "legToNext": {
+   "en": "Walk, 5 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-xian-2-days",
+  "poiId": "muslim-quarter",
+  "seq": 4,
+  "startSec": 940,
+  "note": {
+   "en": "Roujiamo, persimmon cakes and lamb skewers"
+  },
+  "legToNext": {
+   "en": "Walk, 5 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-xian-2-days",
+  "poiId": "great-mosque-xian",
+  "seq": 5,
+  "startSec": 1170,
+  "note": {
+   "en": "Quiet courtyards just off the food street"
+  },
+  "legToNext": {
+   "en": "Metro line 2, about 20 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-xian-2-days",
+  "poiId": "giant-wild-goose-pagoda",
+  "seq": 6,
+  "startSec": 1330,
+  "note": {
+   "en": "Fountain show at 9 pm"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-chengdu-48-hours",
+  "poiId": "panda-base",
+  "seq": 1,
+  "startSec": 102,
+  "note": {
+   "en": "Arrived at opening, when the pandas are most active"
+  },
+  "legToNext": {
+   "en": "Metro and walk, about 40 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-chengdu-48-hours",
+  "poiId": "wenshu-monastery",
+  "seq": 2,
+  "startSec": 370,
+  "note": {
+   "en": "Vegetarian lunch at the monastery"
+  },
+  "legToNext": {
+   "en": "Walk, about 20 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-chengdu-48-hours",
+  "poiId": "peoples-park-chengdu",
+  "seq": 3,
+  "startSec": 575,
+  "note": {
+   "en": "Tea by the lake and an ear-cleaning stall"
+  },
+  "legToNext": {
+   "en": "Walk, about 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-chengdu-48-hours",
+  "poiId": "kuanzhai-alley",
+  "seq": 4,
+  "startSec": 768,
+  "note": {
+   "en": "Restored Qing-era lanes, busy after 4 pm"
+  },
+  "legToNext": {
+   "en": "Taxi, about 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-chengdu-48-hours",
+  "poiId": "jinli",
+  "seq": 5,
+  "startSec": 980,
+  "note": {
+   "en": "Street snacks at dusk"
+  },
+  "legToNext": {
+   "en": "Walk, about 20 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lena-chengdu-48-hours",
+  "poiId": "yulin",
+  "seq": 6,
+  "startSec": 1205,
+  "note": {
+   "en": "Local hotpot spot, mild broth on the side"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "peoples-square",
+  "seq": 1,
+  "startSec": 55,
+  "note": {
+   "en": "Started at the metro hub"
+  },
+  "legToNext": {
+   "en": "Walk east, 10 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "nanjing-road",
+  "seq": 2,
+  "startSec": 190,
+  "note": {
+   "en": "Busy even on a weekday morning"
+  },
+  "legToNext": {
+   "en": "Walk to the river, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "the-bund",
+  "seq": 3,
+  "startSec": 400,
+  "note": {
+   "en": "Came back again after dark"
+  },
+  "legToNext": {
+   "en": "Walk, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "yu-garden",
+  "seq": 4,
+  "startSec": 620,
+  "note": {
+   "en": "Xiaolongbao queue at the bazaar"
+  },
+  "legToNext": {
+   "en": "Metro line 10, then walk"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "tianzifang",
+  "seq": 5,
+  "startSec": 840,
+  "note": {
+   "en": "Lost in the lanes for an hour"
+  },
+  "legToNext": {
+   "en": "Taxi, about 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "french-concession",
+  "seq": 6,
+  "startSec": 1055,
+  "note": {
+   "en": "Coffee on Wukang Road"
+  },
+  "legToNext": {
+   "en": "Metro line 2"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "jingan-temple",
+  "seq": 7,
+  "startSec": 1325,
+  "note": {
+   "en": "Gold roofs between the malls"
+  },
+  "legToNext": {
+   "en": "Metro line 2 under the river"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "oriental-pearl-tower",
+  "seq": 8,
+  "startSec": 1540,
+  "note": {
+   "en": "Glass floor on the lower deck"
+  },
+  "legToNext": {
+   "en": "Walk, 10 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-shanghai-by-metro",
+  "poiId": "shanghai-tower",
+  "seq": 9,
+  "startSec": 1755,
+  "note": {
+   "en": "Sunset from the top deck"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-zhujiajiao",
+  "poiId": "zhujiajiao",
+  "seq": 1,
+  "startSec": 60,
+  "note": {
+   "en": "Metro line 17 to the end of the line"
+  },
+  "legToNext": {
+   "en": "Metro back into the city, about 1 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-zhujiajiao",
+  "poiId": "the-bund",
+  "seq": 2,
+  "startSec": 630,
+  "note": {
+   "en": "Night lights from the promenade"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-chongqing-unreal",
+  "poiId": "liziba",
+  "seq": 1,
+  "startSec": 80,
+  "note": {
+   "en": "Watched the train go through the building"
+  },
+  "legToNext": {
+   "en": "Walk uphill, about 20 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-chongqing-unreal",
+  "poiId": "eling-park",
+  "seq": 2,
+  "startSec": 345,
+  "note": {
+   "en": "View over both rivers"
+  },
+  "legToNext": {
+   "en": "Metro, about 20 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-chongqing-unreal",
+  "poiId": "jiefangbei",
+  "seq": 3,
+  "startSec": 610,
+  "note": {
+   "en": "Lunch in the side streets"
+  },
+  "legToNext": {
+   "en": "Walk, 10 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-chongqing-unreal",
+  "poiId": "hongyadong",
+  "seq": 4,
+  "startSec": 870,
+  "note": {
+   "en": "Took the lifts down eleven floors"
+  },
+  "legToNext": {
+   "en": "Walk, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-chongqing-unreal",
+  "poiId": "yangtze-cableway",
+  "seq": 5,
+  "startSec": 1140,
+  "note": {
+   "en": "Forty-minute queue at sunset"
+  },
+  "legToNext": {
+   "en": "Taxi up the hill, about 25 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "tbe-chongqing-unreal",
+  "poiId": "nanshan-viewpoint",
+  "seq": 6,
+  "startSec": 1420,
+  "note": {
+   "en": "The night panorama"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mei-sam-xian-food",
+  "poiId": "bell-tower",
+  "seq": 1,
+  "startSec": 40,
+  "note": {
+   "en": "Met our food guide here"
+  },
+  "legToNext": {
+   "en": "Walk, 5 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mei-sam-xian-food",
+  "poiId": "muslim-quarter",
+  "seq": 2,
+  "startSec": 135,
+  "note": {
+   "en": "Biangbiang noodles and cold rice noodles"
+  },
+  "legToNext": {
+   "en": "Walk, 3 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mei-sam-xian-food",
+  "poiId": "great-mosque-xian",
+  "seq": 3,
+  "startSec": 690,
+  "note": {
+   "en": "A calm break between snacks"
+  },
+  "legToNext": {
+   "en": "Walk, about 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mei-sam-xian-food",
+  "poiId": "xian-city-wall",
+  "seq": 4,
+  "startSec": 860,
+  "note": {
+   "en": "Walked off dinner on the wall"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mei-sam-museum-huashan",
+  "poiId": "shaanxi-history-museum",
+  "seq": 1,
+  "startSec": 65,
+  "note": {
+   "en": "Booked the free tickets a week ahead"
+  },
+  "legToNext": {
+   "en": "Walk, 10 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mei-sam-museum-huashan",
+  "poiId": "giant-wild-goose-pagoda",
+  "seq": 2,
+  "startSec": 470,
+  "note": {
+   "en": "Evening fountain show"
+  },
+  "legToNext": {
+   "en": "High-speed train and bus next morning, about 2 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mei-sam-museum-huashan",
+  "poiId": "huashan",
+  "seq": 3,
+  "startSec": 690,
+  "note": {
+   "en": "North Peak cable car, West Peak on foot"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-pekin-3-dias",
+  "poiId": "forbidden-city",
+  "seq": 1,
+  "startSec": 60,
+  "note": {
+   "en": "Entered by the Meridian Gate at opening"
+  },
+  "legToNext": {
+   "en": "Walk north, 5 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-pekin-3-dias",
+  "poiId": "jingshan-park",
+  "seq": 2,
+  "startSec": 450,
+  "note": {
+   "en": "Best view of the palace"
+  },
+  "legToNext": {
+   "en": "Taxi, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-pekin-3-dias",
+  "poiId": "lama-temple",
+  "seq": 3,
+  "startSec": 615,
+  "note": {
+   "en": "Incense and the sandalwood Buddha"
+  },
+  "legToNext": {
+   "en": "Walk, 20 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-pekin-3-dias",
+  "poiId": "nanluoguxiang",
+  "seq": 4,
+  "startSec": 820,
+  "note": {
+   "en": "Hutong lunch"
+  },
+  "legToNext": {
+   "en": "Metro and bus, about 1 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-pekin-3-dias",
+  "poiId": "summer-palace",
+  "seq": 5,
+  "startSec": 980,
+  "note": {
+   "en": "Boat across Kunming Lake"
+  },
+  "legToNext": {
+   "en": "Private car next morning, 1.5 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-pekin-3-dias",
+  "poiId": "mutianyu",
+  "seq": 6,
+  "startSec": 1260,
+  "note": {
+   "en": "Walked to tower 23"
+  },
+  "legToNext": {
+   "en": "Car back to the centre, 1.5 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-pekin-3-dias",
+  "poiId": "wangfujing",
+  "seq": 7,
+  "startSec": 1590,
+  "note": {
+   "en": "Dinner on the shopping street"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-xian-tren-bala",
+  "poiId": "terracotta-army",
+  "seq": 1,
+  "startSec": 130,
+  "note": {
+   "en": "Took bus 306 from the station"
+  },
+  "legToNext": {
+   "en": "Bus back into the city, about 1 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-xian-tren-bala",
+  "poiId": "xian-city-wall",
+  "seq": 2,
+  "startSec": 640,
+  "note": {
+   "en": "Full loop by bike in two hours"
+  },
+  "legToNext": {
+   "en": "Walk, 10 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-xian-tren-bala",
+  "poiId": "muslim-quarter",
+  "seq": 3,
+  "startSec": 1040,
+  "note": {
+   "en": "Dinner and night market"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-shanghai-48-horas",
+  "poiId": "the-bund",
+  "seq": 1,
+  "startSec": 80,
+  "note": {
+   "en": "Arrived by metro at sunrise"
+  },
+  "legToNext": {
+   "en": "Walk, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-shanghai-48-horas",
+  "poiId": "yu-garden",
+  "seq": 2,
+  "startSec": 340,
+  "note": {
+   "en": "Garden first, bazaar after"
+  },
+  "legToNext": {
+   "en": "Metro line 10"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-shanghai-48-horas",
+  "poiId": "nanjing-road",
+  "seq": 3,
+  "startSec": 615,
+  "note": {
+   "en": "Neon at night"
+  },
+  "legToNext": {
+   "en": "Metro line 2"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-shanghai-48-horas",
+  "poiId": "french-concession",
+  "seq": 4,
+  "startSec": 870,
+  "note": {
+   "en": "Bike share between the cafés"
+  },
+  "legToNext": {
+   "en": "Metro under the river"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "pablo-shanghai-48-horas",
+  "poiId": "shanghai-tower",
+  "seq": 5,
+  "startSec": 1200,
+  "note": {
+   "en": "Skyline at blue hour"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-chengdu-3-dias",
+  "poiId": "panda-base",
+  "seq": 1,
+  "startSec": 90,
+  "note": {
+   "en": "The kids saw the red pandas too"
+  },
+  "legToNext": {
+   "en": "Metro, about 50 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-chengdu-3-dias",
+  "poiId": "peoples-park-chengdu",
+  "seq": 2,
+  "startSec": 490,
+  "note": {
+   "en": "Tea and sunflower seeds"
+  },
+  "legToNext": {
+   "en": "Metro line 1"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-chengdu-3-dias",
+  "poiId": "wuhou-shrine",
+  "seq": 3,
+  "startSec": 760,
+  "note": {
+   "en": "Three Kingdoms history for the kids"
+  },
+  "legToNext": {
+   "en": "Walk next door"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-chengdu-3-dias",
+  "poiId": "jinli",
+  "seq": 4,
+  "startSec": 965,
+  "note": {
+   "en": "Lanterns and snacks"
+  },
+  "legToNext": {
+   "en": "Taxi, about 20 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-chengdu-3-dias",
+  "poiId": "du-fu-cottage",
+  "seq": 5,
+  "startSec": 1190,
+  "note": {
+   "en": "A quiet morning in the gardens"
+  },
+  "legToNext": {
+   "en": "Metro, about 25 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-chengdu-3-dias",
+  "poiId": "taikoo-li",
+  "seq": 6,
+  "startSec": 1410,
+  "note": {
+   "en": "The climbing panda on IFS"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-leshan",
+  "poiId": "leshan-buddha",
+  "seq": 1,
+  "startSec": 120,
+  "note": {
+   "en": "Walked down the cliff stairway"
+  },
+  "legToNext": {
+   "en": "High-speed train back to Chengdu, about 1 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-leshan",
+  "poiId": "jinli",
+  "seq": 2,
+  "startSec": 790,
+  "note": {
+   "en": "Dinner back in Chengdu"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-pekin-ninos",
+  "poiId": "temple-of-heaven",
+  "seq": 1,
+  "startSec": 75,
+  "note": {
+   "en": "Played hacky sack with locals"
+  },
+  "legToNext": {
+   "en": "Metro, about 25 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-pekin-ninos",
+  "poiId": "forbidden-city",
+  "seq": 2,
+  "startSec": 330,
+  "note": {
+   "en": "Pram-friendly route on the east side"
+  },
+  "legToNext": {
+   "en": "Walk, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-pekin-ninos",
+  "poiId": "wangfujing",
+  "seq": 3,
+  "startSec": 700,
+  "note": {
+   "en": "Peking duck lunch"
+  },
+  "legToNext": {
+   "en": "Private car, 1.5 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "ana-leo-pekin-ninos",
+  "poiId": "mutianyu",
+  "seq": 4,
+  "startSec": 910,
+  "note": {
+   "en": "The toboggan was the highlight"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chongqing-nuit",
+  "poiId": "jiefangbei",
+  "seq": 1,
+  "startSec": 50,
+  "note": {
+   "en": "Started at the Liberation Monument"
+  },
+  "legToNext": {
+   "en": "Walk, 10 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chongqing-nuit",
+  "poiId": "yangtze-cableway",
+  "seq": 2,
+  "startSec": 270,
+  "note": {
+   "en": "Crossed the river at dusk"
+  },
+  "legToNext": {
+   "en": "Taxi up the hill"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chongqing-nuit",
+  "poiId": "nanshan-viewpoint",
+  "seq": 3,
+  "startSec": 555,
+  "note": {
+   "en": "Panorama from the south bank"
+  },
+  "legToNext": {
+   "en": "Taxi back across the bridge"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chongqing-nuit",
+  "poiId": "chaotianmen",
+  "seq": 4,
+  "startSec": 900,
+  "note": {
+   "en": "Where the two rivers meet"
+  },
+  "legToNext": {
+   "en": "Walk, 10 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chongqing-nuit",
+  "poiId": "hongyadong",
+  "seq": 5,
+  "startSec": 1120,
+  "note": {
+   "en": "The famous night view"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chengdu-douceur",
+  "poiId": "panda-base",
+  "seq": 1,
+  "startSec": 70,
+  "note": {
+   "en": "First bus of the morning"
+  },
+  "legToNext": {
+   "en": "Metro, about 40 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chengdu-douceur",
+  "poiId": "wenshu-monastery",
+  "seq": 2,
+  "startSec": 445,
+  "note": {
+   "en": "Lunch at the monastery"
+  },
+  "legToNext": {
+   "en": "Walk, 20 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chengdu-douceur",
+  "poiId": "peoples-park-chengdu",
+  "seq": 3,
+  "startSec": 660,
+  "note": {
+   "en": "Afternoon tea at the lake"
+  },
+  "legToNext": {
+   "en": "Walk, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "camille-chengdu-douceur",
+  "poiId": "kuanzhai-alley",
+  "seq": 4,
+  "startSec": 930,
+  "note": {
+   "en": "Sichuan opera and face-changing"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jules-shanghai-concession-bund",
+  "poiId": "french-concession",
+  "seq": 1,
+  "startSec": 60,
+  "note": {
+   "en": "Wukang Mansion at 9 am"
+  },
+  "legToNext": {
+   "en": "Walk, about 30 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jules-shanghai-concession-bund",
+  "poiId": "tianzifang",
+  "seq": 2,
+  "startSec": 380,
+  "note": {
+   "en": "Lanes and small shops"
+  },
+  "legToNext": {
+   "en": "Metro line 9"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jules-shanghai-concession-bund",
+  "poiId": "yu-garden",
+  "seq": 3,
+  "startSec": 670,
+  "note": {
+   "en": "Garden and teahouse"
+  },
+  "legToNext": {
+   "en": "Walk, 15 min"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jules-shanghai-concession-bund",
+  "poiId": "the-bund",
+  "seq": 4,
+  "startSec": 945,
+  "note": {
+   "en": "Promenade at sunset"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jules-ciqikou-wulong",
+  "poiId": "ciqikou",
+  "seq": 1,
+  "startSec": 90,
+  "note": {
+   "en": "Morning in the old town"
+  },
+  "legToNext": {
+   "en": "Train and shuttle bus, about 3 h"
+  },
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "jules-ciqikou-wulong",
+  "poiId": "wulong-karst",
+  "seq": 2,
+  "startSec": 550,
+  "note": {
+   "en": "Walked under the three bridges"
+  },
+  "legToNext": null,
+  "source": "manual",
+  "confidence": 1.0,
+  "reviewStatus": "approved"
+ }
+]

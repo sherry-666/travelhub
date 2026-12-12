@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site header</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Noto+Serif+SC:wght@700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<header style="background: #F5F8FC; border-bottom: 1px solid #D6E0EE; font-family: 'DM Sans', system-ui, sans-serif; color: #10223F">
+<div style="max-width: 1280px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #10223F">
+<span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 6px; background: #1F4FA8; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Noto Serif SC', serif; font-size: 22px">路</span>
+<span style="font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 22px; letter-spacing: -0.01em">Luxian</span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px">
+<sc-for list="{{ links }}" as="l" hint-placeholder-count="3">
+<sc-if value="{{ l.on }}" hint-placeholder-val="{{ false }}">
+<a href="{{ l.href }}" aria-current="page" style="padding: 10px 14px; border-radius: 999px; background: #10223F; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">{{ l.label }}</a>
+</sc-if>
+<sc-if value="{{ l.off }}" hint-placeholder-val="{{ true }}">
+<a href="{{ l.href }}" style="padding: 10px 14px; border-radius: 999px; color: #10223F; text-decoration: none; font-size: 14px; font-weight: 500">{{ l.label }}</a>
+</sc-if>
+</sc-for>
+</nav>
+<div style="flex: 1 1 220px; display: flex; justify-content: flex-end; flex-wrap: wrap; align-items: center; gap: 12px">
+<label style="flex: 1 1 200px; max-width: 320px; display: flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #CBD7E8; border-radius: 999px; padding: 0 14px; height: 44px; box-sizing: border-box">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#51607A" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search</span>
+<input type="search" placeholder="{{ t.search }}" style="border: 0; outline: none; background: transparent; font: inherit; font-size: 14px; width: 100%; color: #10223F">
+</label>
+<div role="group" aria-label="Language" style="display: flex; background: #E9EFF8; border-radius: 999px; padding: 3px">
+<sc-for list="{{ langs }}" as="g" hint-placeholder-count="3">
+<sc-if value="{{ g.on }}" hint-placeholder-val="{{ false }}">
+<button type="button" aria-pressed="true" onClick="{{ g.pick }}" style="border: 0; cursor: pointer; min-width: 44px; height: 38px; border-radius: 999px; background: #FFFFFF; color: #10223F; font: 600 13px 'DM Sans', sans-serif; box-shadow: 0 1px 2px rgba(0,0,0,0.12)">{{ g.code }}</button>
+</sc-if>
+<sc-if value="{{ g.off }}" hint-placeholder-val="{{ true }}">
+<button type="button" aria-pressed="false" onClick="{{ g.pick }}" style="border: 0; cursor: pointer; min-width: 44px; height: 38px; border-radius: 999px; background: transparent; color: #4A5873; font: 500 13px 'DM Sans', sans-serif">{{ g.code }}</button>
+</sc-if>
+</sc-for>
+</div>
+</div>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"active":{"editor":"enum","options":["home","city","video","creator"],"default":"home"},"$preview":{"width":1440,"height":80}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { lang: 'EN' }; }
+  renderVals() {
+    const T = {
+      EN: { d: 'Destinations', r: 'Routes', c: 'Creators', search: 'Search a city, sight or creator' },
+      ES: { d: 'Destinos', r: 'Rutas', c: 'Creadores', search: 'Busca una ciudad, lugar o creador' },
+      FR: { d: 'Destinations', r: 'Itinéraires', c: 'Créateurs', search: 'Chercher une ville, un site ou un créateur' }
+    };
+    const t = T[this.state.lang];
+    const a = this.props.active ?? 'home';
+    const links = [
+      { k: 'city', label: t.d, href: 'City.dc.html' },
+      { k: 'video', label: t.r, href: 'Video.dc.html' },
+      { k: 'creator', label: t.c, href: 'Creator.dc.html' }
+    ].map((l) => ({ ...l, on: l.k === a, off: l.k !== a }));
+    const langs = ['EN', 'ES', 'FR'].map((code) => ({
+      code, on: code === this.state.lang, off: code !== this.state.lang,
+      pick: () => this.setState({ lang: code })
+    }));
+    return { t, links, langs };
+  }
+}
+</script>
+</body>
+</html>

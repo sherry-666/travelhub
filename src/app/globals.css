@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Porcelain blue design tokens (from the UI prototype, style D). */
+@theme {
+  --color-ground: #F5F8FC;
+  --color-ink: #10223F;
+  --color-cobalt: #1F4FA8;
+  --color-cobalt-dark: #163A7D;
+  --color-sky: #3F74C0;
+  --color-mist: #8FB3E6;
+  --color-wave: #9DBBE6;
+  --color-line: #D6E0EE;
+  --color-line-soft: #E8EEF7;
+  --color-muted: #4A5873;
+  --color-muted-2: #51607A;
+  --color-gold: #C08A2E;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-serif: var(--font-dm-serif), Georgia, serif;
+  --font-hanzi: var(--font-noto-serif-sc), 'Songti SC', serif;
+  --radius-card: 22px;
+  --radius-panel: 28px;
+}
+
+html { scroll-padding-top: 88px; }
+body { background: var(--color-ground); color: var(--color-ink); font-family: var(--font-sans); }
+a { color: var(--color-cobalt); }
+a:hover { color: var(--color-cobalt-dark); }
+:focus-visible { outline: 3px solid var(--color-sky); outline-offset: 2px; border-radius: 6px; }
+
+.lx-pulse { animation: lxp 1.8s ease-out infinite; }
+@keyframes lxp { 0% { transform: scale(.5); opacity: 1 } 100% { transform: scale(1.6); opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .lx-pulse { animation: none; } }
+
+/* MapLibre markers we draw ourselves. */
+.maplibregl-map { font-family: var(--font-sans); }
+.lx-marker { border: 0; padding: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; }
+.lx-marker .dot { border-radius: 9999px; border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; color: #fff; font: 700 12px var(--font-sans); }
+.lx-marker .tag { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); background: var(--color-ink); color: #fff; font: 600 12px var(--font-sans); padding: 5px 9px; border-radius: 6px; white-space: nowrap; pointer-events: none; }
+.lx-marker .label { position: absolute; left: 50%; top: 34px; transform: translateX(-50%); font: 600 12px var(--font-sans); color: var(--color-ink); white-space: nowrap; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; pointer-events: none; }

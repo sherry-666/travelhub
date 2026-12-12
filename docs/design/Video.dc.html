@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Video route: 48 hours in Chengdu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Noto+Serif+SC:wght@700&amp;display=swap">
+<style>
+body{margin:0;background:#F5F8FC}
+a{color:#1F4FA8}a:hover{color:#163A7D}
+</style>
+</helmet>
+<div style="background: #F5F8FC; color: #10223F; font-family: 'DM Sans', system-ui, sans-serif; min-height: 100vh">
+<dc-import name="Header" active="video" hint-size="100%,72px"></dc-import>
+<svg aria-hidden="true" viewBox="0 0 1200 40" preserveAspectRatio="none" style="display: block; width: 100%; height: 22px"><path d="M0 20 Q 30 0 60 20 T 120 20 T 180 20 T 240 20 T 300 20 T 360 20 T 420 20 T 480 20 T 540 20 T 600 20 T 660 20 T 720 20 T 780 20 T 840 20 T 900 20 T 960 20 T 1020 20 T 1080 20 T 1140 20 T 1200 20" fill="none" stroke="#1F4FA8" stroke-width="2"></path><path d="M0 30 Q 30 10 60 30 T 120 30 T 180 30 T 240 30 T 300 30 T 360 30 T 420 30 T 480 30 T 540 30 T 600 30 T 660 30 T 720 30 T 780 30 T 840 30 T 900 30 T 960 30 T 1020 30 T 1080 30 T 1140 30 T 1200 30" fill="none" stroke="#9DBBE6" stroke-width="1.5"></path></svg>
+<main style="max-width: 1280px; margin: 0 auto; padding: 0 24px 64px">
+<nav aria-label="Breadcrumb" style="padding: 20px 0 0; font-size: 14px; color: #51607A"><a href="Main.dc.html">Destinations</a> / <a href="City.dc.html">Chengdu</a> / <span style="color: #10223F">Routes</span></nav>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 16px 0 24px">
+<div style="flex: 1 1 520px; min-width: 0">
+<h1 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.08; letter-spacing: -0.01em">48 hours in Chengdu: pandas, teahouses and fire hotpot</h1>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 14px; font-size: 14px; color: #4A5873">
+<a href="Creator.dc.html" style="display: inline-flex; align-items: center; gap: 8px; color: #10223F; text-decoration: none; font-weight: 600"><span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #1F4FA8; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">LL</span>Lena on the Line</a>
+<span>English</span><span>24:18</span><span>6 stops over 2 days</span><span>Published May 2026</span>
+</div>
+</div>
+<a href="https://www.youtube.com" style="display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #10223F; color: #10223F; text-decoration: none; font-weight: 600; font-size: 14px">Watch on YouTube</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 22px; background: #0E1D38; overflow: hidden; display: flex; align-items: center; justify-content: center">
+<div style="position: absolute; left: 16px; top: 14px; color: #AEBBD0; font-size: 13px">Embedded YouTube player</div>
+<span aria-hidden="true" style="width: 72px; height: 50px; border-radius: 18px; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#10223F"></path></svg></span>
+<div style="position: absolute; left: 16px; right: 16px; bottom: 14px; color: #FFFFFF; font-size: 14px; font-weight: 600">{{ cur.time }} · {{ cur.name }}</div>
+</div>
+<div style="position: relative; height: 28px">
+<div style="position: absolute; left: 0; right: 0; top: 12px; height: 4px; border-radius: 2px; background: #CBD7E8"></div>
+<div style="position: absolute; left: 0; top: 12px; height: 4px; border-radius: 2px; background: #1F4FA8; width: {{ progress }}"></div>
+<sc-for list="{{ stops }}" as="s" hint-placeholder-count="6">
+<button type="button" onClick="{{ s.pick }}" aria-label="Jump to {{ s.time }}, {{ s.name }}" style="position: absolute; left: {{ s.pct }}; top: 0; transform: translateX(-50%); width: 28px; height: 28px; border: 0; background: transparent; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center"><span style="width: 12px; height: 12px; border-radius: 50%; background: {{ s.tick }}; border: 2px solid #F5F8FC"></span></button>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<button type="button" onClick="{{ prev }}" style="height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #C3D1E6; background: #FFFFFF; font: 600 14px 'DM Sans', sans-serif; color: #10223F; cursor: pointer">Previous stop</button>
+<button type="button" onClick="{{ next }}" style="height: 44px; padding: 0 16px; border-radius: 999px; border: 0; background: #10223F; font: 600 14px 'DM Sans', sans-serif; color: #FFFFFF; cursor: pointer">Next stop</button>
+<span style="font-size: 14px; color: #4A5873">Stop {{ cur.n }} of 6. Tap any stop to jump the video there.</span>
+</div>
+</div>
+
+<div style="flex: 1 1 460px; min-width: 0">
+<div style="position: relative; width: 100%; aspect-ratio: 800 / 520; border-radius: 22px; overflow: hidden; border: 1px solid #D6E0EE">
+<img src="/_blob/35275de5a4cf8c7f44207b3c89d40844" alt="Route of this video on a map of Chengdu" style="position: absolute; inset: 0; width: 100%; height: 100%; filter: sepia(0.9) hue-rotate(175deg) saturate(1.6) brightness(1.04); opacity: 0.8">
+<svg viewBox="0 0 800 520" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><path d="M600 85 L415 190 L365 270 L315 250 L380 330 L440 360" fill="none" stroke="#7D8AA0" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round" stroke-linejoin="round"></path><path d="{{ trail }}" fill="none" stroke="#1F4FA8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<sc-for list="{{ stops }}" as="s" hint-placeholder-count="6">
+<button type="button" onClick="{{ s.pick }}" aria-label="Stop {{ s.n }}, {{ s.name }}" style="position: absolute; left: {{ s.left }}; top: {{ s.top }}; transform: translate(-50%, -50%); width: 44px; height: 44px; border: 0; padding: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ s.on }}" hint-placeholder-val="{{ false }}"><span style="width: 34px; height: 34px; border-radius: 50%; background: #10223F; color: #FFFFFF; font: 700 14px 'DM Sans', sans-serif; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF; box-shadow: 0 0 0 6px rgba(16,34,63,0.18)">{{ s.n }}</span></sc-if>
+<sc-if value="{{ s.off }}" hint-placeholder-val="{{ true }}"><span style="width: 26px; height: 26px; border-radius: 50%; background: {{ s.tick }}; color: #FFFFFF; font: 700 12px 'DM Sans', sans-serif; display: flex; align-items: center; justify-content: center; border: 2px solid #FFFFFF; box-shadow: 0 1px 4px rgba(0,0,0,0.25)">{{ s.n }}</span></sc-if>
+</button>
+</sc-for>
+<div style="position: absolute; right: 10px; bottom: 10px; background: rgba(255,255,255,0.94); border-radius: 8px; padding: 6px 10px; font-size: 12px; color: #4A5873; display: flex; gap: 12px"><span><b style="color: #1F4FA8">━</b> Watched so far</span><span><b style="color: #7D8AA0">┅</b> Still ahead</span></div>
+</div>
+<p style="margin: 8px 0 0; font-size: 12px; color: #5E6C85">Route checked by our editors against the video. Map data © OpenStreetMap contributors.</p>
+</div>
+</div>
+
+<section style="margin-top: 40px">
+<h2 style="margin: 0 0 16px; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 28px; letter-spacing: -0.01em">The route, stop by stop</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0">
+<sc-for list="{{ stops }}" as="s" hint-placeholder-count="6">
+<li style="display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; padding: 14px 16px; border-radius: 18px; background: {{ s.rowBg }}; border: 1px solid {{ s.rowLine }}">
+<span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: {{ s.tick }}; color: #FFFFFF; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center">{{ s.n }}</span>
+<div style="flex: 1 1 240px; min-width: 0">
+<p style="margin: 0; font-weight: 700; font-size: 17px">{{ s.name }} <span style="font-family: 'Noto Serif SC', serif; font-size: 14px; color: #51607A">{{ s.zh }}</span></p>
+<p style="margin: 3px 0 0; font-size: 14px; color: #4A5873">{{ s.note }}</p>
+</div>
+<a href="Attraction.dc.html" style="font-size: 14px; font-weight: 600">Sight guide</a>
+<button type="button" onClick="{{ s.pick }}" style="height: 40px; min-width: 96px; padding: 0 14px; border-radius: 999px; border: 0; background: #10223F; color: #FFFFFF; font: 600 14px 'DM Sans', sans-serif; cursor: pointer">Play {{ s.time }}</button>
+</div>
+<sc-if value="{{ s.hasLeg }}" hint-placeholder-val="{{ true }}"><p style="margin: 0; padding: 8px 0 8px 32px; font-size: 13px; color: #51607A; border-left: 2px dashed #C3D1E6; margin-left: 32px">{{ s.leg }}</p></sc-if>
+</li>
+</sc-for>
+</ol>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1680}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 2 }; }
+  renderVals() {
+    const D = 1458;
+    const S = [
+      { name: 'Giant Panda Base', zh: '大熊猫基地', t: 102, x: 600, y: 85, note: 'Arrived at opening, when the pandas are most active', leg: 'Metro and walk, about 40 min' },
+      { name: 'Wenshu Monastery', zh: '文殊院', t: 370, x: 415, y: 190, note: 'Vegetarian lunch at the monastery', leg: 'Walk, about 20 min' },
+      { name: "People's Park teahouse", zh: '人民公园', t: 575, x: 365, y: 270, note: 'Tea by the lake and an ear-cleaning stall', leg: 'Walk, about 15 min' },
+      { name: 'Kuanzhai Alley', zh: '宽窄巷子', t: 768, x: 315, y: 250, note: 'Restored Qing-era lanes, busy after 4 pm', leg: 'Taxi, about 15 min' },
+      { name: 'Jinli Ancient Street', zh: '锦里', t: 980, x: 380, y: 330, note: 'Street snacks at dusk', leg: 'Walk, about 20 min' },
+      { name: 'Hotpot dinner, Yulin', zh: '玉林', t: 1205, x: 440, y: 360, note: 'Local hotpot spot, mild broth on the side', leg: '' }
+    ];
+    const i = this.state.i;
+    const fmt = (t) => Math.floor(t / 60).toString().padStart(2, '0') + ':' + (t % 60).toString().padStart(2, '0');
+    const stops = S.map((s, k) => ({
+      ...s, n: k + 1, time: fmt(s.t), pct: (s.t / D * 100).toFixed(1) + '%',
+      left: (s.x / 8) + '%', top: (s.y / 5.2).toFixed(1) + '%',
+      on: k === i, off: k !== i, tick: k <= i ? '#1F4FA8' : '#7D8AA0',
+      rowBg: k === i ? '#FFFFFF' : 'transparent', rowLine: k === i ? '#10223F' : 'transparent',
+      hasLeg: !!s.leg, pick: () => this.setState({ i: k })
+    }));
+    const trail = S.slice(0, i + 1).map((s, k) => (k ? 'L' : 'M') + s.x + ' ' + s.y).join(' ');
+    return {
+      stops, trail, cur: stops[i], progress: (S[i].t / D * 100).toFixed(1) + '%',
+      prev: () => this.setState({ i: Math.max(0, i - 1) }),
+      next: () => this.setState({ i: Math.min(S.length - 1, i + 1) })
+    };
+  }
+}
+</script>
+</body>
+</html>

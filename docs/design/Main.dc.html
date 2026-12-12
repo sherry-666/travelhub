@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home: discover China</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Noto+Serif+SC:wght@700&amp;display=swap">
+<style>
+body{margin:0;background:#F5F8FC}
+a{color:#1F4FA8}a:hover{color:#163A7D}
+.lx-pulse{animation:lxp 1.8s ease-out infinite}
+@keyframes lxp{0%{transform:scale(.5);opacity:1}100%{transform:scale(1.6);opacity:0}}
+</style>
+</helmet>
+<div style="background: #F5F8FC; color: #10223F; font-family: 'DM Sans', system-ui, sans-serif; min-height: 100vh">
+<dc-import name="Header" active="home" hint-size="100%,72px"></dc-import>
+<svg aria-hidden="true" viewBox="0 0 1200 40" preserveAspectRatio="none" style="display: block; width: 100%; height: 22px"><path d="M0 20 Q 30 0 60 20 T 120 20 T 180 20 T 240 20 T 300 20 T 360 20 T 420 20 T 480 20 T 540 20 T 600 20 T 660 20 T 720 20 T 780 20 T 840 20 T 900 20 T 960 20 T 1020 20 T 1080 20 T 1140 20 T 1200 20" fill="none" stroke="#1F4FA8" stroke-width="2"></path><path d="M0 30 Q 30 10 60 30 T 120 30 T 180 30 T 240 30 T 300 30 T 360 30 T 420 30 T 480 30 T 540 30 T 600 30 T 660 30 T 720 30 T 780 30 T 840 30 T 900 30 T 960 30 T 1020 30 T 1080 30 T 1140 30 T 1200 30" fill="none" stroke="#9DBBE6" stroke-width="1.5"></path></svg>
+<main style="max-width: 1280px; margin: 0 auto; padding: 0 24px 64px">
+
+<section style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding: 48px 0 40px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #3F74C0">5 cities · 20 creators · 150 mapped routes</p>
+<h1 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(40px, 5.4vw, 68px); line-height: 1.02; letter-spacing: -0.01em">Plan China by following the people who filmed it.</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5873; max-width: 520px">Every video here is mapped stop by stop. Pick a city, watch how real travelers did it, and see their exact route on the map.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 4px">
+<a href="City.dc.html" style="display: inline-flex; align-items: center; height: 48px; padding: 0 22px; border-radius: 999px; background: #1F4FA8; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px">Explore Chengdu</a>
+<a href="Video.dc.html" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; border-radius: 999px; border: 1.5px solid #10223F; color: #10223F; text-decoration: none; font-weight: 600; font-size: 15px"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#10223F"></path></svg>Watch a mapped route</a>
+</div>
+</div>
+
+<div style="flex: 1 1 560px; min-width: 0; background: #FFFFFF; border: 1px solid #D6E0EE; border-radius: 28px; padding: 20px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px">
+<div role="group" aria-label="Map view" style="display: flex; background: #E8EEF7; border-radius: 999px; padding: 3px">
+<sc-for list="{{ modes }}" as="m" hint-placeholder-count="2">
+<sc-if value="{{ m.on }}" hint-placeholder-val="{{ false }}"><button type="button" aria-pressed="true" onClick="{{ m.pick }}" style="border: 0; cursor: pointer; height: 38px; padding: 0 14px; border-radius: 999px; background: #FFFFFF; color: #10223F; font: 600 13px 'DM Sans', sans-serif; box-shadow: 0 1px 2px rgba(0,0,0,0.12)">{{ m.label }}</button></sc-if>
+<sc-if value="{{ m.off }}" hint-placeholder-val="{{ true }}"><button type="button" aria-pressed="false" onClick="{{ m.pick }}" style="border: 0; cursor: pointer; height: 38px; padding: 0 14px; border-radius: 999px; background: transparent; color: #4A5873; font: 500 13px 'DM Sans', sans-serif">{{ m.label }}</button></sc-if>
+</sc-for>
+</div>
+<span style="font-size: 13px; color: #4A5873">{{ mapNote }}</span>
+</div>
+<div style="position: relative; width: 100%; aspect-ratio: 520 / 370">
+<img src="/_blob/1a44c8b964584903a191df9a9436b21b" alt="Map of China" style="position: absolute; inset: 0; width: 100%; height: 100%; filter: sepia(1) hue-rotate(180deg) saturate(2.2) brightness(1.05); opacity: 0.6">
+
+<sc-if value="{{ live }}" hint-placeholder-val="{{ true }}">
+<svg viewBox="0 0 520 370" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<sc-for list="{{ trips }}" as="t" hint-placeholder-count="3"><path d="{{ t.d }}" fill="none" stroke="{{ t.c }}" stroke-width="{{ t.w }}" stroke-dasharray="{{ t.dash }}" stroke-linecap="round" stroke-linejoin="round"></path></sc-for>
+</svg>
+<sc-for list="{{ recent }}" as="r" hint-placeholder-count="8">
+<button type="button" onClick="{{ r.pick }}" aria-label="{{ r.city }}, {{ r.ago }}: {{ r.title }}" style="position: absolute; left: {{ r.left }}; top: {{ r.top }}; transform: translate(-50%, -50%); width: 44px; height: 44px; border: 0; background: transparent; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ r.fresh }}" hint-placeholder-val="{{ false }}"><span class="lx-pulse" aria-hidden="true" style="position: absolute; width: 30px; height: 30px; border-radius: 50%; background: rgba(31,79,168,0.25)"></span></sc-if>
+<span style="position: relative; width: {{ r.size }}; height: {{ r.size }}; border-radius: 50%; background: {{ r.c }}; border: 3px solid #FFFFFF; box-shadow: 0 1px 4px rgba(0,0,0,0.3)"></span>
+<sc-if value="{{ r.on }}" hint-placeholder-val="{{ false }}"><span style="position: absolute; {{ r.lpos }} background: #10223F; color: #FFFFFF; font: 600 12px 'DM Sans', sans-serif; padding: 5px 9px; border-radius: 6px; white-space: nowrap">{{ r.city }} · {{ r.ago }}</span></sc-if>
+</button>
+</sc-for>
+</sc-if>
+
+<sc-if value="{{ guides }}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{ pins }}" as="p" hint-placeholder-count="5">
+<button type="button" onClick="{{ p.pick }}" aria-label="{{ p.name }}" style="position: absolute; left: {{ p.left }}; top: {{ p.top }}; transform: translate(-50%, -50%); width: 44px; height: 44px; border: 0; background: transparent; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ p.on }}" hint-placeholder-val="{{ false }}">
+<span style="width: 22px; height: 22px; border-radius: 50%; background: #1F4FA8; border: 4px solid #FFFFFF; box-shadow: 0 0 0 6px rgba(31,79,168,0.22)"></span>
+<span style="position: absolute; {{ p.lpos }} background: #10223F; color: #FFFFFF; font: 600 13px 'DM Sans', sans-serif; padding: 5px 9px; border-radius: 6px; white-space: nowrap">{{ p.name }}</span>
+</sc-if>
+<sc-if value="{{ p.off }}" hint-placeholder-val="{{ true }}">
+<span style="width: 16px; height: 16px; border-radius: 50%; background: #1F4FA8; border: 3px solid #FFFFFF; box-shadow: 0 1px 3px rgba(0,0,0,0.25)"></span>
+<span style="position: absolute; {{ p.lpos }} font: 600 12px 'DM Sans', sans-serif; color: #10223F; white-space: nowrap; text-shadow: 0 0 3px #FFFFFF, 0 0 3px #FFFFFF">{{ p.name }}</span>
+</sc-if>
+</button>
+</sc-for>
+</sc-if>
+</div>
+
+<sc-if value="{{ live }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: #4A5873; margin-top: 8px">
+<span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #1F4FA8"></span>Uploaded in the last 24 hours</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #8FB3E6"></span>Earlier this week</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 18px; border-top: 2px dashed #8FB3E6"></span>Trip in progress</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; border-top: 1px solid #E8EEF7; margin-top: 12px; padding-top: 16px">
+<span aria-hidden="true" style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: {{ cur.tint }}; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">{{ cur.ini }}</span>
+<div style="flex: 1 1 240px; min-width: 0">
+<p style="margin: 0; font-weight: 700; font-size: 16px; line-height: 1.35">{{ cur.title }}</p>
+<p style="margin: 3px 0 0; font-size: 14px; color: #4A5873">{{ cur.creator }} · {{ cur.trip }}</p>
+</div>
+<a href="Video.dc.html" style="display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 999px; background: #10223F; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px">Watch route</a>
+</div>
+</sc-if>
+
+<sc-if value="{{ guides }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; border-top: 1px solid #E8EEF7; margin-top: 12px; padding-top: 16px">
+<span aria-hidden="true" style="width: 56px; height: 56px; border-radius: 8px; background: #1F4FA8; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Noto Serif SC', serif; font-size: 22px">{{ sel.zh }}</span>
+<div style="flex: 1 1 200px; min-width: 0">
+<p style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 22px">{{ sel.name }} <span style="font: 500 14px 'DM Sans', sans-serif; color: #51607A">{{ sel.prov }}</span></p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #4A5873">{{ sel.line }}</p>
+</div>
+<a href="City.dc.html" style="display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 999px; background: #10223F; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px">Open city guide</a>
+</div>
+</sc-if>
+</div>
+</section>
+
+<section style="padding: 16px 0 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 20px">
+<div>
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 34px; letter-spacing: -0.01em">Just uploaded</h2>
+<p style="margin: 6px 0 0; color: #4A5873; font-size: 15px">The newest mapped videos, newest first.</p>
+</div>
+<a href="Video.dc.html" style="font-weight: 600; font-size: 15px">See all new videos</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
+<sc-for list="{{ recent }}" as="r" hint-placeholder-count="8">
+<div style="display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 2px solid {{ r.ring }}; border-radius: 22px; padding: 10px 10px 14px">
+<a href="Video.dc.html" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #10223F">
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 10px; background: {{ r.bg }}; overflow: hidden">
+<svg viewBox="0 0 160 90" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0"><polyline points="{{ r.pts }}" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 4.5"></polyline></svg>
+<span style="position: absolute; left: 10px; top: 10px; background: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">{{ r.lang }}</span>
+<span style="position: absolute; right: 10px; top: 10px; background: {{ r.c }}; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">{{ r.ago }}</span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(16,34,63,0.85); color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 4px 8px; border-radius: 6px">{{ r.len }} · {{ r.stops }} stops</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 15px; line-height: 1.35">{{ r.title }}</span>
+</a>
+<div style="padding: 0 4px; display: flex; align-items: center; justify-content: space-between; gap: 8px">
+<span style="min-width: 0; font-size: 13px; color: #51607A">{{ r.creator }} · {{ r.city }}</span>
+<button type="button" onClick="{{ r.pick }}" style="flex: none; height: 36px; padding: 0 12px; border-radius: 999px; border: 1.5px solid #C3D1E6; background: #FFFFFF; color: #10223F; font: 600 13px 'DM Sans', sans-serif; cursor: pointer">Show on map</button>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="padding: 24px 0 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 20px">
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 34px; letter-spacing: -0.01em">Start with a city</h2>
+<a href="City.dc.html" style="font-weight: 600; font-size: 15px">All destinations</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px">
+<sc-for list="{{ cities }}" as="c" hint-placeholder-count="5">
+<a href="City.dc.html" style="display: flex; flex-direction: column; text-decoration: none; color: #10223F; background: #FFFFFF; border: 1px solid #D6E0EE; border-radius: 22px; overflow: hidden">
+<div style="height: 150px; background: {{ c.tint }}; position: relative; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box">
+<span style="font-family: 'Noto Serif SC', serif; font-size: 58px; line-height: 1; color: #FFFFFF; letter-spacing: 0.04em">{{ c.zh }}</span>
+<span style="position: absolute; top: 14px; right: 14px; background: rgba(255,255,255,0.92); color: #10223F; font-size: 12px; font-weight: 600; padding: 4px 8px; border-radius: 999px">{{ c.videos }} videos</span>
+</div>
+<div style="padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 21px">{{ c.name }}</span>
+<span style="font-size: 14px; color: #4A5873">{{ c.tag }}</span>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="padding: 48px 0 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 20px">
+<div>
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 34px; letter-spacing: -0.01em">Editors' picks: routes worth copying</h2>
+<p style="margin: 6px 0 0; color: #4A5873; font-size: 15px">Each card shows the shape of the route the creator actually took.</p>
+</div>
+<a href="Video.dc.html" style="font-weight: 600; font-size: 15px">Browse all routes</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px">
+<sc-for list="{{ videos }}" as="v" hint-placeholder-count="3">
+<a href="Video.dc.html" style="display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #10223F">
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 18px; background: {{ v.bg }}; overflow: hidden">
+<svg viewBox="0 0 160 90" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0"><polyline points="{{ v.pts }}" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 4.5"></polyline><polyline points="{{ v.pts }}" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.5"></polyline></svg>
+<span style="position: absolute; left: 12px; top: 12px; background: #FFFFFF; color: #10223F; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">{{ v.lang }}</span>
+<span style="position: absolute; right: 12px; bottom: 12px; background: rgba(16,34,63,0.85); color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 4px 8px; border-radius: 6px">{{ v.len }} · {{ v.stops }} stops</span>
+</div>
+<div style="display: flex; gap: 12px">
+<span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #10223F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">{{ v.ini }}</span>
+<div style="min-width: 0">
+<p style="margin: 0; font-weight: 600; font-size: 16px; line-height: 1.35">{{ v.title }}</p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #51607A">{{ v.creator }} · {{ v.city }}</p>
+</div>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="margin-top: 56px; background: #10223F; color: #FFFFFF; border-radius: 32px; padding: 40px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="flex: 1 1 300px; min-width: 0">
+<h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 34px; letter-spacing: -0.01em">Follow one creator across China</h2>
+<p style="margin: 12px 0 0; color: #AEBBD0; font-size: 16px; line-height: 1.55">See every place a creator has filmed on one map, then watch their trips in order.</p>
+</div>
+<div style="flex: 2 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px">
+<sc-for list="{{ creators }}" as="c" hint-placeholder-count="4">
+<a href="Creator.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 18px; background: #152A4C; text-decoration: none; color: #FFFFFF">
+<span aria-hidden="true" style="flex: none; width: 44px; height: 44px; border-radius: 50%; background: {{ c.tint }}; display: flex; align-items: center; justify-content: center; font-weight: 700">{{ c.ini }}</span>
+<span style="min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-weight: 600; font-size: 15px">{{ c.name }}</span>
+<span style="font-size: 13px; color: #AEBBD0">{{ c.lang }} · {{ c.cities }} cities</span>
+</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<footer style="margin-top: 48px; padding-top: 20px; border-top: 1px solid #D6E0EE; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #51607A">
+<span>Videos play in YouTube's own player. Map data © OpenStreetMap contributors.</span>
+<span>English · Español · Français</span>
+</footer>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2780}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { sel: 'Chengdu', mode: 'live', rec: 0 }; }
+  renderVals() {
+    const L = 'right: calc(100% + 2px); top: 50%; transform: translateY(-50%);';
+    const R = 'left: calc(100% + 2px); top: 50%; transform: translateY(-50%);';
+    const F = [
+      { name: 'Beijing', zh: '北京', prov: 'Beijing', left: '69.2%', top: '39.5%', line: '31 mapped videos · 4 days suggested' },
+      { name: 'Shanghai', zh: '上海', prov: 'Shanghai', left: '77.3%', top: '63%', line: '27 mapped videos · 3 days suggested' },
+      { name: "Xi'an", zh: '西安', prov: 'Shaanxi', left: '57.4%', top: '54.6%', line: '22 mapped videos · 2 to 3 days suggested' },
+      { name: 'Chengdu', zh: '成都', prov: 'Sichuan', left: '49.8%', top: '64.3%', line: '38 mapped videos · 3 to 4 days suggested' },
+      { name: 'Chongqing', zh: '重庆', prov: 'Chongqing', left: '53.6%', top: '67.3%', line: '24 mapped videos · 2 days suggested' }
+    ];
+    const pins = F.map((c) => ({ ...c, lpos: c.name === 'Chengdu' ? L : R, on: c.name === this.state.sel, off: c.name !== this.state.sel, pick: () => this.setState({ sel: c.name }) }));
+    const sel = F.find((c) => c.name === this.state.sel);
+    const TR = {
+      lena: { d: 'M259.1 238 L247.6 295 L227.1 289 L227.1 276', trip: 'Day 9 of a Sichuan and Yunnan trip' },
+      tbe: { d: 'M360 146 L443.6 87', trip: 'Day 4, heading north from Beijing' },
+      pablo: { d: 'M327.2 199 L298.5 202', trip: "Day 3, Luoyang to Xi'an" }
+    };
+    const RV = [
+      { city: 'Harbin', x: 443.6, y: 87, ago: '2 h ago', fresh: true, who: 'tbe', creator: 'Two Backpacks East', ini: 'TB', tint: '#4F7FC4', lang: 'EN', title: 'Harbin Ice Festival on opening night', len: '21:30', stops: 5, bg: '#2A5A9E', pts: '30,60 56,40 84,46 110,28 134,36' },
+      { city: 'Chongqing', x: 278.8, y: 249, ago: '5 h ago', fresh: true, who: null, creator: 'Camille en Route', ini: 'CR', tint: '#2A5A9E', lang: 'FR', title: 'Chongqing en 24 h : téléphérique et hot pot', len: '18:12', stops: 6, bg: '#3F74C0', pts: '24,66 50,54 78,58 100,36 132,28 120,14' },
+      { city: "Xi'an", x: 298.5, y: 202, ago: '9 h ago', fresh: true, who: 'pablo', creator: 'Pablo Viaja Lento', ini: 'PV', tint: '#3F74C0', lang: 'ES', title: "Xi'an: guerreros de terracota sin multitudes", len: '26:40', stops: 5, bg: '#4F7FC4', pts: '40,20 70,30 66,56 96,62 124,50' },
+      { city: 'Lijiang', x: 227.1, y: 276, ago: 'Yesterday', fresh: false, who: 'lena', creator: 'Lena on the Line', ini: 'LL', tint: '#1F4FA8', lang: 'EN', title: 'Lijiang old town in winter, before sunrise', len: '15:48', stops: 4, bg: '#1F4FA8', pts: '60,70 74,48 96,44 110,22' },
+      { city: 'Shanghai', x: 401.8, y: 233, ago: '2 days ago', fresh: false, who: null, creator: 'Mei and Sam Abroad', ini: 'MS', tint: '#16336B', lang: 'EN', title: 'Shanghai by metro: 3 days, 9 neighborhoods', len: '33:05', stops: 9, bg: '#10223F', pts: '20,40 40,30 60,44 80,34 96,50 112,40 130,56 118,72 96,76' },
+      { city: 'Yangshuo', x: 311.6, y: 297, ago: '3 days ago', fresh: false, who: null, creator: 'Ana y Leo por Asia', ini: 'AL', tint: '#16336B', lang: 'ES', title: 'Yangshuo en bici entre montañas kársticas', len: '19:20', stops: 5, bg: '#3F74C0', pts: '30,70 50,50 80,56 104,36 130,44' },
+      { city: 'Beijing', x: 360, y: 146, ago: '4 days ago', fresh: false, who: 'tbe', creator: 'Two Backpacks East', ini: 'TB', tint: '#4F7FC4', lang: 'EN', title: 'The Great Wall in snow: Mutianyu at opening time', len: '22:10', stops: 4, bg: '#10223F', pts: '30,60 60,40 96,44 130,24' },
+      { city: 'Dunhuang', x: 182, y: 144, ago: '6 days ago', fresh: false, who: null, creator: 'Les Carnets de Jules', ini: 'CJ', tint: '#2A5A9E', lang: 'FR', title: 'Dunhuang hors saison : dunes et grottes de Mogao', len: '24:55', stops: 4, bg: '#4F7FC4', pts: '40,70 70,52 98,58 126,30' }
+    ];
+    const ri = this.state.rec;
+    const curWho = RV[ri].who;
+    const recent = RV.map((r, k) => ({
+      ...r, left: (r.x / 5.2).toFixed(1) + '%', top: (r.y / 3.7).toFixed(1) + '%',
+      c: r.fresh ? '#1F4FA8' : '#8FB3E6', size: k === ri ? '20px' : '14px', on: k === ri,
+      lpos: r.x > 380 ? L : R, ring: k === ri ? '#10223F' : '#D6E0EE',
+      pick: () => this.setState({ rec: k, mode: 'live' })
+    }));
+    const cur = { ...RV[ri], trip: curWho ? TR[curWho].trip : RV[ri].city + ' · ' + RV[ri].ago };
+    const trips = Object.keys(TR).map((k) => ({ d: TR[k].d, c: k === curWho ? '#1F4FA8' : '#8FB3E6', w: k === curWho ? 3 : 1.6, dash: k === curWho ? '0' : '4 4' }));
+    const live = this.state.mode === 'live';
+    const modes = [['live', 'Where people are traveling'], ['guides', 'City guides']].map(([k, label]) => ({ label, on: this.state.mode === k, off: this.state.mode !== k, pick: () => this.setState({ mode: k }) }));
+    const mapNote = live ? '8 new videos from 7 creators this week' : '5 launch cities · tap a pin';
+    const cities = [
+      { name: 'Chengdu', zh: '成都', videos: 38, tag: 'Pandas, teahouses, Sichuan food', tint: '#1F4FA8' },
+      { name: 'Beijing', zh: '北京', videos: 31, tag: 'Great Wall, hutongs, palaces', tint: '#10223F' },
+      { name: 'Shanghai', zh: '上海', videos: 27, tag: 'Skyline, water towns nearby', tint: '#2A5A9E' },
+      { name: 'Chongqing', zh: '重庆', videos: 24, tag: 'Mountain city, night views', tint: '#3F74C0' },
+      { name: "Xi'an", zh: '西安', videos: 22, tag: 'Terracotta Army, city wall', tint: '#4F7FC4' }
+    ];
+    const videos = [
+      { title: '48 hours in Chengdu: pandas, teahouses and fire hotpot', creator: 'Lena on the Line', ini: 'LL', city: 'Chengdu', lang: 'EN', len: '24:18', stops: 6, bg: '#1F4FA8', pts: '118,14 84,38 72,52 62,48 76,66 88,72' },
+      { title: 'Pekín en 3 días: la ruta que sí funciona', creator: 'Pablo Viaja Lento', ini: 'PV', city: 'Beijing', lang: 'ES', len: '31:02', stops: 8, bg: '#10223F', pts: '30,20 52,30 80,26 96,44 120,40 128,62 104,74 70,70' },
+      { title: 'Chongqing la nuit : téléphérique, Hongyadong et escaliers', creator: 'Camille en Route', ini: 'CR', city: 'Chongqing', lang: 'FR', len: '19:45', stops: 5, bg: '#3F74C0', pts: '24,66 50,54 78,58 100,36 132,28' }
+    ];
+    const creators = [
+      { name: 'Lena on the Line', ini: 'LL', lang: 'English', cities: 19, tint: '#1F4FA8' },
+      { name: 'Pablo Viaja Lento', ini: 'PV', lang: 'Español', cities: 12, tint: '#3F74C0' },
+      { name: 'Camille en Route', ini: 'CR', lang: 'Français', cities: 9, tint: '#2A5A9E' },
+      { name: 'Two Backpacks East', ini: 'TB', lang: 'English', cities: 23, tint: '#4F7FC4' }
+    ];
+    return { pins, sel, cities, videos, creators, recent, cur, trips, live, guides: !live, modes, mapNote };
+  }
+}
+</script>
+</body>
+</html>

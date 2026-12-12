@@ -1,0 +1,199 @@
+import { LOCALES, type I18nText, type Locale } from './types';
+
+export const isLocale = (x: string): x is Locale => (LOCALES as readonly string[]).includes(x);
+
+/** Pick a language from localized text, falling back to English. */
+export function tr(text: I18nText | null | undefined, locale: Locale): string {
+  if (!text) return '';
+  return text[locale] ?? text.en;
+}
+/** True when the text exists only in English for this locale (shown with a small tag). */
+export const isFallback = (text: I18nText | null | undefined, locale: Locale) =>
+  !!text && locale !== 'en' && !text[locale];
+
+const en = {
+  nav: { destinations: 'Destinations', routes: 'Routes', creators: 'Creators', search: 'Search a city, sight or creator', searchLabel: 'Search' },
+  langName: { en: 'English', es: 'Español', fr: 'Français' },
+  home: {
+    eyebrow: '{cities} cities · {creators} creators · {routes} mapped routes',
+    title: 'Plan China by following the people who filmed it.',
+    lede: 'Every video here is mapped stop by stop. Pick a city, watch how real travelers did it, and see their exact route on the map.',
+    explore: 'Explore Chengdu', watch: 'Watch a mapped route',
+    modeLive: 'Where people are traveling', modeGuides: 'City guides',
+    liveNote: 'Last 7 days', guidesNote: '5 cities with guides',
+    legendFresh: 'Uploaded in the last 24 hours', legendWeek: 'Earlier this week', legendTrip: 'Trip in progress',
+    watchRoute: 'Watch route', openGuide: 'Open city guide',
+    justUploaded: 'Just uploaded', justUploadedSub: 'The newest mapped videos, newest first.', seeAll: 'See all routes',
+    showOnMap: 'Show on map', startCity: 'Start with a city', allDestinations: 'All destinations',
+  },
+  common: {
+    stops: '{n} stops', videos: '{n} videos', sights: '{n} sights', visits: '{n} visits', minutes: '{n} min',
+    sample: 'Sample data', sampleNote: 'Creators and videos on this site are invented sample data until real channels are added.',
+    englishOnly: 'English only', allLanguages: 'All languages', bestTime: 'Best time to go', days: 'Suggested stay',
+    daysValue: '{n} days', visitTime: 'Time to allow', halfDay: 'Half day', fullDay: 'Full day',
+    mapCredit: 'Map data © OpenStreetMap contributors. Land outline: Natural Earth.',
+    straightLines: 'Lines join stops in order; they are not the exact path.',
+    agoMin: '{n} min ago', agoH: '{n} h ago', agoD: '{n} d ago', viewAll: 'View all', inProgress: 'In progress',
+  },
+  city: {
+    sightsTitle: 'Sights in {city}', routesTitle: 'Routes filmed in {city}', mapTitle: 'Sights and filmed routes',
+    sightGuide: 'Sight guide', inVideos: 'In {n} videos', noVideos: 'No videos in this language yet.',
+  },
+  video: {
+    by: 'by', watchOnYt: 'Watch on YouTube', stopOf: 'Stop {n} of {total}. Tap any stop to jump the video there.',
+    prev: 'Previous stop', next: 'Next stop', routeTitle: 'The route, stop by stop', play: 'Play {t}',
+    watched: 'Watched so far', ahead: 'Still ahead', checked: 'Route checked by our editors against the video.',
+    samplePlayer: 'Sample video', samplePlayerNote: 'This is invented sample data, so there is no YouTube video to play. The timeline below runs on its own so you can see the map follow along.',
+    playSim: 'Play', pauseSim: 'Pause', speed: 'Speed', published: 'Published {date}', partOfTrip: 'Part of the trip',
+  },
+  creator: {
+    footprint: 'Footprint in China', placesVisited: '{n} places in {c} cities', trips: 'Trips', allTrips: 'All videos',
+    videosTitle: 'Videos', channel: 'Channel',
+  },
+  poi: {
+    about: 'About', practical: 'Before you go', hours: 'Opening hours', price: 'Tickets', getting: 'Getting there',
+    toFill: 'To be added after checking the official site', inVideos: 'Seen in these videos', jumpAt: 'Jumps to {t}',
+    otherSights: 'More in {city}', coords: 'Coordinates (WGS-84)',
+  },
+  lists: {
+    destinationsTitle: 'Destinations', destinationsSub: 'Five cities to start with. More provinces are planned.',
+    routesTitle: 'All mapped routes', routesSub: 'Every video, with its stops checked against the map.',
+    creatorsTitle: 'Creators', creatorsSub: 'The travelers whose videos are mapped here.',
+    searchTitle: 'Search', searchNone: 'Nothing found for “{q}”.', searchHint: 'Try a city, a sight or a creator name.',
+    filterLang: 'Video language', filterCity: 'City',
+  },
+};
+export type Dict = typeof en;
+
+const es: Dict = {
+  nav: { destinations: 'Destinos', routes: 'Rutas', creators: 'Creadores', search: 'Busca una ciudad, lugar o creador', searchLabel: 'Buscar' },
+  langName: en.langName,
+  home: {
+    eyebrow: '{cities} ciudades · {creators} creadores · {routes} rutas en el mapa',
+    title: 'Planea China siguiendo a quienes la grabaron.',
+    lede: 'Cada vídeo está mapeado parada a parada. Elige una ciudad, mira cómo lo hicieron viajeros reales y sigue su ruta exacta en el mapa.',
+    explore: 'Explorar Chengdu', watch: 'Ver una ruta mapeada',
+    modeLive: 'Dónde está viajando la gente', modeGuides: 'Guías de ciudad',
+    liveNote: 'Últimos 7 días', guidesNote: '5 ciudades con guía',
+    legendFresh: 'Subido en las últimas 24 horas', legendWeek: 'Esta semana', legendTrip: 'Viaje en curso',
+    watchRoute: 'Ver ruta', openGuide: 'Abrir guía',
+    justUploaded: 'Recién subidos', justUploadedSub: 'Los vídeos mapeados más nuevos.', seeAll: 'Ver todas las rutas',
+    showOnMap: 'Ver en el mapa', startCity: 'Empieza por una ciudad', allDestinations: 'Todos los destinos',
+  },
+  common: {
+    stops: '{n} paradas', videos: '{n} vídeos', sights: '{n} lugares', visits: '{n} visitas', minutes: '{n} min',
+    sample: 'Datos de ejemplo', sampleNote: 'Los creadores y vídeos de este sitio son datos de ejemplo inventados hasta que se añadan canales reales.',
+    englishOnly: 'Solo en inglés', allLanguages: 'Todos los idiomas', bestTime: 'Mejor época', days: 'Estancia recomendada',
+    daysValue: '{n} días', visitTime: 'Tiempo necesario', halfDay: 'Medio día', fullDay: 'Día completo',
+    mapCredit: 'Datos del mapa © colaboradores de OpenStreetMap. Contorno terrestre: Natural Earth.',
+    straightLines: 'Las líneas unen las paradas en orden; no son el trayecto exacto.',
+    agoMin: 'hace {n} min', agoH: 'hace {n} h', agoD: 'hace {n} d', viewAll: 'Ver todo', inProgress: 'En curso',
+  },
+  city: {
+    sightsTitle: 'Lugares en {city}', routesTitle: 'Rutas grabadas en {city}', mapTitle: 'Lugares y rutas grabadas',
+    sightGuide: 'Guía del lugar', inVideos: 'En {n} vídeos', noVideos: 'Aún no hay vídeos en este idioma.',
+  },
+  video: {
+    by: 'de', watchOnYt: 'Ver en YouTube', stopOf: 'Parada {n} de {total}. Toca cualquier parada para saltar a ese momento.',
+    prev: 'Parada anterior', next: 'Parada siguiente', routeTitle: 'La ruta, parada a parada', play: 'Ver {t}',
+    watched: 'Visto', ahead: 'Por ver', checked: 'Ruta revisada por nuestro equipo con el vídeo.',
+    samplePlayer: 'Vídeo de ejemplo', samplePlayerNote: 'Son datos de ejemplo inventados, así que no hay vídeo de YouTube. La línea de tiempo avanza sola para que veas cómo el mapa la sigue.',
+    playSim: 'Reproducir', pauseSim: 'Pausa', speed: 'Velocidad', published: 'Publicado el {date}', partOfTrip: 'Parte del viaje',
+  },
+  creator: {
+    footprint: 'Huella en China', placesVisited: '{n} lugares en {c} ciudades', trips: 'Viajes', allTrips: 'Todos los vídeos',
+    videosTitle: 'Vídeos', channel: 'Canal',
+  },
+  poi: {
+    about: 'Sobre el lugar', practical: 'Antes de ir', hours: 'Horario', price: 'Entradas', getting: 'Cómo llegar',
+    toFill: 'Se añadirá tras comprobar la web oficial', inVideos: 'Aparece en estos vídeos', jumpAt: 'Salta a {t}',
+    otherSights: 'Más en {city}', coords: 'Coordenadas (WGS-84)',
+  },
+  lists: {
+    destinationsTitle: 'Destinos', destinationsSub: 'Cinco ciudades para empezar. Hay más provincias previstas.',
+    routesTitle: 'Todas las rutas', routesSub: 'Cada vídeo, con sus paradas revisadas en el mapa.',
+    creatorsTitle: 'Creadores', creatorsSub: 'Los viajeros cuyos vídeos están mapeados aquí.',
+    searchTitle: 'Buscar', searchNone: 'No hay resultados para «{q}».', searchHint: 'Prueba con una ciudad, un lugar o un creador.',
+    filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
+  },
+};
+
+const fr: Dict = {
+  nav: { destinations: 'Destinations', routes: 'Itinéraires', creators: 'Créateurs', search: 'Chercher une ville, un site ou un créateur', searchLabel: 'Rechercher' },
+  langName: en.langName,
+  home: {
+    eyebrow: '{cities} villes · {creators} créateurs · {routes} itinéraires cartographiés',
+    title: 'Préparez la Chine en suivant ceux qui l’ont filmée.',
+    lede: 'Chaque vidéo est cartographiée étape par étape. Choisissez une ville, regardez comment de vrais voyageurs l’ont visitée et suivez leur itinéraire exact sur la carte.',
+    explore: 'Explorer Chengdu', watch: 'Voir un itinéraire',
+    modeLive: 'Où les gens voyagent', modeGuides: 'Guides de ville',
+    liveNote: '7 derniers jours', guidesNote: '5 villes avec guide',
+    legendFresh: 'Publié ces dernières 24 h', legendWeek: 'Plus tôt cette semaine', legendTrip: 'Voyage en cours',
+    watchRoute: 'Voir l’itinéraire', openGuide: 'Ouvrir le guide',
+    justUploaded: 'Tout juste publiées', justUploadedSub: 'Les vidéos cartographiées les plus récentes.', seeAll: 'Tous les itinéraires',
+    showOnMap: 'Voir sur la carte', startCity: 'Commencer par une ville', allDestinations: 'Toutes les destinations',
+  },
+  common: {
+    stops: '{n} étapes', videos: '{n} vidéos', sights: '{n} sites', visits: '{n} visites', minutes: '{n} min',
+    sample: 'Données d’exemple', sampleNote: 'Les créateurs et les vidéos de ce site sont des données d’exemple inventées, en attendant l’ajout de vraies chaînes.',
+    englishOnly: 'En anglais uniquement', allLanguages: 'Toutes les langues', bestTime: 'Meilleure période', days: 'Séjour conseillé',
+    daysValue: '{n} jours', visitTime: 'Durée de visite', halfDay: 'Demi-journée', fullDay: 'Journée',
+    mapCredit: 'Données cartographiques © contributeurs OpenStreetMap. Contour des terres : Natural Earth.',
+    straightLines: 'Les lignes relient les étapes dans l’ordre ; ce n’est pas le trajet exact.',
+    agoMin: 'il y a {n} min', agoH: 'il y a {n} h', agoD: 'il y a {n} j', viewAll: 'Tout voir', inProgress: 'En cours',
+  },
+  city: {
+    sightsTitle: 'Sites à {city}', routesTitle: 'Itinéraires filmés à {city}', mapTitle: 'Sites et itinéraires filmés',
+    sightGuide: 'Fiche du site', inVideos: 'Dans {n} vidéos', noVideos: 'Pas encore de vidéo dans cette langue.',
+  },
+  video: {
+    by: 'par', watchOnYt: 'Voir sur YouTube', stopOf: 'Étape {n} sur {total}. Touchez une étape pour y aller dans la vidéo.',
+    prev: 'Étape précédente', next: 'Étape suivante', routeTitle: 'L’itinéraire, étape par étape', play: 'Lire {t}',
+    watched: 'Déjà vu', ahead: 'À venir', checked: 'Itinéraire vérifié par notre équipe avec la vidéo.',
+    samplePlayer: 'Vidéo d’exemple', samplePlayerNote: 'Ce sont des données d’exemple inventées : il n’y a pas de vidéo YouTube. La frise avance seule pour montrer la carte qui suit.',
+    playSim: 'Lecture', pauseSim: 'Pause', speed: 'Vitesse', published: 'Publiée le {date}', partOfTrip: 'Fait partie du voyage',
+  },
+  creator: {
+    footprint: 'Empreinte en Chine', placesVisited: '{n} lieux dans {c} villes', trips: 'Voyages', allTrips: 'Toutes les vidéos',
+    videosTitle: 'Vidéos', channel: 'Chaîne',
+  },
+  poi: {
+    about: 'À propos', practical: 'Avant d’y aller', hours: 'Horaires', price: 'Billets', getting: 'Comment y aller',
+    toFill: 'À compléter après vérification sur le site officiel', inVideos: 'Vu dans ces vidéos', jumpAt: 'Va à {t}',
+    otherSights: 'Autres sites à {city}', coords: 'Coordonnées (WGS-84)',
+  },
+  lists: {
+    destinationsTitle: 'Destinations', destinationsSub: 'Cinq villes pour commencer. D’autres provinces sont prévues.',
+    routesTitle: 'Tous les itinéraires', routesSub: 'Chaque vidéo, avec ses étapes vérifiées sur la carte.',
+    creatorsTitle: 'Créateurs', creatorsSub: 'Les voyageurs dont les vidéos sont cartographiées ici.',
+    searchTitle: 'Recherche', searchNone: 'Aucun résultat pour « {q} ».', searchHint: 'Essayez une ville, un site ou un créateur.',
+    filterLang: 'Langue de la vidéo', filterCity: 'Ville',
+  },
+};
+
+const dicts: Record<Locale, Dict> = { en, es, fr };
+export const getDict = (l: Locale) => dicts[l];
+
+/** Fill {placeholders}. */
+export const fmt = (s: string, vars: Record<string, string | number>) =>
+  s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));
+
+export const mmss = (sec: number) => `${Math.floor(sec / 60).toString().padStart(2, '0')}:${(sec % 60).toString().padStart(2, '0')}`;
+
+export type AgoLabels = Pick<Dict['common'], 'agoMin' | 'agoH' | 'agoD'>;
+export const agoLabels = (d: Dict): AgoLabels => ({ agoMin: d.common.agoMin, agoH: d.common.agoH, agoD: d.common.agoD });
+export function ago(iso: string, t: AgoLabels, now = Date.now()) {
+  const m = Math.max(1, Math.round((now - Date.parse(iso)) / 60000));
+  if (m < 60) return fmt(t.agoMin, { n: m });
+  const h = Math.round(m / 60);
+  if (h < 48) return fmt(t.agoH, { n: h });
+  return fmt(t.agoD, { n: Math.round(h / 24) });
+}
+
+export const visitTime = (v: string, d: Dict) => (v === 'Half day' ? d.common.halfDay : v === 'Full day' ? d.common.fullDay : v);
+
+export const dateFmt = (iso: string, l: Locale) =>
+  new Date(iso).toLocaleDateString(l, { year: 'numeric', month: 'long', day: 'numeric' });
+
+/** Locale-prefixed path. */
+export const href = (l: Locale, path = '') => `/${l}${path}`;
