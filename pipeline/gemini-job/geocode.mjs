@@ -4,7 +4,7 @@
 // All three sources give WGS-84, which is what the site's map uses.
 //
 // Runs on Railway as the gemini-job service when JOB=geocode. Sends no keys, costs nothing.
-// Reads geocode-queries.json next to this file. Output: per place, base64 chunks "GEO_R <id> k/n ...", then GEO_END.
+// Reads geocode-queries.json next to this file. Output: per place, readable "GEO <id> | source | name | lat,lon | ..." lines, then GEO_END.
 import { readFileSync } from "node:fs";
 
 const UA = "travelhub-geocoder/0.1 (+https://github.com/sherry-666/travelhub)";
@@ -65,6 +65,31 @@ async function wikidata(term) {
   });
 }
 
+const f5 = (x) => (x == null ? "?" : (+x).toFixed(5));
+function summarize(q, r) {
+  const lines = [], seen = new Set();
+  const score = (name = "") => (q.terms.some((t) => name === t) ? 0 : q.terms.some((t) => name.toLowerCase().includes(t.toLowerCase())) ? 1 : 2);
+  if (Array.isArray(r.overpass)) {
+    const hits = r.overpass.filter((h) => h.lat != null).sort((a, b) => score(a.tags.name) - score(b.tags.name)).slice(0, 6);
+    for (const h of hits) {
+      seen.add(h.osm);
+      const t = h.tags, kind = t.tourism || t.amenity || t.shop || t.leisure || t.natural || t.historic || t.building || "";
+      const ad = [t["addr:district"], t["addr:street"], t["addr:housenumber"]].filter(Boolean).join("");
+      lines.push(`GEO ${q.id} | ovp | ${t.name || ""}${t["name:en"] ? " / " + t["name:en"] : ""} | ${f5(h.lat)},${f5(h.lon)} | ${kind} ${ad} ${t.wikidata || ""} | ${h.osm}`);
+    }
+    if (r.overpass.length > 6) lines.push(`GEO ${q.id} | ovp | (+${r.overpass.length - 6} more)`);
+  } else lines.push(`GEO ${q.id} | ovp | ERROR`);
+  for (const n of r.nominatim) {
+    if (!Array.isArray(n.hits)) { lines.push(`GEO ${q.id} | nom "${n.q}" | ERROR`); continue; }
+    for (const h of n.hits.slice(0, 3)) {
+      if (seen.has(h.osm)) continue; seen.add(h.osm);
+      lines.push(`GEO ${q.id} | nom "${n.q}" | ${(h.display || "").slice(0, 110)} | ${f5(h.lat)},${f5(h.lon)} | ${h.cls} | ${h.osm}`);
+    }
+  }
+  for (const w of r.wikidata || []) if (w.lat != null) lines.push(`GEO ${q.id} | wd | ${w.zh || ""} / ${w.en || ""} - ${(w.desc || "").slice(0, 50)} | ${f5(w.lat)},${f5(w.lon)} | ${w.qid}`);
+  return lines;
+}
+
 async function one(q, w) {
   const r = { id: q.id };
   r.overpass = await overpass(q, w);
@@ -73,17 +98,16 @@ async function one(q, w) {
   r.nominatim.push({ q: q.en, hits: await nominatim(q.en, q.bbox) });
   if (q.addr) r.nominatim.push({ q: q.addr, hits: await nominatim(q.addr, null) });
   if (q.wd) r.wikidata = await wikidata(q.terms[0]);
-  // Print each place as soon as it is done, so a stopped run keeps what it found.
-  const b64 = Buffer.from(JSON.stringify(r)).toString("base64");
-  const size = 3000, n = Math.ceil(b64.length / size);
-  for (let k = 0; k < n; k++) console.log(`GEO_R ${q.id} ${k + 1}/${n} ${b64.slice(k * size, (k + 1) * size)}`);
+  // Print a short, readable line per candidate as soon as the place is done.
+  for (const line of summarize(q, r)) console.log(line);
   console.log(`GEO_DONE ${q.id} overpass=${Array.isArray(r.overpass) ? r.overpass.length : "err"} nom=${r.nominatim.map((x) => (Array.isArray(x.hits) ? x.hits.length : "err")).join(",")}`);
 }
 
 const only = (process.env.GEO_ONLY || "").split(",").filter(Boolean);
 const todo = only.length ? queries.filter((q) => only.includes(q.id)) : queries;
 let next = 0;
-await Promise.all([0, 1, 2, 3].map(async (w) => {
+const workers = +(process.env.GEO_WORKERS || 2);
+await Promise.all([...Array(workers).keys()].map(async (w) => {
   while (next < todo.length) await one(todo[next++], w);
 }));
 console.log("GEO_END");
