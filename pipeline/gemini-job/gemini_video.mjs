@@ -6,8 +6,12 @@
 //
 // Env:
 //   GEMINI_API_KEY  required. Read only from the environment, never printed.
-//   VIDEO_URL       optional, used when no URL argument is given.
+//   VIDEO_URL       the video to read when no URL argument is given. With neither,
+//                   nothing is sent, so a redeploy of the Railway job never re-runs
+//                   (and re-pays for) the last video by itself.
 //   GEMINI_MODEL    optional, default gemini-3.8-flash.
+//   MEDIA_RESOLUTION optional, default MEDIA_RESOLUTION_LOW (fewest tokens per frame;
+//                   enough to read signs). MEDIUM or HIGH if a sign is too small.
 //   HINT_TIMES      optional, comma-separated mm:ss times to look at closely.
 //
 // Output: the stops JSON and the token usage, between ===GEMINI_RESULT=== markers,
@@ -15,11 +19,16 @@
 // separate from the website, so visitors can never trigger a Gemini call.
 // Gemini reads the video from YouTube itself; nothing is downloaded here.
 
-const DEFAULT_URL = "https://www.youtube.com/watch?v=RdB3wjdYns4";
-const url = process.argv[2] || process.env.VIDEO_URL || DEFAULT_URL;
+const url = process.argv[2] || process.env.VIDEO_URL;
 const model = process.env.GEMINI_MODEL || "gemini-3.8-flash";
-const hints = (process.env.HINT_TIMES || "1:02,1:50,9:40,15:10").split(",").map((s) => s.trim()).filter(Boolean);
+const mediaResolution = process.env.MEDIA_RESOLUTION || "MEDIA_RESOLUTION_LOW";
+const hints = (process.env.HINT_TIMES || "").split(",").map((s) => s.trim()).filter(Boolean);
 const key = process.env.GEMINI_API_KEY;
+
+if (!url) {
+  console.log("No video given (set VIDEO_URL or pass a URL); nothing was sent to Gemini.");
+  process.exit(0);
+}
 
 if (!key) {
   console.log("GEMINI_API_KEY is not set for this service; nothing was sent to Gemini.");
@@ -37,7 +46,7 @@ For each stop give:
 - what_happens: one short sentence
 - name_confidence: high if the name is clearly readable on screen, medium if partly readable or only spoken, low if guessed, none if no name at all
 - seen_at: the timestamps (mm:ss) of the frames where you read the name or sign
-Look especially closely at the frames around ${hints.join(", ")} for storefront signs, door plates and menus.
+${hints.length ? `Look especially closely at the frames around ${hints.join(", ")} for storefront signs, door plates and menus.` : "Look closely at storefront signs, door plates and menus."}
 Do not invent names. If no name is readable, use null and name_confidence "none".
 Also give city (the city where the video takes place) and notes (anything uncertain).`;
 
@@ -78,6 +87,7 @@ const body = {
     },
   ],
   generationConfig: {
+    mediaResolution,
     responseMimeType: "application/json",
     responseSchema: schema,
   },
@@ -127,6 +137,7 @@ console.log(
     {
       video: url,
       model: data?.modelVersion || model,
+      mediaResolution,
       seconds: Math.round((Date.now() - started) / 1000),
       finishReason: cand?.finishReason,
       usage: data?.usageMetadata,

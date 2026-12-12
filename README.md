@@ -66,6 +66,9 @@ scripts/sample-data/    generators for the sample seed files
    On Railway it runs as a separate one-off service, `gemini-job`, with root directory
    `pipeline/gemini-job` (its own `railway.json`): no public domain, never restarts, and it reads the key
    through a reference to the web service's `GEMINI_API_KEY`. The website never calls Gemini.
+   Video is read at low media resolution by default (`MEDIA_RESOLUTION`, set to
+   `MEDIA_RESOLUTION_MEDIUM` or `_HIGH` only if a sign is too small to read). The job sends
+   nothing unless `VIDEO_URL` is set on the service, so a redeploy never re-runs a video by itself.
 
 ## Keys and services needed before launch
 
