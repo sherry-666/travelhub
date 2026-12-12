@@ -10,7 +10,7 @@ creator has a map of everywhere they've been. English, Spanish and French.
 
 ## Run it
 
-Needs Node.js 20.9 or newer.
+Needs Node.js 22 (see `.nvmrc`).
 
 ```bash
 npm install
@@ -71,10 +71,31 @@ scripts/sample-data/    generators for the sample seed files
 | Postgres + PostGIS | real data store once videos are added regularly | `db/schema.sql` |
 | List of real creator channels | the content itself; ask creators before featuring them | `data/seed/creators.json` / DB |
 
-## Deploying (not done)
+## Deploy on Railway
 
-The simplest path is Vercel (connect the repository, it detects Next.js) plus a managed
-Postgres with PostGIS (Neon, Supabase). The site also runs on any Node host with
-`npm run build && npm start`. Set `NEXT_PUBLIC_TILE_URL` to a production tile provider first.
+The repository is ready for Railway as is: no database, no secrets, no environment
+variables are needed. The site runs on the sample data in `data/seed/`.
+
+1. In Railway, **New Project → Deploy from GitHub repo** and pick this repository.
+2. Railway reads `railway.json`: it builds with Railpack (installs with npm, then `npm run build`)
+   on Node 22 (`engines` in `package.json`, `.nvmrc`), starts with `npm run start`
+   (`next start -H 0.0.0.0`, which listens on the `PORT` Railway sets), and waits for
+   `/en` to answer before switching traffic over.
+3. Open the service's **Settings → Networking** and click **Generate Domain** to get a
+   public `*.up.railway.app` address. Visiting `/` redirects to `/en`, `/es` or `/fr`.
+
+Every push to `main` deploys again. Optional service variables (**Variables** tab):
+
+| Variable | Effect |
+|---|---|
+| `NEXT_PUBLIC_TILE_URL` | Map tile URL for production (OpenStreetMap's public tiles are for testing only). It is built into the pages, so redeploy after changing it. |
+| `NEXT_TELEMETRY_DISABLED=1` | Turns off Next.js's anonymous build telemetry. |
+
+The pipeline keys (`YOUTUBE_API_KEY`, `ANTHROPIC_API_KEY`) are not used by the website,
+so don't add them to the Railway service.
+
+Other hosts work too: Vercel detects Next.js on its own, and any Node 22 host can run
+`npm ci && npm run build && npm start`. When videos are added regularly, move the data
+to a managed Postgres with PostGIS (`db/schema.sql`); Railway, Neon and Supabase all offer one.
 Note that YouTube embeds and most Western map tile servers are blocked inside mainland
 China; the audience here is travelers planning before they go.
