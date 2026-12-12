@@ -3,7 +3,10 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { RouteMap } from '@/components/RouteMap';
 import { VideoGrid } from '@/components/VideoGrid';
-import { SampleTag } from '@/components/VideoCard';
+import { Avatar, SampleTag } from '@/components/VideoCard';
+import { SightGrid } from '@/components/SightGrid';
+import { TagIcons } from '@/components/TagIcons';
+import { poiTags, tagsOf } from '@/lib/tags';
 import { videoCard } from '@/lib/cards';
 import { getCities, getCity, getCreator, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity } from '@/lib/data';
 import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
@@ -34,6 +37,20 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
     coords: getRoute(v.id).filter((s) => s.poi.cityId === c.id).map((s) => [s.poi.lng, s.poi.lat] as [number, number]),
   })).filter((r) => r.coords.length > 1);
 
+  // Creators who checked in here: their videos in this city and the places they stopped at.
+  const byCreator = new Map<string, { videos: number; poiIds: Set<string> }>();
+  for (const v of videos) {
+    const e = byCreator.get(v.creatorId) ?? { videos: 0, poiIds: new Set<string>() };
+    e.videos += 1;
+    for (const s of getRoute(v.id)) if (s.poi.cityId === c.id) e.poiIds.add(s.poiId);
+    byCreator.set(v.creatorId, e);
+  }
+  const who = [...byCreator.entries()].map(([id, e]) => {
+    const cr = getCreator(id)!;
+    const places = pois.filter((p) => e.poiIds.has(p.id));
+    return { cr, videos: e.videos, places: places.length, tags: tagsOf(places) };
+  }).sort((a, b) => b.videos - a.videos || b.places - a.places);
+
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-10">
       <nav aria-label="Breadcrumb" className="text-sm text-muted"><Link href={href(lang, '/destinations')}>{d.nav.destinations}</Link> / {name}</nav>
@@ -44,6 +61,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
           <h1 className="font-serif text-[44px] sm:text-[56px] leading-none">{name} <span lang="zh" className="font-hanzi text-[0.55em] text-muted align-middle">{c.zh}</span></h1>
           <p className="text-lg text-cobalt font-semibold">{tr(c.tagline, lang)}</p>
           <p className="text-muted max-w-[68ch] leading-relaxed">{tr(c.intro, lang)}</p>
+          {c.tripUrl && <a href={c.tripUrl} target="_blank" rel="noopener noreferrer" className="self-start h-11 px-4 rounded-full bg-cobalt text-white font-semibold inline-flex items-center no-underline">{fmt(d.city.tripCity, { city: name })} ↗</a>}
         </div>
         <dl className="grid grid-cols-2 lg:grid-cols-1 gap-3 lg:w-[240px]">
           <div className="bg-white border border-line rounded-[18px] p-4"><dt className="text-[13px] text-muted">{d.common.bestTime}</dt><dd className="font-semibold">{tr(c.bestTime, lang)}</dd></div>
@@ -59,22 +77,35 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
         <p className="text-[13px] text-muted">{d.common.straightLines}</p>
       </section>
 
-      <section className="flex flex-col gap-4" aria-labelledby="sights-h">
-        <h2 id="sights-h" className="font-serif text-3xl">{fmt(d.city.sightsTitle, { city: name })}</h2>
-        <ul className="grid gap-3 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-          {pois.map((p) => {
-            const n = getVideosAtPoi(p.id).length;
-            return (
-              <li key={p.id}>
-                <Link href={href(lang, `/sight/${p.id}`)} className="flex flex-col gap-1.5 h-full bg-white border border-line rounded-[22px] p-4 no-underline text-ink hover:border-mist">
-                  <span className="flex items-baseline justify-between gap-2"><span className="font-semibold text-[17px]">{tr(p.name, lang)}</span><span lang="zh" className="font-hanzi text-sm text-muted shrink-0">{p.zh}</span></span>
-                  <span className="text-[14px] text-muted leading-snug line-clamp-2">{tr(p.summary, lang)}</span>
-                  <span className="text-[13px] text-muted-2 mt-auto pt-1">{visitTime(p.visitTime, d)}{n ? ` · ${fmt(d.city.inVideos, { n })}` : ''}</span>
+      {who.length > 0 && (
+        <section className="flex flex-col gap-4" aria-labelledby="who-h">
+          <div className="flex items-center gap-3"><h2 id="who-h" className="font-serif text-3xl">{d.city.whoCame}</h2>{who.some((w) => w.cr.sample) && <SampleTag d={d} />}</div>
+          <ul className="grid gap-3 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+            {who.map(({ cr, videos: nv, places, tags }) => (
+              <li key={cr.id}>
+                <Link href={href(lang, `/creator/${cr.id}`)} className="flex items-center gap-3 h-full bg-white border border-line rounded-[22px] p-4 no-underline text-ink hover:border-mist">
+                  <Avatar initials={cr.initials} tint={cr.tint} size={48} />
+                  <span className="flex flex-col gap-1 min-w-0">
+                    <span className="font-semibold text-[17px]">{cr.name}</span>
+                    <span className="text-[13px] text-muted">{fmt(d.city.creatorVideos, { n: nv })} · {fmt(d.city.creatorPlaces, { n: places })}</span>
+                  </span>
+                  <span className="ml-auto"><TagIcons tags={tags} labels={d.tags} size={26} /></span>
                 </Link>
               </li>
-            );
-          })}
-        </ul>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section className="flex flex-col gap-4" aria-labelledby="sights-h">
+        <h2 id="sights-h" className="font-serif text-3xl">{fmt(d.city.sightsTitle, { city: name })}</h2>
+        <SightGrid d={d} sights={pois.map((p) => {
+          const n = getVideosAtPoi(p.id).length;
+          return {
+            id: p.id, name: tr(p.name, lang), zh: p.zh, summary: tr(p.summary, lang), href: href(lang, `/sight/${p.id}`),
+            meta: `${visitTime(p.visitTime, d)}${n ? ` · ${fmt(d.city.inVideos, { n })}` : ''}`, tags: poiTags(p), tripUrl: p.tripUrl,
+          };
+        })} />
       </section>
 
       <section className="flex flex-col gap-4" aria-labelledby="routes-h">

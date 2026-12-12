@@ -36,7 +36,9 @@ const en = {
     straightLines: 'Lines join stops in order; they are not the exact path.',
     agoMin: '{n} min ago', agoH: '{n} h ago', agoD: '{n} d ago', viewAll: 'View all', inProgress: 'In progress',
   },
+  tags: { food: 'Food', nature: 'Nature', culture: 'Culture', all: 'All', filter: 'Show places by topic' },
   city: {
+    whoCame: 'Who has checked in here', creatorVideos: '{n} videos', creatorPlaces: '{n} places', tripCity: 'Plan {city} on Trip.com',
     sightsTitle: 'Sights in {city}', routesTitle: 'Routes filmed in {city}', mapTitle: 'Sights and filmed routes',
     sightGuide: 'Sight guide', inVideos: 'In {n} videos', noVideos: 'No videos in this language yet.',
   },
@@ -52,6 +54,7 @@ const en = {
     videosTitle: 'Videos', channel: 'Channel',
   },
   poi: {
+    whoCame: 'Creators who came here', tripPlace: 'See it on Trip.com',
     about: 'About', practical: 'Before you go', hours: 'Opening hours', price: 'Tickets', getting: 'Getting there',
     toFill: 'To be added after checking the official site', inVideos: 'Seen in these videos', jumpAt: 'Jumps to {t}',
     otherSights: 'More in {city}', coords: 'Coordinates (WGS-84)',
@@ -90,7 +93,9 @@ const es: Dict = {
     straightLines: 'Las líneas unen las paradas en orden; no son el trayecto exacto.',
     agoMin: 'hace {n} min', agoH: 'hace {n} h', agoD: 'hace {n} d', viewAll: 'Ver todo', inProgress: 'En curso',
   },
+  tags: { food: 'Comida', nature: 'Naturaleza', culture: 'Cultura', all: 'Todo', filter: 'Ver lugares por tema' },
   city: {
+    whoCame: 'Quién ha estado aquí', creatorVideos: '{n} vídeos', creatorPlaces: '{n} lugares', tripCity: 'Planifica {city} en Trip.com',
     sightsTitle: 'Lugares en {city}', routesTitle: 'Rutas grabadas en {city}', mapTitle: 'Lugares y rutas grabadas',
     sightGuide: 'Guía del lugar', inVideos: 'En {n} vídeos', noVideos: 'Aún no hay vídeos en este idioma.',
   },
@@ -106,6 +111,7 @@ const es: Dict = {
     videosTitle: 'Vídeos', channel: 'Canal',
   },
   poi: {
+    whoCame: 'Creadores que vinieron aquí', tripPlace: 'Ver en Trip.com',
     about: 'Sobre el lugar', practical: 'Antes de ir', hours: 'Horario', price: 'Entradas', getting: 'Cómo llegar',
     toFill: 'Se añadirá tras comprobar la web oficial', inVideos: 'Aparece en estos vídeos', jumpAt: 'Salta a {t}',
     otherSights: 'Más en {city}', coords: 'Coordenadas (WGS-84)',
@@ -143,7 +149,9 @@ const fr: Dict = {
     straightLines: 'Les lignes relient les étapes dans l’ordre ; ce n’est pas le trajet exact.',
     agoMin: 'il y a {n} min', agoH: 'il y a {n} h', agoD: 'il y a {n} j', viewAll: 'Tout voir', inProgress: 'En cours',
   },
+  tags: { food: 'Cuisine', nature: 'Nature', culture: 'Culture', all: 'Tout', filter: 'Voir les lieux par thème' },
   city: {
+    whoCame: 'Qui est passé ici', creatorVideos: '{n} vidéos', creatorPlaces: '{n} lieux', tripCity: 'Préparer {city} sur Trip.com',
     sightsTitle: 'Sites à {city}', routesTitle: 'Itinéraires filmés à {city}', mapTitle: 'Sites et itinéraires filmés',
     sightGuide: 'Fiche du site', inVideos: 'Dans {n} vidéos', noVideos: 'Pas encore de vidéo dans cette langue.',
   },
@@ -159,6 +167,7 @@ const fr: Dict = {
     videosTitle: 'Vidéos', channel: 'Chaîne',
   },
   poi: {
+    whoCame: 'Créateurs venus ici', tripPlace: 'Voir sur Trip.com',
     about: 'À propos', practical: 'Avant d’y aller', hours: 'Horaires', price: 'Billets', getting: 'Comment y aller',
     toFill: 'À compléter après vérification sur le site officiel', inVideos: 'Vu dans ces vidéos', jumpAt: 'Va à {t}',
     otherSights: 'Autres sites à {city}', coords: 'Coordonnées (WGS-84)',

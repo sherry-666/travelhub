@@ -3,10 +3,12 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { MapView, type MapLine, type MapPoint } from './MapView';
 import { fmt, mmss, type Dict } from '@/lib/i18n';
+import type { Tag } from '@/lib/types';
+import { TagIcons } from './TagIcons';
 
 export type RouteStop = {
   seq: number; poiId: string; name: string; zh: string; lng: number; lat: number;
-  startSec: number; note: string; legToNext: string; sightHref: string;
+  startSec: number; note: string; legToNext: string; sightHref: string; tags: Tag[];
 };
 
 type YTPlayer = { getCurrentTime(): number; seekTo(s: number, allow: boolean): void; playVideo(): void; destroy(): void };
@@ -182,7 +184,7 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
               </div>
               <div className={`mb-3 rounded-[18px] border p-4 ${i === active ? 'bg-white border-cobalt' : 'bg-white border-line'}`} aria-current={i === active ? 'step' : undefined}>
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h3 className="font-semibold text-[17px]">{s.name} <span lang="zh" className="font-hanzi text-sm text-muted">{s.zh}</span></h3>
+                  <h3 className="font-semibold text-[17px] flex flex-wrap items-center gap-2"><TagIcons tags={s.tags} labels={d.tags} size={26} /><span>{s.name} <span lang="zh" className="font-hanzi text-sm text-muted">{s.zh}</span></span></h3>
                   <div className="flex gap-2">
                     <Link href={s.sightHref} className="h-9 px-3 rounded-full border border-line text-sm font-semibold inline-flex items-center no-underline text-ink hover:border-mist">{d.city.sightGuide}</Link>
                     <button type="button" onClick={() => seek(s.startSec)} className="h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold">▶ {fmt(d.video.play, { t: mmss(s.startSec) })}</button>

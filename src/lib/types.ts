@@ -4,12 +4,18 @@ export type Locale = (typeof LOCALES)[number];
 /** Text in several languages. English is required; es/fr fall back to English. */
 export type I18nText = { en: string; es?: string; fr?: string };
 
+/** Topic tags shown as icons on videos and places. */
+export const TAGS = ['food', 'nature', 'culture'] as const;
+export type Tag = (typeof TAGS)[number];
+
 export interface Province { id: string; wikidataId: string | null; name: I18nText & { zh: string } }
 
 export interface City {
   id: string; provinceId: string; wikidataId: string | null;
   zh: string; seal: string; lng: number; lat: number; zoom: number; tint: string;
   name: I18nText; tagline: I18nText; intro: I18nText; bestTime: I18nText; daysSuggested: string;
+  /** Trip.com page for the city, only when one is known to exist. */
+  tripUrl?: string;
 }
 
 export interface Poi {
@@ -18,6 +24,10 @@ export interface Poi {
   lat: number; lng: number; coordSource: string;
   wikidataId: string | null; osmId: string | null;
   zh: string; name: I18nText; aliases: string[]; visitTime: string; summary: I18nText;
+  /** Overrides the tags derived from `type`. */
+  tags?: Tag[];
+  /** Trip.com page for the place, only when one is known to exist. Never guess a URL. */
+  tripUrl?: string;
 }
 
 export interface Creator {

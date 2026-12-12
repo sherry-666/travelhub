@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { VideoRoute, type RouteStop } from '@/components/VideoRoute';
 import { Avatar, SampleTag } from '@/components/VideoCard';
+import { TagIcons } from '@/components/TagIcons';
+import { poiTags, tagsOf } from '@/lib/tags';
 import { getCity, getCreator, getRoute, getTrip, getVideo } from '@/lib/data';
 import { dateFmt, fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
@@ -27,7 +29,9 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
   const stops: RouteStop[] = route.map((s) => ({
     seq: s.seq, poiId: s.poiId, name: tr(s.poi.name, lang), zh: s.poi.zh, lng: s.poi.lng, lat: s.poi.lat,
     startSec: s.startSec ?? 0, note: tr(s.note, lang), legToNext: tr(s.legToNext, lang), sightHref: href(lang, `/sight/${s.poiId}`),
+    tags: poiTags(s.poi),
   }));
+  const tags = tagsOf(route.map((s) => s.poi));
 
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
@@ -38,6 +42,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
       </nav>
       <header className="flex flex-col gap-3">
         <h1 className="font-serif text-[34px] sm:text-[44px] leading-[1.1]">{v.title}</h1>
+        {tags.length > 0 && <TagIcons tags={tags} labels={d.tags} size={34} />}
         <div className="flex flex-wrap items-center gap-3 text-[15px] text-muted">
           <Link href={href(lang, `/creator/${c.id}`)} className="flex items-center gap-2 no-underline text-ink font-semibold hover:underline">
             <Avatar initials={c.initials} tint={c.tint} size={36} />{c.name}

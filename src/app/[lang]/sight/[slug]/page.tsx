@@ -3,7 +3,9 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { StaticPinMap } from '@/components/StaticPinMap';
 import { Avatar, SampleTag } from '@/components/VideoCard';
-import { getCity, getCreator, getPoi, getPois, getPoisByCity, getVideosAtPoi } from '@/lib/data';
+import { TagIcons } from '@/components/TagIcons';
+import { poiTags, tagsOf } from '@/lib/tags';
+import { getCity, getCreator, getPoi, getPois, getPoisByCity, getRoute, getVideosAtPoi } from '@/lib/data';
 import { fmt, getDict, href, isFallback, isLocale, mmss, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
 
@@ -27,6 +29,10 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
   const cityName = tr(city.name, lang);
   const seen = getVideosAtPoi(p.id);
   const more = getPoisByCity(city.id).filter((x) => x.id !== p.id).slice(0, 6);
+  const tags = poiTags(p);
+  // Creators who came here, with how many of their videos stop at this place.
+  const creators = [...seen.reduce((m, { video }) => m.set(video.creatorId, (m.get(video.creatorId) ?? 0) + 1), new Map<string, number>())]
+    .map(([id, n]) => ({ c: getCreator(id)!, n }));
 
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-10">
@@ -38,6 +44,12 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
         <div className="flex flex-col gap-4">
           <h1 className="font-serif text-[40px] sm:text-[52px] leading-[1.05]">{tr(p.name, lang)}</h1>
           <p lang="zh" className="font-hanzi text-xl text-muted">{p.zh}</p>
+          {(tags.length > 0 || p.tripUrl) && (
+            <div className="flex flex-wrap items-center gap-3">
+              <TagIcons tags={tags} labels={d.tags} size={34} />
+              {p.tripUrl && <a href={p.tripUrl} target="_blank" rel="noopener noreferrer" className="h-10 px-4 rounded-full bg-cobalt text-white text-sm font-semibold inline-flex items-center no-underline">{d.poi.tripPlace} ↗</a>}
+            </div>
+          )}
           <div className="flex flex-col gap-2">
             <h2 className="font-semibold text-sm text-cobalt uppercase tracking-wide">{d.poi.about}</h2>
             <p className="text-lg leading-relaxed text-ink">{tr(p.summary, lang)}</p>
@@ -69,13 +81,28 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
                     <Avatar initials={c.initials} tint={c.tint} />
                     <span className="min-w-0 flex-1">
                       <span className="block font-semibold leading-snug">{video.title}</span>
-                      <span className="block text-[13px] text-muted">{c.name} · {video.language.toUpperCase()}</span>
+                      <span className="flex items-center gap-2 text-[13px] text-muted mt-0.5">{c.name} · {video.language.toUpperCase()}<TagIcons tags={tagsOf(getRoute(video.id).map((s) => s.poi))} labels={d.tags} size={22} /></span>
                     </span>
                     <span className="shrink-0 h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold inline-flex items-center">▶ {fmt(d.poi.jumpAt, { t: mmss(t) })}</span>
                   </Link>
                 </li>
               );
             })}
+          </ul>
+        </section>
+      )}
+
+      {creators.length > 0 && (
+        <section className="flex flex-col gap-4" aria-labelledby="who-h">
+          <div className="flex items-center gap-3"><h2 id="who-h" className="font-serif text-3xl">{d.poi.whoCame}</h2>{creators.some((x) => x.c.sample) && <SampleTag d={d} />}</div>
+          <ul className="flex flex-wrap gap-2">
+            {creators.map(({ c, n }) => (
+              <li key={c.id}>
+                <Link href={href(lang, `/creator/${c.id}`)} className="flex items-center gap-2 h-12 pl-1.5 pr-4 bg-white border border-line rounded-full no-underline text-ink font-semibold hover:border-mist">
+                  <Avatar initials={c.initials} tint={c.tint} size={36} />{c.name}<span className="text-[13px] font-normal text-muted">{fmt(d.city.creatorVideos, { n })}</span>
+                </Link>
+              </li>
+            ))}
           </ul>
         </section>
       )}

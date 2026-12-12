@@ -1,6 +1,7 @@
 import 'server-only';
 import { getCity, getCreator, getRoute } from './data';
 import { href, tr } from './i18n';
+import { tagsOf } from './tags';
 import type { Locale, Video } from './types';
 import { thumbPoints, type VideoCardData } from './view';
 
@@ -13,5 +14,6 @@ export function videoCard(v: Video, l: Locale): VideoCardData {
     cityLabel: v.cityIds.map((id) => tr(getCity(id)?.name, l)).join(' · '),
     lang: v.language, durationSec: v.durationSec, stopCount: route.length, publishedAt: v.publishedAt!,
     thumbPts: thumbPoints(route.map((s) => s.poi)), youtubeVideoId: v.youtubeVideoId, sample: !!v.sample,
+    tags: tagsOf(route.map((s) => s.poi)),
   };
 }

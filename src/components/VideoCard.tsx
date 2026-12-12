@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { Dict } from '@/lib/i18n';
 import { fmt, mmss } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
+import { TagIcons } from './TagIcons';
 
 export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?: React.ReactNode }) {
   return (
@@ -35,7 +36,7 @@ export function VideoCard({ v, d, badge, action }: { v: VideoCardData; d: Dict; 
       </Link>
       <div className="px-1 flex items-center justify-between gap-2">
         <span className="min-w-0 text-[13px] text-muted-2"><Link href={v.creatorHref} className="text-muted-2 no-underline hover:underline">{v.creatorName}</Link> · {v.cityLabel}</span>
-        {action}
+        <span className="flex items-center gap-2 shrink-0"><TagIcons tags={v.tags} labels={d.tags} size={26} />{action}</span>
       </div>
     </article>
   );

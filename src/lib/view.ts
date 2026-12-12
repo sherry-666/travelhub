@@ -1,10 +1,10 @@
 // Small view-model helpers shared by server pages and client components.
-import type { Locale } from './types';
+import type { Locale, Tag } from './types';
 
 export type VideoCardData = {
   id: string; title: string; href: string; creatorName: string; creatorHref: string; initials: string; tint: string;
   cityLabel: string; lang: Locale; durationSec: number; stopCount: number; publishedAt: string;
-  thumbPts: string; youtubeVideoId: string | null; sample: boolean;
+  thumbPts: string; youtubeVideoId: string | null; sample: boolean; tags: Tag[];
 };
 
 /** Normalise stop coordinates into a 160×90 box for the thumbnail route sketch. */
