@@ -1,0 +1,16 @@
+# Home page big map (ink wash)
+
+`public/maps/china-ink-blue.webp` is drawn by `ink_blue.py` from Natural Earth data
+(`countries50.geojson` = ne_50m_admin_0_countries, plus ne_10m_rivers_lake_centerlines, ne_10m_lakes and ne_10m_geography_regions_polys). The Hengduan
+Mountains and Taiwan's Central Range are hand-drawn polygons in the script.
+
+```
+pip install numpy pillow shapely cairosvg
+python ink_blue.py <folder with the Natural Earth GeoJSON files> <output folder>
+```
+
+It writes `map-ink-blue-v2.webp`; copy it to `public/maps/china-ink-blue.webp`.
+The picture uses a 520 x 370 frame with x = (lng - 72.5) * 8.2 and y = (54.5 - lat) * 10,
+which `src/components/InkMap.tsx` uses to place pins. Change both together.
+
+How disputed areas are shown has not been decided yet; the map draws no disputed-claim lines.

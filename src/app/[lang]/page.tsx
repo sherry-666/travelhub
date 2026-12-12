@@ -1,9 +1,9 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { HomeExplorer, type ActiveTrip, type CityPin, type RecentPin } from '@/components/HomeExplorer';
+import { HomeExplorer, type CityPin, type RecentPin } from '@/components/HomeExplorer';
 import { CityTile } from '@/components/CityTile';
 import { videoCard } from '@/lib/cards';
-import { getActiveTrips, getCities, getCity, getPoisByCity, getRecentVideos, getRoute, getVideos, getVideosByCity, stats } from '@/lib/data';
+import { getCities, getPoisByCity, getRecentVideos, getRoute, getVideos, getVideosByCity, stats } from '@/lib/data';
 import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // Sample videos are dated relative to now, so refresh the page data hourly.
@@ -20,10 +20,6 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
     const last = getRoute(v.id).at(-1);
     return last ? [{ card: videoCard(v, lang), lng: last.poi.lng, lat: last.poi.lat, placeName: tr(last.poi.name, lang) }] : [];
   });
-  const trips: ActiveTrip[] = getActiveTrips().map(({ trip, creator, cityIds }) => ({
-    id: trip.id, name: tr(trip.name, lang), color: trip.color, creatorName: creator.name,
-    coords: cityIds.map((id) => { const c = getCity(id)!; return [c.lng, c.lat] as [number, number]; }),
-  }));
   const cities = getCities();
   const cityPins: CityPin[] = cities.map((c) => ({
     id: c.id, name: tr(c.name, lang), zh: c.zh, lng: c.lng, lat: c.lat, href: href(lang, `/city/${c.id}`),
@@ -48,7 +44,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
         </div>
       </section>
 
-      <HomeExplorer d={d} recent={recent} newest={newest} trips={trips} cities={cityPins} />
+      <HomeExplorer d={d} lang={lang} recent={recent} newest={newest} cities={cityPins} />
 
       <section className="flex flex-col gap-4" aria-labelledby="cities-title">
         <div className="flex flex-wrap items-end justify-between gap-2">
