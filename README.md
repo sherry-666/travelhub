@@ -60,6 +60,12 @@ scripts/sample-data/    generators for the sample seed files
    `python3 pipeline/extract_routes.py --demo --dry-run`.
 3. Proposed stops are written as `pending`. An editor checks them against the video
    before they appear on the site (an admin review screen is the next thing to build).
+4. To read shop signs and other on-screen text, `GEMINI_API_KEY=... node
+   pipeline/gemini_video.mjs <youtube-url>` has Gemini watch the public video and prints
+   the stops it sees, with names and sign text, as JSON (Node 22, nothing to install).
+   On Railway it runs as a separate one-off service, `gemini-job`, built from
+   `pipeline/railway.gemini.json`: no public domain, never restarts, and it reads the key
+   through a reference to the web service's `GEMINI_API_KEY`. The website never calls Gemini.
 
 ## Keys and services needed before launch
 
