@@ -11,6 +11,8 @@ import { videoCard } from '@/lib/cards';
 import { getCities, getCity, getCreator, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity } from '@/lib/data';
 import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
+import { getCityImage } from '@/lib/cityImages';
+import { PhotoCredit } from '@/components/PhotoCredit';
 
 export function generateStaticParams() {
   return LOCALES.flatMap((lang) => getCities().map((c) => ({ lang, slug: c.id })));
@@ -30,6 +32,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
   const d = getDict(lang);
   const name = tr(c.name, lang);
   const pois = getPoisByCity(c.id);
+  const img = getCityImage(c.id);
   const videos = getVideosByCity(c.id);
   const cards = videos.map((v) => videoCard(v, lang));
   const routes = videos.map((v) => ({
@@ -54,6 +57,19 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-10">
       <nav aria-label="Breadcrumb" className="text-sm text-muted"><Link href={href(lang, '/destinations')}>{d.nav.destinations}</Link> / {name}</nav>
+
+      {img && (
+        <figure className="m-0 flex flex-col gap-2">
+          <div className="relative h-[220px] sm:h-[320px] rounded-[28px] overflow-hidden border border-line" style={{ background: c.tint }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={img.src} alt={img.shows ?? name} className="absolute inset-0 w-full h-full object-cover" />
+            <svg viewBox="0 0 200 60" preserveAspectRatio="none" className="absolute bottom-0 w-full h-10" aria-hidden="true">
+              <path d="M0 42 Q 25 27 50 42 T 100 42 T 150 42 T 200 42" fill="none" stroke="rgba(255,255,255,.5)" strokeWidth="2" />
+            </svg>
+          </div>
+          <figcaption className="text-[12px] text-muted-2 px-2"><PhotoCredit img={img} d={d} /></figcaption>
+        </figure>
+      )}
 
       <section className="grid gap-6 lg:grid-cols-[auto_1fr_auto] items-start">
         <span lang="zh" aria-hidden="true" className="w-24 h-24 rounded-[22px] text-white font-hanzi text-[52px] flex items-center justify-center" style={{ background: c.tint }}>{c.seal}</span>

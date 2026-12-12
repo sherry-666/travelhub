@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CityTile } from '@/components/CityTile';
 import { getCities } from '@/lib/data';
-import { fmt, getDict, isLocale } from '@/lib/i18n';
+import Link from 'next/link';
+import { fmt, getDict, href, isLocale } from '@/lib/i18n';
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/destinations'>): Promise<Metadata> {
   const { lang } = await params;
@@ -20,6 +21,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
       <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
         {getCities().map((c) => <CityTile key={c.id} c={c} lang={lang} d={d} wide />)}
       </div>
+      <p className="text-[13px] text-muted">{d.photos.tilesNote} <Link href={href(lang, '/credits')}>{d.photos.seeCredits}</Link></p>
     </main>
   );
 }

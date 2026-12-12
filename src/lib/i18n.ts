@@ -68,6 +68,12 @@ const en = {
     searchTitle: 'Search', searchNone: 'Nothing found for “{q}”.', searchHint: 'Try a city, a sight or a creator name.',
     filterLang: 'Video language', filterCity: 'City',
   },
+  photos: {
+    photo: 'Photo:', credits: 'Photo credits', creditsTitle: 'Photo credits',
+    creditsIntro: 'The city photos come from Wikimedia Commons and are used under the free licences shown. Thank you to every photographer.',
+    tilesNote: 'City photos from Wikimedia Commons.', seeCredits: 'See photo credits',
+    noPhoto: 'No free photo yet', city: 'City', author: 'Photographer', licence: 'Licence',
+  },
 };
 export type Dict = typeof en;
 
@@ -128,6 +134,12 @@ const es: Dict = {
     searchTitle: 'Buscar', searchNone: 'No hay resultados para «{q}».', searchHint: 'Prueba con una ciudad, un lugar o un creador.',
     filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
   },
+  photos: {
+    photo: 'Foto:', credits: 'Créditos de las fotos', creditsTitle: 'Créditos de las fotos',
+    creditsIntro: 'Las fotos de las ciudades vienen de Wikimedia Commons y se usan con las licencias libres indicadas. Gracias a cada fotógrafo.',
+    tilesNote: 'Fotos de ciudades de Wikimedia Commons.', seeCredits: 'Ver créditos de las fotos',
+    noPhoto: 'Aún sin foto libre', city: 'Ciudad', author: 'Fotógrafo', licence: 'Licencia',
+  },
 };
 
 const fr: Dict = {
@@ -186,6 +198,12 @@ const fr: Dict = {
     creatorsTitle: 'Créateurs', creatorsSub: 'Les voyageurs dont les vidéos sont cartographiées ici.',
     searchTitle: 'Recherche', searchNone: 'Aucun résultat pour « {q} ».', searchHint: 'Essayez une ville, un site ou un créateur.',
     filterLang: 'Langue de la vidéo', filterCity: 'Ville',
+  },
+  photos: {
+    photo: 'Photo :', credits: 'Crédits photo', creditsTitle: 'Crédits photo',
+    creditsIntro: 'Les photos des villes viennent de Wikimedia Commons et sont utilisées sous les licences libres indiquées. Merci à chaque photographe.',
+    tilesNote: 'Photos des villes : Wikimedia Commons.', seeCredits: 'Voir les crédits photo',
+    noPhoto: 'Pas encore de photo libre', city: 'Ville', author: 'Photographe', licence: 'Licence',
   },
 };
 

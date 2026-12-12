@@ -14,6 +14,7 @@ export function Footer({ lang, d }: { lang: Locale; d: Dict }) {
         <nav aria-label="Footer" className="flex gap-6 flex-wrap">
           <Link href={`/${lang}/destinations`}>{d.nav.destinations}</Link>
           <Link href={`/${lang}/creators`}>{d.nav.creators}</Link>
+          <Link href={`/${lang}/credits`}>{d.photos.credits}</Link>
         </nav>
       </div>
     </footer>

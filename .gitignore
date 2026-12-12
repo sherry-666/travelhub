@@ -42,3 +42,6 @@ yarn-error.log*
 next-env.d.ts
 .env*.local
 data/pipeline/
+
+# city photos, downloaded at build time (scripts/fetch-city-images.mjs)
+/public/cities/
