@@ -24,10 +24,6 @@ export function HomeExplorer({ d, lang, recent, newest, cities }: {
   const mapRef = useRef<HTMLDivElement>(null);
   const labels = agoLabels(d);
 
-  const weekPins = useMemo(
-    () => recent.filter((r) => now == null || now - Date.parse(r.card.publishedAt) <= 7 * DAY),
-    [recent, now],
-  );
   const sel = recent.find((r) => r.card.id === selected) ?? null;
   const selCity = cities.find((c) => c.id === selected) ?? null;
 
@@ -38,15 +34,15 @@ export function HomeExplorer({ d, lang, recent, newest, cities }: {
         color: c.id === selected ? '#163A7D' : '#1F4FA8', active: c.id === selected,
       }));
     }
-    return weekPins.map((r) => {
-      const fresh = now != null && now - Date.parse(r.card.publishedAt) < DAY;
+    return recent.map((r) => {
+      const fresh = now != null && now - Date.parse(r.card.publishedAt) < 7 * DAY;
       return {
         id: r.card.id, lng: r.lng, lat: r.lat, ariaLabel: `${r.card.title}, ${r.card.creatorName}`,
         color: fresh ? '#1F4FA8' : '#8FB3E6', size: fresh ? 18 : 14, pulse: fresh,
         active: r.card.id === selected, tag: r.card.creatorName,
       };
     });
-  }, [mode, cities, weekPins, selected, now]);
+  }, [mode, cities, recent, selected, now]);
 
   function showOnMap(id: string) {
     setMode('live');
@@ -67,7 +63,7 @@ export function HomeExplorer({ d, lang, recent, newest, cities }: {
               </button>
             ))}
           </div>
-          <span id="map-title" className="text-sm text-muted">{mode === 'live' ? d.home.liveNote : d.home.guidesNote}</span>
+          <span id="map-title" className="text-sm text-muted">{mode === 'live' ? d.home.liveNote : fmt(d.home.guidesNote, { n: cities.length })}</span>
         </div>
 
         <InkMap points={points} lang={lang} label={mode === 'live' ? d.home.modeLive : d.home.modeGuides}

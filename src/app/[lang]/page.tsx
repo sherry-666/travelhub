@@ -3,10 +3,10 @@ import { notFound } from 'next/navigation';
 import { HomeExplorer, type CityPin, type RecentPin } from '@/components/HomeExplorer';
 import { CityTile } from '@/components/CityTile';
 import { videoCard } from '@/lib/cards';
-import { getCities, getPoisByCity, getRecentVideos, getRoute, getVideos, getVideosByCity, stats } from '@/lib/data';
+import { getCities, getCity, getPoisByCity, getRoute, getVideos, getVideosByCity, stats } from '@/lib/data';
 import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
-// Sample videos are dated relative to now, so refresh the page data hourly.
+// "Ago" labels and the 7-day highlight depend on the current time, so refresh hourly.
 export const revalidate = 3600;
 
 export default async function Home({ params }: PageProps<'/[lang]'>) {
@@ -15,8 +15,8 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   const d = getDict(lang);
   const s = stats();
 
-  // Pin each recent video where it ends (its last stop). The browser trims to 7 days.
-  const recent: RecentPin[] = getRecentVideos(8).flatMap((v) => {
+  // Pin the newest videos where they end (their last stop).
+  const recent: RecentPin[] = getVideos().slice(0, 8).flatMap((v) => {
     const last = getRoute(v.id).at(-1);
     return last ? [{ card: videoCard(v, lang), lng: last.poi.lng, lat: last.poi.lat, placeName: tr(last.poi.name, lang) }] : [];
   });
@@ -26,7 +26,9 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
     tagline: tr(c.tagline, lang), sights: getPoisByCity(c.id).length, routes: getVideosByCity(c.id).length,
   }));
   const newest = getVideos().slice(0, 8).map((v) => videoCard(v, lang));
-  const firstChengdu = getVideosByCity('chengdu')[0];
+  // Hero buttons follow the newest video and its city.
+  const latest = getVideos()[0];
+  const heroCity = latest ? getCity(latest.cityIds[0]) : undefined;
 
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-10 flex flex-col gap-10">
@@ -37,9 +39,11 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
           <p className="text-lg text-muted max-w-[60ch]">{d.home.lede}</p>
         </div>
         <div className="flex flex-wrap gap-3 lg:justify-end">
-          <Link href={href(lang, '/city/chengdu')} className="h-12 px-6 inline-flex items-center rounded-full bg-cobalt text-white font-semibold no-underline hover:bg-cobalt-dark hover:text-white">{d.home.explore}</Link>
-          {firstChengdu && (
-            <Link href={href(lang, `/video/${firstChengdu.id}`)} className="h-12 px-6 inline-flex items-center rounded-full border-2 border-cobalt text-cobalt font-semibold no-underline hover:bg-line-soft">{d.home.watch}</Link>
+          {heroCity && (
+            <Link href={href(lang, `/city/${heroCity.id}`)} className="h-12 px-6 inline-flex items-center rounded-full bg-cobalt text-white font-semibold no-underline hover:bg-cobalt-dark hover:text-white">{fmt(d.home.explore, { city: tr(heroCity.name, lang) })}</Link>
+          )}
+          {latest && (
+            <Link href={href(lang, `/video/${latest.id}`)} className="h-12 px-6 inline-flex items-center rounded-full border-2 border-cobalt text-cobalt font-semibold no-underline hover:bg-line-soft">{d.home.watch}</Link>
           )}
         </div>
       </section>

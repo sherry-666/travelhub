@@ -1,22 +1,5 @@
 [
   {
-    "id": "beijing", "provinceId": "beijing", "wikidataId": null, "zh": "北京", "seal": "京",
-    "lng": 116.4074, "lat": 39.9042, "zoom": 10.3, "tint": "#1F4FA8",
-    "name": { "en": "Beijing", "es": "Pekín", "fr": "Pékin" },
-    "tagline": {
-      "en": "Imperial palaces, hutong lanes and the Great Wall within a day trip.",
-      "es": "Palacios imperiales, callejones hutong y la Gran Muralla a una excursión de distancia.",
-      "fr": "Palais impériaux, ruelles hutong et la Grande Muraille à portée d'excursion."
-    },
-    "intro": {
-      "en": "China's capital packs six centuries of imperial history into a walkable centre. Most first-time visitors spend three to four days: one for the Forbidden City and Tiananmen, one for the Temple of Heaven and the Summer Palace, one for a section of the Great Wall, and evenings in the hutongs around Houhai.",
-      "es": "La capital de China concentra seis siglos de historia imperial en un centro que se recorre a pie. Quien la visita por primera vez suele quedarse de tres a cuatro días: uno para la Ciudad Prohibida y Tiananmen, otro para el Templo del Cielo y el Palacio de Verano, otro para un tramo de la Gran Muralla, y las noches en los hutong de Houhai.",
-      "fr": "La capitale chinoise concentre six siècles d'histoire impériale dans un centre qui se parcourt à pied. Pour une première visite, comptez trois à quatre jours : un pour la Cité interdite et Tian'anmen, un pour le Temple du Ciel et le Palais d'été, un pour une section de la Grande Muraille, et les soirées dans les hutong autour de Houhai."
-    },
-    "bestTime": { "en": "April–May and September–October", "es": "Abril–mayo y septiembre–octubre", "fr": "Avril–mai et septembre–octobre" },
-    "daysSuggested": "3–4"
-  },
-  {
     "id": "shanghai", "provinceId": "shanghai", "wikidataId": null, "zh": "上海", "seal": "沪",
     "lng": 121.4737, "lat": 31.2304, "zoom": 11, "tint": "#2C5DB5",
     "name": { "en": "Shanghai", "es": "Shanghái", "fr": "Shanghai" },
@@ -31,23 +14,6 @@
       "fr": "Shanghai est la ville chinoise la plus simple pour commencer un voyage : un excellent métro, beaucoup de panneaux en anglais et des quartiers où flâner. En deux ou trois jours, on voit le Bund, le jardin Yu, l'ancienne concession française et la vue depuis Pudong, avec en option une excursion dans une ville de canaux."
     },
     "bestTime": { "en": "March–May and October–November", "es": "Marzo–mayo y octubre–noviembre", "fr": "Mars–mai et octobre–novembre" },
-    "daysSuggested": "2–3"
-  },
-  {
-    "id": "xian", "provinceId": "shaanxi", "wikidataId": null, "zh": "西安", "seal": "秦",
-    "lng": 108.9398, "lat": 34.3416, "zoom": 10.5, "tint": "#3F74C0",
-    "name": { "en": "Xi'an", "es": "Xi'an", "fr": "Xi'an" },
-    "tagline": {
-      "en": "The Terracotta Army, a complete Ming city wall and the Muslim Quarter's night food.",
-      "es": "Los Guerreros de Terracota, una muralla Ming completa y la comida nocturna del Barrio Musulmán.",
-      "fr": "L'Armée de terre cuite, une muraille Ming intacte et la cuisine nocturne du quartier musulman."
-    },
-    "intro": {
-      "en": "Xi'an was the eastern end of the Silk Road and capital of thirteen dynasties. Plan two days: one for the Terracotta Army outside the city, and one inside the walls for a bike ride on the ramparts, the Bell Tower and dinner in the Muslim Quarter. Mount Hua is a long but popular extra day.",
-      "es": "Xi'an fue el extremo oriental de la Ruta de la Seda y capital de trece dinastías. Calcula dos días: uno para los Guerreros de Terracota, fuera de la ciudad, y otro dentro de la muralla para recorrerla en bici, ver la Torre de la Campana y cenar en el Barrio Musulmán. El monte Hua es un día extra largo pero popular.",
-      "fr": "Xi'an était l'extrémité orientale de la route de la soie et la capitale de treize dynasties. Prévoyez deux jours : un pour l'Armée de terre cuite, hors de la ville, et un à l'intérieur des remparts pour les parcourir à vélo, voir la tour de la Cloche et dîner dans le quartier musulman. Le mont Hua est une journée de plus, longue mais prisée."
-    },
-    "bestTime": { "en": "April–June and September–October", "es": "Abril–junio y septiembre–octubre", "fr": "Avril–juin et septembre–octobre" },
     "daysSuggested": "2–3"
   },
   {

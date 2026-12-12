@@ -1,7 +1,5 @@
 [
-  { "id": "beijing", "wikidataId": null, "name": { "en": "Beijing Municipality", "es": "Municipio de Pekín", "fr": "Municipalité de Pékin", "zh": "北京市" } },
   { "id": "shanghai", "wikidataId": null, "name": { "en": "Shanghai Municipality", "es": "Municipio de Shanghái", "fr": "Municipalité de Shanghai", "zh": "上海市" } },
-  { "id": "shaanxi", "wikidataId": null, "name": { "en": "Shaanxi", "es": "Shaanxi", "fr": "Shaanxi", "zh": "陕西省" } },
   { "id": "sichuan", "wikidataId": null, "name": { "en": "Sichuan", "es": "Sichuan", "fr": "Sichuan", "zh": "四川省" } },
   { "id": "chongqing", "wikidataId": null, "name": { "en": "Chongqing Municipality", "es": "Municipio de Chongqing", "fr": "Municipalité de Chongqing", "zh": "重庆市" } },
   { "id": "yunnan", "wikidataId": null, "name": { "en": "Yunnan", "es": "Yunnan", "fr": "Yunnan", "zh": "云南省" } },

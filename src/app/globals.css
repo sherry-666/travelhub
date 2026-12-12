@@ -21,10 +21,13 @@
   --radius-panel: 28px;
 }
 
-html { scroll-padding-top: 88px; }
-body { background: var(--color-ground); color: var(--color-ink); font-family: var(--font-sans); }
-a { color: var(--color-cobalt); }
-a:hover { color: var(--color-cobalt-dark); }
+/* Kept in the base layer so Tailwind utilities (e.g. text-white on a blue pill link) win. */
+@layer base {
+  html { scroll-padding-top: 88px; }
+  body { background: var(--color-ground); color: var(--color-ink); font-family: var(--font-sans); }
+  a { color: var(--color-cobalt); }
+  a:hover { color: var(--color-cobalt-dark); }
+}
 :focus-visible { outline: 3px solid var(--color-sky); outline-offset: 2px; border-radius: 6px; }
 
 .lx-pulse { animation: lxp 1.8s ease-out infinite; }
