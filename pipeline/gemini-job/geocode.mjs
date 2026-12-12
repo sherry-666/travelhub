@@ -30,8 +30,12 @@ const pick = (t = {}) => Object.fromEntries(Object.entries(t).filter(([k]) => ke
 
 async function overpass(q, worker = 0) {
   const [s, w, n, e] = q.bbox;
-  const re = q.terms.map(esc).join("|");
-  const body = `[out:json][timeout:80];nwr[~"^(name|name:zh|name:zh-Hans|name:en|brand|official_name|alt_name|old_name)$"~"${re}",i](${s},${w},${n},${e});out center tags 20;`;
+  const zh = q.terms.filter((t) => /[^\x00-\x7f]/.test(t)), en = q.terms.filter((t) => !/[^\x00-\x7f]/.test(t));
+  const bb = `(${s},${w},${n},${e})`;
+  const parts = [];
+  if (zh.length) parts.push(`nwr["name"~"${zh.map(esc).join("|")}"]${bb};`);
+  if (en.length) parts.push(`nwr["name"~"${en.map(esc).join("|")}",i]${bb};nwr["name:en"~"${en.map(esc).join("|")}",i]${bb};`);
+  const body = `[out:json][timeout:40];(${parts.join("")});out center tags 20;`;
   for (const ep of [OVERPASS[worker % 2], OVERPASS[(worker + 1) % 2]]) {
     const j = await getJson(ep, { method: "POST", body: "data=" + encodeURIComponent(body), headers: { "Content-Type": "application/x-www-form-urlencoded" } });
     if (j && j.elements) return j.elements.map((el) => ({ osm: `${el.type}/${el.id}`, lat: el.lat ?? el.center?.lat, lon: el.lon ?? el.center?.lon, tags: pick(el.tags) }));
