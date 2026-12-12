@@ -1,17 +1,4 @@
 {
-  "shanghai": ["Lujiazui skyline from the Bund", "Shanghai skyline Bund night"],
-  "chengdu": ["Giant panda Chengdu Research Base", "Anshun Bridge Chengdu"],
-  "chongqing": ["Hongyadong Chongqing night", "Chongqing skyline Jiefangbei"],
-  "mangshi": ["Mangshi golden pagoda", "Mangshi Dehong"],
-  "wuhan": ["Yellow Crane Tower Wuhan", "Wuhan Yangtze River Bridge skyline"],
-  "shenzhen": ["Shenzhen skyline Futian", "Ping An Finance Centre Shenzhen"],
-  "guiyang": ["Jiaxiu Pavilion Guiyang", "Guiyang skyline"],
-  "taizhou": ["Linhai city wall Taizhou", "Taizhou Zhejiang"],
-  "kunming": ["Dianchi Lake Kunming", "Green Lake Kunming"],
-  "dali": ["Three Pagodas Dali Chongsheng", "Dali old town Cangshan Erhai"],
-  "lijiang": ["Lijiang old town Jade Dragon Snow Mountain", "Lijiang Black Dragon Pool"],
-  "shangri-la": ["Songzanlin Monastery", "Shangri-La Dukezong old town"],
-  "baoshan": ["Baoshan Yunnan", "Gaoligong Mountains"],
-  "mengzi": ["Bisezhai railway station", "Mengzi Yunnan"],
-  "hangzhou": ["West Lake Hangzhou Leifeng Pagoda", "West Lake Hangzhou"]
+  "mangshi": ["Mangshi Shubao pagoda", "Menghuan golden pagoda", "Luxi Dehong pagoda", "芒市 塔"],
+  "baoshan": ["Heshun Tengchong", "Tengchong volcano", "Baoshan Yunnan city", "保山 太保山", "Tengchong"]
 }

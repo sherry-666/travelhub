@@ -48,14 +48,14 @@ if (process.env.JOB === "images") {
     const seen = new Set(); const picks = [];
     for (const t of terms) {
       for (const extra of [' incategory:"Quality_images"', ""]) {
-        if (picks.length >= 5) break;
+        if (picks.length >= 8) break;
         const d = await get(params({ action: "query", generator: "search", gsrsearch: `${t} filetype:bitmap${extra}`, gsrnamespace: "6", gsrlimit: "10", iiurlwidth: "240", ...IIPROP }));
         const pages = (d?.query?.pages || []).sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
         for (const p of pages) {
           const m = meta(p);
           if (seen.has(m.title) || !OK_LICENCE.test(m.licence) || !m.w || m.w < m.h * 1.2 || m.w < 1200 || !/jpeg|png|webp/.test(m.mime || "")) continue;
           seen.add(m.title); picks.push({ ...m, q: t, quality: !!extra });
-          if (picks.length >= (extra ? 3 : 5)) break;
+          if (picks.length >= (extra ? 2 : 8)) break;
         }
         await sleep(500);
       }
