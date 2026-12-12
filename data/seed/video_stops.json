@@ -1207,5 +1207,382 @@
   "source": "gemini",
   "confidence": 0.6,
   "reviewStatus": "approved"
+ },
+ {
+  "videoId": "flora-lingshan",
+  "poiId": "shangrao-lingshan",
+  "seq": 1,
+  "startSec": 699,
+  "note": {
+   "en": "They walk along the misty cliff boardwalk and ride the multi-tiered outdoor mountain escalators."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "flora-yaoli-jingdezhen",
+  "poiId": "jingdezhen-fanshanli",
+  "seq": 1,
+  "startSec": 7,
+  "note": {
+   "en": "The couple wake up, hang laundry on the rooftop terrace, and introduce their guesthouse while petting the resident dog Bufan."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "flora-yaoli-jingdezhen",
+  "poiId": "jingdezhen-yaoli",
+  "seq": 2,
+  "startSec": 182,
+  "note": {
+   "en": "They walk to a designated fish-watching pond area along the river and observe the clear water."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "flora-yaoli-jingdezhen",
+  "poiId": "jingdezhen-hello-coffee",
+  "seq": 3,
+  "startSec": 389,
+  "note": {
+   "en": "They visit a cafe, order hot coffee drinks, and sit by the window overlooking the village square."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "flora-yaoli-jingdezhen",
+  "poiId": "jingdezhen-yaohuang-shaobing",
+  "seq": 4,
+  "startSec": 556,
+  "note": {
+   "en": "They stop by a street food cart to buy freshly baked preserved vegetable and pork shaobing and eat it by the river."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "flora-yaoli-jingdezhen",
+  "poiId": "jingdezhen-imperial-kiln-museum",
+  "seq": 5,
+  "startSec": 1040,
+  "note": {
+   "en": "They tour the Imperial Kiln Museum grounds, explore the archaeological ruins and displays, and buy a porcelain blind box at the gift shop."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "flora-yaoli-jingdezhen",
+  "poiId": "jingdezhen-shangzuo-yunjian",
+  "seq": 6,
+  "startSec": 1606,
+  "note": {
+   "en": "They go upstairs to a restaurant to eat kiln-baked clay chicken filled with sticky rice while watching a traditional dance performance."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "flora-yaoli-jingdezhen",
+  "poiId": "jingdezhen-taoxichuan",
+  "seq": 7,
+  "startSec": 1958,
+  "note": {
+   "en": "They visit the illuminated evening artisan market, browsing student ceramic stalls and buying a porcelain tile magnet resembling their cat."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep1",
+  "poiId": "yangjiang-xianxianxian",
+  "seq": 1,
+  "startSec": 1317,
+  "note": {
+   "en": "They order Hainan sweet dessert soup (qing bu liang) and ask the staff where to buy a compass."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep1",
+  "poiId": "yangjiang-hengfu-restaurant",
+  "seq": 2,
+  "startSec": 1828,
+  "note": {
+   "en": "They arrive at a restaurant where the owner connects them with his son in the US, feeds them dinner, and leads them to a nearby hotel."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep2",
+  "poiId": "yunfu-juyou-meishi",
+  "seq": 1,
+  "startSec": 684,
+  "note": {
+   "en": "Guided by a local teenager, they arrive at a restaurant and order the house specialty duck dish."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep3",
+  "poiId": "wuzhou-dianxinsi",
+  "seq": 1,
+  "startSec": 377,
+  "note": {
+   "en": "They try samples of water chestnut cake at a street pastry shop and buy some to take with them."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep3",
+  "poiId": "wuzhou-changji-changfen",
+  "seq": 2,
+  "startSec": 425,
+  "note": {
+   "en": "They sit down for a meal of stone-milled rice noodles and stuffed tofu."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep3",
+  "poiId": "hezhou-guposhan",
+  "seq": 3,
+  "startSec": 1089,
+  "note": {
+   "en": "They arrive near the entrance to Guposhan resort and find it mostly empty and under construction."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep3",
+  "poiId": "hezhou-hongxiang-farmhouse",
+  "seq": 4,
+  "startSec": 1171,
+  "note": {
+   "en": "They check into a rural guesthouse, eat a dinner of stuffed tofu, chicken and home-grown vegetables, and stay for the night."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep4",
+  "poiId": "hezhou-jade-stone-forest",
+  "seq": 1,
+  "startSec": 12,
+  "note": {
+   "en": "Michael explores the scenic rock formations and rides a long granite slide down the mountain."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep5",
+  "poiId": "shaoyang-hengbao-monument",
+  "seq": 1,
+  "startSec": 740,
+  "note": {
+   "en": "Li leads them up to the Hengbao Campaign Martyrs Monument and a scenic overlook."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep6",
+  "poiId": "changde-daxiaohe-street",
+  "seq": 1,
+  "startSec": 1405,
+  "note": {
+   "en": "They arrive by taxi and walk through the historic pedestrian street at night."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep6",
+  "poiId": "changde-zuilicha",
+  "seq": 2,
+  "startSec": 1495,
+  "note": {
+   "en": "They sit outside by the river and eat Changde beef hotpot / stew."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep7",
+  "poiId": "jingzhou-xiahuang",
+  "seq": 1,
+  "startSec": 1242,
+  "note": {
+   "en": "They have dinner at a local crawfish and specialties restaurant, ordering fried rice, edamame, and cold beef."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep10",
+  "poiId": "dengfeng-shaolin-temple",
+  "seq": 1,
+  "startSec": 1725,
+  "note": {
+   "en": "They attempt to enter Shaolin Temple through the main turnstiles but discover tickets are sold out for the day."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep11",
+  "poiId": "jincheng-yandi-mausoleum",
+  "seq": 1,
+  "startSec": 416,
+  "note": {
+   "en": "Ludwig and Michael explore the grand courtyard and temple buildings of the Emperor Yan Mausoleum, talking with friendly local visitors."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep12",
+  "poiId": "jinzhong-kao-lengmian-alley",
+  "seq": 1,
+  "startSec": 1398,
+  "note": {
+   "en": "The kids guide them to a pedestrian food alley where they purchase and eat grilled cold noodles (kao lengmian)."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep12",
+  "poiId": "jinzhong-dazhai-bbq",
+  "seq": 2,
+  "startSec": 1560,
+  "note": {
+   "en": "The kids lead them to one of their parents' barbecue restaurants, where they order skewers and chat with the family."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep15",
+  "poiId": "xinzhou-yangyang-noodles",
+  "seq": 1,
+  "startSec": 409,
+  "note": {
+   "en": "Michael enters a roadside noodle restaurant where the owners draw him a map toward Erenhot."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep15",
+  "poiId": "xinzhou-yanmen-pass",
+  "seq": 2,
+  "startSec": 820,
+  "note": {
+   "en": "They visit the historic Yanmen Pass on the Great Wall, riding a tourist shuttle and walking along the ramparts."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep16",
+  "poiId": "erenhot-kissing-dinosaurs",
+  "seq": 1,
+  "startSec": 1205,
+  "note": {
+   "en": "They reach the iconic Kissing Dinosaurs archway marking the entrance into Erenhot and stop to admire it."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep16",
+  "poiId": "erenhot-xilintala-yurt",
+  "seq": 2,
+  "startSec": 1339,
+  "note": {
+   "en": "They visit a Mongolian yurt restaurant complex, eat a final banquet dinner inside a yurt, and join a bonfire dance with fireworks."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "t2t-china-ep17",
+  "poiId": "beijing-wanlixuan",
+  "seq": 1,
+  "startSec": 1147,
+  "note": {
+   "en": "They eat Peking duck at Wan Li Restaurant in the Renaissance Beijing Wangfujing Hotel, and purchase a mammoth ivory pendant in the lobby."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
  }
 ]

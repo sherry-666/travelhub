@@ -210,5 +210,216 @@
   ],
   "tripId": null,
   "status": "published"
+ },
+ {
+  "id": "flora-lingshan",
+  "youtubeVideoId": "ei8PTV0j_kE",
+  "creatorId": "flora-and-note",
+  "language": "en",
+  "title": "China Built Something So INSANE We Had to See It!",
+  "durationSec": 1606,
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "cityIds": [
+   "shangrao"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "flora-yaoli-jingdezhen",
+  "youtubeVideoId": "WY8yMXVxbP0",
+  "creatorId": "flora-and-note",
+  "language": "en",
+  "title": "This Is The China We Wish More People Would See",
+  "durationSec": 2162,
+  "publishedAt": "2026-12-05T00:00:00Z",
+  "cityIds": [
+   "jingdezhen"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep1",
+  "youtubeVideoId": "_41P6UrwQKY",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 1: Crossing China with no map",
+  "durationSec": 2490,
+  "publishedAt": "2026-04-10T00:00:00Z",
+  "cityIds": [
+   "yangjiang"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep2",
+  "youtubeVideoId": "98ncYUOPSHk",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 2: We picked up a hitchhiker",
+  "durationSec": 2008,
+  "publishedAt": "2026-04-11T00:00:00Z",
+  "cityIds": [
+   "yunfu"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep3",
+  "youtubeVideoId": "rm0u1isPEME",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 3: Pulled over in China",
+  "durationSec": 1768,
+  "publishedAt": "2026-04-12T00:00:00Z",
+  "cityIds": [
+   "wuzhou",
+   "hezhou"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep4",
+  "youtubeVideoId": "J4QE73WfqWU",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 4: we got separated",
+  "durationSec": 1785,
+  "publishedAt": "2026-04-13T00:00:00Z",
+  "cityIds": [
+   "hezhou"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep5",
+  "youtubeVideoId": "bjymP2RpESE",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 5: Chinese Mayor invites us to his home",
+  "durationSec": 2218,
+  "publishedAt": "2026-04-14T00:00:00Z",
+  "cityIds": [
+   "shaoyang"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep6",
+  "youtubeVideoId": "u8kj5uwfbUE",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 6: we adopted Chinese kids",
+  "durationSec": 2197,
+  "publishedAt": "2026-04-15T00:00:00Z",
+  "cityIds": [
+   "changde"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep7",
+  "youtubeVideoId": "LFe7wewoZvU",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 7: we found a shortcut through China",
+  "durationSec": 1565,
+  "publishedAt": "2026-04-16T00:00:00Z",
+  "cityIds": [
+   "jingzhou"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep10",
+  "youtubeVideoId": "-kEZicGTeoA",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 10: white guy haggles in perfect Chinese",
+  "durationSec": 2577,
+  "publishedAt": "2026-04-19T00:00:00Z",
+  "cityIds": [
+   "dengfeng"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep11",
+  "youtubeVideoId": "4UPYWw7wU_4",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 11: driving on China's worst road",
+  "durationSec": 2605,
+  "publishedAt": "2026-04-20T00:00:00Z",
+  "cityIds": [
+   "jincheng"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep12",
+  "youtubeVideoId": "PAJ3B42tp10",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 12: best meal we've had in China",
+  "durationSec": 2445,
+  "publishedAt": "2026-04-21T00:00:00Z",
+  "cityIds": [
+   "jinzhong"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep15",
+  "youtubeVideoId": "AuCUZ9bSbao",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 15: we got lost in China",
+  "durationSec": 2806,
+  "publishedAt": "2026-04-24T00:00:00Z",
+  "cityIds": [
+   "xinzhou"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep16",
+  "youtubeVideoId": "QmhskSqnWa8",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 16: We Crossed China With No Map",
+  "durationSec": 1747,
+  "publishedAt": "2026-04-25T00:00:00Z",
+  "cityIds": [
+   "erenhot"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
+ },
+ {
+  "id": "t2t-china-ep17",
+  "youtubeVideoId": "jmurSU6Lf3s",
+  "creatorId": "ludwig",
+  "language": "en",
+  "title": "Tip 2 Tip: China ep 17: we got kicked out of China",
+  "durationSec": 2335,
+  "publishedAt": "2026-04-26T00:00:00Z",
+  "cityIds": [
+   "beijing"
+  ],
+  "tripId": "ludwig-tip2tip-china",
+  "status": "published"
  }
 ]

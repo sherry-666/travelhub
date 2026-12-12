@@ -2447,5 +2447,737 @@
    "fr": "Un musée d’art contemporain et d’urbanisme à Futian."
   },
   "tripUrl": "https://www.trip.com/travel-guide/attraction/shenzhen/shenzhen-museum-of-contemporary-art-and-urban-planning-31671068/"
+ },
+ {
+  "id": "shangrao-lingshan",
+  "cityId": "shangrao",
+  "type": "mountain",
+  "lat": 28.4546,
+  "lng": 117.9434,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "灵山景区",
+  "name": {
+   "en": "Lingshan Scenic Area",
+   "es": "Zona panorámica de Lingshan",
+   "fr": "Site panoramique de Lingshan"
+  },
+  "aliases": [
+   "Lingshan",
+   "Jiangxi Lingshan",
+   "灵山"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A granite mountain north of Shangrao with misty cliff boardwalks and long outdoor escalators up the slopes.",
+   "es": "Una montaña de granito al norte de Shangrao con pasarelas brumosas en los acantilados y largas escaleras mecánicas al aire libre.",
+   "fr": "Une montagne de granit au nord de Shangrao, avec des passerelles brumeuses à flanc de falaise et de longs escalators en plein air."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shangrao/jiangxi-lingshan-88718/"
+ },
+ {
+  "id": "jingdezhen-yaoli",
+  "cityId": "jingdezhen",
+  "type": "neighborhood",
+  "lat": 29.2689,
+  "lng": 117.1784,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "瑶里古镇",
+  "name": {
+   "en": "Yaoli Ancient Town",
+   "es": "Pueblo antiguo de Yaoli",
+   "fr": "Bourg ancien de Yaoli"
+  },
+  "aliases": [
+   "Yaoli",
+   "瑶里"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "An old tea and porcelain village in the hills northeast of Jingdezhen, along a clear river with fish ponds.",
+   "es": "Un antiguo pueblo de té y porcelana en las colinas al noreste de Jingdezhen, junto a un río claro con estanques de peces.",
+   "fr": "Un ancien village de thé et de porcelaine dans les collines au nord-est de Jingdezhen, le long d’une rivière claire peuplée de poissons."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/fuliang/yaoli-ancient-town-86621/"
+ },
+ {
+  "id": "jingdezhen-fanshanli",
+  "cityId": "jingdezhen",
+  "type": "hotel",
+  "lat": 29.2689,
+  "lng": 117.1784,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "梵山里",
+  "name": {
+   "en": "Fanshanli guesthouse",
+   "es": "Casa de huéspedes Fanshanli",
+   "fr": "Maison d’hôtes Fanshanli"
+  },
+  "aliases": [
+   "Fanshanli"
+  ],
+  "visitTime": "Overnight",
+  "summary": {
+   "en": "A guesthouse in Yaoli with a rooftop terrace and a resident dog.",
+   "es": "Una casa de huéspedes en Yaoli con terraza en la azotea y un perro de la casa.",
+   "fr": "Une maison d’hôtes à Yaoli avec un toit-terrasse et un chien maison."
+  }
+ },
+ {
+  "id": "jingdezhen-hello-coffee",
+  "cityId": "jingdezhen",
+  "type": "cafe",
+  "lat": 29.2689,
+  "lng": 117.1784,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "你好咖啡",
+  "name": {
+   "en": "Hello Coffee",
+   "es": "Hello Coffee",
+   "fr": "Hello Coffee"
+  },
+  "aliases": [
+   "Ni Hao Coffee"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A café in Yaoli with window seats over the village square.",
+   "es": "Un café en Yaoli con mesas junto a la ventana sobre la plaza del pueblo.",
+   "fr": "Un café à Yaoli avec des places en vitrine donnant sur la place du village."
+  }
+ },
+ {
+  "id": "jingdezhen-yaohuang-shaobing",
+  "cityId": "jingdezhen",
+  "type": "restaurant",
+  "lat": 29.2689,
+  "lng": 117.1784,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "瑶皇烧饼哥",
+  "name": {
+   "en": "Yaohuang Shaobing",
+   "es": "Yaohuang Shaobing",
+   "fr": "Yaohuang Shaobing"
+  },
+  "aliases": [
+   "Yaohuang flatbread"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A street cart in Yaoli baking flatbreads stuffed with preserved vegetables and pork.",
+   "es": "Un puesto callejero en Yaoli que hornea panes rellenos de verdura en conserva y cerdo.",
+   "fr": "Un stand de rue à Yaoli qui cuit des galettes fourrées aux légumes confits et au porc."
+  }
+ },
+ {
+  "id": "jingdezhen-imperial-kiln-museum",
+  "cityId": "jingdezhen",
+  "type": "museum",
+  "lat": 29.2689,
+  "lng": 117.1784,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "景德镇御窑博物馆",
+  "name": {
+   "en": "Imperial Kiln Museum",
+   "es": "Museo del Horno Imperial",
+   "fr": "Musée du Four impérial"
+  },
+  "aliases": [
+   "Jingdezhen Imperial Kiln Museum",
+   "御窑博物馆"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "A museum built over the ruins of the kilns that made porcelain for the Ming and Qing emperors, with archaeological digs and displays.",
+   "es": "Un museo levantado sobre las ruinas de los hornos que hacían porcelana para los emperadores Ming y Qing, con excavaciones y vitrinas.",
+   "fr": "Un musée bâti sur les ruines des fours qui produisaient la porcelaine des empereurs Ming et Qing, avec fouilles et collections."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/jingdezhen/jingdezhen-imperial-kiln-museum-79437145/"
+ },
+ {
+  "id": "jingdezhen-shangzuo-yunjian",
+  "cityId": "jingdezhen",
+  "type": "restaurant",
+  "lat": 29.2689,
+  "lng": 117.1784,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "上座云间",
+  "name": {
+   "en": "Shangzuo Yunjian",
+   "es": "Shangzuo Yunjian",
+   "fr": "Shangzuo Yunjian"
+  },
+  "aliases": [
+   "Shangzuo Jiangxi cuisine"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A Jiangxi restaurant serving kiln-baked clay chicken stuffed with sticky rice, with a dance show.",
+   "es": "Un restaurante de Jiangxi que sirve pollo al barro cocido en horno, relleno de arroz glutinoso, con espectáculo de danza.",
+   "fr": "Un restaurant du Jiangxi qui sert un poulet en croûte d’argile cuit au four, farci de riz gluant, avec un spectacle de danse."
+  }
+ },
+ {
+  "id": "jingdezhen-taoxichuan",
+  "cityId": "jingdezhen",
+  "type": "market",
+  "lat": 29.2689,
+  "lng": 117.1784,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "陶溪川",
+  "name": {
+   "en": "Taoxichuan Ceramic Art Avenue",
+   "es": "Avenida de Arte Cerámico Taoxichuan",
+   "fr": "Avenue des arts céramiques Taoxichuan"
+  },
+  "aliases": [
+   "Taoxichuan",
+   "Taoxichuan Creativity Square"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "Old porcelain factories turned into studios and galleries, with an evening market of student ceramics.",
+   "es": "Antiguas fábricas de porcelana convertidas en talleres y galerías, con un mercado nocturno de cerámica de estudiantes.",
+   "fr": "D’anciennes usines de porcelaine devenues ateliers et galeries, avec un marché du soir de céramiques d’étudiants."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/jingdezhen/taoxichuan-creativity-square-56809664/"
+ },
+ {
+  "id": "yangjiang-xianxianxian",
+  "cityId": "yangjiang",
+  "type": "cafe",
+  "lat": 21.8579,
+  "lng": 111.9822,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "鲜鲜鲜",
+  "name": {
+   "en": "Xian Xian Xian",
+   "es": "Xian Xian Xian",
+   "fr": "Xian Xian Xian"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A dessert shop serving qing bu liang, a sweet iced soup with beans, fruit and coconut milk.",
+   "es": "Una tienda de postres que sirve qing bu liang, una sopa dulce helada con legumbres, fruta y leche de coco.",
+   "fr": "Une boutique de desserts qui sert le qing bu liang, une soupe sucrée glacée aux haricots, fruits et lait de coco."
+  }
+ },
+ {
+  "id": "yangjiang-hengfu-restaurant",
+  "cityId": "yangjiang",
+  "type": "restaurant",
+  "lat": 21.8579,
+  "lng": 111.9822,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "恒福养生主题餐厅",
+  "name": {
+   "en": "Hengfu Restaurant",
+   "es": "Restaurante Hengfu",
+   "fr": "Restaurant Hengfu"
+  },
+  "aliases": [
+   "Hengfu Health Theme Restaurant"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A family restaurant in Yangchun whose owner welcomed the riders for dinner.",
+   "es": "Un restaurante familiar en Yangchun cuyo dueño invitó a cenar a los motoristas.",
+   "fr": "Un restaurant familial à Yangchun dont le patron a accueilli les motards pour le dîner."
+  }
+ },
+ {
+  "id": "yunfu-juyou-meishi",
+  "cityId": "yunfu",
+  "type": "restaurant",
+  "lat": 22.9152,
+  "lng": 112.0444,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "聚友美食",
+  "name": {
+   "en": "Juyou Meishi",
+   "es": "Juyou Meishi",
+   "fr": "Juyou Meishi"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A local restaurant in Weidi town known for its house duck dish.",
+   "es": "Un restaurante local en el pueblo de Weidi conocido por su plato de pato de la casa.",
+   "fr": "Un restaurant local du bourg de Weidi connu pour son plat de canard maison."
+  }
+ },
+ {
+  "id": "wuzhou-dianxinsi",
+  "cityId": "wuzhou",
+  "type": "shop",
+  "lat": 23.4769,
+  "lng": 111.2791,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "点心思",
+  "name": {
+   "en": "Dianxinsi pastry shop",
+   "es": "Pastelería Dianxinsi",
+   "fr": "Pâtisserie Dianxinsi"
+  },
+  "aliases": [],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A street pastry shop selling water chestnut cake and other Cantonese sweets.",
+   "es": "Una pastelería callejera que vende pastel de castaña de agua y otros dulces cantoneses.",
+   "fr": "Une pâtisserie de rue qui vend du gâteau de châtaigne d’eau et d’autres douceurs cantonaises."
+  }
+ },
+ {
+  "id": "wuzhou-changji-changfen",
+  "cityId": "wuzhou",
+  "type": "restaurant",
+  "lat": 23.4769,
+  "lng": 111.2791,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "昌记石磨肠粉",
+  "name": {
+   "en": "Changji Stone-Milled Rice Rolls",
+   "es": "Rollos de arroz molido a piedra Changji",
+   "fr": "Rouleaux de riz meulé Changji"
+  },
+  "aliases": [
+   "Changji Stone Ground Rice Noodles"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "Rice noodle rolls made from stone-milled rice, served with stuffed tofu.",
+   "es": "Rollos de fideo de arroz hechos con arroz molido a piedra, servidos con tofu relleno.",
+   "fr": "Des rouleaux de riz à base de riz meulé à la pierre, servis avec du tofu farci."
+  }
+ },
+ {
+  "id": "hezhou-guposhan",
+  "cityId": "hezhou",
+  "type": "park",
+  "lat": 24.4038,
+  "lng": 111.5665,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "姑婆山国家森林公园",
+  "name": {
+   "en": "Guposhan National Forest Park",
+   "es": "Parque Forestal Nacional de Guposhan",
+   "fr": "Parc forestier national de Guposhan"
+  },
+  "aliases": [
+   "Gupo Mountain",
+   "Guposhan"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A forest park of streams and waterfalls in the hills east of Hezhou. When the riders came, the entrance was quiet and partly under construction.",
+   "es": "Un parque forestal de arroyos y cascadas en las colinas al este de Hezhou. Cuando llegaron los motoristas, la entrada estaba tranquila y en parte en obras.",
+   "fr": "Un parc forestier de ruisseaux et de cascades dans les collines à l’est de Hezhou. Au passage des motards, l’entrée était calme et en partie en travaux."
+  },
+  "tripUrl": "https://sg.trip.com/travel-guide/attraction/hezhou/guposhan-eco-tourism-area-81003"
+ },
+ {
+  "id": "hezhou-hongxiang-farmhouse",
+  "cityId": "hezhou",
+  "type": "restaurant",
+  "lat": 24.4038,
+  "lng": 111.5665,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "鸿祥农庄",
+  "name": {
+   "en": "Hongxiang Farmhouse",
+   "es": "Granja Hongxiang",
+   "fr": "Ferme Hongxiang"
+  },
+  "aliases": [
+   "Hongxiang Farmhouse Guesthouse"
+  ],
+  "visitTime": "Dinner",
+  "summary": {
+   "en": "A rural guesthouse serving stuffed tofu, chicken and vegetables from its own garden.",
+   "es": "Una casa rural que sirve tofu relleno, pollo y verduras de su propio huerto.",
+   "fr": "Une maison d’hôtes rurale qui sert tofu farci, poulet et légumes de son potager."
+  }
+ },
+ {
+  "id": "hezhou-jade-stone-forest",
+  "cityId": "hezhou",
+  "type": "nature",
+  "lat": 24.4038,
+  "lng": 111.5665,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "贺州玉石林",
+  "name": {
+   "en": "Jade Stone Forest",
+   "es": "Bosque de Piedra de Jade",
+   "fr": "Forêt de pierres de jade"
+  },
+  "aliases": [
+   "Hezhou Jade Forest",
+   "玉石林"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "A hillside of white granite rock formations with a long stone slide down the mountain.",
+   "es": "Una ladera de formaciones de granito blanco con un largo tobogán de piedra montaña abajo.",
+   "fr": "Un versant de rochers de granit blanc avec un long toboggan de pierre qui descend la montagne."
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/hezhou/jade-stone-forest-88711/"
+ },
+ {
+  "id": "shaoyang-hengbao-monument",
+  "cityId": "shaoyang",
+  "type": "landmark",
+  "lat": 27.2389,
+  "lng": 111.4677,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "衡宝战役烈士纪念碑",
+  "name": {
+   "en": "Hengbao Campaign Martyrs Monument",
+   "es": "Monumento a los Mártires de la Campaña de Hengbao",
+   "fr": "Monument aux martyrs de la campagne de Hengbao"
+  },
+  "aliases": [],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A hilltop memorial to soldiers of a 1949 civil war battle, with a view over the countryside.",
+   "es": "Un monumento en una colina a los soldados de una batalla de la guerra civil de 1949, con vistas al campo.",
+   "fr": "Un mémorial perché sur une colline pour les soldats d’une bataille de la guerre civile de 1949, avec vue sur la campagne."
+  }
+ },
+ {
+  "id": "changde-daxiaohe-street",
+  "cityId": "changde",
+  "type": "street",
+  "lat": 29.0316,
+  "lng": 111.6985,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "常德大小河街",
+  "name": {
+   "en": "Daxiaohe Street",
+   "es": "Calle Daxiaohe",
+   "fr": "Rue Daxiaohe"
+  },
+  "aliases": [
+   "Daxiaohe Street"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A rebuilt old river street of shops and snack stalls, best at night when it is lit up.",
+   "es": "Una antigua calle ribereña reconstruida, con tiendas y puestos de comida, mejor de noche cuando está iluminada.",
+   "fr": "Une vieille rue fluviale reconstruite, avec boutiques et stands, à voir le soir quand elle s’illumine."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/changde/daxiaohe-street-131149141/"
+ },
+ {
+  "id": "changde-zuilicha",
+  "cityId": "changde",
+  "type": "restaurant",
+  "lat": 29.0316,
+  "lng": 111.6985,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "醉李茶",
+  "name": {
+   "en": "Zui Li Cha",
+   "es": "Zui Li Cha",
+   "fr": "Zui Li Cha"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A riverside spot serving Changde beef hotpot at outdoor tables.",
+   "es": "Un local junto al río que sirve guiso de ternera de Changde en mesas al aire libre.",
+   "fr": "Une adresse au bord de l’eau qui sert la fondue au bœuf de Changde en terrasse."
+  }
+ },
+ {
+  "id": "jingzhou-xiahuang",
+  "cityId": "jingzhou",
+  "type": "restaurant",
+  "lat": 30.3348,
+  "lng": 112.2397,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "虾皇",
+  "name": {
+   "en": "Lobster King",
+   "es": "Lobster King",
+   "fr": "Lobster King"
+  },
+  "aliases": [
+   "Xiahuang"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A local crayfish restaurant also serving fried rice and cold beef.",
+   "es": "Un restaurante local de cangrejos de río que también sirve arroz frito y ternera fría.",
+   "fr": "Un restaurant local d’écrevisses qui sert aussi riz sauté et bœuf froid."
+  }
+ },
+ {
+  "id": "dengfeng-shaolin-temple",
+  "cityId": "dengfeng",
+  "type": "temple",
+  "lat": 34.4597,
+  "lng": 113.0498,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "少林寺",
+  "name": {
+   "en": "Shaolin Temple",
+   "es": "Templo Shaolin",
+   "fr": "Temple Shaolin"
+  },
+  "aliases": [
+   "Shaolin Monastery",
+   "少林景区"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "The Buddhist temple at the foot of Mount Song known as the home of Shaolin kung fu. Tickets can sell out for the day.",
+   "es": "El templo budista al pie del monte Song conocido como cuna del kung-fu Shaolin. Las entradas pueden agotarse en el día.",
+   "fr": "Le temple bouddhiste au pied du mont Song, berceau du kung-fu Shaolin. Les billets peuvent être épuisés pour la journée."
+  },
+  "tripUrl": "https://ph.trip.com/travel-guide/attraction/dengfeng/shaolin-temple-10558642/"
+ },
+ {
+  "id": "jincheng-yandi-mausoleum",
+  "cityId": "jincheng",
+  "type": "temple",
+  "lat": 35.4907,
+  "lng": 112.8513,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "炎帝陵",
+  "name": {
+   "en": "Mausoleum of Emperor Yan",
+   "es": "Mausoleo del Emperador Yan",
+   "fr": "Mausolée de l’empereur Yan"
+  },
+  "aliases": [
+   "Emperor Yandi Mausoleum"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A temple complex in Gaoping honouring Emperor Yan, a legendary ancestor of the Chinese people.",
+   "es": "Un conjunto de templos en Gaoping que honra al emperador Yan, antepasado legendario del pueblo chino.",
+   "fr": "Un ensemble de temples à Gaoping honorant l’empereur Yan, ancêtre légendaire du peuple chinois."
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/gaoping/mausoleum-of-emperor-yan-84039/"
+ },
+ {
+  "id": "jinzhong-kao-lengmian-alley",
+  "cityId": "jinzhong",
+  "type": "food-street",
+  "lat": 37.687,
+  "lng": 112.7528,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "正儿八经烤冷面",
+  "name": {
+   "en": "Heshun grilled cold noodle alley",
+   "es": "Callejón de fideos fríos a la plancha de Heshun",
+   "fr": "Ruelle des nouilles froides grillées de Heshun"
+  },
+  "aliases": [
+   "Zheng Er Ba Jing Kao Lengmian"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A pedestrian food alley in Heshun with a stall making kao lengmian, grilled cold noodle sheets.",
+   "es": "Un callejón peatonal de comida en Heshun con un puesto de kao lengmian, láminas de fideo frío a la plancha.",
+   "fr": "Une ruelle piétonne de Heshun avec un stand de kao lengmian, des feuilles de nouilles froides grillées."
+  }
+ },
+ {
+  "id": "jinzhong-dazhai-bbq",
+  "cityId": "jinzhong",
+  "type": "restaurant",
+  "lat": 37.687,
+  "lng": 112.7528,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "大寨大盆烤肉",
+  "name": {
+   "en": "Dazhai Big Bowl Barbecue",
+   "es": "Barbacoa Dazhai",
+   "fr": "Barbecue Dazhai"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A family barbecue restaurant in Heshun serving skewers. Ludwig called it the best meal of the trip.",
+   "es": "Una barbacoa familiar en Heshun que sirve brochetas. Ludwig la llamó la mejor comida del viaje.",
+   "fr": "Un barbecue familial à Heshun qui sert des brochettes. Ludwig l’a qualifié de meilleur repas du voyage."
+  }
+ },
+ {
+  "id": "xinzhou-yangyang-noodles",
+  "cityId": "xinzhou",
+  "type": "restaurant",
+  "lat": 38.4167,
+  "lng": 112.7342,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "阳阳面馆",
+  "name": {
+   "en": "Yangyang Noodle Restaurant",
+   "es": "Restaurante de fideos Yangyang",
+   "fr": "Restaurant de nouilles Yangyang"
+  },
+  "aliases": [],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A roadside noodle shop in Daixian whose owners drew the riders a map to Erenhot.",
+   "es": "Una casa de fideos junto a la carretera en Daixian cuyos dueños dibujaron a los motoristas un mapa hasta Erenhot.",
+   "fr": "Une échoppe de nouilles en bord de route à Daixian dont les patrons ont dessiné aux motards une carte jusqu’à Erenhot."
+  }
+ },
+ {
+  "id": "xinzhou-yanmen-pass",
+  "cityId": "xinzhou",
+  "type": "great-wall",
+  "lat": 38.4167,
+  "lng": 112.7342,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "雁门关",
+  "name": {
+   "en": "Yanmen Pass",
+   "es": "Paso de Yanmen",
+   "fr": "Col de Yanmen"
+  },
+  "aliases": [
+   "Yanmenguan",
+   "Yanmen Pass Scenic Area"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A Great Wall pass on the old northern frontier in Daixian, with ramparts to walk and a tourist shuttle.",
+   "es": "Un paso de la Gran Muralla en la antigua frontera norte, en Daixian, con murallas para recorrer y un autobús turístico.",
+   "fr": "Un col de la Grande Muraille sur l’ancienne frontière nord, à Daixian, avec des remparts à parcourir et une navette touristique."
+  },
+  "tripUrl": "https://trip.com/travel-guide/attraction/daixian/yanmen-pass-89631"
+ },
+ {
+  "id": "erenhot-kissing-dinosaurs",
+  "cityId": "erenhot",
+  "type": "landmark",
+  "lat": 43.6531,
+  "lng": 111.977,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "二连浩特恐龙景观大道",
+  "name": {
+   "en": "Kissing Dinosaurs arch",
+   "es": "Arco de los Dinosaurios que se Besan",
+   "fr": "Arche des dinosaures qui s’embrassent"
+  },
+  "aliases": [
+   "Erenhot dinosaur avenue",
+   "恐龙景观大道",
+   "二连浩特恐龙市门"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Two giant dinosaurs meeting over the road into Erenhot, at the end of an avenue lined with dinosaur statues.",
+   "es": "Dos dinosaurios gigantes que se juntan sobre la carretera de entrada a Erenhot, al final de una avenida llena de estatuas de dinosaurios.",
+   "fr": "Deux dinosaures géants qui se rejoignent au-dessus de la route d’Erenhot, au bout d’une avenue bordée de statues de dinosaures."
+  }
+ },
+ {
+  "id": "erenhot-xilintala-yurt",
+  "cityId": "erenhot",
+  "type": "restaurant",
+  "lat": 43.6531,
+  "lng": 111.977,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "锡林塔拉蒙古包宾馆",
+  "name": {
+   "en": "Xilintala yurt restaurant",
+   "es": "Restaurante en yurtas Xilintala",
+   "fr": "Restaurant sous yourtes Xilintala"
+  },
+  "aliases": [
+   "Xilintala Mongolian Yurt Hotel"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "A complex of Mongolian yurts serving banquet dinners, with a bonfire dance in the evening.",
+   "es": "Un conjunto de yurtas mongolas que sirve banquetes, con baile alrededor de una hoguera por la noche.",
+   "fr": "Un ensemble de yourtes mongoles qui sert des banquets, avec une danse autour d’un feu le soir."
+  }
+ },
+ {
+  "id": "beijing-wanlixuan",
+  "cityId": "beijing",
+  "type": "restaurant",
+  "lat": 39.9042,
+  "lng": 116.4074,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "万丽轩",
+  "name": {
+   "en": "Wan Li Restaurant",
+   "es": "Restaurante Wan Li",
+   "fr": "Restaurant Wan Li"
+  },
+  "aliases": [
+   "Wanlixuan"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A Chinese restaurant in the Renaissance Beijing Wangfujing Hotel, serving Peking duck.",
+   "es": "Un restaurante chino en el hotel Renaissance Beijing Wangfujing que sirve pato laqueado.",
+   "fr": "Un restaurant chinois de l’hôtel Renaissance Beijing Wangfujing qui sert le canard laqué."
+  }
  }
 ]

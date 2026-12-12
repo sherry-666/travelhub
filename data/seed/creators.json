@@ -43,5 +43,23 @@
   "tint": "#BE123C",
   "youtubeChannelId": null,
   "bio": "Livestreams from his trips around China, cut into city recaps on his Live Speedy channel."
+ },
+ {
+  "id": "flora-and-note",
+  "name": "Flora and Note",
+  "language": "en",
+  "initials": "FN",
+  "tint": "#0F766E",
+  "youtubeChannelId": null,
+  "bio": "A couple who film their travels around China, from porcelain towns to misty mountain villages."
+ },
+ {
+  "id": "ludwig",
+  "name": "Ludwig",
+  "language": "en",
+  "initials": "LU",
+  "tint": "#6D28D9",
+  "youtubeChannelId": null,
+  "bio": "In Tip 2 Tip: China he and Michael Reeves rode motorbikes across China with no maps or phones, from the Guangdong coast to Beijing."
  }
 ]

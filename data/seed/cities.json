@@ -254,5 +254,485 @@
     },
     "bestTime": { "en": "March to May, September to November", "es": "De marzo a mayo y de septiembre a noviembre", "fr": "De mars à mai et de septembre à novembre" },
     "daysSuggested": "2–3"
+  },
+  {
+    "id": "jingdezhen",
+    "provinceId": "jiangxi",
+    "wikidataId": null,
+    "zh": "景德镇",
+    "seal": "景",
+    "lng": 117.1784,
+    "lat": 29.2689,
+    "zoom": 12,
+    "tint": "#1A4596",
+    "name": {
+      "en": "Jingdezhen",
+      "es": "Jingdezhen",
+      "fr": "Jingdezhen"
+    },
+    "tagline": {
+      "en": "China’s porcelain capital, with kilns, studios and a night market for ceramics.",
+      "es": "La capital china de la porcelana, con hornos, talleres y un mercado nocturno de cerámica.",
+      "fr": "La capitale chinoise de la porcelaine, avec ses fours, ses ateliers et un marché de nuit de céramique."
+    },
+    "intro": {
+      "en": "Jingdezhen in northeast Jiangxi has made porcelain for over a thousand years and once fired it for the emperors. Visitors come for the Imperial Kiln Museum, the studios and markets of Taoxichuan, and the old tea and porcelain village of Yaoli in the hills outside town.",
+      "es": "Jingdezhen, en el noreste de Jiangxi, produce porcelana desde hace más de mil años y antaño la cocía para los emperadores. Los visitantes vienen por el Museo del Horno Imperial, los talleres y mercados de Taoxichuan y el antiguo pueblo de té y porcelana de Yaoli, en las colinas de las afueras.",
+      "fr": "Jingdezhen, au nord-est du Jiangxi, fabrique de la porcelaine depuis plus de mille ans et la cuisait autrefois pour les empereurs. On y vient pour le musée du Four impérial, les ateliers et marchés de Taoxichuan et l’ancien village de thé et de porcelaine de Yaoli, dans les collines voisines."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "2–3"
+  },
+  {
+    "id": "shangrao",
+    "provinceId": "jiangxi",
+    "wikidataId": null,
+    "zh": "上饶",
+    "seal": "饶",
+    "lng": 117.9434,
+    "lat": 28.4546,
+    "zoom": 12,
+    "tint": "#1F4FA8",
+    "name": {
+      "en": "Shangrao",
+      "es": "Shangrao",
+      "fr": "Shangrao"
+    },
+    "tagline": {
+      "en": "Gateway to misty mountains like Lingshan and Sanqingshan.",
+      "es": "Puerta de entrada a montañas brumosas como Lingshan y Sanqingshan.",
+      "fr": "Porte d’entrée vers des montagnes brumeuses comme Lingshan et Sanqingshan."
+    },
+    "intro": {
+      "en": "Shangrao in eastern Jiangxi is a high-speed rail stop surrounded by granite mountains. Lingshan, just north of the city, has cliff boardwalks and long outdoor escalators up the mountainside, and Sanqingshan and Wuyuan are within reach.",
+      "es": "Shangrao, en el este de Jiangxi, es una parada del tren de alta velocidad rodeada de montañas de granito. Lingshan, al norte de la ciudad, tiene pasarelas en los acantilados y largas escaleras mecánicas al aire libre, y Sanqingshan y Wuyuan quedan cerca.",
+      "fr": "Shangrao, à l’est du Jiangxi, est une gare de train à grande vitesse entourée de montagnes de granit. Lingshan, juste au nord de la ville, offre des passerelles à flanc de falaise et de longs escalators en plein air, et Sanqingshan et Wuyuan sont à portée."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1–2"
+  },
+  {
+    "id": "yangjiang",
+    "provinceId": "guangdong",
+    "wikidataId": null,
+    "zh": "阳江",
+    "seal": "阳",
+    "lng": 111.9822,
+    "lat": 21.8579,
+    "zoom": 12,
+    "tint": "#24539F",
+    "name": {
+      "en": "Yangjiang",
+      "es": "Yangjiang",
+      "fr": "Yangjiang"
+    },
+    "tagline": {
+      "en": "A coastal city in west Guangdong known for knives, beaches and sweet soups.",
+      "es": "Una ciudad costera del oeste de Guangdong conocida por sus cuchillos, playas y sopas dulces.",
+      "fr": "Une ville côtière de l’ouest du Guangdong connue pour ses couteaux, ses plages et ses soupes sucrées."
+    },
+    "intro": {
+      "en": "Yangjiang sits on the coast of western Guangdong, with beaches on Hailing Island and a long knife-making tradition. Inland, the county-level city of Yangchun has karst hills and hot springs.",
+      "es": "Yangjiang está en la costa del oeste de Guangdong, con playas en la isla de Hailing y una larga tradición cuchillera. Tierra adentro, la ciudad de Yangchun tiene colinas kársticas y aguas termales.",
+      "fr": "Yangjiang se trouve sur la côte ouest du Guangdong, avec des plages sur l’île de Hailing et une longue tradition de coutellerie. À l’intérieur des terres, la ville de Yangchun a des collines karstiques et des sources chaudes."
+    },
+    "bestTime": {
+      "en": "October to April",
+      "es": "De octubre a abril",
+      "fr": "D’octobre à avril"
+    },
+    "daysSuggested": "1–2"
+  },
+  {
+    "id": "yunfu",
+    "provinceId": "guangdong",
+    "wikidataId": null,
+    "zh": "云浮",
+    "seal": "云",
+    "lng": 112.0444,
+    "lat": 22.9152,
+    "zoom": 12,
+    "tint": "#2C5DB5",
+    "name": {
+      "en": "Yunfu",
+      "es": "Yunfu",
+      "fr": "Yunfu"
+    },
+    "tagline": {
+      "en": "Quiet hill country in west Guangdong, known for stone carving.",
+      "es": "Tierras de colinas tranquilas en el oeste de Guangdong, conocidas por la talla de piedra.",
+      "fr": "Une campagne de collines paisibles dans l’ouest du Guangdong, connue pour la taille de pierre."
+    },
+    "intro": {
+      "en": "Yunfu is a small city in the hills of western Guangdong, known for its marble and stone carving workshops. Its towns and villages are off the usual tourist routes, with Cantonese country cooking.",
+      "es": "Yunfu es una pequeña ciudad en las colinas del oeste de Guangdong, conocida por sus talleres de mármol y talla de piedra. Sus pueblos quedan lejos de las rutas turísticas habituales y ofrecen cocina cantonesa de campo.",
+      "fr": "Yunfu est une petite ville des collines de l’ouest du Guangdong, connue pour ses ateliers de marbre et de taille de pierre. Ses bourgs sont loin des circuits touristiques habituels et proposent une cuisine cantonaise de campagne."
+    },
+    "bestTime": {
+      "en": "October to April",
+      "es": "De octubre a abril",
+      "fr": "D’octobre à avril"
+    },
+    "daysSuggested": "1"
+  },
+  {
+    "id": "wuzhou",
+    "provinceId": "guangxi",
+    "wikidataId": null,
+    "zh": "梧州",
+    "seal": "梧",
+    "lng": 111.2791,
+    "lat": 23.4769,
+    "zoom": 12,
+    "tint": "#3F74C0",
+    "name": {
+      "en": "Wuzhou",
+      "es": "Wuzhou",
+      "fr": "Wuzhou"
+    },
+    "tagline": {
+      "en": "A river city on the Guangxi–Guangdong border with arcade streets and Cantonese snacks.",
+      "es": "Una ciudad fluvial en la frontera entre Guangxi y Guangdong, con calles de soportales y aperitivos cantoneses.",
+      "fr": "Une ville fluviale à la frontière du Guangxi et du Guangdong, avec des rues à arcades et des en-cas cantonais."
+    },
+    "intro": {
+      "en": "Wuzhou stands where the Gui and Xi rivers meet, at the eastern edge of Guangxi. It is known for its old arcade buildings, turtle jelly and Cantonese-style snacks such as rice noodle rolls and water chestnut cake.",
+      "es": "Wuzhou está donde se unen los ríos Gui y Xi, en el extremo oriental de Guangxi. Es conocida por sus antiguos edificios con soportales, la gelatina de tortuga y aperitivos cantoneses como los rollos de arroz y el pastel de castaña de agua.",
+      "fr": "Wuzhou se trouve au confluent des rivières Gui et Xi, à l’extrémité est du Guangxi. Elle est connue pour ses vieux immeubles à arcades, sa gelée de tortue et ses en-cas cantonais comme les rouleaux de riz et le gâteau de châtaigne d’eau."
+    },
+    "bestTime": {
+      "en": "October to April",
+      "es": "De octubre a abril",
+      "fr": "D’octobre à avril"
+    },
+    "daysSuggested": "1"
+  },
+  {
+    "id": "hezhou",
+    "provinceId": "guangxi",
+    "wikidataId": null,
+    "zh": "贺州",
+    "seal": "贺",
+    "lng": 111.5665,
+    "lat": 24.4038,
+    "zoom": 12,
+    "tint": "#4A79C4",
+    "name": {
+      "en": "Hezhou",
+      "es": "Hezhou",
+      "fr": "Hezhou"
+    },
+    "tagline": {
+      "en": "Forest parks, granite hills and old villages in northeast Guangxi.",
+      "es": "Parques forestales, colinas de granito y pueblos antiguos en el noreste de Guangxi.",
+      "fr": "Des parcs forestiers, des collines de granit et de vieux villages au nord-est du Guangxi."
+    },
+    "intro": {
+      "en": "Hezhou in northeast Guangxi has the forest trails and waterfalls of Guposhan, the granite rocks of the Jade Stone Forest and old villages such as Huangyao. Its food leans on stuffed tofu and farm cooking.",
+      "es": "Hezhou, en el noreste de Guangxi, tiene los senderos forestales y cascadas de Guposhan, las rocas de granito del Bosque de Piedra de Jade y pueblos antiguos como Huangyao. Su cocina se basa en el tofu relleno y la comida de granja.",
+      "fr": "Hezhou, au nord-est du Guangxi, offre les sentiers forestiers et cascades de Guposhan, les rochers de granit de la Forêt de pierres de jade et de vieux villages comme Huangyao. Sa cuisine repose sur le tofu farci et les plats de ferme."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1–2"
+  },
+  {
+    "id": "shaoyang",
+    "provinceId": "hunan",
+    "wikidataId": null,
+    "zh": "邵阳",
+    "seal": "邵",
+    "lng": 111.4677,
+    "lat": 27.2389,
+    "zoom": 12,
+    "tint": "#5C88CC",
+    "name": {
+      "en": "Shaoyang",
+      "es": "Shaoyang",
+      "fr": "Shaoyang"
+    },
+    "tagline": {
+      "en": "Rural central Hunan, with hill villages and war memorials.",
+      "es": "El Hunan central rural, con pueblos en las colinas y monumentos de guerra.",
+      "fr": "Le Hunan central rural, avec des villages de collines et des monuments aux morts."
+    },
+    "intro": {
+      "en": "Shaoyang is a prefecture in central Hunan with farmland, hill villages and spicy Hunan cooking. Memorials from the civil war era stand on hills outside the towns.",
+      "es": "Shaoyang es una prefectura del centro de Hunan con campos de cultivo, pueblos en las colinas y la picante cocina de Hunan. En las colinas a las afueras de los pueblos hay monumentos de la época de la guerra civil.",
+      "fr": "Shaoyang est une préfecture du centre du Hunan, faite de terres agricoles, de villages de collines et de cuisine épicée du Hunan. Des monuments de l’époque de la guerre civile se dressent sur les collines autour des bourgs."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1"
+  },
+  {
+    "id": "changde",
+    "provinceId": "hunan",
+    "wikidataId": null,
+    "zh": "常德",
+    "seal": "常",
+    "lng": 111.6985,
+    "lat": 29.0316,
+    "zoom": 12,
+    "tint": "#1A4596",
+    "name": {
+      "en": "Changde",
+      "es": "Changde",
+      "fr": "Changde"
+    },
+    "tagline": {
+      "en": "A river city in north Hunan known for beef rice noodles and its old river street.",
+      "es": "Una ciudad fluvial del norte de Hunan conocida por sus fideos de arroz con ternera y su antigua calle junto al río.",
+      "fr": "Une ville fluviale du nord du Hunan connue pour ses nouilles de riz au bœuf et sa vieille rue au bord de l’eau."
+    },
+    "intro": {
+      "en": "Changde lies on the Yuan River in northern Hunan. Visitors walk the rebuilt Daxiaohe Street by the river at night, eat Changde beef rice noodles and beef hotpot, and use the city as a stop on the way to Taohuayuan.",
+      "es": "Changde está a orillas del río Yuan, en el norte de Hunan. Los visitantes pasean de noche por la reconstruida calle Daxiaohe junto al río, comen fideos de arroz y guiso de ternera de Changde y usan la ciudad como parada camino de Taohuayuan.",
+      "fr": "Changde se trouve sur la rivière Yuan, au nord du Hunan. On flâne le soir dans la rue Daxiaohe reconstruite au bord de l’eau, on mange les nouilles de riz et la fondue au bœuf de Changde, et on s’y arrête en route vers Taohuayuan."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1"
+  },
+  {
+    "id": "jingzhou",
+    "provinceId": "hubei",
+    "wikidataId": null,
+    "zh": "荆州",
+    "seal": "荆",
+    "lng": 112.2397,
+    "lat": 30.3348,
+    "zoom": 12,
+    "tint": "#1F4FA8",
+    "name": {
+      "en": "Jingzhou",
+      "es": "Jingzhou",
+      "fr": "Jingzhou"
+    },
+    "tagline": {
+      "en": "An old walled city on the Yangtze, with crayfish dinners.",
+      "es": "Una antigua ciudad amurallada a orillas del Yangtsé, con cenas de cangrejos de río.",
+      "fr": "Une ancienne ville fortifiée sur le Yangtsé, où l’on dîne d’écrevisses."
+    },
+    "intro": {
+      "en": "Jingzhou on the Yangtze in southern Hubei keeps one of China’s best preserved city walls and a large provincial museum. Hubei crayfish is the local dinner of choice in summer.",
+      "es": "Jingzhou, a orillas del Yangtsé en el sur de Hubei, conserva una de las murallas mejor preservadas de China y un gran museo provincial. En verano, la cena local por excelencia son los cangrejos de río de Hubei.",
+      "fr": "Jingzhou, sur le Yangtsé au sud du Hubei, conserve l’une des murailles urbaines les mieux préservées de Chine et un grand musée. En été, on y dîne volontiers d’écrevisses du Hubei."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1"
+  },
+  {
+    "id": "dengfeng",
+    "provinceId": "henan",
+    "wikidataId": null,
+    "zh": "登封",
+    "seal": "登",
+    "lng": 113.0498,
+    "lat": 34.4597,
+    "zoom": 12,
+    "tint": "#24539F",
+    "name": {
+      "en": "Dengfeng",
+      "es": "Dengfeng",
+      "fr": "Dengfeng"
+    },
+    "tagline": {
+      "en": "Home of the Shaolin Temple at the foot of Mount Song.",
+      "es": "Hogar del templo Shaolin, al pie del monte Song.",
+      "fr": "Le berceau du temple Shaolin, au pied du mont Song."
+    },
+    "intro": {
+      "en": "Dengfeng sits below Mount Song in Henan, a short drive from Zhengzhou. Most visitors come for the Shaolin Temple and its pagoda forest and kung fu shows. Tickets can sell out on busy days, so it helps to book ahead.",
+      "es": "Dengfeng está al pie del monte Song, en Henan, a poca distancia de Zhengzhou. La mayoría viene por el templo Shaolin, su bosque de pagodas y los espectáculos de kung-fu. Las entradas pueden agotarse los días de mucha gente, así que conviene reservar.",
+      "fr": "Dengfeng se trouve au pied du mont Song, dans le Henan, non loin de Zhengzhou. On y vient surtout pour le temple Shaolin, sa forêt de pagodes et ses spectacles de kung-fu. Les billets peuvent être épuisés les jours d’affluence, mieux vaut réserver."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1–2"
+  },
+  {
+    "id": "jincheng",
+    "provinceId": "shanxi",
+    "wikidataId": null,
+    "zh": "晋城",
+    "seal": "晋",
+    "lng": 112.8513,
+    "lat": 35.4907,
+    "zoom": 12,
+    "tint": "#2C5DB5",
+    "name": {
+      "en": "Jincheng",
+      "es": "Jincheng",
+      "fr": "Jincheng"
+    },
+    "tagline": {
+      "en": "Southern Shanxi, with old temples and the tomb of Emperor Yan.",
+      "es": "El sur de Shanxi, con templos antiguos y la tumba del emperador Yan.",
+      "fr": "Le sud du Shanxi, avec ses vieux temples et la tombe de l’empereur Yan."
+    },
+    "intro": {
+      "en": "Jincheng in southern Shanxi has many old temples and fortified villages. In Gaoping, north of the city, the Mausoleum of Emperor Yan honours a legendary ancestor of the Chinese people.",
+      "es": "Jincheng, en el sur de Shanxi, tiene muchos templos antiguos y aldeas fortificadas. En Gaoping, al norte de la ciudad, el Mausoleo del Emperador Yan honra a un antepasado legendario del pueblo chino.",
+      "fr": "Jincheng, au sud du Shanxi, compte de nombreux vieux temples et villages fortifiés. À Gaoping, au nord de la ville, le mausolée de l’empereur Yan honore un ancêtre légendaire du peuple chinois."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1"
+  },
+  {
+    "id": "jinzhong",
+    "provinceId": "shanxi",
+    "wikidataId": null,
+    "zh": "晋中",
+    "seal": "中",
+    "lng": 112.7528,
+    "lat": 37.687,
+    "zoom": 12,
+    "tint": "#3F74C0",
+    "name": {
+      "en": "Jinzhong",
+      "es": "Jinzhong",
+      "fr": "Jinzhong"
+    },
+    "tagline": {
+      "en": "Central Shanxi, from Pingyao’s walls to mountain counties like Heshun.",
+      "es": "El centro de Shanxi, desde las murallas de Pingyao hasta condados de montaña como Heshun.",
+      "fr": "Le centre du Shanxi, des remparts de Pingyao aux districts de montagne comme Heshun."
+    },
+    "intro": {
+      "en": "Jinzhong covers central Shanxi, from the walled town of Pingyao and the Qiao family courtyard to mountain counties in the east such as Heshun, where small towns serve noodles and barbecue.",
+      "es": "Jinzhong abarca el centro de Shanxi, desde la ciudad amurallada de Pingyao y el patio de la familia Qiao hasta condados de montaña al este como Heshun, donde los pueblos sirven fideos y barbacoa.",
+      "fr": "Jinzhong couvre le centre du Shanxi, de la ville fortifiée de Pingyao et de la cour de la famille Qiao jusqu’aux districts de montagne de l’est comme Heshun, où les bourgs servent nouilles et barbecue."
+    },
+    "bestTime": {
+      "en": "May to October",
+      "es": "De mayo a octubre",
+      "fr": "De mai à octobre"
+    },
+    "daysSuggested": "1–2"
+  },
+  {
+    "id": "xinzhou",
+    "provinceId": "shanxi",
+    "wikidataId": null,
+    "zh": "忻州",
+    "seal": "忻",
+    "lng": 112.7342,
+    "lat": 38.4167,
+    "zoom": 12,
+    "tint": "#4A79C4",
+    "name": {
+      "en": "Xinzhou",
+      "es": "Xinzhou",
+      "fr": "Xinzhou"
+    },
+    "tagline": {
+      "en": "Northern Shanxi, home to Yanmen Pass and Mount Wutai.",
+      "es": "El norte de Shanxi, hogar del paso de Yanmen y del monte Wutai.",
+      "fr": "Le nord du Shanxi, avec le col de Yanmen et le mont Wutai."
+    },
+    "intro": {
+      "en": "Xinzhou in northern Shanxi includes Mount Wutai and, in Daixian county, Yanmen Pass, a Great Wall pass on the old frontier. Shanxi aged vinegar and hand-made noodles are everywhere.",
+      "es": "Xinzhou, en el norte de Shanxi, incluye el monte Wutai y, en el condado de Daixian, el paso de Yanmen, un paso de la Gran Muralla en la antigua frontera. El vinagre añejo de Shanxi y los fideos hechos a mano están por todas partes.",
+      "fr": "Xinzhou, au nord du Shanxi, comprend le mont Wutai et, dans le district de Daixian, le col de Yanmen, un passage de la Grande Muraille sur l’ancienne frontière. Le vinaigre vieilli du Shanxi et les nouilles faites main sont partout."
+    },
+    "bestTime": {
+      "en": "May to October",
+      "es": "De mayo a octubre",
+      "fr": "De mai à octobre"
+    },
+    "daysSuggested": "1–2"
+  },
+  {
+    "id": "erenhot",
+    "provinceId": "inner-mongolia",
+    "wikidataId": null,
+    "zh": "二连浩特",
+    "seal": "二",
+    "lng": 111.977,
+    "lat": 43.6531,
+    "zoom": 12,
+    "tint": "#5C88CC",
+    "name": {
+      "en": "Erenhot",
+      "es": "Erenhot",
+      "fr": "Erenhot"
+    },
+    "tagline": {
+      "en": "A border town on the Mongolian steppe, famous for dinosaur fossils.",
+      "es": "Una ciudad fronteriza en la estepa mongola, famosa por sus fósiles de dinosaurio.",
+      "fr": "Une ville frontière dans la steppe mongole, célèbre pour ses fossiles de dinosaures."
+    },
+    "intro": {
+      "en": "Erenhot is China’s rail and road crossing into Mongolia, out on the steppe of Inner Mongolia. Dinosaur fossils were found nearby, so the road into town is lined with dinosaur statues and arches. Yurt restaurants serve lamb and dairy dishes.",
+      "es": "Erenhot es el paso fronterizo de China hacia Mongolia por tren y carretera, en la estepa de Mongolia Interior. Cerca se hallaron fósiles de dinosaurio, así que la carretera de entrada está llena de estatuas y arcos de dinosaurios. Los restaurantes en yurtas sirven cordero y lácteos.",
+      "fr": "Erenhot est le poste-frontière ferroviaire et routier de la Chine vers la Mongolie, dans la steppe de Mongolie-Intérieure. Des fossiles de dinosaures ayant été trouvés à proximité, la route d’accès est bordée de statues et d’arches de dinosaures. Des restaurants sous yourte servent agneau et laitages."
+    },
+    "bestTime": {
+      "en": "May to October",
+      "es": "De mayo a octubre",
+      "fr": "De mai à octobre"
+    },
+    "daysSuggested": "1"
+  },
+  {
+    "id": "beijing",
+    "provinceId": "beijing",
+    "wikidataId": null,
+    "zh": "北京",
+    "seal": "京",
+    "lng": 116.4074,
+    "lat": 39.9042,
+    "zoom": 12,
+    "tint": "#1A4596",
+    "name": {
+      "en": "Beijing",
+      "es": "Pekín",
+      "fr": "Pékin"
+    },
+    "tagline": {
+      "en": "The capital: the Forbidden City, the Great Wall and Peking duck.",
+      "es": "La capital: la Ciudad Prohibida, la Gran Muralla y el pato laqueado.",
+      "fr": "La capitale : la Cité interdite, la Grande Muraille et le canard laqué."
+    },
+    "intro": {
+      "en": "Beijing has been China’s capital for most of the last 800 years. Visitors come for the Forbidden City, the Temple of Heaven, the hutong lanes, the Great Wall north of the city and Peking duck.",
+      "es": "Pekín ha sido la capital de China durante casi todos los últimos 800 años. Los visitantes vienen por la Ciudad Prohibida, el Templo del Cielo, los callejones hutong, la Gran Muralla al norte de la ciudad y el pato laqueado.",
+      "fr": "Pékin est la capitale de la Chine depuis la plupart des 800 dernières années. On y vient pour la Cité interdite, le temple du Ciel, les ruelles des hutong, la Grande Muraille au nord de la ville et le canard laqué."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "3–4"
   }
 ]

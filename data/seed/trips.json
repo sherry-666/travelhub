@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "id": "ludwig-tip2tip-china",
+  "creatorId": "ludwig",
+  "name": {
+   "en": "Tip 2 Tip: China",
+   "es": "Tip 2 Tip: China",
+   "fr": "Tip 2 Tip : China"
+  },
+  "inProgress": false,
+  "color": "#6D28D9"
+ }
+]
