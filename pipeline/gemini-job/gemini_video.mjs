@@ -22,9 +22,9 @@
 // separate from the website, so visitors can never trigger a Gemini call.
 // Gemini reads the video from YouTube itself; nothing is downloaded here.
 
-// JOB=geocode runs the free place lookup (geocode.mjs) instead of reading a video.
-if (process.env.JOB === "geocode") {
-  await import("./geocode.mjs");
+// JOB=geocode / geocode2 run the free place lookups (geocode.mjs, geocode2.mjs) instead of reading a video.
+if (process.env.JOB === "geocode" || process.env.JOB === "geocode2") {
+  await import(process.env.JOB === "geocode2" ? "./geocode2.mjs" : "./geocode.mjs");
   process.exit(0);
 }
 
