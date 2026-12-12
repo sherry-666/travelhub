@@ -27,6 +27,11 @@ if (/^geocode[23]?$/.test(process.env.JOB || "")) {
   await import(`./${process.env.JOB}.mjs`);
   process.exit(0);
 }
+// JOB=images or images2 finds or downloads free-licence city photos from Wikimedia Commons (images.mjs).
+if (/^images2?$/.test(process.env.JOB || "")) {
+  await import("./images.mjs");
+  process.exit(0);
+}
 
 const batch = (process.env.VIDEO_URLS || "").split(",").map((s) => s.trim()).filter(Boolean);
 const url = process.argv[2] || process.env.VIDEO_URL;
