@@ -9,6 +9,8 @@ import { TagIcons } from './TagIcons';
 export type RouteStop = {
   seq: number; poiId: string; name: string; zh: string; lng: number; lat: number;
   startSec: number; note: string; legToNext: string; sightHref: string; tags: Tag[];
+  /** Exact spot unknown: lng/lat are the city centre, so no numbered pin is drawn. */
+  approx?: boolean; address?: string;
 };
 
 type YTPlayer = { getCurrentTime(): number; seekTo(s: number, allow: boolean): void; playVideo(): void; destroy(): void };
@@ -33,8 +35,10 @@ function loadYT(): Promise<void> {
 
 const SPEEDS = [1, 10, 30];
 
-export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, tint, title }: {
+export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, tint, title, area }: {
   d: Dict; youtubeVideoId: string | null; durationSec: number; stops: RouteStop[]; initialT: number; tint: string; title: string;
+  /** One marker for the city when some stops have no exact spot yet. */
+  area?: { lng: number; lat: number; label: string };
 }) {
   const [t, setT] = useState(initialT);
   const [playing, setPlaying] = useState(false);
@@ -87,15 +91,20 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
     li?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }, [active]);
 
-  const points: MapPoint[] = useMemo(() => stops.map((s, i) => ({
-    id: String(i), lng: s.lng, lat: s.lat, number: s.seq, ariaLabel: `${s.seq}. ${s.name}`,
-    color: i <= active ? '#1F4FA8' : '#8FB3E6', active: i === active, tag: s.name,
-  })), [stops, active]);
+  const anyApprox = stops.some((s) => s.approx);
+  const points: MapPoint[] = useMemo(() => [
+    ...stops.flatMap((s, i) => s.approx ? [] : [{
+      id: String(i), lng: s.lng, lat: s.lat, number: s.seq, ariaLabel: `${s.seq}. ${s.name}`,
+      color: i <= active ? '#1F4FA8' : '#8FB3E6', active: i === active, tag: s.name,
+    }]),
+    ...(anyApprox && area ? [{ id: 'area', lng: area.lng, lat: area.lat, ariaLabel: area.label, size: 22, color: '#1F4FA8', active: true, tag: area.label }] : []),
+  ], [stops, active, anyApprox, area]);
   const lines: MapLine[] = useMemo(() => {
-    const c = stops.map((s) => [s.lng, s.lat] as [number, number]);
+    const exact = stops.map((s, i) => ({ s, i })).filter((x) => !x.s.approx);
+    const c = (xs: typeof exact) => xs.map(({ s }) => [s.lng, s.lat] as [number, number]);
     return [
-      { id: 'ahead', coords: c.slice(active), color: '#8FB3E6', width: 3.5, dashed: true },
-      { id: 'done', coords: c.slice(0, active + 1), color: '#1F4FA8', width: 4.5 },
+      { id: 'ahead', coords: c(exact.filter((x) => x.i >= active)), color: '#8FB3E6', width: 3.5, dashed: true },
+      { id: 'done', coords: c(exact.filter((x) => x.i <= active)), color: '#1F4FA8', width: 4.5 },
     ].filter((l) => l.coords.length > 1);
   }, [stops, active]);
 
@@ -164,12 +173,13 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
 
         <div className="bg-white border border-line rounded-[28px] p-3 flex flex-col gap-2 lg:sticky lg:top-24">
           <MapView points={points} lines={lines} fitKey="route" label={d.video.routeTitle} className="h-[360px] lg:h-[460px]"
-            onPointClick={(id) => seek(stops[Number(id)].startSec)} />
+            onPointClick={(id) => { const s = stops[Number(id)]; if (s) seek(s.startSec); }} />
           <div className="flex flex-wrap gap-4 text-[13px] text-muted px-1">
             <span className="flex items-center gap-2"><svg width="26" height="6" aria-hidden="true"><line x1="1" y1="3" x2="25" y2="3" stroke="#1F4FA8" strokeWidth="4" strokeLinecap="round" /></svg>{d.video.watched}</span>
             <span className="flex items-center gap-2"><svg width="26" height="6" aria-hidden="true"><line x1="1" y1="3" x2="25" y2="3" stroke="#8FB3E6" strokeWidth="3" strokeDasharray="2 5" strokeLinecap="round" /></svg>{d.video.ahead}</span>
             <span>{d.common.straightLines}</span>
           </div>
+          {anyApprox && <p className="text-[13px] text-muted px-1">{d.common.approxMap}</p>}
         </div>
       </div>
 
@@ -191,6 +201,7 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
                   </div>
                 </div>
                 {s.note && <p className="text-[15px] text-muted mt-1.5 leading-relaxed">{s.note}</p>}
+                {s.address && <p className="text-[13px] text-muted-2 mt-1.5">{d.common.signAddress}: <span lang="zh" className="font-hanzi">{s.address}</span></p>}
                 {s.legToNext && i < stops.length - 1 && <p className="text-[13px] text-muted-2 mt-2">→ {s.legToNext}</p>}
               </div>
             </li>

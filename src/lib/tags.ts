@@ -28,3 +28,9 @@ export const TAG_STYLE: Record<Tag, { bg: string; color: string; path: string }>
   // Pagoda roof
   culture: { bg: '#F6ECDD', color: '#8A5212', path: 'M3 9c4 0 7-2 9-5 2 3 5 5 9 5 M6 9v11 M18 9v11 M3 20h18 M10 20v-5h4v5' },
 };
+
+/**
+ * Places whose exact spot isn't known yet carry coordSource "city-approx" and the
+ * city centre as lat/lng. Maps must not draw them as exact pins.
+ */
+export const isApprox = (p: Pick<Poi, 'coordSource'>) => p.coordSource === 'city-approx';

@@ -1237,5 +1237,57 @@
   "source": "manual",
   "confidence": 1.0,
   "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-mangshi-food-city",
+  "poiId": "mangshi-big-tree-coffee",
+  "seq": 1,
+  "startSec": 62,
+  "note": {
+   "en": "Banana latte on a wooden deck up in the trees"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-mangshi-food-city",
+  "poiId": "mangshi-yinjia-breakfast",
+  "seq": 2,
+  "startSec": 110,
+  "note": {
+   "en": "Rice noodles from the self-serve topping bar, sour or clear beef broth"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-mangshi-food-city",
+  "poiId": "mangshi-fruit-market",
+  "seq": 3,
+  "startSec": 580,
+  "note": {
+   "en": "Tropical fruit tasting, including a first durian"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "blondie-mangshi-food-city",
+  "poiId": "mangshi-husa-achang-noodles",
+  "seq": 4,
+  "startSec": 910,
+  "note": {
+   "en": "Red rice noodles eaten by hand, black chicken and tea leaf salad"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
  }
 ]

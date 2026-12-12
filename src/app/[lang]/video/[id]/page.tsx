@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { VideoRoute, type RouteStop } from '@/components/VideoRoute';
 import { Avatar, SampleTag } from '@/components/VideoCard';
 import { TagIcons } from '@/components/TagIcons';
-import { poiTags, tagsOf } from '@/lib/tags';
+import { isApprox, poiTags, tagsOf } from '@/lib/tags';
 import { getCity, getCreator, getRoute, getTrip, getVideo } from '@/lib/data';
 import { dateFmt, fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
@@ -29,8 +29,10 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
   const stops: RouteStop[] = route.map((s) => ({
     seq: s.seq, poiId: s.poiId, name: tr(s.poi.name, lang), zh: s.poi.zh, lng: s.poi.lng, lat: s.poi.lat,
     startSec: s.startSec ?? 0, note: tr(s.note, lang), legToNext: tr(s.legToNext, lang), sightHref: href(lang, `/sight/${s.poiId}`),
-    tags: poiTags(s.poi),
+    tags: poiTags(s.poi), approx: isApprox(s.poi), address: s.poi.address,
   }));
+  const areaCity = getCity(route.find((s) => isApprox(s.poi))?.poi.cityId ?? '');
+  const area = areaCity ? { lng: areaCity.lng, lat: areaCity.lat, label: fmt(d.common.approxArea, { city: tr(areaCity.name, lang) }) } : undefined;
   const tags = tagsOf(route.map((s) => s.poi));
 
   return (
@@ -55,7 +57,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
         </div>
       </header>
       {stops.length > 0
-        ? <VideoRoute d={d} youtubeVideoId={v.youtubeVideoId} durationSec={v.durationSec} stops={stops} initialT={initialT} tint={c.tint} title={v.title} />
+        ? <VideoRoute d={d} youtubeVideoId={v.youtubeVideoId} durationSec={v.durationSec} stops={stops} initialT={initialT} tint={c.tint} title={v.title} area={area} />
         : <p className="text-muted">—</p>}
       <p className="text-[13px] text-muted">{d.video.checked}</p>
     </main>

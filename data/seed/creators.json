@@ -68,5 +68,14 @@
   "youtubeChannelId": null,
   "bio": "Balades urbaines et excursions d'une journée, filmées à pied.",
   "sample": true
+ },
+ {
+  "id": "blondie-in-china",
+  "name": "Blondie in China",
+  "language": "en",
+  "initials": "BC",
+  "tint": "#C2410C",
+  "youtubeChannelId": null,
+  "bio": "English-language travel videos from around China."
  }
 ]

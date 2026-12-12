@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { StaticPinMap } from '@/components/StaticPinMap';
 import { Avatar, SampleTag } from '@/components/VideoCard';
 import { TagIcons } from '@/components/TagIcons';
-import { poiTags, tagsOf } from '@/lib/tags';
+import { isApprox, poiTags, tagsOf } from '@/lib/tags';
 import { getCity, getCreator, getPoi, getPois, getPoisByCity, getRoute, getVideosAtPoi } from '@/lib/data';
 import { fmt, getDict, href, isFallback, isLocale, mmss, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
@@ -57,20 +57,30 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
           </div>
           <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <Fact k={d.common.visitTime} v={visitTime(p.visitTime, d)} />
+            {p.address && <Fact k={d.common.signAddress} v={p.address} zh />}
             <Fact k={d.poi.hours} v={d.poi.toFill} muted />
             <Fact k={d.poi.price} v={d.poi.toFill} muted />
             <Fact k={d.poi.getting} v={d.poi.toFill} muted />
           </dl>
         </div>
         <div className="bg-white border border-line rounded-[28px] p-4 flex flex-col gap-2">
-          <StaticPinMap lng={p.lng} lat={p.lat} label={tr(p.name, lang)} />
-          <p className="text-[13px] text-muted">{d.poi.coords}: {p.lat.toFixed(4)}, {p.lng.toFixed(4)}</p>
+          {isApprox(p) ? (
+            <>
+              <StaticPinMap lng={city.lng} lat={city.lat} label={cityName} zoom={12} />
+              <p className="text-[13px] text-muted">{fmt(d.poi.approxNote, { city: cityName })}</p>
+            </>
+          ) : (
+            <>
+              <StaticPinMap lng={p.lng} lat={p.lat} label={tr(p.name, lang)} />
+              <p className="text-[13px] text-muted">{d.poi.coords}: {p.lat.toFixed(4)}, {p.lng.toFixed(4)}</p>
+            </>
+          )}
         </div>
       </section>
 
       {seen.length > 0 && (
         <section className="flex flex-col gap-4" aria-labelledby="seen-h">
-          <div className="flex items-center gap-3"><h2 id="seen-h" className="font-serif text-3xl">{d.poi.inVideos}</h2><SampleTag d={d} /></div>
+          <div className="flex items-center gap-3"><h2 id="seen-h" className="font-serif text-3xl">{d.poi.inVideos}</h2>{seen.some((x) => x.video.sample) && <SampleTag d={d} />}</div>
           <ul className="grid gap-3 grid-cols-1 md:grid-cols-2">
             {seen.map(({ video, stop }) => {
               const c = getCreator(video.creatorId)!;
@@ -124,11 +134,11 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
   );
 }
 
-function Fact({ k, v, muted }: { k: string; v: string; muted?: boolean }) {
+function Fact({ k, v, muted, zh }: { k: string; v: string; muted?: boolean; zh?: boolean }) {
   return (
     <div className="bg-white border border-line rounded-[18px] p-4">
       <dt className="text-[13px] text-muted">{k}</dt>
-      <dd className={muted ? 'text-[14px] text-muted-2 italic' : 'font-semibold'}>{v}</dd>
+      <dd lang={zh ? 'zh' : undefined} className={muted ? 'text-[14px] text-muted-2 italic' : zh ? 'font-semibold font-hanzi' : 'font-semibold'}>{v}</dd>
     </div>
   );
 }

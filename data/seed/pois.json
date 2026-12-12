@@ -1270,5 +1270,108 @@
    "es": "Enormes arcos de piedra caliza en un desfiladero profundo, a unas tres horas de Chongqing en tren y lanzadera.",
    "fr": "D'immenses arches calcaires dans une gorge profonde, à environ trois heures de Chongqing en train et navette."
   }
+ },
+ {
+  "id": "mangshi-big-tree-coffee",
+  "cityId": "mangshi",
+  "type": "cafe",
+  "lat": 24.4539,
+  "lng": 98.5887,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "大树咖啡",
+  "name": {
+   "en": "Big Tree Coffee",
+   "es": "Big Tree Coffee",
+   "fr": "Big Tree Coffee"
+  },
+  "aliases": [
+   "大树咖啡"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A café with a wooden deck up in the trees. In the video it serves a banana latte, with goats grazing below.",
+   "es": "Un café con una terraza de madera entre los árboles. En el vídeo sirven un café con leche de plátano, con cabras pastando debajo.",
+   "fr": "Un café avec une terrasse en bois perchée dans les arbres. Dans la vidéo, on y sert un latte à la banane, avec des chèvres qui broutent en contrebas."
+  },
+  "address": "仙池路70号"
+ },
+ {
+  "id": "mangshi-yinjia-breakfast",
+  "cityId": "mangshi",
+  "type": "restaurant",
+  "lat": 24.4539,
+  "lng": 98.5887,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "银家早点",
+  "name": {
+   "en": "Yinjia Breakfast",
+   "es": "Desayunos Yinjia",
+   "fr": "Petit-déjeuner Yinjia"
+  },
+  "aliases": [
+   "银家早点"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A rice noodle breakfast shop. You pick sour or clear beef broth, then load your bowl at a self-serve topping bar. 10 RMB a bowl in the video (Nov 2026).",
+   "es": "Un local de desayunos de fideos de arroz. Eliges caldo de ternera ácido o claro y llenas el cuenco en una barra de ingredientes. 10 RMB el cuenco en el vídeo (nov. 2026).",
+   "fr": "Une adresse de petit-déjeuner aux nouilles de riz. On choisit un bouillon de bœuf acide ou clair, puis on garnit son bol au comptoir en libre-service. 10 RMB le bol dans la vidéo (nov. 2026)."
+  },
+  "address": "镇南路，德佳超市对面"
+ },
+ {
+  "id": "mangshi-fruit-market",
+  "cityId": "mangshi",
+  "type": "market",
+  "lat": 24.4539,
+  "lng": 98.5887,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "水果市场",
+  "name": {
+   "en": "Local fruit market",
+   "es": "Mercado de fruta",
+   "fr": "Marché aux fruits"
+  },
+  "aliases": [
+   "阿梅水果"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A local fruit market. In the video: wood milk fruit, wampee, red bitter melon and a first durian, from the Amei Fruit stall 阿梅水果. The market's own name isn't shown.",
+   "es": "Un mercado local de fruta. En el vídeo: wampi, melón amargo rojo y un primer durián, del puesto Amei Fruit 阿梅水果. El nombre del mercado no aparece.",
+   "fr": "Un marché aux fruits local. Dans la vidéo : wampi, melon amer rouge et un premier durian, au stand Amei Fruit 阿梅水果. Le nom du marché n’apparaît pas."
+  }
+ },
+ {
+  "id": "mangshi-husa-achang-noodles",
+  "cityId": "mangshi",
+  "type": "restaurant",
+  "lat": 24.4539,
+  "lng": 98.5887,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "户撒阿昌过手米线馆",
+  "name": {
+   "en": "Husa Achang Hand-held Rice Noodles",
+   "es": "Fideos de arroz a mano Husa Achang",
+   "fr": "Nouilles de riz à la main Husa Achang"
+  },
+  "aliases": [
+   "户撒过手米线"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Red rice noodles that you eat by hand, with black chicken and tea leaf salad; a 30 RMB set in the video. The shop name is read from the video and not yet confirmed.",
+   "es": "Fideos de arroz rojo que se comen con la mano, con pollo negro y ensalada de hojas de té; un menú de 30 RMB en el vídeo. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Des nouilles de riz rouge qu’on mange à la main, avec du poulet noir et une salade de feuilles de thé ; une formule à 30 RMB dans la vidéo. Le nom lu dans la vidéo n’est pas encore confirmé."
+  },
+  "address": "斑色路与金塔大街交叉口南50米路西"
  }
 ]

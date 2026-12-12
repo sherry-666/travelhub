@@ -16,7 +16,7 @@ export default async function CreatorsPage({ params }: PageProps<'/[lang]/creato
   const d = getDict(lang);
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
-      <div className="flex flex-wrap items-center gap-3"><h1 className="font-serif text-[44px]">{d.lists.creatorsTitle}</h1><SampleTag d={d} /></div>
+      <div className="flex flex-wrap items-center gap-3"><h1 className="font-serif text-[44px]">{d.lists.creatorsTitle}</h1></div>
       <p className="text-muted -mt-4">{d.lists.creatorsSub}</p>
       <ul className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
         {getCreators().map((c) => {
@@ -26,7 +26,7 @@ export default async function CreatorsPage({ params }: PageProps<'/[lang]/creato
               <Link href={href(lang, `/creator/${c.id}`)} className="flex gap-4 h-full bg-white border border-line rounded-[22px] p-5 no-underline text-ink hover:border-mist">
                 <Avatar initials={c.initials} tint={c.tint} size={56} />
                 <span className="flex flex-col gap-1 min-w-0">
-                  <span className="font-serif text-xl">{c.name}</span>
+                  <span className="flex flex-wrap items-center gap-2"><span className="font-serif text-xl">{c.name}</span>{c.sample && <SampleTag d={d} />}</span>
                   <span className="text-[14px] text-muted line-clamp-2">{c.bio}</span>
                   <span className="text-[13px] text-muted-2">{d.langName[c.language]} · {fmt(d.common.videos, { n: getVideosByCreator(c.id).length })} · {fmt(d.common.sights, { n: fp.length })}</span>
                 </span>

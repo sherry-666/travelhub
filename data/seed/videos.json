@@ -286,5 +286,19 @@
   "tripId": null,
   "status": "published",
   "sample": true
+ },
+ {
+  "id": "blondie-mangshi-food-city",
+  "youtubeVideoId": "RdB3wjdYns4",
+  "creatorId": "blondie-in-china",
+  "language": "en",
+  "title": "It's official: I've found my new FAVOURITE food city in China!",
+  "durationSec": 1310,
+  "publishedAt": "2026-11-20T00:00:00Z",
+  "cityIds": [
+   "mangshi"
+  ],
+  "tripId": null,
+  "status": "published"
  }
 ]

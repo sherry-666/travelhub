@@ -28,6 +28,8 @@ export interface Poi {
   tags?: Tag[];
   /** Trip.com page for the place, only when one is known to exist. Never guess a URL. */
   tripUrl?: string;
+  /** Street address as written on the place's own sign (Chinese). */
+  address?: string;
 }
 
 export interface Creator {

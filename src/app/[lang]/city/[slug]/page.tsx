@@ -6,7 +6,7 @@ import { VideoGrid } from '@/components/VideoGrid';
 import { Avatar, SampleTag } from '@/components/VideoCard';
 import { SightGrid } from '@/components/SightGrid';
 import { TagIcons } from '@/components/TagIcons';
-import { poiTags, tagsOf } from '@/lib/tags';
+import { isApprox, poiTags, tagsOf } from '@/lib/tags';
 import { videoCard } from '@/lib/cards';
 import { getCities, getCity, getCreator, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity } from '@/lib/data';
 import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
@@ -34,7 +34,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
   const cards = videos.map((v) => videoCard(v, lang));
   const routes = videos.map((v) => ({
     id: v.id, label: `${getCreator(v.creatorId)!.name}: ${v.title}`, color: getCreator(v.creatorId)!.tint,
-    coords: getRoute(v.id).filter((s) => s.poi.cityId === c.id).map((s) => [s.poi.lng, s.poi.lat] as [number, number]),
+    coords: getRoute(v.id).filter((s) => s.poi.cityId === c.id && !isApprox(s.poi)).map((s) => [s.poi.lng, s.poi.lat] as [number, number]),
   })).filter((r) => r.coords.length > 1);
 
   // Creators who checked in here: their videos in this city and the places they stopped at.
@@ -72,9 +72,12 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
       <section className="bg-white border border-line rounded-[28px] p-4 sm:p-5 flex flex-col gap-3" aria-labelledby="map-h">
         <h2 id="map-h" className="font-serif text-2xl">{d.city.mapTitle}</h2>
         <RouteMap label={d.city.mapTitle} allLabel={d.common.viewAll}
-          sights={pois.map((p) => ({ id: p.id, name: tr(p.name, lang), lng: p.lng, lat: p.lat, href: href(lang, `/sight/${p.id}`) }))}
+          sights={[
+            ...pois.filter((p) => !isApprox(p)).map((p) => ({ id: p.id, name: tr(p.name, lang), lng: p.lng, lat: p.lat, href: href(lang, `/sight/${p.id}`) })),
+            ...(pois.some(isApprox) ? [{ id: 'city-area', name: fmt(d.common.approxArea, { city: name }), lng: c.lng, lat: c.lat, href: '#sights-h' }] : []),
+          ]}
           routes={routes} />
-        <p className="text-[13px] text-muted">{d.common.straightLines}</p>
+        <p className="text-[13px] text-muted">{pois.some(isApprox) ? d.common.approxMap : d.common.straightLines}</p>
       </section>
 
       {who.length > 0 && (
@@ -109,7 +112,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
       </section>
 
       <section className="flex flex-col gap-4" aria-labelledby="routes-h">
-        <div className="flex items-center gap-3"><h2 id="routes-h" className="font-serif text-3xl">{fmt(d.city.routesTitle, { city: name })}</h2><SampleTag d={d} /></div>
+        <div className="flex items-center gap-3"><h2 id="routes-h" className="font-serif text-3xl">{fmt(d.city.routesTitle, { city: name })}</h2>{videos.some((v) => v.sample) && <SampleTag d={d} />}</div>
         <VideoGrid cards={cards} d={d} />
       </section>
     </main>

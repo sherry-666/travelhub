@@ -83,5 +83,23 @@
     },
     "bestTime": { "en": "March–May and October–November", "es": "Marzo–mayo y octubre–noviembre", "fr": "Mars–mai et octobre–novembre" },
     "daysSuggested": "2"
+  },
+  {
+    "id": "mangshi", "provinceId": "yunnan", "wikidataId": null, "zh": "芒市", "seal": "芒",
+    "lng": 98.5887, "lat": 24.4539, "zoom": 12.5, "tint": "#2F7A5B",
+    "name": { "en": "Mangshi", "es": "Mangshi", "fr": "Mangshi" },
+    "tagline": {
+      "en": "A small Dai city in western Yunnan, loved for its breakfast rice noodles.",
+      "es": "Una pequeña ciudad dai del oeste de Yunnan, famosa por sus fideos de arroz del desayuno.",
+      "fr": "Une petite ville dai de l’ouest du Yunnan, réputée pour ses nouilles de riz du petit-déjeuner."
+    },
+    "intro": {
+      "en": "Mangshi is the seat of Dehong Prefecture, close to the Myanmar border. Travelers come for Dai and Jingpo food: rice noodle breakfasts with self-serve toppings, tropical fruit markets and hand-held rice noodles.",
+      "es": "Mangshi es la capital de la prefectura de Dehong, cerca de la frontera con Myanmar. Los viajeros vienen por la comida dai y jingpo: desayunos de fideos de arroz con ingredientes a elegir, mercados de fruta tropical y fideos de arroz que se comen con la mano.",
+      "fr": "Mangshi est le chef-lieu de la préfecture de Dehong, près de la frontière birmane. On y vient pour la cuisine dai et jingpo : petits-déjeuners de nouilles de riz avec garnitures en libre-service, marchés de fruits tropicaux et nouilles de riz mangées à la main."
+    },
+    "bestTime": { "en": "November to April, the dry season", "es": "De noviembre a abril, la estación seca", "fr": "De novembre à avril, la saison sèche" },
+    "daysSuggested": "1–2",
+    "tripUrl": "https://us.trip.com/travel-guide/destination/mangshi-2199/"
   }
 ]
