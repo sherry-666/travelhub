@@ -95,22 +95,25 @@ function summarize(q, r) {
 }
 
 async function one(q, w) {
-  const r = { id: q.id };
+  const r = { id: q.id }, t0 = Date.now();
   r.overpass = await overpass(q, w);
+  const t1 = Date.now();
   r.nominatim = [];
   for (const t of q.terms.slice(0, 2)) r.nominatim.push({ q: t, hits: await nominatim(t, q.bbox) });
   r.nominatim.push({ q: q.en, hits: await nominatim(q.en, q.bbox) });
   if (q.addr) r.nominatim.push({ q: q.addr, hits: await nominatim(q.addr, null) });
+  const t2 = Date.now();
   if (q.wd) r.wikidata = await wikidata(q.terms[0]);
+  const ms = `ovp ${t1 - t0}ms nom ${t2 - t1}ms wd ${Date.now() - t2}ms`;
   // Print a short, readable line per candidate as soon as the place is done.
   for (const line of summarize(q, r)) console.log(line);
-  console.log(`GEO_DONE ${q.id} overpass=${Array.isArray(r.overpass) ? r.overpass.length : "err"} nom=${r.nominatim.map((x) => (Array.isArray(x.hits) ? x.hits.length : "err")).join(",")}`);
+  console.log(`GEO_DONE ${q.id} overpass=${Array.isArray(r.overpass) ? r.overpass.length : "err"} nom=${r.nominatim.map((x) => (Array.isArray(x.hits) ? x.hits.length : "err")).join(",")} ${ms}`);
 }
 
 const only = (process.env.GEO_ONLY || "").split(",").filter(Boolean);
 const todo = only.length ? queries.filter((q) => only.includes(q.id)) : queries;
 let next = 0;
-const workers = +(process.env.GEO_WORKERS || 2);
+const workers = +(process.env.GEO_WORKERS || 4);
 await Promise.all([...Array(workers).keys()].map(async (w) => {
   while (next < todo.length) await one(todo[next++], w);
 }));
