@@ -32,7 +32,7 @@ const meta = (p) => {
     title: p.title, w: ii.width, h: ii.height, mime: ii.mime,
     licence: m.LicenseShortName?.value || "", licenceUrl: m.LicenseUrl?.value || "",
     artist: strip(m.Artist?.value), credit: strip(m.Credit?.value).slice(0, 200),
-    page: ii.descriptionurl, thumb: ii.thumburl,
+    page: ii.descriptionurl, thumb: ii.thumburl, desc: strip(m.ImageDescription?.value).slice(0, 250),
   };
 };
 async function chunks(key, buf) {
@@ -40,32 +40,31 @@ async function chunks(key, buf) {
   for (let k = 0; k < n; k++) await log(`IMG_CHUNK ${key} ${k + 1}/${n} ${b64.slice(k * size, (k + 1) * size)}`);
 }
 const params = (o) => API + "?" + new URLSearchParams({ format: "json", formatversion: "2", ...o });
-const IIPROP = { prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiextmetadatafilter: "LicenseShortName|LicenseUrl|Artist|Credit" };
+const IIPROP = { prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiextmetadatafilter: "LicenseShortName|LicenseUrl|Artist|Credit|ImageDescription" };
 
 if (process.env.JOB === "images") {
   const q = JSON.parse(readFileSync(new URL("./image-queries.json", import.meta.url), "utf8"));
   for (const [city, terms] of Object.entries(q)) {
     const seen = new Set(); const picks = [];
     for (const t of terms) {
+      let got = 0;
       for (const extra of [' incategory:"Quality_images"', ""]) {
-        if (picks.length >= 8) break;
+        if (got >= 2) break;
         const d = await get(params({ action: "query", generator: "search", gsrsearch: `${t} filetype:bitmap${extra}`, gsrnamespace: "6", gsrlimit: "10", iiurlwidth: "240", ...IIPROP }));
         const pages = (d?.query?.pages || []).sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
         for (const p of pages) {
           const m = meta(p);
           if (seen.has(m.title) || !OK_LICENCE.test(m.licence) || !m.w || m.w < m.h * 1.2 || m.w < 1200 || !/jpeg|png|webp/.test(m.mime || "")) continue;
-          seen.add(m.title); picks.push({ ...m, q: t, quality: !!extra });
-          if (picks.length >= (extra ? 2 : 8)) break;
+          seen.add(m.title); picks.push({ ...m, q: t, quality: !!extra }); got++;
+          if (got >= 2) break;
         }
         await sleep(500);
       }
     }
     for (let i = 0; i < picks.length; i++) {
       const key = `${city}#${i}`;
-      await log(`IMG_META ${JSON.stringify({ key, ...picks[i] })}`);
-      const buf = picks[i].thumb && await get(picks[i].thumb, "buf");
-      if (buf) await chunks(key, buf);
-      await sleep(300);
+      const { thumb, page, licenceUrl, credit, mime, ...rest } = picks[i];
+      await log(`IMG_META ${JSON.stringify({ key, ...rest })}`);
     }
     await log(`IMG_CITY ${city} ${picks.length}`);
   }

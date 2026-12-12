@@ -1,4 +1,17 @@
 {
-  "mangshi": ["Mangshi Shubao pagoda", "Menghuan golden pagoda", "Luxi Dehong pagoda", "芒市 塔"],
-  "baoshan": ["Heshun Tengchong", "Tengchong volcano", "Baoshan Yunnan city", "保山 太保山", "Tengchong"]
+  "jingdezhen": ["Jingdezhen ancient kiln", "Jingdezhen porcelain", "Taoxichuan Jingdezhen"],
+  "shangrao": ["Sanqingshan", "Lingshan Shangrao", "Wuyuan Jiangxi"],
+  "yangjiang": ["Hailing Island", "Yangjiang beach", "Yangjiang"],
+  "yunfu": ["Yunfu Guangdong", "Yunfu", "Liuzu Guoen Temple Xinxing"],
+  "wuzhou": ["Wuzhou qilou arcade street", "Wuzhou Guangxi", "Wuzhou Xijiang"],
+  "hezhou": ["Huangyao ancient town", "Hezhou Guangxi", "Gupo Mountain"],
+  "shaoyang": ["Langshan Xinning danxia", "Shaoyang Hunan", "Shaoyang"],
+  "changde": ["Changde river street", "Changde Hunan", "Liuye Lake Changde"],
+  "jingzhou": ["Jingzhou city wall", "Jingzhou ancient city", "Jingzhou Hubei"],
+  "dengfeng": ["Shaolin Temple", "Shaolin Pagoda Forest", "Songshan Dengfeng"],
+  "jincheng": ["Huangcheng Xiangfu", "Jincheng Shanxi", "Jincheng"],
+  "jinzhong": ["Pingyao city wall", "Pingyao ancient city", "Wang Family Courtyard"],
+  "xinzhou": ["Yanmen Pass", "Mount Wutai", "Wutai Shan temple"],
+  "erenhot": ["Erenhot dinosaur", "Erenhot", "Erenhot border"],
+  "beijing": ["Forbidden City Beijing", "Forbidden City Jingshan view", "Temple of Heaven"]
 }
