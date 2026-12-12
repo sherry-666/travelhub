@@ -3,10 +3,12 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Locale } from '@/lib/types';
 import type { MapPoint } from './MapView';
 
-// The illustrated map is drawn in a 520 x 370 frame with this projection
-// (see scripts/big-map/). Keep both in step if the picture is redrawn.
-const W = 520, H = 370;
-const project = (lng: number, lat: number) => [(lng - 72.5) * 8.2, (54.5 - lat) * 10] as const;
+// The illustrated map is drawn in a 600 x 430 frame: China's 520 x 370 box plus a margin of
+// 40 left/right and 30 top/bottom for the ink fade (see scripts/big-map/). Keep both in step
+// if the picture is redrawn. Label positions below are in the inner 520 x 370 box.
+const PADX = 40, PADY = 30;
+const W = 520 + 2 * PADX, H = 370 + 2 * PADY;
+const project = (lng: number, lat: number) => [(lng - 72.5) * 8.2 + PADX, (54.5 - lat) * 10 + PADY] as const;
 const MAX_ZOOM = 4;
 
 type Feature = { x: number; y: number; kind: 'mtn' | 'water'; name: Record<Locale, string> };
@@ -134,13 +136,13 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '' }:
     <div ref={box} role="region" aria-label={label}
       onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp}
       onDoubleClick={onDoubleClick}
-      className={`relative w-full aspect-[520/370] overflow-hidden rounded-[18px] select-none ${zoomed ? 'cursor-grab' : 'cursor-zoom-in'} ${className}`}
+      className={`relative w-full aspect-[600/430] overflow-hidden rounded-[18px] select-none ${zoomed ? 'cursor-grab' : 'cursor-zoom-in'} ${className}`}
       style={{ touchAction: zoomed ? 'none' : 'pan-y' }}>
       <div className="absolute inset-0 origin-top-left"
         style={{ transform: `translate(${x}%, ${y}%) scale(${z})`, transition: live ? 'none' : 'transform 0.28s ease' }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/maps/china-ink-blue.webp" alt="" draggable={false} className="absolute inset-0 w-full h-full" />
-        <svg viewBox={`0 0 ${W} ${H}`} className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
+        <svg viewBox={`${-PADX} ${-PADY} ${W} ${H}`} className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
           {FEATURES.map((f) => (
             <text key={f.name.en} x={f.x} y={f.y} textAnchor="middle" fill="#3F5F94" stroke="#F5F8FC" strokeWidth={1.8 / q}
               paintOrder="stroke" strokeLinejoin="round" letterSpacing={f.kind === 'mtn' ? 1.1 / q : 0}

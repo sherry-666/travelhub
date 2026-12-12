@@ -1,6 +1,7 @@
 """Home page big map: blue ink-wash China (with Taiwan) on a cool white ground, with a light ink wash on
-neighbouring land and ink waves on the sea, fading out toward the edges. Rendered at 6x the 520x370 frame.
-Projection: x=(lon-72.5)*8.2, y=(54.5-lat)*10."""
+neighbouring land and ink waves on the sea, fading out toward the edges. Rendered at 6x the 600x430 frame
+(China's 520x370 box plus a margin of 40 left/right and 30 top/bottom, so the fade has room).
+Projection: x=(lon-72.5)*8.2+40, y=(54.5-lat)*10+30."""
 import json, math, sys, io
 import numpy as np
 from PIL import Image, ImageFilter
@@ -10,13 +11,15 @@ from shapely.geometry.polygon import orient
 from shapely.ops import unary_union
 
 NE, OUT = sys.argv[1], sys.argv[2]
-W, H, S = 520, 370, 6
+PROX_R, PROX_E = 110, 0.07  # how far the wash and waves reach from China (blur radius, ramp)
+PADX, PADY = 40, 30
+W, H, S = 520 + 2 * PADX, 370 + 2 * PADY, 6
 K = S / 3
 PW, PH = W * S, H * S
 rng = np.random.default_rng(7)
-def proj(x, y): return ((x - 72.5) * 8.2, (54.5 - y) * 10)
+def proj(x, y): return ((x - 72.5) * 8.2 + PADX, (54.5 - y) * 10 + PADY)
 def P(g): return shapely.transform(g, lambda a: [proj(x, y) for x, y in a])
-view = box(64, 12, 145, 58)
+view = box(60, 8, 150, 62)
 
 cs = json.load(open(f"{NE}/countries50.geojson"))
 parts = [shape(f['geometry']) for f in cs['features']
@@ -206,8 +209,8 @@ all_land = np.maximum(m_land, m_oth)
 sea = 1 - blur(all_land, 0.8)
 
 # fade: strongest next to China, gone well before the frame edge
-prox = blur(m_land, 70)
-prox = smooth(0.0, 0.12, prox / (prox.max() + 1e-6))
+prox = blur(m_land, PROX_R)
+prox = smooth(0.0, PROX_E, prox / (prox.max() + 1e-6))
 ea = edge_alpha(0.12)
 ctx = prox * ea
 
