@@ -2,7 +2,7 @@
 // with any shop names or sign text visible on screen, as JSON.
 //
 // Usage (Node 22, no dependencies):
-//   GEMINI_API_KEY=... node pipeline/gemini_video.mjs [youtube-url]
+//   GEMINI_API_KEY=... node pipeline/gemini-job/gemini_video.mjs [youtube-url]
 //
 // Env:
 //   GEMINI_API_KEY  required. Read only from the environment, never printed.

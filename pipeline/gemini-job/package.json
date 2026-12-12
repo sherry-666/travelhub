@@ -1,0 +1,8 @@
+{
+  "name": "gemini-job",
+  "private": true,
+  "type": "module",
+  "description": "One-off job: Gemini reads a public YouTube video and lists its stops. Not part of the website.",
+  "engines": { "node": "22.x" },
+  "scripts": { "start": "node gemini_video.mjs" }
+}
