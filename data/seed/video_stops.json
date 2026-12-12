@@ -1038,5 +1038,174 @@
   "source": "gemini",
   "confidence": 0.8,
   "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-hangzhou-first-time",
+  "poiId": "hangzhou-west-lake",
+  "seq": 1,
+  "startSec": 23,
+  "note": {
+   "en": "Boat ride with Song dynasty tea whisking and an AI robot"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-hangzhou-first-time",
+  "poiId": "hangzhou-changqiao",
+  "seq": 2,
+  "startSec": 624,
+  "note": {
+   "en": "Walks the bridge and learns Yue opera moves from costumed actors"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-hangzhou-first-time",
+  "poiId": "hangzhou-qinghefang",
+  "seq": 3,
+  "startSec": 956,
+  "note": {
+   "en": "Walks the crowded old street"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-hangzhou-first-time",
+  "poiId": "hangzhou-zhu-bingren-bronze-museum",
+  "seq": 4,
+  "startSec": 976,
+  "note": {
+   "en": "Copper art gallery, and a go at hammering a copper plate"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-hangzhou-first-time",
+  "poiId": "hangzhou-longxu-su-stall",
+  "seq": 5,
+  "startSec": 1230,
+  "note": {
+   "en": "Dragon beard candy, and pounding peanut brittle with a big mallet"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-hangzhou-first-time",
+  "poiId": "hangzhou-wangxingji-fans",
+  "seq": 6,
+  "startSec": 1381,
+  "note": {
+   "en": "Learns how fans are made and writes calligraphy on one"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-hangzhou-first-time",
+  "poiId": "hangzhou-hubin-in77",
+  "seq": 7,
+  "startSec": 2559,
+  "note": {
+   "en": "Greets a huge crowd from a balcony and tries staff moves with a Monkey King performer"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-hangzhou-first-time",
+  "poiId": "hangzhou-songcheng",
+  "seq": 8,
+  "startSec": 2853,
+  "note": {
+   "en": "Acrobatics, Hanfu, dancing robots and a water and fire show"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-shenzhen-returns",
+  "poiId": "shenzhen-fistar-robotics-league",
+  "seq": 1,
+  "startSec": 27,
+  "note": {
+   "en": "Humanoid and robot-animal shows, table tennis and a robot fight"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-shenzhen-returns",
+  "poiId": "shenzhen-galaxy-world",
+  "seq": 2,
+  "startSec": 2287,
+  "note": {
+   "en": "Races the humanoid running robot Tiangong over 100 metres"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-shenzhen-returns",
+  "poiId": "shenzhen-heli-eastern-greater-china",
+  "seq": 3,
+  "startSec": 2712,
+  "note": {
+   "en": "Helicopter ride over the city, landing on a rooftop helipad"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-shenzhen-returns",
+  "poiId": "shenzhen-mocaup",
+  "seq": 4,
+  "startSec": 2832,
+  "note": {
+   "en": "Craft exhibits, Xiangyun silk clothing and writing Chinese characters"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "speed-shenzhen-returns",
+  "poiId": "shenzhen-talent-park",
+  "seq": 5,
+  "startSec": 3422,
+  "note": {
+   "en": "A light and water-screen show by the lake welcoming Speed"
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.6,
+  "reviewStatus": "approved"
  }
 ]

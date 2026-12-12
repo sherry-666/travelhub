@@ -182,5 +182,33 @@
   ],
   "tripId": null,
   "status": "published"
+ },
+ {
+  "id": "speed-hangzhou-first-time",
+  "youtubeVideoId": "tu0j963ZnJU",
+  "creatorId": "ishowspeed",
+  "language": "en",
+  "title": "iShowSpeed's First Time in HANGZHOU!",
+  "durationSec": 4923,
+  "publishedAt": "2026-12-08T00:00:00Z",
+  "cityIds": [
+   "hangzhou"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "speed-shenzhen-returns",
+  "youtubeVideoId": "VrLKzmBBnWc",
+  "creatorId": "ishowspeed",
+  "language": "en",
+  "title": "iShowSpeed Returns To SHENZHEN!",
+  "durationSec": 3608,
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "cityIds": [
+   "shenzhen"
+  ],
+  "tripId": null,
+  "status": "published"
  }
 ]

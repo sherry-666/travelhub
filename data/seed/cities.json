@@ -237,5 +237,22 @@
     },
     "bestTime": { "en": "October to May", "es": "De octubre a mayo", "fr": "D’octobre à mai" },
     "daysSuggested": "1–2"
+  },
+  {
+    "id": "hangzhou", "provinceId": "zhejiang", "wikidataId": null, "zh": "杭州", "seal": "杭",
+    "lng": 120.1551, "lat": 30.2741, "zoom": 12, "tint": "#1F4FA8",
+    "name": { "en": "Hangzhou", "es": "Hangzhou", "fr": "Hangzhou" },
+    "tagline": {
+      "en": "West Lake, tea hills and Song dynasty streets.",
+      "es": "El Lago del Oeste, colinas de té y calles de la dinastía Song.",
+      "fr": "Le lac de l’Ouest, des collines de thé et des rues de la dynastie Song."
+    },
+    "intro": {
+      "en": "Hangzhou, the capital of Zhejiang, sits on West Lake, with hills, causeways and tea villages around it. Visitors come for boat rides on the lake, Longjing tea, the old streets around Hefang Street and the Song dynasty shows at Songcheng.",
+      "es": "Hangzhou, capital de Zhejiang, está junto al Lago del Oeste, rodeado de colinas, calzadas y pueblos de té. Los visitantes vienen por los paseos en barca por el lago, el té Longjing, las calles antiguas en torno a la calle Hefang y los espectáculos de la dinastía Song en Songcheng.",
+      "fr": "Hangzhou, capitale du Zhejiang, borde le lac de l’Ouest, entouré de collines, de digues et de villages de thé. On y vient pour les promenades en bateau sur le lac, le thé Longjing, les vieilles rues autour de la rue Hefang et les spectacles de la dynastie Song à Songcheng."
+    },
+    "bestTime": { "en": "March to May, September to November", "es": "De marzo a mayo y de septiembre a noviembre", "fr": "De mars à mai et de septembre à novembre" },
+    "daysSuggested": "2–3"
   }
 ]

@@ -34,5 +34,14 @@
   "tint": "#0F766E",
   "youtubeChannelId": null,
   "bio": "First-impression travel vlogs from Chinese cities."
+ },
+ {
+  "id": "ishowspeed",
+  "name": "IShowSpeed",
+  "language": "en",
+  "initials": "IS",
+  "tint": "#BE123C",
+  "youtubeChannelId": null,
+  "bio": "Livestreams from his trips around China, cut into city recaps on his Live Speedy channel."
  }
 ]

@@ -548,10 +548,11 @@
   ],
   "visitTime": "1 h",
   "summary": {
-   "en": "A bayside park in Nanshan; in the video, Meituan drones drop food orders at a kiosk here. The name is read from the video and not yet confirmed.",
-   "es": "Un parque junto a la bahía en Nanshan; en el vídeo, drones de Meituan entregan pedidos de comida en un quiosco. El nombre se leyó en el vídeo y aún no está confirmado.",
-   "fr": "Un parc au bord de la baie à Nanshan ; dans la vidéo, des drones Meituan livrent des repas à une borne. Le nom lu dans la vidéo n’est pas encore confirmé."
-  }
+   "en": "A bayside park in Nanshan with a lake, walking paths and views of the skyline.",
+   "es": "Un parque junto a la bahía en Nanshan, con un lago, senderos y vistas de los rascacielos.",
+   "fr": "Un parc au bord de la baie à Nanshan, avec un lac, des allées et une vue sur les gratte-ciel."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shenzhen/shenzhen-talent-park-55921189/"
  },
  {
   "id": "shenzhen-fuhua-1st-road",
@@ -2112,5 +2113,339 @@
    "es": "Un hotel construido dentro de una cantera inundada en Sheshan, con habitaciones bajo el agua y un espectáculo de luces en el acantilado por la noche. El nombre se leyó en el vídeo y aún no está confirmado.",
    "fr": "Un hôtel construit dans une carrière inondée à Sheshan, avec des chambres sous l’eau et un spectacle de lumière sur la falaise le soir. Le nom lu dans la vidéo n’est pas encore confirmé."
   }
+ },
+ {
+  "id": "hangzhou-west-lake",
+  "cityId": "hangzhou",
+  "type": "lake",
+  "lat": 30.2741,
+  "lng": 120.1551,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "西湖",
+  "name": {
+   "en": "West Lake",
+   "es": "Lago del Oeste",
+   "fr": "Lac de l’Ouest"
+  },
+  "aliases": [
+   "West Lake",
+   "西湖"
+  ],
+  "visitTime": "Half a day",
+  "summary": {
+   "en": "Hangzhou’s famous lake, ringed by hills, causeways and pagodas, with boats crossing it all day.",
+   "es": "El famoso lago de Hangzhou, rodeado de colinas, calzadas y pagodas, con barcas que lo cruzan todo el día.",
+   "fr": "Le célèbre lac de Hangzhou, entouré de collines, de digues et de pagodes, sillonné de bateaux toute la journée."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/hangzhou/the-west-lake-82922/"
+ },
+ {
+  "id": "hangzhou-changqiao",
+  "cityId": "hangzhou",
+  "type": "landmark",
+  "lat": 30.2741,
+  "lng": 120.1551,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "长桥",
+  "name": {
+   "en": "Changqiao (Long Bridge)",
+   "es": "Changqiao (Puente Largo)",
+   "fr": "Changqiao (Long Pont)"
+  },
+  "aliases": [
+   "Changqiao",
+   "Long Bridge",
+   "长桥",
+   "长桥公园"
+  ],
+  "visitTime": "20 min",
+  "summary": {
+   "en": "A short bridge on the south-east shore of West Lake, next to Changqiao Park.",
+   "es": "Un puente corto en la orilla sureste del Lago del Oeste, junto al parque Changqiao.",
+   "fr": "Un petit pont sur la rive sud-est du lac de l’Ouest, à côté du parc Changqiao."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/hangzhou/changqiao-100652/"
+ },
+ {
+  "id": "hangzhou-qinghefang",
+  "cityId": "hangzhou",
+  "type": "street",
+  "lat": 30.2741,
+  "lng": 120.1551,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "河坊街",
+  "name": {
+   "en": "Hefang Street (Qinghefang)",
+   "es": "Calle Hefang (Qinghefang)",
+   "fr": "Rue Hefang (Qinghefang)"
+  },
+  "aliases": [
+   "Hefang Street",
+   "Qinghefang",
+   "河坊街",
+   "清河坊"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A busy old pedestrian street lined with traditional shops and snack stalls.",
+   "es": "Una concurrida calle peatonal antigua llena de tiendas tradicionales y puestos de comida.",
+   "fr": "Une vieille rue piétonne animée, bordée de boutiques traditionnelles et d’étals de snacks."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/hangzhou/qinghefang-street-97421"
+ },
+ {
+  "id": "hangzhou-zhu-bingren-bronze-museum",
+  "cityId": "hangzhou",
+  "type": "museum",
+  "lat": 30.2741,
+  "lng": 120.1551,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "朱炳仁铜雕艺术博物馆",
+  "name": {
+   "en": "Zhu Bingren Bronze Art Museum",
+   "es": "Museo de Arte en Bronce Zhu Bingren",
+   "fr": "Musée d’art du bronze Zhu Bingren"
+  },
+  "aliases": [
+   "Zhu Bingren Copper",
+   "朱炳仁·铜",
+   "朱炳仁铜雕艺术博物馆"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A museum and gallery of copper and bronze art by the craftsman Zhu Bingren.",
+   "es": "Un museo y galería de arte en cobre y bronce del artesano Zhu Bingren.",
+   "fr": "Un musée et une galerie d’art du cuivre et du bronze de l’artisan Zhu Bingren."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/hangzhou/zhu-bingren-bronze-art-museum-94420/"
+ },
+ {
+  "id": "hangzhou-longxu-su-stall",
+  "cityId": "hangzhou",
+  "type": "restaurant",
+  "lat": 30.2741,
+  "lng": 120.1551,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "龙须酥",
+  "name": {
+   "en": "Dragon Beard Candy Stall",
+   "es": "Puesto de caramelo barba de dragón",
+   "fr": "Stand de barbe de dragon"
+  },
+  "aliases": [
+   "Longxu Su",
+   "龙须酥"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A snack stall that makes dragon beard candy and pounded peanut brittle in front of you. The name is read from the video and not yet confirmed.",
+   "es": "Un puesto que prepara caramelo barba de dragón y crocante de cacahuete machacado delante de ti. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un stand qui prépare devant vous de la barbe de dragon et du croquant aux cacahuètes pilées. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "hangzhou-wangxingji-fans",
+  "cityId": "hangzhou",
+  "type": "shop",
+  "lat": 30.2741,
+  "lng": 120.1551,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "王星记",
+  "name": {
+   "en": "Wangxingji Fans",
+   "es": "Wangxingji Fans",
+   "fr": "Wangxingji Fans"
+  },
+  "aliases": [
+   "Wangxingji",
+   "王星记"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A traditional fan shop where you can see how folding fans are put together. The name is read from the video and not yet confirmed.",
+   "es": "Una tienda de abanicos tradicionales donde se ve cómo se montan los abanicos plegables. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Une boutique d’éventails traditionnels où l’on voit comment on assemble les éventails pliants. Le nom lu dans la vidéo n’est pas encore confirmé."
+  },
+  "tags": [
+   "culture"
+  ]
+ },
+ {
+  "id": "hangzhou-hubin-in77",
+  "cityId": "hangzhou",
+  "type": "shop",
+  "lat": 30.2741,
+  "lng": 120.1551,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "湖滨银泰in77",
+  "name": {
+   "en": "Hubin Yintai in77",
+   "es": "Hubin Yintai in77",
+   "fr": "Hubin Yintai in77"
+  },
+  "aliases": [
+   "in77",
+   "Hubin Yintai",
+   "湖滨银泰in77"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A large open-air shopping area near the east shore of West Lake. The name is read from the video and not yet confirmed.",
+   "es": "Una gran zona comercial al aire libre cerca de la orilla este del Lago del Oeste. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un grand espace commercial en plein air près de la rive est du lac de l’Ouest. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "hangzhou-songcheng",
+  "cityId": "hangzhou",
+  "type": "show",
+  "lat": 30.2741,
+  "lng": 120.1551,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "杭州宋城",
+  "name": {
+   "en": "Hangzhou Songcheng",
+   "es": "Songcheng de Hangzhou",
+   "fr": "Songcheng de Hangzhou"
+  },
+  "aliases": [
+   "Songcheng",
+   "Hangzhou Songcheng Park",
+   "杭州宋城"
+  ],
+  "visitTime": "Half a day",
+  "summary": {
+   "en": "A Song dynasty theme park with street performances, costumes to try on and evening shows.",
+   "es": "Un parque temático de la dinastía Song con espectáculos callejeros, trajes para probarse y funciones por la noche.",
+   "fr": "Un parc à thème de la dynastie Song, avec spectacles de rue, costumes à essayer et spectacles le soir."
+  },
+  "tags": [
+   "culture"
+  ],
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/hangzhou/hangzhou-songcheng-park-10558619/"
+ },
+ {
+  "id": "shenzhen-fistar-robotics-league",
+  "cityId": "shenzhen",
+  "type": "venue",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "华明星机器人俱乐部",
+  "name": {
+   "en": "Fistar Robotics League (FRL)",
+   "es": "Fistar Robotics League (FRL)",
+   "fr": "Fistar Robotics League (FRL)"
+  },
+  "aliases": [
+   "FRL",
+   "Fistar Robotics League",
+   "华明星机器人俱乐部"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A robot club with humanoid and robot-animal shows, games and robot fights. The name is read from the video and not yet confirmed.",
+   "es": "Un club de robots con espectáculos de humanoides y animales robot, juegos y combates de robots. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un club de robots avec des spectacles d’humanoïdes et d’animaux robots, des jeux et des combats de robots. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "shenzhen-galaxy-world",
+  "cityId": "shenzhen",
+  "type": "neighborhood",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "星河WORLD",
+  "name": {
+   "en": "Galaxy WORLD",
+   "es": "Galaxy WORLD",
+   "fr": "Galaxy WORLD"
+  },
+  "aliases": [
+   "Galaxy World",
+   "星河WORLD"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A shopping and office complex; in the video, Speed races a running robot on an outdoor track here. The name is read from the video and not yet confirmed.",
+   "es": "Un complejo de tiendas y oficinas; en el vídeo, Speed corre contra un robot en una pista al aire libre. El nombre se leyó en el vídeo y aún no está confirmado.",
+   "fr": "Un complexe de commerces et de bureaux ; dans la vidéo, Speed fait la course contre un robot sur une piste en plein air. Le nom lu dans la vidéo n’est pas encore confirmé."
+  }
+ },
+ {
+  "id": "shenzhen-heli-eastern-greater-china",
+  "cityId": "shenzhen",
+  "type": "transport",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "东部通航（大中华金融中心）",
+  "name": {
+   "en": "Heli-Eastern helicopter base (Greater China Finance Centre)",
+   "es": "Base de helicópteros Heli-Eastern (Greater China Finance Centre)",
+   "fr": "Base d’hélicoptères Heli-Eastern (Greater China Finance Centre)"
+  },
+  "aliases": [
+   "Heli-Eastern",
+   "东部通航",
+   "大中华金融中心"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "Sightseeing helicopter flights over Shenzhen, from a helipad on the roof of the Greater China Finance Centre.",
+   "es": "Vuelos turísticos en helicóptero sobre Shenzhen, desde un helipuerto en la azotea del Greater China Finance Centre.",
+   "fr": "Des vols touristiques en hélicoptère au-dessus de Shenzhen, depuis une hélisurface sur le toit du Greater China Finance Centre."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shenzhen/heli-eastern-118822794/"
+ },
+ {
+  "id": "shenzhen-mocaup",
+  "cityId": "shenzhen",
+  "type": "museum",
+  "lat": 22.5431,
+  "lng": 114.0579,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "深圳市当代艺术与城市规划馆",
+  "name": {
+   "en": "Shenzhen Museum of Contemporary Art and Urban Planning",
+   "es": "Museo de Arte Contemporáneo y Planificación Urbana de Shenzhen",
+   "fr": "Musée d’art contemporain et d’urbanisme de Shenzhen"
+  },
+  "aliases": [
+   "MOCAUP",
+   "深圳市当代艺术与城市规划馆"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A museum of contemporary art and city planning in Futian.",
+   "es": "Un museo de arte contemporáneo y planificación urbana en Futian.",
+   "fr": "Un musée d’art contemporain et d’urbanisme à Futian."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shenzhen/shenzhen-museum-of-contemporary-art-and-urban-planning-31671068/"
  }
 ]

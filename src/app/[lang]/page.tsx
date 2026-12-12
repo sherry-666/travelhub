@@ -42,9 +42,6 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
           {heroCity && (
             <Link href={href(lang, `/city/${heroCity.id}`)} className="h-12 px-6 inline-flex items-center rounded-full bg-cobalt text-white font-semibold no-underline hover:bg-cobalt-dark hover:text-white">{fmt(d.home.explore, { city: tr(heroCity.name, lang) })}</Link>
           )}
-          {latest && (
-            <Link href={href(lang, `/video/${latest.id}`)} className="h-12 px-6 inline-flex items-center rounded-full border-2 border-cobalt text-cobalt font-semibold no-underline hover:bg-line-soft">{d.home.watch}</Link>
-          )}
         </div>
       </section>
 
