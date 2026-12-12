@@ -1,4 +1,4 @@
-# Luxian (路线) — China travel MVP
+# Go China — China travel MVP
 
 A website for foreign travelers planning a trip to China. Each city has a guide, its
 sights, and YouTubers' travel videos. Every video is mapped stop by stop, and each

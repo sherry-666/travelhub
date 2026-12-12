@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import { LogoMark } from '@/components/Logo';
 import { usePathname } from 'next/navigation';
 import type { Dict } from '@/lib/i18n';
 import { LOCALES, type Locale } from '@/lib/types';
@@ -14,9 +15,9 @@ export function Header({ lang, d, langNames }: { lang: Locale; d: Dict['nav']; l
   return (
     <header className="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-line">
       <div className="mx-auto max-w-[1280px] px-6 h-[72px] flex items-center gap-6">
-        <Link href={`/${lang}`} className="flex items-center gap-2.5 no-underline text-ink shrink-0" aria-label="Luxian home">
-          <span aria-hidden="true" className="w-9 h-9 rounded-[10px] bg-cobalt text-white flex items-center justify-center font-hanzi text-lg">路</span>
-          <span className="font-serif text-2xl">Luxian</span>
+        <Link href={`/${lang}`} className="flex items-center gap-2.5 no-underline text-ink shrink-0" aria-label="Go China home">
+          <LogoMark />
+          <span className="font-serif text-2xl">Go China</span>
         </Link>
         <nav aria-label="Main" className="hidden md:flex items-center gap-1">
           {links.map((l) => {

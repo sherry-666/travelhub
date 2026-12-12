@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: LayoutProps<'/[lang]'>): Prom
   const { lang } = await params;
   const d = getDict(isLocale(lang) ? lang : 'en');
   return {
-    title: { default: `Luxian · ${d.home.title}`, template: '%s · Luxian' },
+    title: { default: `Go China · ${d.home.title}`, template: '%s · Go China' },
     description: d.home.lede,
     alternates: { languages: Object.fromEntries(LOCALES.map((l) => [l, `/${l}`])) },
   };
