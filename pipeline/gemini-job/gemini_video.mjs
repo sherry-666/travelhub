@@ -6,6 +6,9 @@
 //
 // Env:
 //   GEMINI_API_KEY  required. Read only from the environment, never printed.
+//   VIDEO_URLS      optional, comma-separated list of videos to read in one run
+//                   (two at a time). Each result is printed as numbered base64 chunks
+//                   so long logs can be put back together.
 //   VIDEO_URL       the video to read when no URL argument is given. With neither,
 //                   nothing is sent, so a redeploy of the Railway job never re-runs
 //                   (and re-pays for) the last video by itself.
@@ -19,13 +22,14 @@
 // separate from the website, so visitors can never trigger a Gemini call.
 // Gemini reads the video from YouTube itself; nothing is downloaded here.
 
+const batch = (process.env.VIDEO_URLS || "").split(",").map((s) => s.trim()).filter(Boolean);
 const url = process.argv[2] || process.env.VIDEO_URL;
 const model = process.env.GEMINI_MODEL || "gemini-3.8-flash";
 const mediaResolution = process.env.MEDIA_RESOLUTION || "MEDIA_RESOLUTION_LOW";
 const hints = (process.env.HINT_TIMES || "").split(",").map((s) => s.trim()).filter(Boolean);
 const key = process.env.GEMINI_API_KEY;
 
-if (!url) {
+if (!url && !batch.length) {
   console.log("No video given (set VIDEO_URL or pass a URL); nothing was sent to Gemini.");
   process.exit(0);
 }
@@ -35,10 +39,10 @@ if (!key) {
   process.exit(0);
 }
 
-const prompt = `This is a travel food video filmed in China. List every place the creators stop at, in video order.
+const prompt = `This is a travel video filmed in China. List every place the creators stop at, in video order.
 For each stop give:
 - start: the timestamp (mm:ss) when they arrive or the place first appears
-- kind: one of cafe, restaurant, street_food, market, shop, sight, street, hotel, other
+- kind: one of cafe, restaurant, street_food, market, shop, sight, nature, street, hotel, transport, other
 - shop_name_zh: the shop or place name exactly as written on any sign, menu, receipt or storefront on screen (Chinese characters), or null if none is readable
 - shop_name_en: an English rendering of that name, or null
 - sign_text: any other readable text that helps locate it (street names, address plates, landmarks, brand names), or null
@@ -48,7 +52,7 @@ For each stop give:
 - seen_at: the timestamps (mm:ss) of the frames where you read the name or sign
 ${hints.length ? `Look especially closely at the frames around ${hints.join(", ")} for storefront signs, door plates and menus.` : "Look closely at storefront signs, door plates and menus."}
 Do not invent names. If no name is readable, use null and name_confidence "none".
-Also give city (the city where the video takes place) and notes (anything uncertain).`;
+Also give city (the main city or cities, comma-separated if several), and for each stop city_here (the city or county of that stop if you can tell, else null), and notes (anything uncertain).`;
 
 const schema = {
   type: "OBJECT",
@@ -65,6 +69,7 @@ const schema = {
           shop_name_en: { type: "STRING", nullable: true },
           sign_text: { type: "STRING", nullable: true },
           spoken_clues: { type: "STRING", nullable: true },
+          city_here: { type: "STRING", nullable: true },
           what_happens: { type: "STRING" },
           name_confidence: { type: "STRING", enum: ["high", "medium", "low", "none"] },
           seen_at: { type: "ARRAY", items: { type: "STRING" } },
@@ -77,74 +82,81 @@ const schema = {
   required: ["city", "stops"],
 };
 
-const body = {
-  contents: [
-    {
-      parts: [
-        { file_data: { file_uri: url } },
-        { text: prompt },
-      ],
-    },
-  ],
-  generationConfig: {
+async function readVideo(videoUrl) {
+  const body = {
+    contents: [{ parts: [{ file_data: { file_uri: videoUrl } }, { text: prompt }] }],
+    generationConfig: { mediaResolution, responseMimeType: "application/json", responseSchema: schema },
+  };
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+  const started = Date.now();
+  let res;
+  try {
+    res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(15 * 60 * 1000),
+    });
+  } catch (e) {
+    return { video: videoUrl, error: `Request failed before a response: ${e?.name || "Error"} ${e?.message || ""}` };
+  }
+  const text = await res.text();
+  let data;
+  try {
+    data = JSON.parse(text);
+  } catch {
+    data = null;
+  }
+  if (!res.ok) {
+    // Error bodies from the API carry no key, but trim them anyway.
+    return { video: videoUrl, error: `Gemini returned HTTP ${res.status}: ${(data?.error?.message || text).slice(0, 1500)}` };
+  }
+  const cand = data?.candidates?.[0];
+  const out = (cand?.content?.parts || []).map((p) => p.text || "").join("");
+  let parsed = null;
+  try {
+    parsed = JSON.parse(out);
+  } catch {
+    /* keep raw text */
+  }
+  return {
+    video: videoUrl,
+    model: data?.modelVersion || model,
     mediaResolution,
-    responseMimeType: "application/json",
-    responseSchema: schema,
-  },
-};
-
-const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
-const started = Date.now();
-let res;
-try {
-  res = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-    body: JSON.stringify(body),
-    signal: AbortSignal.timeout(15 * 60 * 1000),
-  });
-} catch (e) {
-  console.log(`Request failed before a response: ${e?.name || "Error"} ${e?.message || ""}`);
-  process.exit(0);
+    seconds: Math.round((Date.now() - started) / 1000),
+    finishReason: cand?.finishReason,
+    usage: data?.usageMetadata,
+    result: parsed ?? out,
+  };
 }
 
-const text = await res.text();
-let data;
-try {
-  data = JSON.parse(text);
-} catch {
-  data = null;
+if (!batch.length) {
+  const r = await readVideo(url);
+  if (r.error) {
+    console.log(r.error);
+    process.exit(0);
+  }
+  console.log("===GEMINI_RESULT_START===");
+  console.log(JSON.stringify(r, null, 1));
+  console.log("===GEMINI_RESULT_END===");
+} else {
+  // Batch: print each result as numbered base64 chunks, since log lines can be
+  // cut or reordered. Reassemble by video number and chunk number.
+  const printChunks = (i, r) => {
+    const b64 = Buffer.from(JSON.stringify(r)).toString("base64");
+    const size = 1500;
+    const n = Math.ceil(b64.length / size);
+    for (let k = 0; k < n; k++) console.log(`GEMINI_CHUNK v${i} ${k + 1}/${n} ${b64.slice(k * size, (k + 1) * size)}`);
+    console.log(`GEMINI_DONE v${i} ${r.video} ${r.error ? "error" : "ok"} prompt=${r.usage?.promptTokenCount ?? "-"} out=${r.usage?.candidatesTokenCount ?? "-"}`);
+  };
+  let next = 0;
+  const worker = async () => {
+    while (next < batch.length) {
+      const i = next++;
+      console.log(`GEMINI_START v${i} ${batch[i]}`);
+      printChunks(i, await readVideo(batch[i]));
+    }
+  };
+  await Promise.all([worker(), worker()]);
+  console.log("GEMINI_BATCH_END");
 }
-
-if (!res.ok) {
-  // Error bodies from the API carry no key, but trim them anyway.
-  console.log(`Gemini returned HTTP ${res.status}: ${(data?.error?.message || text).slice(0, 1500)}`);
-  process.exit(0);
-}
-
-const cand = data?.candidates?.[0];
-const out = (cand?.content?.parts || []).map((p) => p.text || "").join("");
-let parsed = null;
-try {
-  parsed = JSON.parse(out);
-} catch {
-  /* keep raw text */
-}
-
-console.log("===GEMINI_RESULT_START===");
-console.log(
-  JSON.stringify(
-    {
-      video: url,
-      model: data?.modelVersion || model,
-      mediaResolution,
-      seconds: Math.round((Date.now() - started) / 1000),
-      finishReason: cand?.finishReason,
-      usage: data?.usageMetadata,
-      result: parsed ?? out,
-    },
-    null,
-    1,
-  ),
-);
-console.log("===GEMINI_RESULT_END===");
