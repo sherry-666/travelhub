@@ -24,7 +24,7 @@ const en = {
     legendFresh: 'Uploaded in the last 24 hours', legendWeek: 'Earlier this week', legendTrip: 'Trip in progress',
     zoomIn: 'Zoom in', zoomOut: 'Zoom out', zoomReset: 'Show all of China',
     watchRoute: 'Watch route', openGuide: 'Open city guide',
-    justUploaded: 'Just uploaded', justUploadedSub: 'The newest mapped videos, newest first.', seeAll: 'See all routes',
+    justUploaded: 'Just uploaded', justUploadedSub: 'The newest mapped videos, newest first.',
     showOnMap: 'Show on map', startCity: 'Start with a city', allDestinations: 'All destinations',
   },
   common: {
@@ -58,7 +58,6 @@ const en = {
   },
   lists: {
     destinationsTitle: 'Destinations', destinationsSub: 'Five cities to start with. More provinces are planned.',
-    routesTitle: 'All mapped routes', routesSub: 'Every video, with its stops checked against the map.',
     creatorsTitle: 'Creators', creatorsSub: 'The travelers whose videos are mapped here.',
     searchTitle: 'Search', searchNone: 'Nothing found for “{q}”.', searchHint: 'Try a city, a sight or a creator name.',
     filterLang: 'Video language', filterCity: 'City',
@@ -79,7 +78,7 @@ const es: Dict = {
     legendFresh: 'Subido en las últimas 24 horas', legendWeek: 'Esta semana', legendTrip: 'Viaje en curso',
     zoomIn: 'Acercar', zoomOut: 'Alejar', zoomReset: 'Ver toda China',
     watchRoute: 'Ver ruta', openGuide: 'Abrir guía',
-    justUploaded: 'Recién subidos', justUploadedSub: 'Los vídeos mapeados más nuevos.', seeAll: 'Ver todas las rutas',
+    justUploaded: 'Recién subidos', justUploadedSub: 'Los vídeos mapeados más nuevos.',
     showOnMap: 'Ver en el mapa', startCity: 'Empieza por una ciudad', allDestinations: 'Todos los destinos',
   },
   common: {
@@ -113,7 +112,6 @@ const es: Dict = {
   },
   lists: {
     destinationsTitle: 'Destinos', destinationsSub: 'Cinco ciudades para empezar. Hay más provincias previstas.',
-    routesTitle: 'Todas las rutas', routesSub: 'Cada vídeo, con sus paradas revisadas en el mapa.',
     creatorsTitle: 'Creadores', creatorsSub: 'Los viajeros cuyos vídeos están mapeados aquí.',
     searchTitle: 'Buscar', searchNone: 'No hay resultados para «{q}».', searchHint: 'Prueba con una ciudad, un lugar o un creador.',
     filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
@@ -133,7 +131,7 @@ const fr: Dict = {
     legendFresh: 'Publié ces dernières 24 h', legendWeek: 'Plus tôt cette semaine', legendTrip: 'Voyage en cours',
     zoomIn: 'Zoomer', zoomOut: 'Dézoomer', zoomReset: 'Voir toute la Chine',
     watchRoute: 'Voir l’itinéraire', openGuide: 'Ouvrir le guide',
-    justUploaded: 'Tout juste publiées', justUploadedSub: 'Les vidéos cartographiées les plus récentes.', seeAll: 'Tous les itinéraires',
+    justUploaded: 'Tout juste publiées', justUploadedSub: 'Les vidéos cartographiées les plus récentes.',
     showOnMap: 'Voir sur la carte', startCity: 'Commencer par une ville', allDestinations: 'Toutes les destinations',
   },
   common: {
@@ -167,7 +165,6 @@ const fr: Dict = {
   },
   lists: {
     destinationsTitle: 'Destinations', destinationsSub: 'Cinq villes pour commencer. D’autres provinces sont prévues.',
-    routesTitle: 'Tous les itinéraires', routesSub: 'Chaque vidéo, avec ses étapes vérifiées sur la carte.',
     creatorsTitle: 'Créateurs', creatorsSub: 'Les voyageurs dont les vidéos sont cartographiées ici.',
     searchTitle: 'Recherche', searchNone: 'Aucun résultat pour « {q} ».', searchHint: 'Essayez une ville, un site ou un créateur.',
     filterLang: 'Langue de la vidéo', filterCity: 'Ville',

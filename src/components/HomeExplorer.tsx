@@ -109,7 +109,6 @@ export function HomeExplorer({ d, lang, recent, newest, cities }: {
             <h2 id="new-title" className="font-serif text-3xl">{d.home.justUploaded}</h2>
             <p className="text-muted">{d.home.justUploadedSub}</p>
           </div>
-          <Link href={newest[0]?.href.replace(/\/video\/.*/, '/routes') ?? '#'} className="font-semibold">{d.home.seeAll} →</Link>
         </div>
         <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
           {newest.map((v) => (

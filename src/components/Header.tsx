@@ -9,7 +9,6 @@ export function Header({ lang, d, langNames }: { lang: Locale; d: Dict['nav']; l
   const rest = pathname.replace(/^\/(en|es|fr)(?=\/|$)/, '');
   const links = [
     { href: `/${lang}/destinations`, label: d.destinations, match: ['/destinations', '/city', '/sight'] },
-    { href: `/${lang}/routes`, label: d.routes, match: ['/routes', '/video'] },
     { href: `/${lang}/creators`, label: d.creators, match: ['/creators', '/creator'] },
   ];
   return (

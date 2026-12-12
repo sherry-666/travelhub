@@ -29,7 +29,7 @@ Production build: `npm run build && npm start`.
 | Sight guide: summary, map, videos that stop here (jump to the second) | `/en/sight/panda-base` |
 | Video route: player synced with the map, stop list, previous/next | `/en/video/lena-chengdu-48-hours` |
 | Creator footprint: all places, colored by trip | `/en/creator/lena-on-the-line` |
-| All routes, creators, search (matches English, Spanish, French and Chinese names) | `/en/routes`, `/en/creators`, `/en/search?q=panda` |
+| Creators, search (matches English, Spanish, French and Chinese names) | `/en/creators`, `/en/search?q=panda` |
 
 Sample videos have no YouTube id, so the video page runs a simulated timeline (play,
 10× / 30×, scrub) to show the map following along. When a video has a real

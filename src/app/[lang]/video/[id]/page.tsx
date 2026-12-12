@@ -32,7 +32,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
       <nav aria-label="Breadcrumb" className="text-sm text-muted">
-        <Link href={href(lang, '/routes')}>{d.nav.routes}</Link> / {v.cityIds.map((cid, i) => (
+        <Link href={href(lang, '/destinations')}>{d.nav.destinations}</Link> / {v.cityIds.map((cid, i) => (
           <span key={cid}>{i > 0 && ' · '}<Link href={href(lang, `/city/${cid}`)}>{tr(getCity(cid)?.name, lang)}</Link></span>
         ))}
       </nav>
