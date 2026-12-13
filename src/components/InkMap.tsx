@@ -229,7 +229,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
           const [px, py] = project(p.lng, p.lat);
           const size = p.size ?? 16;
           return (
-            <button key={p.id} type="button" className="lx-marker absolute" aria-label={p.ariaLabel} aria-current={p.active || undefined}
+            <button key={p.id} type="button" className="lx-marker lx-ink absolute" aria-label={p.ariaLabel} aria-current={p.active || undefined}
               onClick={(e) => { e.stopPropagation(); if (!moved.current) onPointClick?.(p.id); }}
               style={{ left: `${px / W * 100}%`, top: `${py / H * 100}%`, transform: `translate(-50%, -50%) scale(${1 / z})`, zIndex: p.active ? 2 : 1 }}>
               {p.pulse && <>
