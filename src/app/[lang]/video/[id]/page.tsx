@@ -47,7 +47,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
         {tags.length > 0 && <TagIcons tags={tags} labels={d.tags} size={34} />}
         <div className="flex flex-wrap items-center gap-3 text-[15px] text-muted">
           <Link href={href(lang, `/creator/${c.id}`)} className="flex items-center gap-2 no-underline text-ink font-semibold hover:underline">
-            <Avatar initials={c.initials} tint={c.tint} size={36} />{c.name}
+            <Avatar initials={c.initials} tint={c.tint} src={c.avatar} size={36} />{c.name}
           </Link>
           <span>· {v.language.toUpperCase()}</span>
           <span>· {fmt(d.common.stops, { n: stops.length })}</span>

@@ -103,7 +103,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
             {who.map(({ cr, videos: nv, places, tags }) => (
               <li key={cr.id}>
                 <Link href={href(lang, `/creator/${cr.id}`)} className="flex items-center gap-3 h-full bg-white border border-line rounded-[22px] p-4 no-underline text-ink hover:border-mist">
-                  <Avatar initials={cr.initials} tint={cr.tint} size={48} />
+                  <Avatar initials={cr.initials} tint={cr.tint} src={cr.avatar} size={48} />
                   <span className="flex flex-col gap-1 min-w-0">
                     <span className="font-semibold text-[17px]">{cr.name}</span>
                     <span className="text-[13px] text-muted">{fmt(d.city.creatorVideos, { n: nv })} · {fmt(d.city.creatorPlaces, { n: places })}</span>

@@ -42,7 +42,12 @@ export function VideoCard({ v, d, badge, action }: { v: VideoCardData; d: Dict; 
   );
 }
 
-export function Avatar({ initials, tint, size = 44 }: { initials: string; tint: string; size?: number }) {
+export function Avatar({ initials, tint, src, size = 44 }: { initials: string; tint: string; src?: string; size?: number }) {
+  if (src) {
+    // eslint-disable-next-line @next/next/no-img-element
+    return <img src={src} alt="" aria-hidden="true" width={size} height={size} loading="lazy"
+      className="shrink-0 rounded-full object-cover" style={{ width: size, height: size, background: tint }} />;
+  }
   return (
     <span aria-hidden="true" className="shrink-0 rounded-full text-white flex items-center justify-center font-bold"
       style={{ width: size, height: size, background: tint, fontSize: size * 0.32 }}>{initials}</span>

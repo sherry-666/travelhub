@@ -2,7 +2,7 @@
 import type { Locale, Tag } from './types';
 
 export type VideoCardData = {
-  id: string; title: string; href: string; creatorName: string; creatorHref: string; initials: string; tint: string;
+  id: string; title: string; href: string; creatorName: string; creatorHref: string; initials: string; tint: string; avatar?: string;
   cityLabel: string; lang: Locale; durationSec: number; stopCount: number; publishedAt: string;
   thumbPts: string; youtubeVideoId: string | null; sample: boolean; tags: Tag[];
 };

@@ -35,6 +35,8 @@ export interface Poi {
 export interface Creator {
   id: string; name: string; language: Locale; initials: string; tint: string;
   youtubeChannelId: string | null; bio: string; sample?: boolean;
+  /** Profile picture from their YouTube channel, served from public/ (e.g. /creators/ludwig.jpg). */
+  avatar?: string;
 }
 
 export interface Trip { id: string; creatorId: string; name: I18nText; inProgress: boolean; color: string }

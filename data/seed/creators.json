@@ -1,6 +1,7 @@
 [
  {
   "id": "blondie-in-china",
+  "avatar": "/creators/blondie-in-china.jpg",
   "name": "Blondie in China",
   "language": "en",
   "initials": "BC",
@@ -10,6 +11,7 @@
  },
  {
   "id": "the-food-ranger",
+  "avatar": "/creators/the-food-ranger.jpg",
   "name": "The Food Ranger",
   "language": "en",
   "initials": "FR",
@@ -19,6 +21,7 @@
  },
  {
   "id": "jetlag-warriors",
+  "avatar": "/creators/jetlag-warriors.jpg",
   "name": "JetLag Warriors",
   "language": "en",
   "initials": "JW",
@@ -28,6 +31,7 @@
  },
  {
   "id": "ken-abroad",
+  "avatar": "/creators/ken-abroad.jpg",
   "name": "Ken Abroad",
   "language": "en",
   "initials": "KA",
@@ -37,6 +41,7 @@
  },
  {
   "id": "ishowspeed",
+  "avatar": "/creators/ishowspeed.jpg",
   "name": "IShowSpeed",
   "language": "en",
   "initials": "IS",
@@ -46,6 +51,7 @@
  },
  {
   "id": "flora-and-note",
+  "avatar": "/creators/flora-and-note.jpg",
   "name": "Flora and Note",
   "language": "en",
   "initials": "FN",
@@ -55,6 +61,7 @@
  },
  {
   "id": "ludwig",
+  "avatar": "/creators/ludwig.jpg",
   "name": "Ludwig",
   "language": "en",
   "initials": "LU",

@@ -38,7 +38,7 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-10">
       <nav aria-label="Breadcrumb" className="text-sm text-muted"><Link href={href(lang, '/creators')}>{d.nav.creators}</Link> / {c.name}</nav>
       <header className="flex flex-wrap items-center gap-5">
-        <Avatar initials={c.initials} tint={c.tint} size={84} />
+        <Avatar initials={c.initials} tint={c.tint} src={c.avatar} size={84} />
         <div className="flex flex-col gap-1.5 min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-3"><h1 className="font-serif text-[40px] leading-none">{c.name}</h1>{c.sample && <SampleTag d={d} />}</div>
           <p className="text-muted max-w-[70ch]">{c.bio}</p>

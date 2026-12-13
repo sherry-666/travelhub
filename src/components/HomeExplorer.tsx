@@ -61,7 +61,7 @@ export function HomeExplorer({ d, lang, recent, newest }: {
 
         {sel && (
           <div className="flex flex-wrap items-center gap-4 bg-white border border-line rounded-[18px] p-3">
-            <Avatar initials={sel.card.initials} tint={sel.card.tint} />
+            <Avatar initials={sel.card.initials} tint={sel.card.tint} src={sel.card.avatar} />
             <div className="min-w-0 flex-1">
               <p className="font-semibold leading-snug">{sel.card.title}</p>
               <p className="text-[13px] text-muted">{sel.card.creatorName} · {sel.placeName} · <Ago iso={sel.card.publishedAt} t={labels} /></p>

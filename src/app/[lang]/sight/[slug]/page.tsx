@@ -89,7 +89,7 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
               return (
                 <li key={video.id}>
                   <Link href={href(lang, `/video/${video.id}?t=${t}`)} className="flex items-center gap-4 bg-white border border-line rounded-[22px] p-4 no-underline text-ink hover:border-mist">
-                    <Avatar initials={c.initials} tint={c.tint} />
+                    <Avatar initials={c.initials} tint={c.tint} src={c.avatar} />
                     <span className="min-w-0 flex-1">
                       <span className="block font-semibold leading-snug">{video.title}</span>
                       <span className="flex items-center gap-2 text-[13px] text-muted mt-0.5">{c.name} · {video.language.toUpperCase()}<TagIcons tags={tagsOf(getRoute(video.id).map((s) => s.poi))} labels={d.tags} size={22} /></span>
@@ -110,7 +110,7 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
             {creators.map(({ c, n }) => (
               <li key={c.id}>
                 <Link href={href(lang, `/creator/${c.id}`)} className="flex items-center gap-2 h-12 pl-1.5 pr-4 bg-white border border-line rounded-full no-underline text-ink font-semibold hover:border-mist">
-                  <Avatar initials={c.initials} tint={c.tint} size={36} />{c.name}<span className="text-[13px] font-normal text-muted">{fmt(d.city.creatorVideos, { n })}</span>
+                  <Avatar initials={c.initials} tint={c.tint} src={c.avatar} size={36} />{c.name}<span className="text-[13px] font-normal text-muted">{fmt(d.city.creatorVideos, { n })}</span>
                 </Link>
               </li>
             ))}

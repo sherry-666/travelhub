@@ -24,7 +24,7 @@ export default async function CreatorsPage({ params }: PageProps<'/[lang]/creato
           return (
             <li key={c.id}>
               <Link href={href(lang, `/creator/${c.id}`)} className="flex gap-4 h-full bg-white border border-line rounded-[22px] p-5 no-underline text-ink hover:border-mist">
-                <Avatar initials={c.initials} tint={c.tint} size={56} />
+                <Avatar initials={c.initials} tint={c.tint} src={c.avatar} size={56} />
                 <span className="flex flex-col gap-1 min-w-0">
                   <span className="flex flex-wrap items-center gap-2"><span className="font-serif text-xl">{c.name}</span>{c.sample && <SampleTag d={d} />}</span>
                   <span className="text-[14px] text-muted line-clamp-2">{c.bio}</span>
