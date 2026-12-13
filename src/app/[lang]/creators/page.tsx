@@ -2,16 +2,21 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Avatar, SampleTag } from '@/components/VideoCard';
-import { getCreators, getFootprint, getVideosByCreator } from '@/lib/data';
+import { getCreators, getFootprint, getVideosByCreator, loadData } from '@/lib/data';
 import { fmt, getDict, href, isLocale } from '@/lib/i18n';
+
+// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/creators'>): Promise<Metadata> {
   const { lang } = await params;
+  await loadData();
   return { title: getDict(isLocale(lang) ? lang : 'en').lists.creatorsTitle };
 }
 
 export default async function CreatorsPage({ params }: PageProps<'/[lang]/creators'>) {
   const { lang } = await params;
+  await loadData();
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
   return (

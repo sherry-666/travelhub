@@ -6,16 +6,21 @@ import { Avatar, SampleTag } from '@/components/VideoCard';
 import { LangTag } from '@/components/LangTag';
 import { TagIcons } from '@/components/TagIcons';
 import { isApprox, isNear, poiTags, tagsOf } from '@/lib/tags';
-import { getCity, getCreator, getPoi, getPois, getPoisByCity, getRoute, getVideosAtPoi } from '@/lib/data';
+import { getCity, getCreator, getPoi, getPois, getPoisByCity, getRoute, getVideosAtPoi, loadData } from '@/lib/data';
 import { fmt, getDict, href, isFallback, isLocale, mmss, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
 
-export function generateStaticParams() {
+// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+export const revalidate = 3600;
+
+export async function generateStaticParams() {
+  await loadData();
   return LOCALES.flatMap((lang) => getPois().map((p) => ({ lang, slug: p.id })));
 }
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/sight/[slug]'>): Promise<Metadata> {
   const { lang, slug } = await params;
+  await loadData();
   const p = getPoi(slug);
   if (!p || !isLocale(lang)) return {};
   return { title: tr(p.name, lang), description: tr(p.summary, lang) };
@@ -23,6 +28,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/sight/[slu
 
 export default async function SightPage({ params }: PageProps<'/[lang]/sight/[slug]'>) {
   const { lang, slug } = await params;
+  await loadData();
   const p = getPoi(slug);
   if (!p || !isLocale(lang)) notFound();
   const d = getDict(lang);

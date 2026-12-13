@@ -5,18 +5,23 @@ import { FootprintMap } from '@/components/FootprintMap';
 import { VideoGrid } from '@/components/VideoGrid';
 import { Avatar, SampleTag } from '@/components/VideoCard';
 import { videoCard } from '@/lib/cards';
-import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosByCreator } from '@/lib/data';
+import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosByCreator, loadData } from '@/lib/data';
 import { isApprox } from '@/lib/tags';
 import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
+// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+export const revalidate = 3600;
+
 export async function generateMetadata({ params }: PageProps<'/[lang]/creator/[slug]'>): Promise<Metadata> {
   const { slug } = await params;
+  await loadData();
   const c = getCreator(slug);
   return c ? { title: c.name } : {};
 }
 
 export default async function CreatorPage({ params, searchParams }: PageProps<'/[lang]/creator/[slug]'>) {
   const { lang, slug } = await params;
+  await loadData();
   const c = getCreator(slug);
   if (!c || !isLocale(lang)) notFound();
   const d = getDict(lang);

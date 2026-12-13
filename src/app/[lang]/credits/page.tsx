@@ -3,16 +3,21 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { PhotoCredit } from '@/components/PhotoCredit';
 import { allCityImages, commonsPage } from '@/lib/cityImages';
-import { getCities } from '@/lib/data';
+import { getCities, loadData } from '@/lib/data';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
+
+// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/credits'>): Promise<Metadata> {
   const { lang } = await params;
+  await loadData();
   return { title: getDict(isLocale(lang) ? lang : 'en').photos.creditsTitle };
 }
 
 export default async function CreditsPage({ params }: PageProps<'/[lang]/credits'>) {
   const { lang } = await params;
+  await loadData();
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
   const imgs = new Map(allCityImages());

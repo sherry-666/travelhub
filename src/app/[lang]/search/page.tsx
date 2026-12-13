@@ -2,12 +2,16 @@ import type { Metadata } from 'next';
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 import { SearchResults, type SearchItem } from '@/components/SearchResults';
-import { getCities, getCity, getCreator, getCreators, getPois, getVideos } from '@/lib/data';
+import { getCities, getCity, getCreator, getCreators, getPois, getVideos, loadData } from '@/lib/data';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
 
+// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+export const revalidate = 3600;
+
 export async function generateMetadata({ params }: PageProps<'/[lang]/search'>): Promise<Metadata> {
   const { lang } = await params;
+  await loadData();
   return { title: getDict(isLocale(lang) ? lang : 'en').lists.searchTitle };
 }
 
@@ -16,6 +20,7 @@ const all = (t: { en: string; es?: string; fr?: string }) => LOCALES.map((l) => 
 
 export default async function SearchPage({ params }: PageProps<'/[lang]/search'>) {
   const { lang } = await params;
+  await loadData();
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
   // Match every language and the Chinese name, so "熊猫", "panda" and "pandas" all work.

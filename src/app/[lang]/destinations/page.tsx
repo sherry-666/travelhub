@@ -1,17 +1,22 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CityTile } from '@/components/CityTile';
-import { getCities } from '@/lib/data';
+import { getCities, loadData } from '@/lib/data';
 import Link from 'next/link';
 import { fmt, getDict, href, isLocale } from '@/lib/i18n';
 
+// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+export const revalidate = 3600;
+
 export async function generateMetadata({ params }: PageProps<'/[lang]/destinations'>): Promise<Metadata> {
   const { lang } = await params;
+  await loadData();
   return { title: getDict(isLocale(lang) ? lang : 'en').lists.destinationsTitle };
 }
 
 export default async function DestinationsPage({ params }: PageProps<'/[lang]/destinations'>) {
   const { lang } = await params;
+  await loadData();
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
   return (

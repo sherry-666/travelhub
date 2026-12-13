@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { HomeExplorer, type RecentPin } from '@/components/HomeExplorer';
 import { CityTile } from '@/components/CityTile';
 import { videoCard } from '@/lib/cards';
-import { getCities, getRoute, getVideos } from '@/lib/data';
+import { getCities, getRoute, getVideos, loadData } from '@/lib/data';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // "Ago" labels and the 7-day highlight depend on the current time, so refresh hourly.
@@ -11,6 +11,7 @@ export const revalidate = 3600;
 
 export default async function Home({ params }: PageProps<'/[lang]'>) {
   const { lang } = await params;
+  await loadData();
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
 

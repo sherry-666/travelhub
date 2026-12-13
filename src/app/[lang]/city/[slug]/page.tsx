@@ -8,18 +8,23 @@ import { SightGrid } from '@/components/SightGrid';
 import { TagIcons } from '@/components/TagIcons';
 import { isApprox, poiTags, tagsOf } from '@/lib/tags';
 import { videoCard } from '@/lib/cards';
-import { getCities, getCity, getCreator, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity } from '@/lib/data';
+import { getCities, getCity, getCreator, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
 import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
 import { getCityImage } from '@/lib/cityImages';
 import { PhotoCredit } from '@/components/PhotoCredit';
 
-export function generateStaticParams() {
+// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+export const revalidate = 3600;
+
+export async function generateStaticParams() {
+  await loadData();
   return LOCALES.flatMap((lang) => getCities().map((c) => ({ lang, slug: c.id })));
 }
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/city/[slug]'>): Promise<Metadata> {
   const { lang, slug } = await params;
+  await loadData();
   const c = getCity(slug);
   if (!c || !isLocale(lang)) return {};
   return { title: tr(c.name, lang), description: tr(c.tagline, lang) };
@@ -27,6 +32,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/city/[slug
 
 export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug]'>) {
   const { lang, slug } = await params;
+  await loadData();
   const c = getCity(slug);
   if (!c || !isLocale(lang)) notFound();
   const d = getDict(lang);

@@ -6,17 +6,22 @@ import { Avatar, SampleTag } from '@/components/VideoCard';
 import { TagIcons } from '@/components/TagIcons';
 import { LangTag } from '@/components/LangTag';
 import { isApprox, poiTags, tagsOf } from '@/lib/tags';
-import { getCity, getCreator, getRoute, getTrip, getVideo } from '@/lib/data';
+import { getCity, getCreator, getRoute, getTrip, getVideo, loadData } from '@/lib/data';
 import { dateFmt, fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
+
+// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/video/[id]'>): Promise<Metadata> {
   const { id } = await params;
+  await loadData();
   const v = getVideo(id);
   return v ? { title: v.title } : {};
 }
 
 export default async function VideoPage({ params, searchParams }: PageProps<'/[lang]/video/[id]'>) {
   const { lang, id } = await params;
+  await loadData();
   const v = getVideo(id);
   if (!v || !isLocale(lang)) notFound();
   const d = getDict(lang);

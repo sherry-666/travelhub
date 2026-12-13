@@ -1,4 +1,6 @@
 import 'server-only';
+import { unstable_cache } from 'next/cache';
+import { MongoClient } from 'mongodb';
 import provincesJson from '../../data/seed/provinces.json';
 import citiesJson from '../../data/seed/cities.json';
 import poisJson from '../../data/seed/pois.json';
@@ -8,95 +10,186 @@ import videosJson from '../../data/seed/videos.json';
 import stopsJson from '../../data/seed/video_stops.json';
 import type { City, Creator, Poi, Province, Trip, Video, VideoStop } from './types';
 
-// Data access layer. Today it reads the JSON seed files in data/seed/.
-// To move to Postgres + PostGIS (db/schema.sql), keep these function
-// signatures and swap the bodies for SQL queries.
+// Data access layer.
+//
+// The site's data lives in MongoDB (env MONGODB_URI, database "travelhub"; one collection
+// per file in data/seed/). Without MONGODB_URI (local dev) it falls back to data/seed/*.json,
+// which also stay in the repo as the seed and backup (scripts/seed-mongo.mjs loads them).
+//
+// Every page, generateMetadata and generateStaticParams calls `await loadData()` first.
+// That fetches all collections through Next's data cache (refreshed at most hourly, tag
+// "site-data") and swaps in a complete new snapshot. The getters below stay synchronous
+// and read the current snapshot, so components and helpers don't need to be async.
 
-const provinces = provincesJson as Province[];
-const cities = citiesJson as City[];
-const pois = poisJson as Poi[];
-const creators = creatorsJson as Creator[];
-const trips = tripsJson as Trip[];
-const stops = (stopsJson as VideoStop[]).filter((s) => s.reviewStatus === 'approved');
+export const DB_NAME = 'travelhub';
+export const COLLECTIONS = ['provinces', 'cities', 'pois', 'creators', 'trips', 'videos', 'video_stops'] as const;
+type Raw = {
+  provinces: Province[]; cities: City[]; pois: Poi[]; creators: Creator[];
+  trips: Trip[]; videos: Video[]; video_stops: VideoStop[];
+};
 
-// Sample videos store "hours ago" so the home map always shows recent activity.
-// Real videos (from the YouTube pipeline) carry a real publishedAt.
-const SAMPLE_NOW = Date.now();
-const videos: Video[] = (videosJson as Video[])
-  .filter((v) => v.status === 'published')
-  .map((v) => ({
-    ...v,
-    publishedAt: v.publishedAt ?? new Date(SAMPLE_NOW - (v.publishedHoursAgo ?? 0) * 3600_000).toISOString(),
-  }))
-  .sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!));
+const g = globalThis as unknown as { __mongo?: Promise<MongoClient> };
+function client() {
+  g.__mongo ??= new MongoClient(process.env.MONGODB_URI!, { maxPoolSize: 5 }).connect();
+  return g.__mongo;
+}
 
-const byId = <T extends { id: string }>(list: T[]) => new Map(list.map((x) => [x.id, x]));
-const poiMap = byId(pois);
-const cityMap = byId(cities);
-const creatorMap = byId(creators);
-const videoMap = byId(videos);
-const tripMap = byId(trips);
+async function fetchRaw(oneOff = false): Promise<Raw> {
+  if (!process.env.MONGODB_URI) {
+    return {
+      provinces: provincesJson as Province[], cities: citiesJson as City[], pois: poisJson as Poi[],
+      creators: creatorsJson as Creator[], trips: tripsJson as Trip[], videos: videosJson as Video[],
+      video_stops: stopsJson as VideoStop[],
+    };
+  }
+  // At build time use a short-lived connection, so no open socket keeps a build worker alive.
+  const conn = oneOff ? await new MongoClient(process.env.MONGODB_URI).connect() : await client();
+  const db = conn.db(DB_NAME);
+  const all = await Promise.all(
+    COLLECTIONS.map((name) => db.collection(name).find({}, { projection: { _id: 0 } }).sort({ order: 1 }).toArray()),
+  ).finally(() => (oneOff ? conn.close() : undefined));
+  // `order` keeps the seed files' order (cities and creators are listed in a chosen order).
+  const strip = (docs: Record<string, unknown>[]) => docs.map((doc) => { delete doc.order; return doc; });
+  return Object.fromEntries(COLLECTIONS.map((name, i) => [name, strip(all[i])])) as unknown as Raw;
+}
 
-export const getProvince = (id: string) => provinces.find((p) => p.id === id);
-export const getCities = () => cities;
-export const getCity = (id: string) => cityMap.get(id);
-export const getPoi = (id: string) => poiMap.get(id);
-export const getPois = () => pois;
-export const getPoisByCity = (cityId: string) => pois.filter((p) => p.cityId === cityId);
-export const getCreators = () => creators;
-export const getCreator = (id: string) => creatorMap.get(id);
-export const getVideos = () => videos;
-export const getVideo = (id: string) => videoMap.get(id);
-export const getTrip = (id: string) => tripMap.get(id);
-export const getTripsByCreator = (creatorId: string) => trips.filter((t) => t.creatorId === creatorId);
+export const SITE_DATA_TAG = 'site-data';
+const cachedFetch = unstable_cache(() => fetchRaw(), ['site-data-v1'], { revalidate: 3600, tags: [SITE_DATA_TAG] });
+// `next build` reads Mongo directly (once per build worker), so a deploy always starts
+// from the current data (Next's data cache can be carried over between builds).
+let buildRaw: Promise<Raw> | null = null;
+const cachedRaw = () =>
+  process.env.NEXT_PHASE === 'phase-production-build' ? (buildRaw ??= fetchRaw(true)) : cachedFetch();
+
+type Snapshot = ReturnType<typeof build>;
+let S: Snapshot | null = null;
+let loadedFrom: Raw | null = null;
+
+/** Load (or refresh) the data snapshot. Call this before using any getter. */
+export async function loadData() {
+  const raw = await cachedRaw();
+  if (raw !== loadedFrom) {
+    S = build(raw);
+    loadedFrom = raw;
+  }
+}
+
+function snap(): Snapshot {
+  if (!S) throw new Error('Site data not loaded: call `await loadData()` at the start of the page.');
+  return S;
+}
+
+function build(raw: Raw) {
+  const provinces = raw.provinces;
+  const cities = raw.cities;
+  const pois = raw.pois;
+  const creators = raw.creators;
+  const trips = raw.trips;
+  const stops = raw.video_stops.filter((s) => s.reviewStatus === 'approved');
+
+  // Sample videos store "hours ago" so the home map always shows recent activity.
+  // Real videos (from the YouTube pipeline) carry a real publishedAt.
+  const SAMPLE_NOW = Date.now();
+  const videos: Video[] = raw.videos
+    .filter((v) => v.status === 'published')
+    .map((v) => ({
+      ...v,
+      publishedAt: v.publishedAt ?? new Date(SAMPLE_NOW - (v.publishedHoursAgo ?? 0) * 3600_000).toISOString(),
+    }))
+    .sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!));
+
+  const byId = <T extends { id: string }>(list: T[]) => new Map(list.map((x) => [x.id, x]));
+  const poiMap = byId(pois);
+  const cityMap = byId(cities);
+  const creatorMap = byId(creators);
+  const videoMap = byId(videos);
+  const tripMap = byId(trips);
+
+  const getProvince = (id: string) => provinces.find((p) => p.id === id);
+  const getCities = () => cities;
+  const getCity = (id: string) => cityMap.get(id);
+  const getPoi = (id: string) => poiMap.get(id);
+  const getPois = () => pois;
+  const getPoisByCity = (cityId: string) => pois.filter((p) => p.cityId === cityId);
+  const getCreators = () => creators;
+  const getCreator = (id: string) => creatorMap.get(id);
+  const getVideos = () => videos;
+  const getVideo = (id: string) => videoMap.get(id);
+  const getTrip = (id: string) => tripMap.get(id);
+  const getTripsByCreator = (creatorId: string) => trips.filter((t) => t.creatorId === creatorId);
+
+
+  /** A video route = its approved stops ordered by seq, joined to their POIs. */
+  function getRoute(videoId: string): StopWithPoi[] {
+    return stops
+      .filter((s) => s.videoId === videoId)
+      .sort((a, b) => a.seq - b.seq)
+      .map((s) => ({ ...s, poi: poiMap.get(s.poiId)! }))
+      .filter((s) => s.poi);
+  }
+
+  const getVideosByCity = (cityId: string) => videos.filter((v) => v.cityIds.includes(cityId));
+  const getVideosByCreator = (creatorId: string) => videos.filter((v) => v.creatorId === creatorId);
+
+  /** Videos that stop at a POI, with the timestamp of that stop. */
+  function getVideosAtPoi(poiId: string) {
+    return stops
+      .filter((s) => s.poiId === poiId)
+      .map((s) => ({ video: videoMap.get(s.videoId)!, stop: s }))
+      .filter((x) => x.video);
+  }
+
+  /** Creator footprint = deduplicated POIs across all their videos, with visit counts. */
+  function getFootprint(creatorId: string) {
+    const counts = new Map<string, number>();
+    for (const v of getVideosByCreator(creatorId)) {
+      for (const s of getRoute(v.id)) counts.set(s.poiId, (counts.get(s.poiId) ?? 0) + 1);
+    }
+    return [...counts.entries()].map(([id, n]) => ({ poi: poiMap.get(id)!, visits: n }));
+  }
+
+  function getRecentVideos(days: number) {
+    const cutoff = Date.now() - days * 86400_000;
+    return videos.filter((v) => Date.parse(v.publishedAt!) >= cutoff);
+  }
+
+  /** In-progress trips: the cities a creator has posted from so far, oldest first. */
+  function getActiveTrips() {
+    return trips
+      .filter((t) => t.inProgress)
+      .map((t) => {
+        const vids = videos.filter((v) => v.tripId === t.id).slice().reverse();
+        const cityIds: string[] = [];
+        for (const v of vids) for (const c of v.cityIds) if (cityIds.at(-1) !== c) cityIds.push(c);
+        return { trip: t, creator: creatorMap.get(t.creatorId)!, videos: vids, cityIds };
+      })
+      .filter((x) => x.cityIds.length > 1);
+  }
+
+  const stats = () => ({ cities: cities.length, creators: creators.length, routes: videos.length, sights: pois.length });
+
+  return { getProvince, getCities, getCity, getPoi, getPois, getPoisByCity, getCreators, getCreator, getVideos, getVideo, getTrip, getTripsByCreator, getRoute, getVideosByCity, getVideosByCreator, getVideosAtPoi, getFootprint, getRecentVideos, getActiveTrips, stats };
+}
 
 export type StopWithPoi = VideoStop & { poi: Poi };
 
-/** A video route = its approved stops ordered by seq, joined to their POIs. */
-export function getRoute(videoId: string): StopWithPoi[] {
-  return stops
-    .filter((s) => s.videoId === videoId)
-    .sort((a, b) => a.seq - b.seq)
-    .map((s) => ({ ...s, poi: poiMap.get(s.poiId)! }))
-    .filter((s) => s.poi);
-}
-
-export const getVideosByCity = (cityId: string) => videos.filter((v) => v.cityIds.includes(cityId));
-export const getVideosByCreator = (creatorId: string) => videos.filter((v) => v.creatorId === creatorId);
-
-/** Videos that stop at a POI, with the timestamp of that stop. */
-export function getVideosAtPoi(poiId: string) {
-  return stops
-    .filter((s) => s.poiId === poiId)
-    .map((s) => ({ video: videoMap.get(s.videoId)!, stop: s }))
-    .filter((x) => x.video);
-}
-
-/** Creator footprint = deduplicated POIs across all their videos, with visit counts. */
-export function getFootprint(creatorId: string) {
-  const counts = new Map<string, number>();
-  for (const v of getVideosByCreator(creatorId)) {
-    for (const s of getRoute(v.id)) counts.set(s.poiId, (counts.get(s.poiId) ?? 0) + 1);
-  }
-  return [...counts.entries()].map(([id, n]) => ({ poi: poiMap.get(id)!, visits: n }));
-}
-
-export function getRecentVideos(days: number) {
-  const cutoff = Date.now() - days * 86400_000;
-  return videos.filter((v) => Date.parse(v.publishedAt!) >= cutoff);
-}
-
-/** In-progress trips: the cities a creator has posted from so far, oldest first. */
-export function getActiveTrips() {
-  return trips
-    .filter((t) => t.inProgress)
-    .map((t) => {
-      const vids = videos.filter((v) => v.tripId === t.id).slice().reverse();
-      const cityIds: string[] = [];
-      for (const v of vids) for (const c of v.cityIds) if (cityIds.at(-1) !== c) cityIds.push(c);
-      return { trip: t, creator: creatorMap.get(t.creatorId)!, videos: vids, cityIds };
-    })
-    .filter((x) => x.cityIds.length > 1);
-}
-
-export const stats = () => ({ cities: cities.length, creators: creators.length, routes: videos.length, sights: pois.length });
+export const getProvince = (...a: Parameters<Snapshot['getProvince']>) => snap().getProvince(...a);
+export const getCities = (...a: Parameters<Snapshot['getCities']>) => snap().getCities(...a);
+export const getCity = (...a: Parameters<Snapshot['getCity']>) => snap().getCity(...a);
+export const getPoi = (...a: Parameters<Snapshot['getPoi']>) => snap().getPoi(...a);
+export const getPois = (...a: Parameters<Snapshot['getPois']>) => snap().getPois(...a);
+export const getPoisByCity = (...a: Parameters<Snapshot['getPoisByCity']>) => snap().getPoisByCity(...a);
+export const getCreators = (...a: Parameters<Snapshot['getCreators']>) => snap().getCreators(...a);
+export const getCreator = (...a: Parameters<Snapshot['getCreator']>) => snap().getCreator(...a);
+export const getVideos = (...a: Parameters<Snapshot['getVideos']>) => snap().getVideos(...a);
+export const getVideo = (...a: Parameters<Snapshot['getVideo']>) => snap().getVideo(...a);
+export const getTrip = (...a: Parameters<Snapshot['getTrip']>) => snap().getTrip(...a);
+export const getTripsByCreator = (...a: Parameters<Snapshot['getTripsByCreator']>) => snap().getTripsByCreator(...a);
+export const getRoute = (...a: Parameters<Snapshot['getRoute']>) => snap().getRoute(...a);
+export const getVideosByCity = (...a: Parameters<Snapshot['getVideosByCity']>) => snap().getVideosByCity(...a);
+export const getVideosByCreator = (...a: Parameters<Snapshot['getVideosByCreator']>) => snap().getVideosByCreator(...a);
+export const getVideosAtPoi = (...a: Parameters<Snapshot['getVideosAtPoi']>) => snap().getVideosAtPoi(...a);
+export const getFootprint = (...a: Parameters<Snapshot['getFootprint']>) => snap().getFootprint(...a);
+export const getRecentVideos = (...a: Parameters<Snapshot['getRecentVideos']>) => snap().getRecentVideos(...a);
+export const getActiveTrips = (...a: Parameters<Snapshot['getActiveTrips']>) => snap().getActiveTrips(...a);
+export const stats = (...a: Parameters<Snapshot['stats']>) => snap().stats(...a);
