@@ -2,12 +2,13 @@
 import { useCallback, useRef, useState } from 'react';
 import Link from 'next/link';
 import { InkMap } from './InkMap';
+import { ProvinceIcon } from './ProvinceIcon';
 import { PROVINCE_BORDERS, PROVINCE_SHAPES } from '@/lib/provinceShapes';
 import NAMES from '@/lib/provinceNames.json';
 import type { Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
 
-type Name = { zh: string; en: string; es?: string; fr?: string; name: string; dx?: number; dy?: number };
+type Name = { zh: string; en: string; es?: string; fr?: string; name: string; dx?: number; dy?: number; intro?: Record<Locale, string> };
 const N = NAMES as Record<string, Name>;
 export type ProvinceCities = Record<string, { href: string; name: string }[]>;
 
@@ -75,8 +76,14 @@ export function ProvinceMap({ d, lang, cities }: { d: Dict; lang: Locale; cities
   const list = (sel && cities[sel]) || [];
   const popup = n && (
     <div className="flex flex-col gap-1.5 text-ink">
-      <p className="font-serif text-[18px] leading-tight">{n.name.replace('\n', ' ')}</p>
-      <p className="text-[12.5px] text-muted"><span lang="zh" className="font-hanzi">{n.zh}</span> · {real(n)}</p>
+      <div className="flex items-center gap-2.5">
+        <ProvinceIcon id={sel ?? ''} size={42} />
+        <div className="flex flex-col gap-0.5 min-w-0">
+          <p className="font-serif text-[18px] leading-tight">{n.name.replace('\n', ' ')}</p>
+          <p className="text-[12.5px] text-muted"><span lang="zh" className="font-hanzi">{n.zh}</span> · {real(n)}</p>
+        </div>
+      </div>
+      {n.intro && <p className="text-[13px] leading-snug">{n.intro[lang] ?? n.intro.en}</p>}
       {list.length ? (
         <ul className="flex flex-wrap gap-x-3 gap-y-1 text-[13.5px] font-semibold">
           {list.map((c) => <li key={c.href}><Link href={c.href}>{c.name}</Link></li>)}

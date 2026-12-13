@@ -13,6 +13,10 @@ import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
 import { getCityImage } from '@/lib/cityImages';
 import { PhotoCredit } from '@/components/PhotoCredit';
+import { ProvinceIcon } from '@/components/ProvinceIcon';
+import PROVINCES from '@/lib/provinceNames.json';
+
+const PROV = PROVINCES as Record<string, { zh: string; en: string; es?: string; fr?: string; name: string }>;
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;
@@ -37,6 +41,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
   if (!c || !isLocale(lang)) notFound();
   const d = getDict(lang);
   const name = tr(c.name, lang);
+  const prov = PROV[c.provinceId];
   const pois = getPoisByCity(c.id);
   const img = getCityImage(c.id);
   const videos = getVideosByCity(c.id);
@@ -81,6 +86,15 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
         <span lang="zh" aria-hidden="true" className="w-24 h-24 rounded-[22px] text-white font-hanzi text-[52px] flex items-center justify-center" style={{ background: c.tint }}>{c.seal}</span>
         <div className="flex flex-col gap-3">
           <h1 className="font-serif text-[44px] sm:text-[56px] leading-none">{name} <span lang="zh" className="font-hanzi text-[0.55em] text-muted align-middle">{c.zh}</span></h1>
+          {prov && (
+            <Link href={`${href(lang, '/destinations')}#prov-map-title`} className="self-start flex items-center gap-2.5 no-underline text-ink bg-white border border-line rounded-[16px] py-1.5 pl-1.5 pr-3.5 hover:border-mist">
+              <ProvinceIcon id={c.provinceId} size={36} />
+              <span className="flex flex-col leading-tight">
+                <span className="font-serif text-[17px]">{fmt(d.city.inProvince, { province: prov.name.replace('\n', ' ') })}</span>
+                <span className="text-[12.5px] text-muted"><span lang="zh" className="font-hanzi">{prov.zh}</span> · {prov[lang] ?? prov.en}</span>
+              </span>
+            </Link>
+          )}
           <p className="text-lg text-cobalt font-semibold">{tr(c.tagline, lang)}</p>
           <p className="text-muted max-w-[68ch] leading-relaxed">{tr(c.intro, lang)}</p>
           {c.tripUrl && <a href={c.tripUrl} target="_blank" rel="noopener noreferrer" className="self-start h-11 px-4 rounded-full bg-cobalt text-white font-semibold inline-flex items-center no-underline">{fmt(d.city.tripCity, { city: name })} ↗</a>}

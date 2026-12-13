@@ -42,7 +42,7 @@ const en = {
   },
   tags: { food: 'Food', nature: 'Nature', culture: 'Culture', all: 'All', filter: 'Show places by topic' },
   city: {
-    whoCame: 'Who has checked in here', creatorVideos: '{n} videos', creatorPlaces: '{n} places', tripCity: 'Plan {city} on Trip.com',
+    whoCame: 'Who has checked in here', creatorVideos: '{n} videos', creatorPlaces: '{n} places', tripCity: 'Plan {city} on Trip.com', inProvince: 'In {province}',
     sightsTitle: 'Sights in {city}', routesTitle: 'Routes filmed in {city}', mapTitle: 'Sights and filmed routes',
     sightGuide: 'Sight guide', inVideos: 'In {n} videos', noVideos: 'No videos in this language yet.',
   },
@@ -111,7 +111,7 @@ const es: Dict = {
   },
   tags: { food: 'Comida', nature: 'Naturaleza', culture: 'Cultura', all: 'Todo', filter: 'Ver lugares por tema' },
   city: {
-    whoCame: 'Quién ha estado aquí', creatorVideos: '{n} vídeos', creatorPlaces: '{n} lugares', tripCity: 'Planifica {city} en Trip.com',
+    whoCame: 'Quién ha estado aquí', creatorVideos: '{n} vídeos', creatorPlaces: '{n} lugares', tripCity: 'Planifica {city} en Trip.com', inProvince: 'En {province}',
     sightsTitle: 'Lugares en {city}', routesTitle: 'Rutas grabadas en {city}', mapTitle: 'Lugares y rutas grabadas',
     sightGuide: 'Guía del lugar', inVideos: 'En {n} vídeos', noVideos: 'Aún no hay vídeos en este idioma.',
   },
@@ -179,7 +179,7 @@ const fr: Dict = {
   },
   tags: { food: 'Cuisine', nature: 'Nature', culture: 'Culture', all: 'Tout', filter: 'Voir les lieux par thème' },
   city: {
-    whoCame: 'Qui est passé ici', creatorVideos: '{n} vidéos', creatorPlaces: '{n} lieux', tripCity: 'Préparer {city} sur Trip.com',
+    whoCame: 'Qui est passé ici', creatorVideos: '{n} vidéos', creatorPlaces: '{n} lieux', tripCity: 'Préparer {city} sur Trip.com', inProvince: 'Dans {province}',
     sightsTitle: 'Sites à {city}', routesTitle: 'Itinéraires filmés à {city}', mapTitle: 'Sites et itinéraires filmés',
     sightGuide: 'Fiche du site', inVideos: 'Dans {n} vidéos', noVideos: 'Pas encore de vidéo dans cette langue.',
   },

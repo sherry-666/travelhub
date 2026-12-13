@@ -2,165 +2,320 @@
  "beijing": {
   "zh": "北京",
   "en": "Beijing",
-  "name": "Northern\nCapital"
+  "name": "Northern\nCapital",
+  "intro": {
+   "en": "The old imperial capital: the Forbidden City, the Temple of Heaven, and the Great Wall an hour away.",
+   "es": "La antigua capital imperial: la Ciudad Prohibida, el Templo del Cielo y la Gran Muralla a una hora.",
+   "fr": "L’ancienne capitale impériale : la Cité interdite, le Temple du Ciel et la Grande Muraille à une heure."
+  }
  },
  "tianjin": {
   "zh": "天津",
   "en": "Tianjin",
   "name": "Heaven's Ford",
   "dx": 26,
-  "dy": 6
+  "dy": 6,
+  "intro": {
+   "en": "A port city with streets of European-style old buildings, a home of crosstalk comedy, and a Ferris wheel over the river.",
+   "es": "Ciudad portuaria con calles de edificios antiguos de estilo europeo, cuna de la comedia xiangsheng y una noria sobre el río.",
+   "fr": "Ville portuaire aux rues bordées d’anciens bâtiments de style européen, berceau du dialogue comique xiangsheng, avec une grande roue sur le fleuve."
+  }
  },
  "shanghai": {
   "zh": "上海",
   "en": "Shanghai",
   "name": "Upon the Sea",
   "dx": 24,
-  "dy": 1
+  "dy": 1,
+  "intro": {
+   "en": "China’s biggest city, where the Bund’s old banks face Pudong’s skyscrapers, and soup dumplings are everywhere.",
+   "es": "La ciudad más grande de China: los viejos bancos del Bund frente a los rascacielos de Pudong, y xiaolongbao por todas partes.",
+   "fr": "La plus grande ville de Chine : les vieilles banques du Bund face aux gratte-ciel de Pudong, et des raviolis à la soupe partout."
+  }
  },
  "chongqing": {
   "zh": "重庆",
   "en": "Chongqing",
-  "name": "Double\nCelebration"
+  "name": "Double\nCelebration",
+  "intro": {
+   "en": "A mountain megacity where two rivers meet, with trains running through buildings, glittering night views and fiery hotpot.",
+   "es": "Megaciudad de montaña donde se unen dos ríos, con trenes que atraviesan edificios, vistas nocturnas deslumbrantes y hotpot picante.",
+   "fr": "Mégapole de montagne au confluent de deux fleuves : trains qui traversent les immeubles, vues nocturnes scintillantes et fondue pimentée."
+  }
  },
  "hebei": {
   "zh": "河北",
   "en": "Hebei",
-  "name": "Rivernorth"
+  "name": "Rivernorth",
+  "intro": {
+   "en": "Wraps around Beijing, with the wildest stretches of the Great Wall and Shanhaiguan, where the Wall meets the sea.",
+   "es": "Rodea Pekín, con los tramos más salvajes de la Gran Muralla y Shanhaiguan, donde la Muralla llega al mar.",
+   "fr": "Entoure Pékin, avec les tronçons les plus sauvages de la Grande Muraille et Shanhaiguan, où la Muraille rejoint la mer."
+  }
  },
  "shanxi": {
   "zh": "山西",
   "en": "Shanxi",
-  "name": "Mountwest"
+  "name": "Mountwest",
+  "intro": {
+   "en": "Merchant towns like Pingyao, the Yungang Grottoes, and noodles in every shape.",
+   "es": "Pueblos de mercaderes como Pingyao, las grutas de Yungang y fideos de todas las formas.",
+   "fr": "Des villes marchandes comme Pingyao, les grottes de Yungang et des nouilles de toutes les formes."
+  }
  },
  "inner-mongolia": {
   "zh": "内蒙古",
   "en": "Inner Mongolia",
   "name": "The Inner Steppe",
   "es": "Mongolia Interior",
-  "fr": "Mongolie-Intérieure"
+  "fr": "Mongolie-Intérieure",
+  "intro": {
+   "en": "Grasslands, yurts, horses and desert along the Mongolian border.",
+   "es": "Praderas, yurtas, caballos y desierto junto a la frontera con Mongolia.",
+   "fr": "Prairies, yourtes, chevaux et désert le long de la frontière mongole."
+  }
  },
  "liaoning": {
   "zh": "辽宁",
   "en": "Liaoning",
-  "name": "Distant\nPeace"
+  "name": "Distant\nPeace",
+  "intro": {
+   "en": "Shenyang’s Qing palace and seaside Dalian, the gateway to the northeast.",
+   "es": "El palacio Qing de Shenyang y Dalian junto al mar, la puerta del noreste.",
+   "fr": "Le palais Qing de Shenyang et Dalian au bord de la mer, porte d’entrée du Nord-Est."
+  }
  },
  "jilin": {
   "zh": "吉林",
   "en": "Jilin",
-  "name": "Lucky Forest"
+  "name": "Lucky Forest",
+  "intro": {
+   "en": "Changbai Mountain’s crater lake, frost-covered trees along the Songhua River, and Korean food in Yanbian.",
+   "es": "El lago del cráter del monte Changbai, árboles escarchados junto al río Songhua y comida coreana en Yanbian.",
+   "fr": "Le lac de cratère du mont Changbai, les arbres givrés le long de la Songhua et la cuisine coréenne de Yanbian."
+  }
  },
  "heilongjiang": {
   "zh": "黑龙江",
   "en": "Heilongjiang",
-  "name": "Black Dragon\nRiver"
+  "name": "Black Dragon\nRiver",
+  "intro": {
+   "en": "China’s far north, with Harbin’s ice festival, Russian-style streets and long winters.",
+   "es": "El extremo norte de China: el festival de hielo de Harbin, calles de estilo ruso e inviernos largos.",
+   "fr": "Le Grand Nord chinois : le festival de glace de Harbin, des rues de style russe et de longs hivers."
+  }
  },
  "jiangsu": {
   "zh": "江苏",
   "en": "Jiangsu",
-  "name": "Awakening\nRiver"
+  "name": "Awakening\nRiver",
+  "intro": {
+   "en": "Suzhou’s classical gardens and water towns, and Nanjing’s old capital walls.",
+   "es": "Los jardines clásicos y pueblos de agua de Suzhou, y las murallas de la antigua capital, Nankín.",
+   "fr": "Les jardins classiques et villages d’eau de Suzhou, et les remparts de l’ancienne capitale, Nankin."
+  }
  },
  "zhejiang": {
   "zh": "浙江",
   "en": "Zhejiang",
-  "name": "Winding\nRiver"
+  "name": "Winding\nRiver",
+  "intro": {
+   "en": "Hangzhou’s West Lake, the Longjing tea hills, and canal towns like Wuzhen.",
+   "es": "El Lago del Oeste de Hangzhou, las colinas de té Longjing y pueblos de canales como Wuzhen.",
+   "fr": "Le lac de l’Ouest à Hangzhou, les collines de thé Longjing et des villages de canaux comme Wuzhen."
+  }
  },
  "anhui": {
   "zh": "安徽",
   "en": "Anhui",
-  "name": "Peaceful\nEmblem"
+  "name": "Peaceful\nEmblem",
+  "intro": {
+   "en": "Huangshan’s granite peaks in the clouds and the white-walled village of Hongcun.",
+   "es": "Los picos de granito de Huangshan entre las nubes y el pueblo de muros blancos de Hongcun.",
+   "fr": "Les pics de granit du Huangshan dans les nuages et le village aux murs blancs de Hongcun."
+  }
  },
  "fujian": {
   "zh": "福建",
   "en": "Fujian",
-  "name": "Fortune\nFounded"
+  "name": "Fortune\nFounded",
+  "intro": {
+   "en": "Round earthen tulou houses, the island lanes of Xiamen, and Wuyi oolong tea.",
+   "es": "Las casas redondas de tierra tulou, los callejones de la isla de Xiamen y el té oolong de Wuyi.",
+   "fr": "Les maisons rondes en terre tulou, les ruelles insulaires de Xiamen et le thé oolong de Wuyi."
+  }
  },
  "jiangxi": {
   "zh": "江西",
   "en": "Jiangxi",
-  "name": "Riverwest"
+  "name": "Riverwest",
+  "intro": {
+   "en": "Jingdezhen, the porcelain capital (the blue-and-white style this app is named for), and misty Mount Lu.",
+   "es": "Jingdezhen, la capital de la porcelana (el estilo azul y blanco de esta app), y el brumoso monte Lu.",
+   "fr": "Jingdezhen, capitale de la porcelaine (le style bleu et blanc de cette appli), et le mont Lu dans la brume."
+  }
  },
  "shandong": {
   "zh": "山东",
   "en": "Shandong",
-  "name": "Mounteast"
+  "name": "Mounteast",
+  "intro": {
+   "en": "Qufu, the hometown of Confucius, sacred Mount Tai, and Qingdao’s beer and beaches.",
+   "es": "Qufu, la ciudad natal de Confucio, el sagrado monte Tai y la cerveza y las playas de Qingdao.",
+   "fr": "Qufu, ville natale de Confucius, le mont sacré Tai, et la bière et les plages de Qingdao."
+  }
  },
  "henan": {
   "zh": "河南",
   "en": "Henan",
-  "name": "Riversouth"
+  "name": "Riversouth",
+  "intro": {
+   "en": "A cradle of Chinese civilization: Shaolin Temple, the Longmen Grottoes and Kaifeng’s night markets.",
+   "es": "Cuna de la civilización china: el templo Shaolin, las grutas de Longmen y los mercados nocturnos de Kaifeng.",
+   "fr": "Berceau de la civilisation chinoise : le temple Shaolin, les grottes de Longmen et les marchés de nuit de Kaifeng."
+  }
  },
  "hubei": {
   "zh": "湖北",
   "en": "Hubei",
-  "name": "Lakenorth"
+  "name": "Lakenorth",
+  "intro": {
+   "en": "Wuhan on the Yangtze, the Three Gorges, and the Taoist mountains of Wudang.",
+   "es": "Wuhan a orillas del Yangtsé, las Tres Gargantas y las montañas taoístas de Wudang.",
+   "fr": "Wuhan sur le Yangtsé, les Trois Gorges et les montagnes taoïstes de Wudang."
+  }
  },
  "hunan": {
   "zh": "湖南",
   "en": "Hunan",
-  "name": "Lakesouth"
+  "name": "Lakesouth",
+  "intro": {
+   "en": "Zhangjiajie’s stone pillars, Fenghuang’s riverside stilt houses, and very spicy food.",
+   "es": "Los pilares de piedra de Zhangjiajie, las casas sobre pilotes de Fenghuang y comida muy picante.",
+   "fr": "Les piliers de pierre de Zhangjiajie, les maisons sur pilotis de Fenghuang et une cuisine très épicée."
+  }
  },
  "guangdong": {
   "zh": "广东",
   "en": "Guangdong",
-  "name": "Broadeast"
+  "name": "Broadeast",
+  "intro": {
+   "en": "Dim sum and Cantonese food in Guangzhou, and tech-city Shenzhen next to Hong Kong.",
+   "es": "Dim sum y cocina cantonesa en Cantón, y Shenzhen, la ciudad tecnológica junto a Hong Kong.",
+   "fr": "Dim sum et cuisine cantonaise à Canton, et Shenzhen, la ville tech voisine de Hong Kong."
+  }
  },
  "guangxi": {
   "zh": "广西",
   "en": "Guangxi",
-  "name": "Broadwest"
+  "name": "Broadwest",
+  "intro": {
+   "en": "The karst hills of Guilin and Yangshuo along the Li River, and the Longji rice terraces.",
+   "es": "Las colinas kársticas de Guilin y Yangshuo junto al río Li, y las terrazas de arroz de Longji.",
+   "fr": "Les collines karstiques de Guilin et Yangshuo le long de la rivière Li, et les rizières en terrasses de Longji."
+  }
  },
  "hainan": {
   "zh": "海南",
   "en": "Hainan",
-  "name": "Seasouth"
+  "name": "Seasouth",
+  "intro": {
+   "en": "China’s tropical island, with Sanya’s beaches, coconut palms and seafood.",
+   "es": "La isla tropical de China: playas de Sanya, cocoteros y marisco.",
+   "fr": "L’île tropicale de la Chine : les plages de Sanya, les cocotiers et les fruits de mer."
+  }
  },
  "sichuan": {
   "zh": "四川",
   "en": "Sichuan",
-  "name": "Four Rivers"
+  "name": "Four Rivers",
+  "intro": {
+   "en": "Chengdu’s pandas, numbing spicy food, and the road to Jiuzhaigou’s lakes.",
+   "es": "Los pandas de Chengdu, la comida picante que adormece y el camino a los lagos de Jiuzhaigou.",
+   "fr": "Les pandas de Chengdu, une cuisine épicée qui engourdit et la route des lacs de Jiuzhaigou."
+  }
  },
  "guizhou": {
   "zh": "贵州",
   "en": "Guizhou",
-  "name": "Precious\nLand"
+  "name": "Precious\nLand",
+  "intro": {
+   "en": "Huangguoshu Waterfall, Miao and Dong villages, and karst valleys.",
+   "es": "La cascada de Huangguoshu, aldeas miao y dong y valles kársticos.",
+   "fr": "La cascade de Huangguoshu, des villages miao et dong, et des vallées karstiques."
+  }
  },
  "yunnan": {
   "zh": "云南",
   "en": "Yunnan",
-  "name": "Cloudsouth"
+  "name": "Cloudsouth",
+  "intro": {
+   "en": "Dali, Lijiang and Shangri-La, many ethnic cultures, flowers and Pu’er tea.",
+   "es": "Dali, Lijiang y Shangri-La, muchas culturas étnicas, flores y té Pu’er.",
+   "fr": "Dali, Lijiang et Shangri-La, de nombreuses cultures, des fleurs et le thé Pu’er."
+  }
  },
  "tibet": {
   "zh": "西藏",
   "en": "Tibet",
   "name": "Western\nTreasure",
   "es": "Tíbet",
-  "fr": "Tibet"
+  "fr": "Tibet",
+  "intro": {
+   "en": "Lhasa’s Potala Palace, monasteries, and the high road to Everest.",
+   "es": "El palacio de Potala en Lhasa, monasterios y la carretera de altura hacia el Everest.",
+   "fr": "Le palais du Potala à Lhassa, des monastères et la route d’altitude vers l’Everest."
+  }
  },
  "shaanxi": {
   "zh": "陕西",
   "en": "Shaanxi",
-  "name": "Gorgewest"
+  "name": "Gorgewest",
+  "intro": {
+   "en": "Xi’an, where the Silk Road began: the Terracotta Warriors, the city wall and Muslim Quarter food.",
+   "es": "Xi’an, donde empezaba la Ruta de la Seda: los Guerreros de Terracota, la muralla y la comida del barrio musulmán.",
+   "fr": "Xi’an, point de départ de la Route de la soie : les guerriers de terre cuite, les remparts et la cuisine du quartier musulman."
+  }
  },
  "gansu": {
   "zh": "甘肃",
   "en": "Gansu",
-  "name": "Sweet and\nSolemn"
+  "name": "Sweet and\nSolemn",
+  "intro": {
+   "en": "The Silk Road desert: Dunhuang’s Mogao Caves, singing sand dunes, and Zhangye’s rainbow mountains.",
+   "es": "El desierto de la Ruta de la Seda: las cuevas de Mogao en Dunhuang, dunas que cantan y las montañas arcoíris de Zhangye.",
+   "fr": "Le désert de la Route de la soie : les grottes de Mogao à Dunhuang, les dunes chantantes et les montagnes arc-en-ciel de Zhangye."
+  }
  },
  "qinghai": {
   "zh": "青海",
   "en": "Qinghai",
-  "name": "Teal Sea"
+  "name": "Teal Sea",
+  "intro": {
+   "en": "Qinghai Lake, high grasslands, and the Tibetan monastery of Ta’er.",
+   "es": "El lago Qinghai, praderas de altura y el monasterio tibetano de Ta’er.",
+   "fr": "Le lac Qinghai, les prairies d’altitude et le monastère tibétain de Ta’er."
+  }
  },
  "ningxia": {
   "zh": "宁夏",
   "en": "Ningxia",
-  "name": "Peaceful\nSummer"
+  "name": "Peaceful\nSummer",
+  "intro": {
+   "en": "Where the Yellow River meets the desert at Shapotou, the Western Xia tombs, and wine country.",
+   "es": "Donde el río Amarillo se encuentra con el desierto en Shapotou, las tumbas Xia Occidental y tierra de vinos.",
+   "fr": "Là où le fleuve Jaune rencontre le désert à Shapotou, les tombeaux des Xia de l’Ouest et un pays de vignobles."
+  }
  },
  "xinjiang": {
   "zh": "新疆",
   "en": "Xinjiang",
-  "name": "New Frontier"
+  "name": "New Frontier",
+  "intro": {
+   "en": "Kashgar’s old town, the lakes of the Tianshan mountains, Turpan’s grapes and Uyghur food.",
+   "es": "El casco antiguo de Kashgar, los lagos de los montes Tianshan, las uvas de Turpan y la comida uigur.",
+   "fr": "La vieille ville de Kachgar, les lacs des monts Tianshan, les raisins de Tourfan et la cuisine ouïghoure."
+  }
  },
  "taiwan": {
   "zh": "台湾",
@@ -169,7 +324,12 @@
   "dx": 18,
   "dy": 0,
   "es": "Taiwán",
-  "fr": "Taïwan"
+  "fr": "Taïwan",
+  "intro": {
+   "en": "Taipei 101, night markets, Taroko Gorge and Sun Moon Lake.",
+   "es": "Taipei 101, mercados nocturnos, la garganta de Taroko y el lago Sol y Luna.",
+   "fr": "Taipei 101, les marchés de nuit, les gorges de Taroko et le lac du Soleil et de la Lune."
+  }
  },
  "hong-kong": {
   "zh": "香港",
@@ -178,7 +338,12 @@
   "dx": 20,
   "dy": 12,
   "es": "Hong Kong",
-  "fr": "Hong Kong"
+  "fr": "Hong Kong",
+  "intro": {
+   "en": "The harbour skyline, the Star Ferry, dim sum and mountain trails.",
+   "es": "El skyline del puerto, el Star Ferry, el dim sum y senderos de montaña.",
+   "fr": "La skyline du port, le Star Ferry, les dim sum et les sentiers de montagne."
+  }
  },
  "macau": {
   "zh": "澳门",
@@ -187,6 +352,11 @@
   "dx": -18,
   "dy": 14,
   "es": "Macao",
-  "fr": "Macao"
+  "fr": "Macao",
+  "intro": {
+   "en": "Portuguese-era squares and churches, egg tarts and casinos.",
+   "es": "Plazas e iglesias de la época portuguesa, pastéis de nata y casinos.",
+   "fr": "Places et églises de l’époque portugaise, pastéis de nata et casinos."
+  }
  }
 }
