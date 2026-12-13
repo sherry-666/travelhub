@@ -3,8 +3,8 @@ import { notFound } from 'next/navigation';
 import { HomeExplorer, type CityPin, type RecentPin } from '@/components/HomeExplorer';
 import { CityTile } from '@/components/CityTile';
 import { videoCard } from '@/lib/cards';
-import { getCities, getCity, getPoisByCity, getRoute, getVideos, getVideosByCity, stats } from '@/lib/data';
-import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
+import { getCities, getPoisByCity, getRoute, getVideos, getVideosByCity } from '@/lib/data';
+import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // "Ago" labels and the 7-day highlight depend on the current time, so refresh hourly.
 export const revalidate = 3600;
@@ -13,7 +13,6 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
-  const s = stats();
 
   // Pin the newest videos where they end (their last stop).
   const recent: RecentPin[] = getVideos().slice(0, 8).flatMap((v) => {
@@ -26,24 +25,10 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
     tagline: tr(c.tagline, lang), sights: getPoisByCity(c.id).length, routes: getVideosByCity(c.id).length,
   }));
   const newest = getVideos().slice(0, 8).map((v) => videoCard(v, lang));
-  // Hero buttons follow the newest video and its city.
-  const latest = getVideos()[0];
-  const heroCity = latest ? getCity(latest.cityIds[0]) : undefined;
 
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-10 flex flex-col gap-10">
-      <section className="grid gap-6 lg:grid-cols-[1.3fr_1fr] items-end">
-        <div className="flex flex-col gap-4">
-          <p className="text-sm font-semibold text-cobalt tracking-wide">{fmt(d.home.eyebrow, s)}</p>
-          <h1 className="font-serif text-[40px] sm:text-[56px] leading-[1.05] text-ink">{d.home.title}</h1>
-          <p className="text-lg text-muted max-w-[60ch]">{d.home.lede}</p>
-        </div>
-        <div className="flex flex-wrap gap-3 lg:justify-end">
-          {heroCity && (
-            <Link href={href(lang, `/city/${heroCity.id}`)} className="h-12 px-6 inline-flex items-center rounded-full bg-cobalt text-white font-semibold no-underline hover:bg-cobalt-dark hover:text-white">{fmt(d.home.explore, { city: tr(heroCity.name, lang) })}</Link>
-          )}
-        </div>
-      </section>
+      <h1 className="sr-only">{d.home.title}</h1>
 
       <HomeExplorer d={d} lang={lang} recent={recent} newest={newest} cities={cityPins} />
 
