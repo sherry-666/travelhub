@@ -27,6 +27,11 @@ if (/^geocode[23]?$/.test(process.env.JOB || "")) {
   await import(`./${process.env.JOB}.mjs`);
   process.exit(0);
 }
+// JOB=avatars downloads each creator's YouTube profile picture (avatars.mjs).
+if (process.env.JOB === "avatars") {
+  await import("./avatars.mjs");
+  process.exit(0);
+}
 // JOB=images or images2 finds or downloads free-licence city photos from Wikimedia Commons (images.mjs).
 if (/^images2?$/.test(process.env.JOB || "")) {
   await import("./images.mjs");
