@@ -1,10 +1,9 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { HomeExplorer, type RecentPin } from '@/components/HomeExplorer';
-import { CityTile } from '@/components/CityTile';
+import { TopDestinations } from '@/components/TopDestinations';
 import { videoCard } from '@/lib/cards';
-import { getCities, getRoute, getVideos, loadData } from '@/lib/data';
-import { getDict, href, isLocale, tr } from '@/lib/i18n';
+import { getRoute, getVideos, loadData } from '@/lib/data';
+import { getDict, isLocale, tr } from '@/lib/i18n';
 
 // "Ago" labels and the 7-day highlight depend on the current time, so refresh hourly.
 export const revalidate = 3600;
@@ -24,7 +23,6 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
     const last = getRoute(v.id).at(-1);
     return last ? [{ card: videoCard(v, lang), lng: last.poi.lng, lat: last.poi.lat, placeName: tr(last.poi.name, lang) }] : [];
   });
-  const cities = getCities();
 
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 sm:py-10 flex flex-col gap-10">
@@ -32,15 +30,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
 
       <HomeExplorer d={d} lang={lang} recent={recent} />
 
-      <section className="flex flex-col gap-4" aria-labelledby="cities-title">
-        <div className="flex flex-wrap items-end justify-between gap-2">
-          <h2 id="cities-title" className="font-serif text-3xl">{d.home.startCity}</h2>
-          <Link href={href(lang, '/destinations')} className="font-semibold">{d.home.allDestinations} →</Link>
-        </div>
-        <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
-          {cities.map((c) => <CityTile key={c.id} c={c} lang={lang} d={d} />)}
-        </div>
-      </section>
+      <TopDestinations lang={lang} d={d} />
     </main>
   );
 }

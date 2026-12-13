@@ -28,7 +28,7 @@ const en = {
     zoomIn: 'Zoom in', zoomOut: 'Zoom out', zoomReset: 'Show all of China',
     watchRoute: 'Watch route', openGuide: 'Open city guide',
     justUploaded: 'Just uploaded', justUploadedSub: 'The newest mapped videos, newest first.',
-    showOnMap: 'Show on map', noneThisWeek: 'No new videos in the last 7 days', startCity: 'Start with a city', allDestinations: 'All destinations',
+    showOnMap: 'Show on map', noneThisWeek: 'No new videos in the last 7 days', topDest: 'Top destinations', topDestSub: 'Where the most creators have filmed.', topSights: 'Top sights', creatorsOne: '{n} creator', creatorsN: '{n} creators', videosIn: 'Videos in {city}', allDestinations: 'All destinations',
   },
   common: {
     approxMap: 'Exact shop locations aren’t mapped yet, so the map marks the city. Each stop’s address from its sign is in the list.', approxArea: '{city}: exact spots not mapped yet', signAddress: 'Address on the sign',
@@ -96,7 +96,7 @@ const es: Dict = {
     zoomIn: 'Acercar', zoomOut: 'Alejar', zoomReset: 'Ver toda China',
     watchRoute: 'Ver ruta', openGuide: 'Abrir guía',
     justUploaded: 'Recién subidos', justUploadedSub: 'Los vídeos mapeados más nuevos.',
-    showOnMap: 'Ver en el mapa', noneThisWeek: 'No hay vídeos nuevos en los últimos 7 días', startCity: 'Empieza por una ciudad', allDestinations: 'Todos los destinos',
+    showOnMap: 'Ver en el mapa', noneThisWeek: 'No hay vídeos nuevos en los últimos 7 días', topDest: 'Destinos más populares', topDestSub: 'Donde más creadores han grabado.', topSights: 'Lugares destacados', creatorsOne: '{n} creador', creatorsN: '{n} creadores', videosIn: 'Vídeos en {city}', allDestinations: 'Todos los destinos',
   },
   common: {
     approxMap: 'Las ubicaciones exactas de los locales aún no están en el mapa, así que se marca la ciudad. La dirección del letrero de cada parada está en la lista.', approxArea: '{city}: ubicaciones exactas pendientes', signAddress: 'Dirección del letrero',
@@ -163,7 +163,7 @@ const fr: Dict = {
     zoomIn: 'Zoomer', zoomOut: 'Dézoomer', zoomReset: 'Voir toute la Chine',
     watchRoute: 'Voir l’itinéraire', openGuide: 'Ouvrir le guide',
     justUploaded: 'Tout juste publiées', justUploadedSub: 'Les vidéos cartographiées les plus récentes.',
-    showOnMap: 'Voir sur la carte', noneThisWeek: 'Aucune nouvelle vidéo ces 7 derniers jours', startCity: 'Commencer par une ville', allDestinations: 'Toutes les destinations',
+    showOnMap: 'Voir sur la carte', noneThisWeek: 'Aucune nouvelle vidéo ces 7 derniers jours', topDest: 'Destinations phares', topDestSub: 'Là où le plus de créateurs ont filmé.', topSights: 'Sites incontournables', creatorsOne: '{n} créateur', creatorsN: '{n} créateurs', videosIn: 'Vidéos à {city}', allDestinations: 'Toutes les destinations',
   },
   common: {
     approxMap: 'Les emplacements exacts des adresses ne sont pas encore sur la carte, qui indique donc la ville. L’adresse de l’enseigne de chaque étape figure dans la liste.', approxArea: '{city} : emplacements exacts à venir', signAddress: 'Adresse sur l’enseigne',
