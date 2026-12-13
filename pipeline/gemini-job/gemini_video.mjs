@@ -37,6 +37,11 @@ if (process.env.JOB === "avatars") {
   await import("./avatars.mjs");
   process.exit(0);
 }
+// JOB=seedmongo loads the site's data/seed JSON into MongoDB (seedmongo.mjs).
+if (process.env.JOB === "seedmongo") {
+  await import("./seedmongo.mjs");
+  process.exit(0);
+}
 // JOB=images or images2 finds or downloads free-licence city photos from Wikimedia Commons (images.mjs).
 if (/^images2?$/.test(process.env.JOB || "")) {
   await import("./images.mjs");
