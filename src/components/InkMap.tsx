@@ -41,13 +41,21 @@ const clamp = (v: View): View => {
   return { z, x: Math.min(0, Math.max(lim, v.x)), y: Math.min(0, Math.max(lim, v.y)) };
 };
 
+export const INK_FRAME = { W, H } as const;
+
 /** Home page big map: a hand-made ink-wash picture of China with zoom, pan and clickable pins. */
-export function InkMap({ points, onPointClick, label, lang, t, className = '', popup, popupFor, onPopupClose, children }: {
+export function InkMap({ points, onPointClick, label, lang, t, className = '', popup, popupFor, onPopupClose, children, plain, overlay, popupAnchor }: {
   points: MapPoint[]; onPointClick?: (id: string) => void; label: string; lang: Locale;
   t: { zoomIn: string; zoomOut: string; zoomReset: string }; className?: string;
   /** Content of a small card anchored at the point whose id is popupFor. */
   popup?: React.ReactNode; popupFor?: string | null; onPopupClose?: () => void;
   children?: React.ReactNode;
+  /** Leave out the mountain and river names and the drifting clouds. */
+  plain?: boolean;
+  /** Drawn on the picture, in the 600 x 430 frame; gets the zoom. */
+  overlay?: (z: number) => React.ReactNode;
+  /** Where to anchor the card when popupFor isn't one of the points, in the 600 x 430 frame. */
+  popupAnchor?: { x: number; y: number; label: string } | null;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const pop = useRef<HTMLDivElement>(null);
@@ -66,7 +74,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onPopupClose(); };
     const onDown = (e: PointerEvent) => {
       const t = e.target as Element | null;
-      if (pop.current?.contains(t) || t?.closest?.('.lx-marker')) return;
+      if (pop.current?.contains(t) || t?.closest?.('.lx-marker, [data-ink-pick]')) return;
       onPopupClose();
     };
     document.addEventListener('keydown', onKey);
@@ -167,9 +175,10 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
 
   // Where the chosen dot sits in the visible frame, in px, after zoom and pan.
   let card: React.ReactNode = null;
-  const anchor = popupFor ? points.find((p) => p.id === popupFor) : undefined;
+  const pt = popupFor ? points.find((p) => p.id === popupFor) : undefined;
+  const anchor = pt ? { label: pt.ariaLabel, xy: project(pt.lng, pt.lat) } : popupFor && popupAnchor ? { label: popupAnchor.label, xy: [popupAnchor.x, popupAnchor.y] as const } : undefined;
   if (anchor && popup && size.w > 0) {
-    const [px, py] = project(anchor.lng, anchor.lat);
+    const [px, py] = anchor.xy;
     const ax = (x / 100 + px / W * z) * size.w, ay = (y / 100 + py / H * z) * size.h;
     if (ax >= 0 && ax <= size.w && ay >= 0 && ay <= size.h) {
       const m = 10, cw = Math.min(250, size.w - 2 * m);
@@ -177,7 +186,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
       const below = ay < size.h * 0.45;
       const room = below ? size.h - ay - 16 - m : ay - 16 - m;
       card = (
-        <div ref={pop} role="dialog" aria-label={anchor.ariaLabel}
+        <div ref={pop} role="dialog" aria-label={anchor.label}
           onPointerDown={(e) => e.stopPropagation()} onDoubleClick={(e) => e.stopPropagation()}
           className="lx-pop absolute z-10 cursor-auto overflow-auto"
           style={{ left, width: cw, maxHeight: Math.max(room, 96), ...(below ? { top: ay + 16 } : { bottom: size.h - ay + 16 }) }}>
@@ -208,6 +217,8 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
             <g className="lx-sea-b"><rect x="-30" y="5" width={W + 120} height={H} fill="url(#lx-sea-ripple)" /></g>
           </svg>
         </div>
+        {overlay?.(z)}
+        {!plain && <>
         <svg viewBox={`${-PADX} ${-PADY} ${W} ${H}`} className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
           {FEATURES.map((f) => (
             <text key={f.name.en} x={f.x} y={f.y} textAnchor="middle" fill="#3F5F94" stroke="#F5F8FC" strokeWidth={1.8 / q}
@@ -225,6 +236,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
             </svg>
           ))}
         </div>
+        </>}
         {points.map((p) => {
           const [px, py] = project(p.lng, p.lat);
           const size = p.size ?? 16;

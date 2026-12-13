@@ -1,0 +1,192 @@
+{
+ "beijing": {
+  "zh": "北京",
+  "en": "Beijing",
+  "name": "Northern\nCapital"
+ },
+ "tianjin": {
+  "zh": "天津",
+  "en": "Tianjin",
+  "name": "Heaven's Ford",
+  "dx": 26,
+  "dy": 6
+ },
+ "shanghai": {
+  "zh": "上海",
+  "en": "Shanghai",
+  "name": "Upon the Sea",
+  "dx": 24,
+  "dy": 1
+ },
+ "chongqing": {
+  "zh": "重庆",
+  "en": "Chongqing",
+  "name": "Double\nCelebration"
+ },
+ "hebei": {
+  "zh": "河北",
+  "en": "Hebei",
+  "name": "Rivernorth"
+ },
+ "shanxi": {
+  "zh": "山西",
+  "en": "Shanxi",
+  "name": "Mountwest"
+ },
+ "inner-mongolia": {
+  "zh": "内蒙古",
+  "en": "Inner Mongolia",
+  "name": "The Inner Steppe",
+  "es": "Mongolia Interior",
+  "fr": "Mongolie-Intérieure"
+ },
+ "liaoning": {
+  "zh": "辽宁",
+  "en": "Liaoning",
+  "name": "Distant\nPeace"
+ },
+ "jilin": {
+  "zh": "吉林",
+  "en": "Jilin",
+  "name": "Lucky Forest"
+ },
+ "heilongjiang": {
+  "zh": "黑龙江",
+  "en": "Heilongjiang",
+  "name": "Black Dragon\nRiver"
+ },
+ "jiangsu": {
+  "zh": "江苏",
+  "en": "Jiangsu",
+  "name": "River of\nRevival"
+ },
+ "zhejiang": {
+  "zh": "浙江",
+  "en": "Zhejiang",
+  "name": "Winding\nRiver"
+ },
+ "anhui": {
+  "zh": "安徽",
+  "en": "Anhui",
+  "name": "Peaceful\nEmblem"
+ },
+ "fujian": {
+  "zh": "福建",
+  "en": "Fujian",
+  "name": "Fortune\nFounded"
+ },
+ "jiangxi": {
+  "zh": "江西",
+  "en": "Jiangxi",
+  "name": "Riverwest"
+ },
+ "shandong": {
+  "zh": "山东",
+  "en": "Shandong",
+  "name": "Mounteast"
+ },
+ "henan": {
+  "zh": "河南",
+  "en": "Henan",
+  "name": "Riversouth"
+ },
+ "hubei": {
+  "zh": "湖北",
+  "en": "Hubei",
+  "name": "Lakenorth"
+ },
+ "hunan": {
+  "zh": "湖南",
+  "en": "Hunan",
+  "name": "Lakesouth"
+ },
+ "guangdong": {
+  "zh": "广东",
+  "en": "Guangdong",
+  "name": "Broadeast"
+ },
+ "guangxi": {
+  "zh": "广西",
+  "en": "Guangxi",
+  "name": "Broadwest"
+ },
+ "hainan": {
+  "zh": "海南",
+  "en": "Hainan",
+  "name": "Seasouth"
+ },
+ "sichuan": {
+  "zh": "四川",
+  "en": "Sichuan",
+  "name": "Four Rivers"
+ },
+ "guizhou": {
+  "zh": "贵州",
+  "en": "Guizhou",
+  "name": "Precious\nLand"
+ },
+ "yunnan": {
+  "zh": "云南",
+  "en": "Yunnan",
+  "name": "Cloudsouth"
+ },
+ "tibet": {
+  "zh": "西藏",
+  "en": "Tibet",
+  "name": "Westhoard",
+  "es": "Tíbet",
+  "fr": "Tibet"
+ },
+ "shaanxi": {
+  "zh": "陕西",
+  "en": "Shaanxi",
+  "name": "Passwest"
+ },
+ "gansu": {
+  "zh": "甘肃",
+  "en": "Gansu",
+  "name": "Sweet and\nSolemn"
+ },
+ "qinghai": {
+  "zh": "青海",
+  "en": "Qinghai",
+  "name": "Teal Sea"
+ },
+ "ningxia": {
+  "zh": "宁夏",
+  "en": "Ningxia",
+  "name": "Peaceful\nSummer"
+ },
+ "xinjiang": {
+  "zh": "新疆",
+  "en": "Xinjiang",
+  "name": "New Frontier"
+ },
+ "taiwan": {
+  "zh": "台湾",
+  "en": "Taiwan",
+  "name": "Terrace\nBay",
+  "dx": 18,
+  "dy": 0,
+  "es": "Taiwán",
+  "fr": "Taïwan"
+ },
+ "hong-kong": {
+  "zh": "香港",
+  "en": "Hong Kong",
+  "name": "Fragrant Harbour",
+  "dx": 20,
+  "dy": 12,
+  "es": "Hong Kong",
+  "fr": "Hong Kong"
+ },
+ "macau": {
+  "zh": "澳门",
+  "en": "Macau",
+  "name": "Bay Gate",
+  "dx": -18,
+  "dy": 14,
+  "es": "Macao",
+  "fr": "Macao"
+ }
+}
