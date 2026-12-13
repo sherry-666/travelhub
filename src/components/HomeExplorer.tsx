@@ -50,7 +50,6 @@ export function HomeExplorer({ d, lang, recent }: { d: Dict; lang: Locale; recen
         <Link href={sel.card.creatorHref} className="font-semibold text-ink no-underline hover:underline">{sel.card.creatorName}</Link>
         {' · '}{sel.placeName} · <Ago iso={sel.card.publishedAt} t={labels} />
       </p>
-      <Link href={sel.card.href} className="text-[12px] font-semibold no-underline hover:underline">{d.home.watchRoute} →</Link>
     </div>
   );
 
