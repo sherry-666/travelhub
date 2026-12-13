@@ -27,6 +27,11 @@ if (/^geocode[23]?$/.test(process.env.JOB || "")) {
   await import(`./${process.env.JOB}.mjs`);
   process.exit(0);
 }
+// JOB=ytmeta prints YouTube publish dates and lengths for YT_META_IDS (ytmeta.mjs).
+if (process.env.JOB === "ytmeta") {
+  await import("./ytmeta.mjs");
+  process.exit(0);
+}
 // JOB=avatars downloads each creator's YouTube profile picture (avatars.mjs).
 if (process.env.JOB === "avatars") {
   await import("./avatars.mjs");
