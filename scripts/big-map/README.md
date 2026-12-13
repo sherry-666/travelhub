@@ -15,3 +15,7 @@ The picture uses a 600 x 430 frame with x = (lng - 72.5) * 8.2 + 40 and y = (54.
 place pins. Change both together. `PROX_R` and `PROX_E` near the top set how far the fade reaches.
 
 How disputed areas are shown has not been decided yet; the map draws no disputed-claim lines.
+
+`sea_mask.py` makes `public/maps/sea-mask.png` from that picture (and `public/geo/land-110m.json`):
+it marks where the picture draws sea waves, so the moving ripples on the home map stay on the sea.
+Re-run it after redrawing the map: `python scripts/big-map/sea_mask.py public/maps/sea-mask.png`.

@@ -11,6 +11,13 @@ const W = 520 + 2 * PADX, H = 370 + 2 * PADY;
 const project = (lng: number, lat: number) => [(lng - 72.5) * 8.2 + PADX, (54.5 - lat) * 10 + PADY] as const;
 const MAX_ZOOM = 4;
 
+// Moving sea ripples, kept to the sea by public/maps/sea-mask.png (scripts/big-map/sea_mask.py).
+const RIPPLE = 'M2 4q1.6-1.4 3.2 0t3.2 0 3.2 0M30 9q1.6-1.4 3.2 0t3.2 0M12 15q1.6-1.4 3.2 0t3.2 0 3.2 0 3.2 0M42 19.5q1.6-1.4 3.2 0t3.2 0 3.2 0';
+// A line-drawn auspicious cloud (xiangyun), as on blue-and-white porcelain.
+const CLOUD = 'M20 60 H150 C162 60 168 52 164 44 C160 36 148 38 150 46 C151 51 157 51 157 47 M150 46 C150 30 132 22 118 28 C112 18 96 14 86 22 C78 12 58 14 54 28 C42 26 32 36 38 46 C42 52 50 50 50 44 C50 40 45 39 44 42 M86 22 C80 26 80 34 88 36 C93 37 95 32 92 30 M118 28 C112 32 112 40 120 41 C125 41 126 36 123 35';
+// [top %, width %, seconds to cross, start offset in seconds, resting left % when motion is off]
+const CLOUDS = [[9, 18, 62, -10, 12], [44, 15, 80, -52, 55], [66, 12, 70, -31, 28]] as const;
+
 type Feature = { x: number; y: number; kind: 'mtn' | 'water'; name: Record<Locale, string> };
 const FEATURES: Feature[] = [
   { x: 110.7, y: 261, kind: 'mtn', name: { en: 'HIMALAYAS', es: 'HIMALAYA', fr: 'HIMALAYA' } },
@@ -142,6 +149,17 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '' }:
         style={{ transform: `translate(${x}%, ${y}%) scale(${z})`, transition: live ? 'none' : 'transform 0.28s ease' }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/maps/china-ink-blue.webp" alt="" draggable={false} className="absolute inset-0 w-full h-full" />
+        <div className="lx-sea absolute inset-0 pointer-events-none" aria-hidden="true">
+          <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="absolute inset-0 w-full h-full overflow-visible">
+            <defs>
+              <pattern id="lx-sea-ripple" width="60" height="22" patternUnits="userSpaceOnUse">
+                <path d={RIPPLE} fill="none" stroke="#2F5FA8" strokeWidth="0.45" strokeLinecap="round" />
+              </pattern>
+            </defs>
+            <g className="lx-sea-a"><rect x="0" y="0" width={W + 120} height={H} fill="url(#lx-sea-ripple)" /></g>
+            <g className="lx-sea-b"><rect x="-30" y="5" width={W + 120} height={H} fill="url(#lx-sea-ripple)" /></g>
+          </svg>
+        </div>
         <svg viewBox={`${-PADX} ${-PADY} ${W} ${H}`} className="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
           {FEATURES.map((f) => (
             <text key={f.name.en} x={f.x} y={f.y} textAnchor="middle" fill="#3F5F94" stroke="#F5F8FC" strokeWidth={1.8 / q}
@@ -151,6 +169,14 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '' }:
             </text>
           ))}
         </svg>
+        <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+          {CLOUDS.map(([top, w, dur, delay, rest]) => (
+            <svg key={top} viewBox="16 10 156 54" className="lx-cloud absolute"
+              style={{ top: `${top}%`, left: `${rest}%`, width: `${w}%`, animationDuration: `${dur}s`, animationDelay: `${delay}s` }}>
+              <path d={CLOUD} fill="#F5F8FC" fillOpacity="0.8" stroke="#1F4FA8" strokeOpacity="0.72" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          ))}
+        </div>
         {points.map((p) => {
           const [px, py] = project(p.lng, p.lat);
           const size = p.size ?? 16;
@@ -159,11 +185,11 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '' }:
               onClick={(e) => { e.stopPropagation(); if (!moved.current) onPointClick?.(p.id); }}
               style={{ left: `${px / W * 100}%`, top: `${py / H * 100}%`, transform: `translate(-50%, -50%) scale(${1 / z})`, zIndex: p.active ? 2 : 1 }}>
               {p.pulse && <>
-                <span className="lx-ripple" style={{ animationDelay: `${p.delay ?? 0}s` }} />
-                <span className="lx-ripple" style={{ animationDelay: `${(p.delay ?? 0) + 1.2}s` }} />
+                <span className="lx-ripple" style={{ animationDuration: `${p.period ?? 6}s`, animationDelay: `${p.delay ?? 0}s` }} />
+                <span className="lx-ripple" style={{ animationDuration: `${p.period ?? 6}s`, animationDelay: `${(p.delay ?? 0) + 0.9}s` }} />
               </>}
               <span className={`dot${p.twinkle ? (p.pulse ? ' lx-twinkle' : ' lx-twinkle-soft') : ''}`}
-                style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', boxShadow: p.active ? '0 0 0 6px rgba(31,79,168,.22)' : undefined, animationDelay: `${p.delay ?? 0}s` }} />
+                style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', boxShadow: p.active ? '0 0 0 6px rgba(31,79,168,.22)' : undefined, animationDuration: `${((p.period ?? 6) * (p.pulse ? 1 : 1.4)).toFixed(2)}s`, animationDelay: `${p.delay ?? 0}s` }} />
               {p.label && <span className="label">{p.label}</span>}
               {p.tag && p.active && <span className="tag">{p.tag}</span>}
             </button>

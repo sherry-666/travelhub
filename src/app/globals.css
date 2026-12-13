@@ -33,17 +33,26 @@
 .lx-pulse { animation: lxp 1.8s ease-out infinite; }
 @keyframes lxp { 0% { transform: scale(.5); opacity: 1 } 100% { transform: scale(1.6); opacity: 0 } }
 /* Home ink map: new-video dots blink and send out rings like a stone dropped in water. */
-.lx-ripple { position: absolute; width: 22px; height: 22px; border-radius: 9999px; border: 2px solid rgba(31,79,168,.55); opacity: 0; animation: lxr 2.4s ease-out infinite; pointer-events: none; }
-@keyframes lxr { 0% { transform: scale(.6); opacity: .9 } 100% { transform: scale(3.2); opacity: 0; border-width: .5px } }
-.lx-twinkle { animation: lxt 2.4s ease-in-out infinite; }
-.lx-twinkle-soft { animation: lxt-soft 3.6s ease-in-out infinite; }
-@keyframes lxt { 0%, 100% { transform: scale(1); filter: brightness(1) } 45% { transform: scale(1.18); filter: brightness(1.35) drop-shadow(0 0 6px rgba(63,116,192,.9)) } 70% { transform: scale(.92) } }
-@keyframes lxt-soft { 0%, 100% { opacity: 1 } 50% { opacity: .5 } }
+.lx-ripple { position: absolute; width: 22px; height: 22px; border-radius: 9999px; border: 2px solid rgba(31,79,168,.55); opacity: 0; animation: lxr 6s ease-out infinite; pointer-events: none; }
+/* Rings spread in the first part of each cycle, then the water is still until the next one. */
+@keyframes lxr { 0% { transform: scale(.6); opacity: .85 } 45% { transform: scale(3.2); opacity: 0; border-width: .5px } 100% { transform: scale(3.2); opacity: 0 } }
+.lx-twinkle { animation: lxt 6s ease-in-out infinite; }
+.lx-twinkle-soft { animation: lxt-soft 8s ease-in-out infinite; }
+/* A slow breath: swell and brighten, then rest. Each dot sets its own duration and offset. */
+@keyframes lxt { 0%, 55%, 100% { transform: scale(1); filter: brightness(1) } 22% { transform: scale(1.16); filter: brightness(1.3) drop-shadow(0 0 6px rgba(63,116,192,.85)) } }
+@keyframes lxt-soft { 0%, 100% { opacity: 1 } 50% { opacity: .55 } }
+/* Home ink map: ripples drift on the sea only, xiangyun clouds float across. */
+.lx-sea { -webkit-mask-image: url(/maps/sea-mask.png); mask-image: url(/maps/sea-mask.png); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.lx-sea-a { animation: lxsea 9s linear infinite; }
+.lx-sea-b { animation: lxsea 14s linear infinite reverse; opacity: .55; }
+@keyframes lxsea { to { transform: translateX(-60px) } }
+.lx-cloud { animation: lxcloud linear infinite; }
+@keyframes lxcloud { from { left: -28% } to { left: 104% } }
 /* Header wave drifts sideways; the two lines move at different speeds. */
 .lx-wave-a { animation: lxw 7s linear infinite; }
 .lx-wave-b { animation: lxw 11s linear infinite reverse; }
 @keyframes lxw { from { transform: translateX(0) } to { transform: translateX(-120px) } }
-@media (prefers-reduced-motion: reduce) { .lx-pulse, .lx-ripple, .lx-twinkle, .lx-twinkle-soft, .lx-wave-a, .lx-wave-b { animation: none; } .lx-ripple { display: none; } }
+@media (prefers-reduced-motion: reduce) { .lx-pulse, .lx-ripple, .lx-twinkle, .lx-twinkle-soft, .lx-wave-a, .lx-wave-b, .lx-sea-a, .lx-sea-b, .lx-cloud { animation: none; } .lx-ripple { display: none; } }
 
 /* MapLibre markers we draw ourselves. */
 .maplibregl-map { font-family: var(--font-sans); }

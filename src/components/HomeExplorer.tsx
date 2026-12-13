@@ -29,7 +29,9 @@ export function HomeExplorer({ d, lang, recent, newest }: {
       const fresh = now != null && now - Date.parse(r.card.publishedAt) < 7 * DAY;
       return {
         id: r.card.id, lng: r.lng, lat: r.lat, ariaLabel: `${r.card.title}, ${r.card.creatorName}`,
-        color: fresh ? '#1F4FA8' : '#8FB3E6', size: fresh ? 18 : 14, pulse: fresh, twinkle: true, delay: (i * 0.37) % 2.4,
+        color: fresh ? '#1F4FA8' : '#8FB3E6', size: fresh ? 18 : 14, pulse: fresh, twinkle: true,
+        // Each dot breathes at its own pace (5.5 to 9.5 s) and starts at a different moment.
+        period: +(5.5 + ((i * 1.37) % 4)).toFixed(2), delay: -+((i * 2.3) % 6).toFixed(2),
         active: r.card.id === selected, tag: r.card.creatorName,
       };
     });
