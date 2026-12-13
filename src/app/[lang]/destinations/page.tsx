@@ -30,8 +30,8 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
       <h1 className="font-serif text-[44px]">{d.lists.destinationsTitle}</h1>
-      <TopDestinations lang={lang} d={d} allHref="#all-destinations" />
       <ProvinceMap d={d} lang={lang} cities={byProvince} />
+      <TopDestinations lang={lang} d={d} allHref="#all-destinations" />
       <section id="all-destinations" className="flex flex-col gap-4 pt-4" aria-labelledby="all-dest-title">
         <div className="flex flex-col gap-1">
           <h2 id="all-dest-title" className="font-serif text-3xl">{d.lists.allTitle}</h2>
