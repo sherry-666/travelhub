@@ -4,7 +4,6 @@ import { useNow } from '@/lib/useNow';
 import Link from 'next/link';
 import type { MapPoint } from './MapView';
 import { InkMap } from './InkMap';
-import { Avatar } from './VideoCard';
 import { Ago } from './Ago';
 import { agoLabels, type Dict } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
@@ -37,24 +36,21 @@ export function HomeExplorer({ d, lang, recent }: { d: Dict; lang: Locale; recen
   })), [pins, selected]);
 
   const popup = sel && (
-    <div className="flex flex-col gap-2.5 text-ink">
-      <Link href={sel.card.href} className="flex gap-3 no-underline text-ink group">
-        <span className="relative shrink-0 w-[104px] aspect-video rounded-[10px] overflow-hidden" style={{ background: sel.card.tint }}>
+    <div className="flex flex-col gap-1.5 text-ink">
+      <Link href={sel.card.href} className="flex gap-2 no-underline text-ink group">
+        <span className="relative shrink-0 w-[72px] aspect-video rounded-[7px] overflow-hidden" style={{ background: sel.card.tint }}>
           {sel.card.youtubeVideoId && (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={`https://i.ytimg.com/vi/${sel.card.youtubeVideoId}/mqdefault.jpg`} alt="" className="absolute inset-0 w-full h-full object-cover" />
           )}
         </span>
-        <span className="min-w-0 font-semibold text-[14px] leading-snug line-clamp-3 group-hover:underline">{sel.card.title}</span>
+        <span className="min-w-0 font-semibold text-[12.5px] leading-tight line-clamp-2 group-hover:underline">{sel.card.title}</span>
       </Link>
-      <div className="flex items-center gap-2 min-w-0">
-        <Avatar initials={sel.card.initials} tint={sel.card.tint} src={sel.card.avatar} size={28} />
-        <p className="min-w-0 text-[13px] text-muted leading-snug">
-          <Link href={sel.card.creatorHref} className="font-semibold text-ink no-underline hover:underline">{sel.card.creatorName}</Link>
-          {' · '}{sel.placeName} · <Ago iso={sel.card.publishedAt} t={labels} />
-        </p>
-      </div>
-      <Link href={sel.card.href} className="h-10 px-4 self-start inline-flex items-center rounded-full bg-cobalt text-white text-[14px] font-semibold no-underline hover:bg-cobalt-dark hover:text-white">{d.home.watchRoute} →</Link>
+      <p className="min-w-0 text-[11.5px] text-muted leading-snug truncate">
+        <Link href={sel.card.creatorHref} className="font-semibold text-ink no-underline hover:underline">{sel.card.creatorName}</Link>
+        {' · '}{sel.placeName} · <Ago iso={sel.card.publishedAt} t={labels} />
+      </p>
+      <Link href={sel.card.href} className="text-[12px] font-semibold no-underline hover:underline">{d.home.watchRoute} →</Link>
     </div>
   );
 
@@ -71,9 +67,6 @@ export function HomeExplorer({ d, lang, recent }: { d: Dict; lang: Locale; recen
         )}
       </InkMap>
 
-      <p className="flex items-center gap-2 text-[13px] text-muted">
-        <span className="w-3.5 h-3.5 rounded-full bg-cobalt border-2 border-white shadow" />{d.home.legendFresh}
-      </p>
     </section>
   );
 }

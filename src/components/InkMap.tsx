@@ -172,15 +172,15 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
     const [px, py] = project(anchor.lng, anchor.lat);
     const ax = (x / 100 + px / W * z) * size.w, ay = (y / 100 + py / H * z) * size.h;
     if (ax >= 0 && ax <= size.w && ay >= 0 && ay <= size.h) {
-      const m = 10, cw = Math.min(320, size.w - 2 * m);
+      const m = 10, cw = Math.min(250, size.w - 2 * m);
       const left = Math.min(Math.max(ax - cw / 2, m), size.w - cw - m);
       const below = ay < size.h * 0.45;
-      const room = below ? size.h - ay - 22 - m : ay - 22 - m;
+      const room = below ? size.h - ay - 16 - m : ay - 16 - m;
       card = (
         <div ref={pop} role="dialog" aria-label={anchor.ariaLabel}
           onPointerDown={(e) => e.stopPropagation()} onDoubleClick={(e) => e.stopPropagation()}
           className="lx-pop absolute z-10 cursor-auto overflow-auto"
-          style={{ left, width: cw, maxHeight: Math.max(room, 96), ...(below ? { top: ay + 22 } : { bottom: size.h - ay + 22 }) }}>
+          style={{ left, width: cw, maxHeight: Math.max(room, 96), ...(below ? { top: ay + 16 } : { bottom: size.h - ay + 16 }) }}>
           {popup}
         </div>
       );
