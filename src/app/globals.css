@@ -59,4 +59,7 @@
 .lx-marker { border: 0; padding: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; }
 .lx-marker .dot { border-radius: 9999px; border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; color: #fff; font: 700 12px var(--font-sans); }
 .lx-marker .tag { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); background: var(--color-ink); color: #fff; font: 600 12px var(--font-sans); padding: 5px 9px; border-radius: 6px; white-space: nowrap; pointer-events: none; }
+.lx-pop { background: #fff; border: 1px solid var(--color-line); border-radius: 18px; box-shadow: 0 10px 30px rgba(16,34,63,.22); padding: 10px; animation: lx-pop-in .16s ease-out; }
+@keyframes lx-pop-in { from { opacity: 0; transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) { .lx-pop { animation: none; } }
 .lx-marker .label { position: absolute; left: 50%; top: 34px; transform: translateX(-50%); font: 600 12px var(--font-sans); color: var(--color-ink); white-space: nowrap; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; pointer-events: none; }

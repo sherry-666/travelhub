@@ -42,11 +42,37 @@ const clamp = (v: View): View => {
 };
 
 /** Home page big map: a hand-made ink-wash picture of China with zoom, pan and clickable pins. */
-export function InkMap({ points, onPointClick, label, lang, t, className = '' }: {
+export function InkMap({ points, onPointClick, label, lang, t, className = '', popup, popupFor, onPopupClose, children }: {
   points: MapPoint[]; onPointClick?: (id: string) => void; label: string; lang: Locale;
   t: { zoomIn: string; zoomOut: string; zoomReset: string }; className?: string;
+  /** Content of a small card anchored at the point whose id is popupFor. */
+  popup?: React.ReactNode; popupFor?: string | null; onPopupClose?: () => void;
+  children?: React.ReactNode;
 }) {
   const box = useRef<HTMLDivElement>(null);
+  const pop = useRef<HTMLDivElement>(null);
+  const [size, setSize] = useState({ w: 0, h: 0 });
+  useEffect(() => {
+    const el = box.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  // Close the card on Esc, or on a press anywhere outside it that isn't another dot.
+  useEffect(() => {
+    if (!popupFor || !onPopupClose) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onPopupClose(); };
+    const onDown = (e: PointerEvent) => {
+      const t = e.target as Element | null;
+      if (pop.current?.contains(t) || t?.closest?.('.lx-marker')) return;
+      onPopupClose();
+    };
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('pointerdown', onDown);
+    return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', onDown); };
+  }, [popupFor, onPopupClose]);
   const [view, setView] = useState<View>({ z: 1, x: 0, y: 0 });
   const [live, setLive] = useState(false);
   const viewRef = useRef(view);
@@ -139,6 +165,28 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '' }:
   const zoomed = z > 1.001;
   const btn = 'w-11 h-11 flex items-center justify-center bg-white text-cobalt hover:bg-line-soft';
 
+  // Where the chosen dot sits in the visible frame, in px, after zoom and pan.
+  let card: React.ReactNode = null;
+  const anchor = popupFor ? points.find((p) => p.id === popupFor) : undefined;
+  if (anchor && popup && size.w > 0) {
+    const [px, py] = project(anchor.lng, anchor.lat);
+    const ax = (x / 100 + px / W * z) * size.w, ay = (y / 100 + py / H * z) * size.h;
+    if (ax >= 0 && ax <= size.w && ay >= 0 && ay <= size.h) {
+      const m = 10, cw = Math.min(320, size.w - 2 * m);
+      const left = Math.min(Math.max(ax - cw / 2, m), size.w - cw - m);
+      const below = ay < size.h * 0.45;
+      const room = below ? size.h - ay - 22 - m : ay - 22 - m;
+      card = (
+        <div ref={pop} role="dialog" aria-label={anchor.ariaLabel}
+          onPointerDown={(e) => e.stopPropagation()} onDoubleClick={(e) => e.stopPropagation()}
+          className="lx-pop absolute z-10 cursor-auto overflow-auto"
+          style={{ left, width: cw, maxHeight: Math.max(room, 96), ...(below ? { top: ay + 22 } : { bottom: size.h - ay + 22 }) }}>
+          {popup}
+        </div>
+      );
+    }
+  }
+
   return (
     <div ref={box} role="region" aria-label={label}
       onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp}
@@ -191,7 +239,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '' }:
               <span className={`dot${p.twinkle ? (p.pulse ? ' lx-twinkle' : ' lx-twinkle-soft') : ''}`}
                 style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', boxShadow: p.active ? '0 0 0 6px rgba(31,79,168,.22)' : undefined, animationDuration: `${((p.period ?? 6) * (p.pulse ? 1 : 1.4)).toFixed(2)}s`, animationDelay: `${p.delay ?? 0}s` }} />
               {p.label && <span className="label">{p.label}</span>}
-              {p.tag && p.active && <span className="tag">{p.tag}</span>}
+              {p.tag && p.active && !popup && <span className="tag">{p.tag}</span>}
             </button>
           );
         })}
@@ -209,6 +257,8 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '' }:
           </button>
         )}
       </div>
+      {children}
+      {card}
       {zoomed && (
         <span className="absolute left-3 bottom-3 bg-white/90 text-cobalt text-[13px] font-semibold px-2.5 py-1.5 rounded-full border border-line">
           {z.toFixed(1).replace('.0', '')}×
