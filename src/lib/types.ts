@@ -53,3 +53,12 @@ export interface VideoStop {
   source: 'chapters' | 'llm' | 'gemini' | 'manual' | 'creator';
   confidence: number; reviewStatus: 'pending' | 'approved' | 'rejected';
 }
+
+/** One free-licence photo per city, from Wikimedia Commons (collection city_images, id = city id). */
+export interface CityImage {
+  id: string;       // the city's id
+  file: string;     // Commons file name, e.g. "File:Lujiazui from The Bund.jpg"
+  artist: string;   // author as Commons credits them
+  licence: string;  // e.g. "CC BY-SA 4.0", "CC0"
+  shows?: string;   // what the photo shows, in English
+}

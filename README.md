@@ -39,14 +39,13 @@ map follows the real playback time.
 ## Project layout
 
 ```
-data/seed/*.json        provinces, cities, sights (POIs), creators, trips, videos, video stops
-src/lib/data.ts         data access (swap for SQL against db/schema.sql later)
+src/lib/data.ts         data access: reads MongoDB Atlas (database travelhub) and caches it
 src/lib/i18n.ts         interface text in en / es / fr
 src/app/[lang]/...      pages
 src/components/         map (MapLibre), video route player, cards
 pipeline/               YouTube fetch + route extraction scripts (Python)
+pipeline/gemini-job/    Railway one-off jobs (Gemini, geocode, avatars; JOB=upsert writes to MongoDB)
 db/schema.sql           Postgres + PostGIS schema for production
-scripts/sample-data/    generators for the sample seed files
 ```
 
 ## Adding real videos (pipeline)
@@ -78,12 +77,20 @@ scripts/sample-data/    generators for the sample seed files
 | Claude API access | extract routes from descriptions | `ANTHROPIC_API_KEY` or `ant auth login` |
 | Map tile provider key | OpenStreetMap's public tiles are for testing only | `NEXT_PUBLIC_TILE_URL` |
 | Postgres + PostGIS | real data store once videos are added regularly | `db/schema.sql` |
-| List of real creator channels | the content itself; ask creators before featuring them | `data/seed/creators.json` / DB |
+| List of real creator channels | the content itself; ask creators before featuring them | MongoDB `creators` collection |
 
 ## Deploy on Railway
 
-The repository is ready for Railway as is: no database, no secrets, no environment
-variables are needed. The site runs on the sample data in `data/seed/`.
+All site data (provinces, cities, sights, creators, trips, videos, video stops and the
+city photo list) lives only in MongoDB Atlas, database `travelhub`, one collection each;
+there is no JSON copy in the repository. The web service needs `MONGODB_URI` in its
+**Variables** tab, for both the build and the running site. Pages refresh from Mongo
+within an hour of a change, or right away on the next deploy.
+
+To add or change records, commit `pipeline/gemini-job/upserts/<name>.json`
+(`{"cities": [...], "pois": [...], ...}`, each record with its `id`), set `JOB=upsert` and
+`UPSERT_FILE=<name>.json` on the `gemini-job` service, and deploy it. New records go to
+the end of each list (`order`); existing ones keep their place.
 
 1. In Railway, **New Project → Deploy from GitHub repo** and pick this repository.
 2. Railway reads `railway.json`: it builds with Railpack (installs with npm, then `npm run build`)

@@ -1,7 +1,7 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  // Every page is generated at build time from data/seed (generateStaticParams).
+  // Pages are generated from the site's MongoDB (MONGODB_URI) at build time and revalidated hourly.
   turbopack: {
     rules: {
       '*.css': {

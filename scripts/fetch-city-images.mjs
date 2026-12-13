@@ -1,13 +1,19 @@
 // Downloads one free-licence photo per city from Wikimedia Commons before `next build`.
-// The list (file name, author, licence) is in data/seed/city_images.json and the credits
+// The list (file name, author, licence) is the MongoDB collection city_images (MONGODB_URI) and the credits
 // are shown on each city page and on /[lang]/credits.
 // Photos are saved to public/cities/<city>.jpg (960px wide) and served from this site.
 // A failed download is skipped: the city tile then shows its coloured placeholder.
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { MongoClient } from 'mongodb';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const list = JSON.parse(await fs.readFile(path.join(root, 'data/seed/city_images.json'), 'utf8'));
+if (!process.env.MONGODB_URI) throw new Error('MONGODB_URI is not set: the city photo list is in MongoDB (see .env.example).');
+const mongo = await new MongoClient(process.env.MONGODB_URI).connect();
+const list = Object.fromEntries(
+  (await mongo.db('travelhub').collection('city_images').find({}, { projection: { _id: 0 } }).toArray()).map((img) => [img.id, img]),
+);
+await mongo.close();
 const outDir = path.join(root, 'public/cities');
 await fs.mkdir(outDir, { recursive: true });
 

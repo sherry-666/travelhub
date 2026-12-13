@@ -4,7 +4,8 @@ Steps, as in the product plan:
   1. Parse chapter timestamps from the description ("02:15 Giant Panda Base").
   2. Optionally ask Claude to read title + description + chapters and return the
      ordered stops as structured JSON (set ANTHROPIC_API_KEY, or run `ant auth login`).
-  3. Match each stop to the POI library by name and aliases (data/seed/pois.json).
+  3. Match each stop to the POI library by name and aliases (the site's MongoDB `pois`
+     collection; set MONGODB_URI).
   4. Write pending stops to data/pipeline/stops_pending.json. Nothing is published
      until an editor approves it (reviewStatus stays "pending").
 
@@ -16,7 +17,20 @@ import argparse, difflib, json, re, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-POIS = json.loads((ROOT / "data/seed/pois.json").read_text())
+
+
+def load_pois() -> list[dict]:
+    """Read the POI library from the site's MongoDB (database "travelhub", collection "pois")."""
+    import os
+    from pymongo import MongoClient
+    uri = os.environ.get("MONGODB_URI")
+    if not uri:
+        raise SystemExit("MONGODB_URI is not set: the POI library lives only in MongoDB.")
+    with MongoClient(uri) as client:
+        return list(client["travelhub"]["pois"].find({}, {"_id": 0}))
+
+
+POIS = load_pois()
 CHAPTER = re.compile(r"^\s*\(?((?:\d{1,2}:)?\d{1,2}:\d{2})\)?\s*[-–—:|]?\s*(.+?)\s*$")
 
 DEMO = {

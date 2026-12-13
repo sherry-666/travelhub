@@ -1,20 +1,15 @@
 import 'server-only';
 import { unstable_cache } from 'next/cache';
 import { MongoClient } from 'mongodb';
-import provincesJson from '../../data/seed/provinces.json';
-import citiesJson from '../../data/seed/cities.json';
-import poisJson from '../../data/seed/pois.json';
-import creatorsJson from '../../data/seed/creators.json';
-import tripsJson from '../../data/seed/trips.json';
-import videosJson from '../../data/seed/videos.json';
-import stopsJson from '../../data/seed/video_stops.json';
-import type { City, Creator, Poi, Province, Trip, Video, VideoStop } from './types';
+import type { City, CityImage, Creator, Poi, Province, Trip, Video, VideoStop } from './types';
 
 // Data access layer.
 //
-// The site's data lives in MongoDB (env MONGODB_URI, database "travelhub"; one collection
-// per file in data/seed/). Without MONGODB_URI (local dev) it falls back to data/seed/*.json,
-// which also stay in the repo as the seed and backup (scripts/seed-mongo.mjs loads them).
+// The site's data lives only in MongoDB Atlas (env MONGODB_URI, database "travelhub").
+// Collections: provinces, cities, pois, creators, trips, videos, video_stops, city_images.
+// Records keep the shapes in ./types.ts; _id is the record's id (video_stops:
+// "<videoId>#<seq>") and `order` sets list order. Write new records with the gemini-job
+// service (JOB=upsert, see pipeline/gemini-job/upsert.mjs) or directly in Atlas.
 //
 // Every page, generateMetadata and generateStaticParams calls `await loadData()` first.
 // That fetches all collections through Next's data cache (refreshed at most hourly, tag
@@ -22,10 +17,10 @@ import type { City, Creator, Poi, Province, Trip, Video, VideoStop } from './typ
 // and read the current snapshot, so components and helpers don't need to be async.
 
 export const DB_NAME = 'travelhub';
-export const COLLECTIONS = ['provinces', 'cities', 'pois', 'creators', 'trips', 'videos', 'video_stops'] as const;
+export const COLLECTIONS = ['provinces', 'cities', 'pois', 'creators', 'trips', 'videos', 'video_stops', 'city_images'] as const;
 type Raw = {
   provinces: Province[]; cities: City[]; pois: Poi[]; creators: Creator[];
-  trips: Trip[]; videos: Video[]; video_stops: VideoStop[];
+  trips: Trip[]; videos: Video[]; video_stops: VideoStop[]; city_images: CityImage[];
 };
 
 const g = globalThis as unknown as { __mongo?: Promise<MongoClient> };
@@ -35,22 +30,21 @@ function client() {
 }
 
 async function fetchRaw(oneOff = false): Promise<Raw> {
-  if (!process.env.MONGODB_URI) {
-    return {
-      provinces: provincesJson as Province[], cities: citiesJson as City[], pois: poisJson as Poi[],
-      creators: creatorsJson as Creator[], trips: tripsJson as Trip[], videos: videosJson as Video[],
-      video_stops: stopsJson as VideoStop[],
-    };
-  }
+  const uri = process.env.MONGODB_URI;
+  if (!uri) throw new Error('MONGODB_URI is not set. The site reads all its data from MongoDB (see .env.example).');
   // At build time use a short-lived connection, so no open socket keeps a build worker alive.
-  const conn = oneOff ? await new MongoClient(process.env.MONGODB_URI).connect() : await client();
+  const conn = oneOff ? await new MongoClient(uri).connect() : await client();
   const db = conn.db(DB_NAME);
   const all = await Promise.all(
-    COLLECTIONS.map((name) => db.collection(name).find({}, { projection: { _id: 0 } }).sort({ order: 1 }).toArray()),
+    COLLECTIONS.map((name) => db.collection(name).find({}, { projection: { _id: 0 } }).toArray()),
   ).finally(() => (oneOff ? conn.close() : undefined));
-  // `order` keeps the seed files' order (cities and creators are listed in a chosen order).
-  const strip = (docs: Record<string, unknown>[]) => docs.map((doc) => { delete doc.order; return doc; });
-  return Object.fromEntries(COLLECTIONS.map((name, i) => [name, strip(all[i])])) as unknown as Raw;
+  // List order = `order`; records without one go last, in the order Mongo returns them.
+  const sorted = (docs: Record<string, unknown>[]) =>
+    docs
+      .map((doc, i) => ({ doc, key: typeof doc.order === 'number' ? doc.order : Number.MAX_SAFE_INTEGER, i }))
+      .sort((a, b) => a.key - b.key || a.i - b.i)
+      .map(({ doc }) => { delete doc.order; return doc; });
+  return Object.fromEntries(COLLECTIONS.map((name, i) => [name, sorted(all[i])])) as unknown as Raw;
 }
 
 export const SITE_DATA_TAG = 'site-data';
@@ -85,6 +79,7 @@ function build(raw: Raw) {
   const pois = raw.pois;
   const creators = raw.creators;
   const trips = raw.trips;
+  const cityImages = new Map(raw.city_images.map((img) => [img.id, img]));
   const stops = raw.video_stops.filter((s) => s.reviewStatus === 'approved');
 
   // Sample videos store "hours ago" so the home map always shows recent activity.
@@ -166,9 +161,12 @@ function build(raw: Raw) {
       .filter((x) => x.cityIds.length > 1);
   }
 
+  const getCityImageInfo = (cityId: string) => cityImages.get(cityId);
+  const getCityImageInfos = () => raw.city_images;
+
   const stats = () => ({ cities: cities.length, creators: creators.length, routes: videos.length, sights: pois.length });
 
-  return { getProvince, getCities, getCity, getPoi, getPois, getPoisByCity, getCreators, getCreator, getVideos, getVideo, getTrip, getTripsByCreator, getRoute, getVideosByCity, getVideosByCreator, getVideosAtPoi, getFootprint, getRecentVideos, getActiveTrips, stats };
+  return { getProvince, getCities, getCity, getPoi, getPois, getPoisByCity, getCreators, getCreator, getVideos, getVideo, getTrip, getTripsByCreator, getRoute, getVideosByCity, getVideosByCreator, getVideosAtPoi, getFootprint, getRecentVideos, getActiveTrips, getCityImageInfo, getCityImageInfos, stats };
 }
 
 export type StopWithPoi = VideoStop & { poi: Poi };
@@ -192,4 +190,6 @@ export const getVideosAtPoi = (...a: Parameters<Snapshot['getVideosAtPoi']>) => 
 export const getFootprint = (...a: Parameters<Snapshot['getFootprint']>) => snap().getFootprint(...a);
 export const getRecentVideos = (...a: Parameters<Snapshot['getRecentVideos']>) => snap().getRecentVideos(...a);
 export const getActiveTrips = (...a: Parameters<Snapshot['getActiveTrips']>) => snap().getActiveTrips(...a);
+export const getCityImageInfo = (...a: Parameters<Snapshot['getCityImageInfo']>) => snap().getCityImageInfo(...a);
+export const getCityImageInfos = (...a: Parameters<Snapshot['getCityImageInfos']>) => snap().getCityImageInfos(...a);
 export const stats = (...a: Parameters<Snapshot['stats']>) => snap().stats(...a);

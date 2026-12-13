@@ -1,19 +1,12 @@
 import 'server-only';
 import fs from 'node:fs';
 import path from 'node:path';
-import imagesJson from '../../data/seed/city_images.json';
+import { getCityImageInfo, getCityImageInfos } from './data';
+import type { CityImage } from './types';
 
-// One free-licence photo per city, from Wikimedia Commons.
+// One free-licence photo per city, from Wikimedia Commons (MongoDB collection city_images).
 // scripts/fetch-city-images.mjs downloads them to public/cities/ before the build.
-export interface CityImage {
-  file: string;     // Commons file name, e.g. "File:Lujiazui from The Bund.jpg"
-  artist: string;   // author as Commons credits them
-  licence: string;  // e.g. "CC BY-SA 4.0", "CC0"
-  shows?: string;   // what the photo shows, in English
-}
-
-const images = imagesJson as Record<string, CityImage>;
-
+export type { CityImage };
 export const commonsPage = (img: CityImage) =>
   `https://commons.wikimedia.org/wiki/${encodeURIComponent(img.file.replace(/ /g, '_')).replace(/%3A/g, ':')}`;
 
@@ -25,10 +18,10 @@ export function licenceUrl(licence: string): string | undefined {
 
 /** The city's photo, only when its file was downloaded at build time. */
 export function getCityImage(cityId: string): (CityImage & { src: string; page: string }) | undefined {
-  const img = images[cityId];
+  const img = getCityImageInfo(cityId);
   if (!img) return undefined;
   if (!fs.existsSync(path.join(process.cwd(), 'public', 'cities', `${cityId}.jpg`))) return undefined;
   return { ...img, src: `/cities/${cityId}.jpg`, page: commonsPage(img) };
 }
 
-export const allCityImages = () => Object.entries(images);
+export const allCityImages = (): [string, CityImage][] => getCityImageInfos().map((img) => [img.id, img]);

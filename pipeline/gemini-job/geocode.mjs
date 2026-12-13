@@ -1,6 +1,6 @@
 // One-off job: look up candidate coordinates for the site's places in free, open sources
 // (OpenStreetMap via Overpass and Nominatim, and Wikidata). It only prints candidates;
-// a person (or a session) checks each one before it goes into data/seed/pois.json.
+// a person (or a session) checks each one before it goes into the site's MongoDB (pois collection, via JOB=upsert).
 // All three sources give WGS-84, which is what the site's map uses.
 //
 // Runs on Railway as the gemini-job service when JOB=geocode. Sends no keys, costs nothing.

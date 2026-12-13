@@ -1,6 +1,6 @@
 -- Postgres + PostGIS schema for the production data model (product plan, "Data model").
--- The MVP reads the same shapes from data/seed/*.json via src/lib/data.ts;
--- swap those function bodies for queries against these tables when moving to a database.
+-- The site reads the same shapes from MongoDB Atlas (database travelhub) via src/lib/data.ts;
+-- this schema is an alternative if the data ever moves to Postgres.
 CREATE EXTENSION IF NOT EXISTS postgis;
 CREATE EXTENSION IF NOT EXISTS pg_trgm;
 
