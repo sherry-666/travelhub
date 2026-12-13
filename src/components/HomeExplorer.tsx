@@ -6,76 +6,56 @@ import type { MapPoint } from './MapView';
 import { InkMap } from './InkMap';
 import { VideoCard, Avatar } from './VideoCard';
 import { Ago } from './Ago';
-import { agoLabels, fmt, type Dict } from '@/lib/i18n';
+import { agoLabels, type Dict } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
 import type { Locale } from '@/lib/types';
 
 export type RecentPin = { card: VideoCardData; lng: number; lat: number; placeName: string };
-export type CityPin = { id: string; name: string; zh: string; lng: number; lat: number; href: string; tagline: string; sights: number; routes: number };
 
 const DAY = 86400_000;
 
-export function HomeExplorer({ d, lang, recent, newest, cities }: {
-  d: Dict; lang: Locale; recent: RecentPin[]; newest: VideoCardData[]; cities: CityPin[];
+export function HomeExplorer({ d, lang, recent, newest }: {
+  d: Dict; lang: Locale; recent: RecentPin[]; newest: VideoCardData[];
 }) {
-  const [mode, setMode] = useState<'live' | 'guides'>('live');
   const [selected, setSelected] = useState<string | null>(null);
   const now = useNow();
   const mapRef = useRef<HTMLDivElement>(null);
   const labels = agoLabels(d);
 
   const sel = recent.find((r) => r.card.id === selected) ?? null;
-  const selCity = cities.find((c) => c.id === selected) ?? null;
 
   const points: MapPoint[] = useMemo(() => {
-    if (mode === 'guides') {
-      return cities.map((c) => ({
-        id: c.id, lng: c.lng, lat: c.lat, ariaLabel: c.name, label: c.name, size: 20,
-        color: c.id === selected ? '#163A7D' : '#1F4FA8', active: c.id === selected,
-      }));
-    }
-    return recent.map((r) => {
+    return recent.map((r, i) => {
       const fresh = now != null && now - Date.parse(r.card.publishedAt) < 7 * DAY;
       return {
         id: r.card.id, lng: r.lng, lat: r.lat, ariaLabel: `${r.card.title}, ${r.card.creatorName}`,
-        color: fresh ? '#1F4FA8' : '#8FB3E6', size: fresh ? 18 : 14, pulse: fresh,
+        color: fresh ? '#1F4FA8' : '#8FB3E6', size: fresh ? 18 : 14, pulse: fresh, twinkle: true, delay: (i * 0.37) % 2.4,
         active: r.card.id === selected, tag: r.card.creatorName,
       };
     });
-  }, [mode, cities, recent, selected, now]);
+  }, [recent, selected, now]);
 
   function showOnMap(id: string) {
-    setMode('live');
     setSelected(id);
     mapRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
   return (
     <>
-      <section ref={mapRef} className="flex flex-col gap-4" aria-labelledby="map-title">
+      <section ref={mapRef} className="flex flex-col gap-4" aria-label={d.home.modeLive}>
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div role="tablist" aria-label={d.home.modeLive} className="inline-flex bg-line-soft rounded-full p-1">
-            {(['live', 'guides'] as const).map((m) => (
-              <button key={m} role="tab" aria-selected={mode === m} type="button"
-                onClick={() => { setMode(m); setSelected(null); }}
-                className={`h-10 px-4 rounded-full text-sm font-semibold ${mode === m ? 'bg-cobalt text-white' : 'text-ink'}`}>
-                {m === 'live' ? d.home.modeLive : d.home.modeGuides}
-              </button>
-            ))}
-          </div>
-          <span id="map-title" className="text-sm text-muted">{mode === 'live' ? d.home.liveNote : fmt(d.home.guidesNote, { n: cities.length })}</span>
+          <h2 className="text-lg font-semibold text-ink">{d.home.modeLive}</h2>
+          <span className="text-sm text-muted">{d.home.liveNote}</span>
         </div>
 
-        <InkMap points={points} lang={lang} label={mode === 'live' ? d.home.modeLive : d.home.modeGuides}
+        <InkMap points={points} lang={lang} label={d.home.modeLive}
           t={{ zoomIn: d.home.zoomIn, zoomOut: d.home.zoomOut, zoomReset: d.home.zoomReset }}
           onPointClick={(id) => setSelected(id)} />
 
-        {mode === 'live' && (
-          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[13px] text-muted">
+        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[13px] text-muted">
             <li className="flex items-center gap-2"><span className="w-3.5 h-3.5 rounded-full bg-cobalt border-2 border-white shadow" />{d.home.legendFresh}</li>
             <li className="flex items-center gap-2"><span className="w-3 h-3 rounded-full bg-mist border-2 border-white shadow" />{d.home.legendWeek}</li>
           </ul>
-        )}
 
         {sel && (
           <div className="flex flex-wrap items-center gap-4 bg-white border border-line rounded-[18px] p-3">
@@ -85,16 +65,6 @@ export function HomeExplorer({ d, lang, recent, newest, cities }: {
               <p className="text-[13px] text-muted">{sel.card.creatorName} · {sel.placeName} · <Ago iso={sel.card.publishedAt} t={labels} /></p>
             </div>
             <Link href={sel.card.href} className="h-11 px-5 inline-flex items-center rounded-full bg-cobalt text-white font-semibold no-underline hover:bg-cobalt-dark hover:text-white">{d.home.watchRoute}</Link>
-          </div>
-        )}
-        {selCity && (
-          <div className="flex flex-wrap items-center gap-4 bg-white border border-line rounded-[18px] p-3">
-            <span className="w-11 h-11 rounded-xl bg-cobalt text-white font-hanzi text-xl flex items-center justify-center" aria-hidden="true">{selCity.zh.slice(0, 1)}</span>
-            <div className="min-w-0 flex-1">
-              <p className="font-semibold">{selCity.name} <span className="font-hanzi text-muted">{selCity.zh}</span></p>
-              <p className="text-[13px] text-muted">{selCity.tagline} · {fmt(d.common.sights, { n: selCity.sights })} · {fmt(d.common.videos, { n: selCity.routes })}</p>
-            </div>
-            <Link href={selCity.href} className="h-11 px-5 inline-flex items-center rounded-full bg-cobalt text-white font-semibold no-underline hover:bg-cobalt-dark hover:text-white">{d.home.openGuide}</Link>
           </div>
         )}
       </section>

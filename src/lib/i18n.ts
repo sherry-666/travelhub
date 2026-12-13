@@ -16,7 +16,7 @@ const en = {
   langName: { en: 'English', es: 'Español', fr: 'Français' },
   home: {
     eyebrow: '{cities} cities · {creators} creators · {routes} mapped routes',
-    title: 'Plan China by following the people who filmed it.',
+    title: 'Find and plan your next trip with Go China',
     lede: 'Every video here is mapped stop by stop. Pick a city, watch how real travelers did it, and see their exact route on the map.',
     explore: 'Explore {city}', watch: 'Watch a mapped route',
     modeLive: 'Where people are traveling', modeGuides: 'City guides',
@@ -82,7 +82,7 @@ const es: Dict = {
   langName: en.langName,
   home: {
     eyebrow: '{cities} ciudades · {creators} creadores · {routes} rutas en el mapa',
-    title: 'Planea China siguiendo a quienes la grabaron.',
+    title: 'Encuentra y planea tu próximo viaje con Go China',
     lede: 'Cada vídeo está mapeado parada a parada. Elige una ciudad, mira cómo lo hicieron viajeros reales y sigue su ruta exacta en el mapa.',
     explore: 'Explorar {city}', watch: 'Ver una ruta mapeada',
     modeLive: 'Dónde está viajando la gente', modeGuides: 'Guías de ciudad',
@@ -147,7 +147,7 @@ const fr: Dict = {
   langName: en.langName,
   home: {
     eyebrow: '{cities} villes · {creators} créateurs · {routes} itinéraires cartographiés',
-    title: 'Préparez la Chine en suivant ceux qui l’ont filmée.',
+    title: 'Trouvez et préparez votre prochain voyage avec Go China',
     lede: 'Chaque vidéo est cartographiée étape par étape. Choisissez une ville, regardez comment de vrais voyageurs l’ont visitée et suivez leur itinéraire exact sur la carte.',
     explore: 'Explorer {city}', watch: 'Voir un itinéraire',
     modeLive: 'Où les gens voyagent', modeGuides: 'Guides de ville',

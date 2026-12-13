@@ -11,6 +11,8 @@ export type MapPoint = {
   color?: string;             // dot colour
   size?: number;              // dot diameter in px
   pulse?: boolean;            // pulsing halo (fresh upload)
+  twinkle?: boolean;          // dot gently blinks (home ink map)
+  delay?: number;             // animation offset in seconds, so dots don't blink in step
   label?: string;             // text shown under the dot
   tag?: string;               // dark tag shown above the dot when active
   active?: boolean;

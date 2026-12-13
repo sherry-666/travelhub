@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: LayoutProps<'/[lang]'>): Prom
   const { lang } = await params;
   const d = getDict(isLocale(lang) ? lang : 'en');
   return {
-    title: { default: `Go China · ${d.home.title}`, template: '%s · Go China' },
+    title: { default: d.home.title, template: '%s · Go China' },
     description: d.home.lede,
     alternates: { languages: Object.fromEntries(LOCALES.map((l) => [l, `/${l}`])) },
   };
@@ -43,12 +43,13 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[la
 }
 
 function Wave() {
-  const d1 = 'M0 20 ' + Array.from({ length: 20 }, (_, i) => (i === 0 ? 'Q 30 0 60 20' : `T ${60 * (i + 1)} 20`)).join(' ');
-  const d2 = 'M0 30 ' + Array.from({ length: 20 }, (_, i) => (i === 0 ? 'Q 30 10 60 30' : `T ${60 * (i + 1)} 30`)).join(' ');
+  // One wavelength is 120 (a crest then a trough). Paths run one wavelength past each edge,
+  // so the sideways drift (globals.css .lx-wave-*) never shows an end.
+  const wave = (y: number, top: number) => `M-120 ${y} Q -90 ${top} -60 ${y} ` + Array.from({ length: 23 }, (_, i) => `T ${60 * i} ${y}`).join(' ');
   return (
-    <svg aria-hidden="true" viewBox="0 0 1200 40" preserveAspectRatio="none" className="block w-full h-[22px]">
-      <path d={d1} fill="none" stroke="#1F4FA8" strokeWidth="2" />
-      <path d={d2} fill="none" stroke="#9DBBE6" strokeWidth="1.5" />
+    <svg aria-hidden="true" viewBox="0 0 1200 40" preserveAspectRatio="none" className="block w-full h-[22px] overflow-hidden">
+      <path className="lx-wave-a" d={wave(20, 0)} fill="none" stroke="#1F4FA8" strokeWidth="2" />
+      <path className="lx-wave-b" d={wave(30, 10)} fill="none" stroke="#9DBBE6" strokeWidth="1.5" />
     </svg>
   );
 }

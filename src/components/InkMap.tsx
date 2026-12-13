@@ -158,8 +158,12 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '' }:
             <button key={p.id} type="button" className="lx-marker absolute" aria-label={p.ariaLabel} aria-current={p.active || undefined}
               onClick={(e) => { e.stopPropagation(); if (!moved.current) onPointClick?.(p.id); }}
               style={{ left: `${px / W * 100}%`, top: `${py / H * 100}%`, transform: `translate(-50%, -50%) scale(${1 / z})`, zIndex: p.active ? 2 : 1 }}>
-              {p.pulse && <span className="lx-pulse" style={{ position: 'absolute', width: 30, height: 30, borderRadius: '50%', background: 'rgba(31,79,168,.25)' }} />}
-              <span className="dot" style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', boxShadow: p.active ? '0 0 0 6px rgba(31,79,168,.22)' : undefined }} />
+              {p.pulse && <>
+                <span className="lx-ripple" style={{ animationDelay: `${p.delay ?? 0}s` }} />
+                <span className="lx-ripple" style={{ animationDelay: `${(p.delay ?? 0) + 1.2}s` }} />
+              </>}
+              <span className={`dot${p.twinkle ? (p.pulse ? ' lx-twinkle' : ' lx-twinkle-soft') : ''}`}
+                style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', boxShadow: p.active ? '0 0 0 6px rgba(31,79,168,.22)' : undefined, animationDelay: `${p.delay ?? 0}s` }} />
               {p.label && <span className="label">{p.label}</span>}
               {p.tag && p.active && <span className="tag">{p.tag}</span>}
             </button>
