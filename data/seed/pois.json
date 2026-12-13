@@ -3179,5 +3179,2162 @@
    "es": "Un restaurante chino en el hotel Renaissance Beijing Wangfujing que sirve pato laqueado.",
    "fr": "Un restaurant chinois de l’hôtel Renaissance Beijing Wangfujing qui sert le canard laqué."
   }
+ },
+ {
+  "id": "chongqing-taoyuan-hotpot",
+  "cityId": "chongqing",
+  "type": "restaurant",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "桃园火锅",
+  "name": {
+   "en": "Taoyuan Hotpot",
+   "es": "Taoyuan Hotpot",
+   "fr": "Taoyuan Hotpot"
+  },
+  "aliases": [
+   "Tiaoyuan Hotpot"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A hotpot restaurant up a hillside alley with tables looking over the river.",
+   "es": "Un restaurante de hotpot en un callejón de la ladera con mesas con vistas al río.",
+   "fr": "Un restaurant de fondue dans une ruelle à flanc de colline, avec des tables qui donnent sur le fleuve."
+  }
+ },
+ {
+  "id": "chongqing-wadingding",
+  "cityId": "chongqing",
+  "type": "cafe",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "瓦顶顶",
+  "name": {
+   "en": "Wa Ding Ding café",
+   "es": "Café Wa Ding Ding",
+   "fr": "Café Wa Ding Ding"
+  },
+  "aliases": [
+   "Wadingding"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A café with a terrace over the curved tiled roofs of Luohan Temple, known for coffee topped with mint cream.",
+   "es": "Un café con terraza sobre los tejados curvos del templo Luohan, conocido por su café con crema de menta.",
+   "fr": "Un café avec terrasse au-dessus des toits incurvés du temple Luohan, connu pour son café à la crème de menthe."
+  }
+ },
+ {
+  "id": "chongqing-beicang",
+  "cityId": "chongqing",
+  "type": "neighborhood",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "北仓文创街区",
+  "name": {
+   "en": "Beicang Cultural and Creative Street",
+   "es": "Calle cultural y creativa Beicang",
+   "fr": "Rue culturelle et créative de Beicang"
+  },
+  "aliases": [
+   "Beicang",
+   "北仓"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Old warehouses turned into a quieter arts quarter with craft workshops, small shops and street stalls.",
+   "es": "Antiguos almacenes convertidos en un barrio artístico más tranquilo, con talleres, tiendas pequeñas y puestos.",
+   "fr": "D’anciens entrepôts devenus un quartier artistique plus calme, avec ateliers, petites boutiques et stands."
+  }
+ },
+ {
+  "id": "chongqing-shibati-dengdeng-mian",
+  "cityId": "chongqing",
+  "type": "restaurant",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "十八梯邓凳面",
+  "name": {
+   "en": "Shibati Dengdeng Noodles",
+   "es": "Fideos Dengdeng de Shibati",
+   "fr": "Nouilles Dengdeng de Shibati"
+  },
+  "aliases": [
+   "Shibati Dengdeng Mian"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A noodle shop serving wanza mian, noodles topped with yellow peas and spicy minced pork.",
+   "es": "Una casa de fideos que sirve wanza mian, fideos con guisantes amarillos y cerdo picado picante.",
+   "fr": "Une échoppe qui sert le wanza mian, des nouilles aux pois jaunes et au porc haché épicé."
+  }
+ },
+ {
+  "id": "chongqing-zhengnanbei",
+  "cityId": "chongqing",
+  "type": "restaurant",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "正南北",
+  "name": {
+   "en": "Zhengnanbei breakfast shop",
+   "es": "Desayunos Zhengnanbei",
+   "fr": "Petit-déjeuner Zhengnanbei"
+  },
+  "aliases": [
+   "Zhengnan Qibei"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A cosy breakfast shop with resident cats, serving douhua, youtiao and rice porridge.",
+   "es": "Un acogedor local de desayunos con gatos, que sirve douhua, youtiao y gachas de arroz.",
+   "fr": "Une petite adresse de petit-déjeuner avec des chats, qui sert douhua, youtiao et bouillie de riz."
+  }
+ },
+ {
+  "id": "chongqing-guanyinqiao",
+  "cityId": "chongqing",
+  "type": "street",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "观音桥",
+  "name": {
+   "en": "Guanyinqiao pedestrian area",
+   "es": "Zona peatonal de Guanyinqiao",
+   "fr": "Quartier piéton de Guanyinqiao"
+  },
+  "aliases": [
+   "Guanyinqiao",
+   "Paradise Walk"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A big shopping district north of the river, with a giant red chili statue, malls and street photographers.",
+   "es": "Un gran distrito comercial al norte del río, con una estatua gigante de un chile rojo, centros comerciales y fotógrafos callejeros.",
+   "fr": "Un grand quartier commerçant au nord du fleuve, avec un piment rouge géant, des centres commerciaux et des photographes de rue."
+  }
+ },
+ {
+  "id": "chongqing-zoo",
+  "cityId": "chongqing",
+  "type": "park",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "重庆动物园",
+  "name": {
+   "en": "Chongqing Zoo",
+   "es": "Zoo de Chongqing",
+   "fr": "Zoo de Chongqing"
+  },
+  "aliases": [
+   "Chongqing Zoo"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "The city zoo, best known for its giant pandas eating bamboo.",
+   "es": "El zoo de la ciudad, conocido sobre todo por sus pandas gigantes comiendo bambú.",
+   "fr": "Le zoo de la ville, surtout connu pour ses pandas géants qui mangent du bambou."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/chongqing/chongqing-zoo-78160/"
+ },
+ {
+  "id": "chongqing-ciqikou",
+  "cityId": "chongqing",
+  "type": "neighborhood",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "磁器口古镇",
+  "name": {
+   "en": "Ciqikou Ancient Town",
+   "es": "Pueblo antiguo de Ciqikou",
+   "fr": "Bourg ancien de Ciqikou"
+  },
+  "aliases": [
+   "Ciqikou",
+   "磁器口"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "An old riverside town of stone lanes, snack stalls selling mahua twists, and hotpot.",
+   "es": "Un antiguo pueblo ribereño de callejones de piedra, puestos de mahua y hotpot.",
+   "fr": "Un vieux bourg au bord de l’eau, avec ruelles pavées, stands de mahua et fondues."
+  },
+  "tripUrl": "https://uk.trip.com/travel-guide/attraction/chongqing/ciqikou-82093/"
+ },
+ {
+  "id": "chongqing-bashi-hotpot",
+  "cityId": "chongqing",
+  "type": "restaurant",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "巴适老火锅",
+  "name": {
+   "en": "Bashi Old Hotpot",
+   "es": "Bashi Old Hotpot",
+   "fr": "Bashi Old Hotpot"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A hotpot place in Ciqikou with a huge pot of spicy broth base simmering on the pavement.",
+   "es": "Un local de hotpot en Ciqikou con una enorme olla de caldo picante hirviendo en la acera.",
+   "fr": "Une adresse de fondue à Ciqikou, avec une énorme marmite de bouillon épicé qui mijote sur le trottoir."
+  }
+ },
+ {
+  "id": "chongqing-bayi-food-street",
+  "cityId": "chongqing",
+  "type": "food-street",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "八一路好吃街",
+  "name": {
+   "en": "Bayi Road Food Street",
+   "es": "Calle de comida Bayi",
+   "fr": "Rue gourmande de Bayi"
+  },
+  "aliases": [
+   "Bayi Haochi Street",
+   "八一好吃街"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A busy street food lane near Jiefangbei: grilled brain, pork belly skewers, rolled tofu skin and shaved ice.",
+   "es": "Un concurrido callejón de comida callejera junto a Jiefangbei: sesos a la parrilla, brochetas de panceta, piel de tofu enrollada y hielo raspado.",
+   "fr": "Une ruelle animée de cuisine de rue près de Jiefangbei : cervelle grillée, brochettes de poitrine de porc, peau de tofu roulée et glace pilée."
+  }
+ },
+ {
+  "id": "chongqing-niupige-beef",
+  "cityId": "chongqing",
+  "type": "restaurant",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "牛皮革李渣渣牛肉",
+  "name": {
+   "en": "Niupige Li Zhazha Beef",
+   "es": "Ternera Niupige Li Zhazha",
+   "fr": "Bœuf Niupige Li Zhazha"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A local spot in Guanyinqiao with outdoor seats in an old residential courtyard.",
+   "es": "Un local de Guanyinqiao con mesas al aire libre en un antiguo patio residencial.",
+   "fr": "Une adresse de Guanyinqiao avec des tables dans une vieille cour d’immeuble."
+  }
+ },
+ {
+  "id": "chongqing-jiefangbei",
+  "cityId": "chongqing",
+  "type": "square",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "解放碑",
+  "name": {
+   "en": "Jiefangbei Square",
+   "es": "Plaza Jiefangbei",
+   "fr": "Place Jiefangbei"
+  },
+  "aliases": [
+   "Jiefangbei Pedestrian Street",
+   "Liberation Monument"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The pedestrian heart of downtown Chongqing around the Liberation Monument, full of shoppers in the evening.",
+   "es": "El corazón peatonal del centro de Chongqing alrededor del Monumento a la Liberación, lleno de gente por la tarde.",
+   "fr": "Le cœur piéton du centre de Chongqing autour du monument de la Libération, plein de monde le soir."
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/chongqing/jiefangbei-pedestrian-street-10558680/"
+ },
+ {
+  "id": "chongqing-daijiaxiang-boardwalk",
+  "cityId": "chongqing",
+  "type": "viewpoint",
+  "lat": 29.563,
+  "lng": 106.5516,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "戴家巷崖壁步道",
+  "name": {
+   "en": "Daijiaxiang Cliffside Boardwalk",
+   "es": "Pasarela del acantilado de Daijiaxiang",
+   "fr": "Passerelle de la falaise de Daijiaxiang"
+  },
+  "aliases": [
+   "Daijia Lane Cliff Walk"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A boardwalk along the cliff by the old city wall, with views over the Jialing River.",
+   "es": "Una pasarela por el acantilado junto a la antigua muralla, con vistas al río Jialing.",
+   "fr": "Une passerelle le long de la falaise près des anciens remparts, avec vue sur la rivière Jialing."
+  }
+ },
+ {
+  "id": "shanghai-plusone",
+  "cityId": "shanghai",
+  "type": "cafe",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "PLUSONE",
+  "name": {
+   "en": "PLUSONE café",
+   "es": "Café PLUSONE",
+   "fr": "Café PLUSONE"
+  },
+  "aliases": [],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A café with a street terrace, known for iced coffee and a pork floss tiramisu.",
+   "es": "Un café con terraza en la calle, conocido por su café helado y un tiramisú de hilo de cerdo.",
+   "fr": "Un café avec terrasse sur rue, connu pour son café glacé et un tiramisu au porc effiloché."
+  }
+ },
+ {
+  "id": "shanghai-jinfugui",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "津富贵 港式烧腊",
+  "name": {
+   "en": "Jin Fu Gui Hong Kong roast meats",
+   "es": "Asados hongkoneses Jin Fu Gui",
+   "fr": "Rôtisserie hongkongaise Jin Fu Gui"
+  },
+  "aliases": [
+   "Jin Fu Gui"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "Hong Kong style roast duck, crispy pork belly and chicken rice.",
+   "es": "Pato asado, panceta crujiente y arroz con pollo al estilo de Hong Kong.",
+   "fr": "Canard rôti, poitrine de porc croustillante et riz au poulet à la hongkongaise."
+  }
+ },
+ {
+  "id": "shanghai-pecher",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "Pêcher",
+  "name": {
+   "en": "Pêcher",
+   "es": "Pêcher",
+   "fr": "Pêcher"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A fusion bistro serving wagyu rice with truffle and foie gras, pasta and cocktails.",
+   "es": "Un bistró de fusión que sirve arroz con wagyu, trufa y foie gras, pasta y cócteles.",
+   "fr": "Un bistrot fusion qui sert riz au wagyu, truffe et foie gras, pâtes et cocktails."
+  }
+ },
+ {
+  "id": "shanghai-the-bund",
+  "cityId": "shanghai",
+  "type": "waterfront",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "外滩",
+  "name": {
+   "en": "The Bund",
+   "es": "El Bund",
+   "fr": "Le Bund"
+  },
+  "aliases": [
+   "Waitan",
+   "Bund"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "The riverside promenade of colonial-era buildings, facing the lit-up Lujiazui skyline at night.",
+   "es": "El paseo junto al río con edificios de la época colonial, frente al skyline iluminado de Lujiazui.",
+   "fr": "La promenade au bord du fleuve bordée d’immeubles de l’époque des concessions, face aux tours illuminées de Lujiazui."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shanghai/the-bund-75611/"
+ },
+ {
+  "id": "shanghai-sandian",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "叁店",
+  "name": {
+   "en": "Sandian",
+   "es": "Sandian",
+   "fr": "Sandian"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A Taiwanese eatery with a queue for braised pork rice, crispy fried eggs and fried century eggs.",
+   "es": "Un local taiwanés con cola para el arroz con cerdo guisado, huevos fritos crujientes y huevos centenarios fritos.",
+   "fr": "Une cantine taïwanaise où l’on fait la queue pour le riz au porc braisé, les œufs frits croustillants et les œufs de cent ans frits."
+  }
+ },
+ {
+  "id": "shanghai-the-oranges",
+  "cityId": "shanghai",
+  "type": "cafe",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "The Oranges",
+  "name": {
+   "en": "The Oranges café",
+   "es": "Café The Oranges",
+   "fr": "Café The Oranges"
+  },
+  "aliases": [],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A cosy coffee shop serving caramel pudding, latte art and a salted orange peel tonic.",
+   "es": "Una cafetería acogedora con flan de caramelo, latte art y tónica de piel de naranja salada.",
+   "fr": "Un café douillet qui sert flan au caramel, latte art et tonic à l’écorce d’orange salée."
+  }
+ },
+ {
+  "id": "shanghai-longmingxuan",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "笼铭轩",
+  "name": {
+   "en": "Long Ming Xuan",
+   "es": "Long Ming Xuan",
+   "fr": "Long Ming Xuan"
+  },
+  "aliases": [],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "Soup dumplings in several flavours, plus egg dumpling and glass noodle soup.",
+   "es": "Dumplings de sopa de varios sabores y sopa de fideos de cristal con dumplings de huevo.",
+   "fr": "Des raviolis à soupe de plusieurs saveurs et une soupe de vermicelles aux raviolis d’œuf."
+  }
+ },
+ {
+  "id": "shanghai-qiqi-egg-pancake",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "琦琦蛋饼铺",
+  "name": {
+   "en": "Qiqi Egg Pancakes",
+   "es": "Crepes de huevo Qiqi",
+   "fr": "Crêpes aux œufs Qiqi"
+  },
+  "aliases": [
+   "Qiqi Egg Cakes"
+  ],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A street stall making egg pancakes on a round griddle with savoury sauce.",
+   "es": "Un puesto callejero que hace crepes de huevo en una plancha redonda con salsa salada.",
+   "fr": "Un stand de rue qui fait des crêpes aux œufs sur une plaque ronde, avec une sauce salée."
+  }
+ },
+ {
+  "id": "shanghai-huijie-crayfish",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "辉姐龙虾",
+  "name": {
+   "en": "Hui Jie Crayfish",
+   "es": "Cangrejos Hui Jie",
+   "fr": "Écrevisses Hui Jie"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Pick live crayfish from the tanks and have them wok-fried in several flavours.",
+   "es": "Se eligen cangrejos de río vivos en los tanques y se saltean al wok con varios sabores.",
+   "fr": "On choisit des écrevisses vivantes dans les bacs, sautées au wok en plusieurs saveurs."
+  }
+ },
+ {
+  "id": "shanghai-xiaoyangzhou-scallion-pancake",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "小扬州特色葱油饼",
+  "name": {
+   "en": "Xiao Yangzhou scallion pancakes",
+   "es": "Tortitas de cebolleta Xiao Yangzhou",
+   "fr": "Galettes à la ciboule Xiao Yangzhou"
+  },
+  "aliases": [],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A street cart pan-frying then charcoal-baking scallion pancakes.",
+   "es": "Un carrito que fríe y luego hornea al carbón tortitas de cebolleta.",
+   "fr": "Un chariot qui poêle puis cuit au charbon des galettes à la ciboule."
+  }
+ },
+ {
+  "id": "shanghai-lantern-wonton",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "灯笼馄饨",
+  "name": {
+   "en": "Lantern Wonton",
+   "es": "Wonton Lantern",
+   "fr": "Wontons Lantern"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Handmade pork and shepherd’s purse wontons in soup.",
+   "es": "Wontons caseros de cerdo y bolsa de pastor en sopa.",
+   "fr": "Des wontons maison au porc et à la bourse-à-pasteur, en soupe."
+  }
+ },
+ {
+  "id": "shanghai-huang-ayi-guotie",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "黄阿姨锅贴大王",
+  "name": {
+   "en": "Auntie Huang’s Potstickers",
+   "es": "Empanadillas de la tía Huang",
+   "fr": "Raviolis grillés de tante Huang"
+  },
+  "aliases": [
+   "Aunt Huang’s Dumplings"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Potstickers fried in huge lidded pans, eaten with curry beef soup.",
+   "es": "Empanadillas fritas en enormes sartenes con tapa, con sopa de ternera al curry.",
+   "fr": "Des raviolis grillés dans d’immenses poêles à couvercle, servis avec une soupe de bœuf au curry."
+  }
+ },
+ {
+  "id": "shanghai-yongxing",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "永兴餐厅",
+  "name": {
+   "en": "Yongxing Restaurant",
+   "es": "Restaurante Yongxing",
+   "fr": "Restaurant Yongxing"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A small lane restaurant cooking classic Shanghainese dishes such as duck rolls and sweet braised pork.",
+   "es": "Un pequeño restaurante de callejón con platos clásicos de Shanghái como rollos de pato y cerdo guisado dulce.",
+   "fr": "Un petit restaurant de ruelle aux plats shanghaïens classiques, comme le rouleau de canard et le porc braisé sucré."
+  }
+ },
+ {
+  "id": "shanghai-haiwang-chuanchuan",
+  "cityId": "shanghai",
+  "type": "restaurant",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "海王串串",
+  "name": {
+   "en": "Haiwang skewer hotpot",
+   "es": "Hotpot de brochetas Haiwang",
+   "fr": "Fondue de brochettes Haiwang"
+  },
+  "aliases": [
+   "Haiwang Skewer"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Hotpot skewers cooked in shared trays of mala broth, with dipping sauces you mix yourself.",
+   "es": "Brochetas cocidas en bandejas compartidas de caldo mala, con salsas que mezcla uno mismo.",
+   "fr": "Des brochettes cuites dans des bacs communs de bouillon mala, avec des sauces à composer soi-même."
+  }
+ },
+ {
+  "id": "shanghai-tianzifang",
+  "cityId": "shanghai",
+  "type": "neighborhood",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "田子坊",
+  "name": {
+   "en": "Tianzifang",
+   "es": "Tianzifang",
+   "fr": "Tianzifang"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A maze of shikumen lane houses filled with small shops, cafés and bars.",
+   "es": "Un laberinto de casas shikumen con tiendas pequeñas, cafés y bares.",
+   "fr": "Un dédale de maisons shikumen remplies de petites boutiques, de cafés et de bars."
+  },
+  "tripUrl": "https://www.trip.com/moments/poi-tianzifang-10524091/"
+ },
+ {
+  "id": "shanghai-yuyuan-old-street",
+  "cityId": "shanghai",
+  "type": "street",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "豫园老街",
+  "name": {
+   "en": "Yuyuan Old Street",
+   "es": "Calle antigua de Yuyuan",
+   "fr": "Vieille rue de Yuyuan"
+  },
+  "aliases": [
+   "Yuyuan Bazaar"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "The busy old-style shopping street around Yu Garden, with snacks, crafts and souvenirs.",
+   "es": "La concurrida calle comercial de estilo antiguo junto al Jardín Yu, con aperitivos, artesanía y recuerdos.",
+   "fr": "La rue commerçante à l’ancienne autour du jardin Yu, avec en-cas, artisanat et souvenirs."
+  }
+ },
+ {
+  "id": "shanghai-yu-garden",
+  "cityId": "shanghai",
+  "type": "garden",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "豫园",
+  "name": {
+   "en": "Yu Garden",
+   "es": "Jardín Yu",
+   "fr": "Jardin Yu"
+  },
+  "aliases": [
+   "Yuyuan Garden",
+   "Huxinting"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A Ming dynasty classical garden with rockeries and ponds, next to the Huxinting teahouse.",
+   "es": "Un jardín clásico de la dinastía Ming con rocallas y estanques, junto a la casa de té Huxinting.",
+   "fr": "Un jardin classique de la dynastie Ming avec rocailles et bassins, à côté de la maison de thé Huxinting."
+  },
+  "tripUrl": "https://au.trip.com/travel-guide/attraction/shanghai/yu-garden-75615/"
+ },
+ {
+  "id": "shanghai-city-god-temple",
+  "cityId": "shanghai",
+  "type": "temple",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "上海城隍庙",
+  "name": {
+   "en": "Shanghai City God Temple",
+   "es": "Templo del Dios de la Ciudad de Shanghái",
+   "fr": "Temple du Dieu de la ville de Shanghai"
+  },
+  "aliases": [
+   "Chenghuang Miao"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A Taoist temple at the centre of the old town bazaar.",
+   "es": "Un templo taoísta en el centro del bazar del casco antiguo.",
+   "fr": "Un temple taoïste au centre du bazar de la vieille ville."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shanghai/shanghai-city-god-temple-10524093/"
+ },
+ {
+  "id": "shanghai-qiaojia-road",
+  "cityId": "shanghai",
+  "type": "street",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "乔家路",
+  "name": {
+   "en": "Qiaojia Road",
+   "es": "Calle Qiaojia",
+   "fr": "Rue Qiaojia"
+  },
+  "aliases": [
+   "Danfeng Road"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "Older residential lanes of the old town, a short walk from the Yu Garden crowds.",
+   "es": "Callejones residenciales antiguos del casco viejo, a poca distancia de las multitudes del Jardín Yu.",
+   "fr": "De vieilles ruelles résidentielles de la vieille ville, à deux pas de la foule du jardin Yu."
+  }
+ },
+ {
+  "id": "shanghai-thames-town",
+  "cityId": "shanghai",
+  "type": "neighborhood",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "泰晤士小镇",
+  "name": {
+   "en": "Thames Town",
+   "es": "Thames Town",
+   "fr": "Thames Town"
+  },
+  "aliases": [
+   "Songjiang Thames Town"
+  ],
+  "visitTime": "2–3 h",
+  "summary": {
+   "en": "A copy of an English market town in Songjiang, with a church, red phone boxes and statues, now popular for wedding photos.",
+   "es": "Una copia de un pueblo inglés en Songjiang, con iglesia, cabinas rojas y estatuas, hoy popular para fotos de boda.",
+   "fr": "La copie d’un bourg anglais à Songjiang, avec église, cabines rouges et statues, devenue un décor de photos de mariage."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/shanghai/thames-town-90993"
+ },
+ {
+  "id": "shanghai-thames-town-church",
+  "cityId": "shanghai",
+  "type": "landmark",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "泰晤士小镇天主堂",
+  "name": {
+   "en": "Thames Town Church",
+   "es": "Iglesia de Thames Town",
+   "fr": "Église de Thames Town"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "The English-style church that is the centrepiece of Thames Town.",
+   "es": "La iglesia de estilo inglés que es el centro de Thames Town.",
+   "fr": "L’église de style anglais au cœur de Thames Town."
+  }
+ },
+ {
+  "id": "wenzhou-nestfilm",
+  "cityId": "wenzhou",
+  "type": "shop",
+  "lat": 28.0006,
+  "lng": 120.6994,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "匠序摄影美学馆",
+  "name": {
+   "en": "NESTFILM photo studio",
+   "es": "Estudio de fotografía NESTFILM",
+   "fr": "Studio photo NESTFILM"
+  },
+  "aliases": [
+   "NESTFILM"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A photo studio that does hair, makeup and shoots in traditional and fantasy costume sets.",
+   "es": "Un estudio de fotografía que ofrece peinado, maquillaje y sesiones con vestuario tradicional y de fantasía.",
+   "fr": "Un studio photo qui propose coiffure, maquillage et séances en costumes traditionnels ou fantastiques."
+  }
+ },
+ {
+  "id": "wenzhou-rumi",
+  "cityId": "wenzhou",
+  "type": "cafe",
+  "lat": 28.0006,
+  "lng": 120.6994,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "RUMI",
+  "name": {
+   "en": "RUMI riverside bar",
+   "es": "Bar RUMI junto al río",
+   "fr": "Bar RUMI au bord du fleuve"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A lit-up terrace bar by the river.",
+   "es": "Un bar con terraza iluminada junto al río.",
+   "fr": "Un bar en terrasse illuminé au bord du fleuve."
+  }
+ },
+ {
+  "id": "wenzhou-xiaocui-fried-rice",
+  "cityId": "wenzhou",
+  "type": "restaurant",
+  "lat": 28.0006,
+  "lng": 120.6994,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "小崔蛋炒饭",
+  "name": {
+   "en": "Xiao Cui Fried Rice",
+   "es": "Arroz frito Xiao Cui",
+   "fr": "Riz sauté Xiao Cui"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A late-night cart frying rice and noodles, eaten at folding tables on the street.",
+   "es": "Un carrito nocturno de arroz y fideos fritos que se comen en mesas plegables en la calle.",
+   "fr": "Un chariot de fin de soirée qui saute riz et nouilles, à manger sur des tables pliantes dans la rue."
+  }
+ },
+ {
+  "id": "wenzhou-moo-chill",
+  "cityId": "wenzhou",
+  "type": "cafe",
+  "lat": 28.0006,
+  "lng": 120.6994,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "木丘",
+  "name": {
+   "en": "MOO CHILL café",
+   "es": "Café MOO CHILL",
+   "fr": "Café MOO CHILL"
+  },
+  "aliases": [
+   "Muqiu"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A calm café for matcha drinks and cake.",
+   "es": "Un café tranquilo para bebidas de matcha y pasteles.",
+   "fr": "Un café calme pour les boissons au matcha et les gâteaux."
+  }
+ },
+ {
+  "id": "wenzhou-xihe-yayuan",
+  "cityId": "wenzhou",
+  "type": "restaurant",
+  "lat": 28.0006,
+  "lng": 120.6994,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "羲和雅苑",
+  "name": {
+   "en": "Xihe Yayuan",
+   "es": "Xihe Yayuan",
+   "fr": "Xihe Yayuan"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A restaurant serving roast Peking duck with all the condiments.",
+   "es": "Un restaurante que sirve pato laqueado con todos sus acompañamientos.",
+   "fr": "Un restaurant qui sert le canard laqué avec tous ses accompagnements."
+  }
+ },
+ {
+  "id": "xian-xiaonanmen-market",
+  "cityId": "xian",
+  "type": "market",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "小南门早市",
+  "name": {
+   "en": "Xiaonanmen Morning Market",
+   "es": "Mercado matinal de Xiaonanmen",
+   "fr": "Marché du matin de Xiaonanmen"
+  },
+  "aliases": [
+   "Xiaonanmen"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A morning market by the city wall with pickles, buns and breakfast snacks.",
+   "es": "Un mercado matinal junto a la muralla con encurtidos, bollos y desayunos.",
+   "fr": "Un marché du matin au pied des remparts, avec pickles, petits pains et en-cas."
+  }
+ },
+ {
+  "id": "xian-zhou-jianxiang",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "周建祥",
+  "name": {
+   "en": "Zhou Jianxiang roujiamo",
+   "es": "Roujiamo Zhou Jianxiang",
+   "fr": "Roujiamo Zhou Jianxiang"
+  },
+  "aliases": [
+   "Zhou Jianxiang Pork Burger"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A famous stall with a long queue for roujiamo, flatbread stuffed with braised pork.",
+   "es": "Un puesto famoso con larga cola para el roujiamo, pan relleno de cerdo guisado.",
+   "fr": "Un stand célèbre où l’on fait la queue pour le roujiamo, une galette fourrée au porc braisé."
+  }
+ },
+ {
+  "id": "xian-laosi-zenggao",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "西安老四甑糕",
+  "name": {
+   "en": "Lao Si Zenggao",
+   "es": "Lao Si Zenggao",
+   "fr": "Lao Si Zenggao"
+  },
+  "aliases": [],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A stall selling zenggao, steamed sticky rice with red dates and beans.",
+   "es": "Un puesto de zenggao, arroz glutinoso al vapor con dátiles rojos y judías.",
+   "fr": "Un stand de zenggao, du riz gluant vapeur aux jujubes et aux haricots."
+  }
+ },
+ {
+  "id": "xian-qingxiang-caihe",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "清香优质菜盒",
+  "name": {
+   "en": "Qingxiang vegetable pockets",
+   "es": "Empanadas de verdura Qingxiang",
+   "fr": "Chaussons aux légumes Qingxiang"
+  },
+  "aliases": [],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "Deep-fried pockets filled with chives and sweet potato noodles.",
+   "es": "Empanadas fritas rellenas de cebollino y fideos de boniato.",
+   "fr": "Des chaussons frits farcis de ciboulette et de vermicelles de patate douce."
+  }
+ },
+ {
+  "id": "xian-laohejia-liangfen",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "老何家卤汁凉粉",
+  "name": {
+   "en": "Lao He Jia jelly noodles",
+   "es": "Fideos de gelatina Lao He Jia",
+   "fr": "Nouilles en gelée Lao He Jia"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Flatbread torn into mung bean jelly noodles with egg, hot broth and sesame.",
+   "es": "Pan troceado con fideos de gelatina de soja verde, huevo, caldo caliente y sésamo.",
+   "fr": "Du pain émietté dans des nouilles en gelée de haricot mungo, avec œuf, bouillon chaud et sésame."
+  }
+ },
+ {
+  "id": "xian-jiajia-hulatang",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "贾家肉丸糊辣汤",
+  "name": {
+   "en": "Jia Jia meatball hulatang",
+   "es": "Hulatang con albóndigas Jia Jia",
+   "fr": "Hulatang aux boulettes Jia Jia"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Hulatang, a thick peppery soup with beef meatballs and vegetables.",
+   "es": "Hulatang, una sopa espesa y picante con albóndigas de ternera y verduras.",
+   "fr": "Le hulatang, une soupe épaisse et poivrée aux boulettes de bœuf et légumes."
+  }
+ },
+ {
+  "id": "xian-liuxin-paomo",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "刘信牛羊肉小炒泡馍",
+  "name": {
+   "en": "Liu Xin stir-fried paomo",
+   "es": "Paomo salteado Liu Xin",
+   "fr": "Paomo sauté Liu Xin"
+  },
+  "aliases": [],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "Torn bread cooked over high flames in lamb broth.",
+   "es": "Pan troceado cocinado a fuego vivo en caldo de cordero.",
+   "fr": "Du pain émietté cuit à feu vif dans un bouillon d’agneau."
+  }
+ },
+ {
+  "id": "xian-maer-dumplings",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "回坊马二饺子馆",
+  "name": {
+   "en": "Ma Er Dumplings",
+   "es": "Dumplings Ma Er",
+   "fr": "Raviolis Ma Er"
+  },
+  "aliases": [
+   "Ma’er Suantang Dumplings"
+  ],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A crowded Muslim Quarter shop for beef dumplings in sour, spicy broth.",
+   "es": "Un concurrido local del barrio musulmán con dumplings de ternera en caldo ácido y picante.",
+   "fr": "Une adresse bondée du quartier musulman pour des raviolis au bœuf dans un bouillon aigre et épicé."
+  }
+ },
+ {
+  "id": "xian-great-mosque",
+  "cityId": "xian",
+  "type": "mosque",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "西安清真大寺",
+  "name": {
+   "en": "Great Mosque of Xi’an",
+   "es": "Gran Mezquita de Xi’an",
+   "fr": "Grande Mosquée de Xi’an"
+  },
+  "aliases": [
+   "Huajue Lane Great Mosque",
+   "化觉巷清真大寺"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A centuries-old mosque built like a Chinese temple, with quiet courtyards in the Muslim Quarter.",
+   "es": "Una mezquita centenaria construida como un templo chino, con patios tranquilos en el barrio musulmán.",
+   "fr": "Une mosquée séculaire bâtie comme un temple chinois, avec des cours paisibles dans le quartier musulman."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/xi-an/huajue-lane-the-great-mosque-75683/"
+ },
+ {
+  "id": "xian-liuxiang-noodles",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "柳巷面",
+  "name": {
+   "en": "Liuxiang Noodles",
+   "es": "Fideos Liuxiang",
+   "fr": "Nouilles Liuxiang"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Chewy hand-stretched noodles with beef, vegetables, chili sauce and raw garlic.",
+   "es": "Fideos estirados a mano con ternera, verduras, salsa picante y ajo crudo.",
+   "fr": "Des nouilles étirées à la main avec bœuf, légumes, sauce pimentée et ail cru."
+  }
+ },
+ {
+  "id": "xian-wangjiao-bbq",
+  "cityId": "xian",
+  "type": "restaurant",
+  "lat": 34.3416,
+  "lng": 108.9398,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "旺角烧烤大排档",
+  "name": {
+   "en": "Wangjiao BBQ",
+   "es": "Barbacoa Wangjiao",
+   "fr": "Barbecue Wangjiao"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "An outdoor barbecue stall with cumin lamb, beef and kidney skewers.",
+   "es": "Un puesto de barbacoa al aire libre con brochetas de cordero al comino, ternera y riñones.",
+   "fr": "Un barbecue en plein air avec brochettes d’agneau au cumin, de bœuf et de rognons."
+  }
+ },
+ {
+  "id": "hanzhong-laoxie-mianpi",
+  "cityId": "hanzhong",
+  "type": "restaurant",
+  "lat": 33.0676,
+  "lng": 107.0238,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "老谢家传面皮",
+  "name": {
+   "en": "Lao Xie steamed rice noodles",
+   "es": "Fideos de arroz al vapor Lao Xie",
+   "fr": "Nouilles de riz vapeur Lao Xie"
+  },
+  "aliases": [
+   "Mr Xie’s Rice Noodle"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Hanzhong steamed rice noodle sheets in chili oil, with peanut porridge.",
+   "es": "Láminas de fideo de arroz al vapor de Hanzhong con aceite de chile y gachas de cacahuete.",
+   "fr": "Des feuilles de nouilles de riz vapeur de Hanzhong à l’huile pimentée, avec une bouillie de cacahuètes."
+  }
+ },
+ {
+  "id": "hanzhong-chenji-guotie",
+  "cityId": "hanzhong",
+  "type": "restaurant",
+  "lat": 33.0676,
+  "lng": 107.0238,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "陈记锅贴",
+  "name": {
+   "en": "Chen Ji Guotie",
+   "es": "Guotie Chen Ji",
+   "fr": "Guotie Chen Ji"
+  },
+  "aliases": [
+   "Mr. Chen’s Guotie"
+  ],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "Crispy wok-fried buns filled with walnut and sesame.",
+   "es": "Bollos crujientes fritos al wok rellenos de nuez y sésamo.",
+   "fr": "Des petits pains croustillants poêlés au wok, fourrés aux noix et au sésame."
+  }
+ },
+ {
+  "id": "hanzhong-ningqiang-walnut-bread",
+  "cityId": "hanzhong",
+  "type": "shop",
+  "lat": 33.0676,
+  "lng": 107.0238,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "宁强核桃馍",
+  "name": {
+   "en": "Ningqiang walnut bread",
+   "es": "Pan de nuez de Ningqiang",
+   "fr": "Pain aux noix de Ningqiang"
+  },
+  "aliases": [],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A bakery selling Ningqiang walnut bread hot from the oven.",
+   "es": "Una panadería que vende pan de nuez de Ningqiang recién horneado.",
+   "fr": "Une boulangerie qui vend du pain aux noix de Ningqiang tout juste sorti du four."
+  }
+ },
+ {
+  "id": "hanzhong-yanba-fish",
+  "cityId": "hanzhong",
+  "type": "restaurant",
+  "lat": 33.0676,
+  "lng": 107.0238,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "堰坝鱼庄",
+  "name": {
+   "en": "Yanba Fish Restaurant",
+   "es": "Restaurante de pescado Yanba",
+   "fr": "Restaurant de poisson Yanba"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Freshwater fish cooked two ways with Sichuan pepper and dried chilies.",
+   "es": "Pescado de río cocinado de dos maneras con pimienta de Sichuan y chiles secos.",
+   "fr": "Du poisson d’eau douce préparé de deux façons au poivre du Sichuan et aux piments séchés."
+  }
+ },
+ {
+  "id": "hanzhong-museum",
+  "cityId": "hanzhong",
+  "type": "museum",
+  "lat": 33.0676,
+  "lng": 107.0238,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "汉中市博物馆",
+  "name": {
+   "en": "Hanzhong Museum",
+   "es": "Museo de Hanzhong",
+   "fr": "Musée de Hanzhong"
+  },
+  "aliases": [
+   "Hanzhong Municipal Museum",
+   "古汉台"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The city museum in historic courtyards around the Ancient Han Terrace.",
+   "es": "El museo de la ciudad, en patios históricos alrededor de la antigua terraza Han.",
+   "fr": "Le musée de la ville, dans des cours historiques autour de l’ancienne terrasse des Han."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/hanzhong/hanzhong-museum-79404"
+ },
+ {
+  "id": "hanzhong-xiaowang-malaji",
+  "cityId": "hanzhong",
+  "type": "restaurant",
+  "lat": 33.0676,
+  "lng": 107.0238,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "小王麻辣鸡",
+  "name": {
+   "en": "Xiao Wang mala chicken",
+   "es": "Pollo mala Xiao Wang",
+   "fr": "Poulet mala Xiao Wang"
+  },
+  "aliases": [],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A food cart tossing chicken and vegetables you pick in seasoned chili oil.",
+   "es": "Un carrito que mezcla el pollo y las verduras que elijas con aceite de chile aliñado.",
+   "fr": "Un chariot qui mélange le poulet et les légumes choisis dans une huile pimentée assaisonnée."
+  }
+ },
+ {
+  "id": "longyan-jiqing-lou",
+  "cityId": "longyan",
+  "type": "landmark",
+  "lat": 25.0755,
+  "lng": 117.0174,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "集庆楼",
+  "name": {
+   "en": "Jiqing Lou",
+   "es": "Jiqing Lou",
+   "fr": "Jiqing Lou"
+  },
+  "aliases": [
+   "Jiqinglou tulou"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "One of the oldest round tulou in the Chuxi cluster, with dozens of separate wooden stairways inside.",
+   "es": "Uno de los tulou redondos más antiguos del conjunto de Chuxi, con decenas de escaleras de madera independientes.",
+   "fr": "L’un des plus anciens tulou ronds de l’ensemble de Chuxi, avec des dizaines d’escaliers en bois indépendants."
+  }
+ },
+ {
+  "id": "longyan-gengqing-lou",
+  "cityId": "longyan",
+  "type": "landmark",
+  "lat": 25.0755,
+  "lng": 117.0174,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "庚庆楼",
+  "name": {
+   "en": "Gengqing Lou",
+   "es": "Gengqing Lou",
+   "fr": "Gengqing Lou"
+  },
+  "aliases": [],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A tulou where families still live; Drew visited a resident at home.",
+   "es": "Un tulou donde todavía viven familias; Drew visitó a un vecino en su casa.",
+   "fr": "Un tulou encore habité ; Drew y a rendu visite à un habitant chez lui."
+  }
+ },
+ {
+  "id": "longyan-chuxi-tulou",
+  "cityId": "longyan",
+  "type": "neighborhood",
+  "lat": 25.0755,
+  "lng": 117.0174,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "初溪土楼群",
+  "name": {
+   "en": "Chuxi Tulou Cluster",
+   "es": "Conjunto de tulou de Chuxi",
+   "fr": "Ensemble de tulou de Chuxi"
+  },
+  "aliases": [
+   "Chuxi",
+   "初溪"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A Hakka village of round and square earthen houses along a stream in the hills, part of the Fujian Tulou World Heritage site.",
+   "es": "Un pueblo hakka de casas de tierra redondas y cuadradas junto a un arroyo en las colinas, parte del Patrimonio Mundial de los tulou de Fujian.",
+   "fr": "Un village hakka de maisons de terre rondes et carrées le long d’un ruisseau dans les collines, inscrit au patrimoine mondial avec les tulou du Fujian."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/longyan/chuxi-tulou-cluster-86327/"
+ },
+ {
+  "id": "chifeng-gaogesitai-naadam",
+  "cityId": "chifeng",
+  "type": "venue",
+  "lat": 42.2578,
+  "lng": 118.8869,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "高格斯台罕乌拉那达慕",
+  "name": {
+   "en": "Gaogesitai Hanwula Naadam",
+   "es": "Naadam de Gaogesitai Hanwula",
+   "fr": "Naadam de Gaogesitai Hanwula"
+  },
+  "aliases": [
+   "Ar Horqin Banner Naadam"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A summer Naadam festival on the grassland in Ar Horqin Banner, with an ovoo ceremony, wrestling and horse racing.",
+   "es": "Un festival Naadam de verano en la pradera del estandarte de Ar Horqin, con ceremonia del ovoo, lucha y carreras de caballos.",
+   "fr": "Une fête du Naadam d’été dans la prairie de la bannière d’Ar Horqin, avec cérémonie de l’ovoo, lutte et courses de chevaux."
+  }
+ },
+ {
+  "id": "beijing-qianmen-street",
+  "cityId": "beijing",
+  "type": "street",
+  "lat": 39.9042,
+  "lng": 116.4074,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "前门大街",
+  "name": {
+   "en": "Qianmen Street",
+   "es": "Calle Qianmen",
+   "fr": "Rue Qianmen"
+  },
+  "aliases": [
+   "Qianmen Dajie"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A rebuilt old shopping street south of Tiananmen, with old brands, a tram and side lanes like Dashilan.",
+   "es": "Una antigua calle comercial reconstruida al sur de Tiananmen, con marcas antiguas, un tranvía y callejones como Dashilan.",
+   "fr": "Une ancienne rue commerçante reconstruite au sud de Tiananmen, avec de vieilles enseignes, un tramway et des ruelles comme Dashilan."
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/beijing/qianmen-street-90794/"
+ },
+ {
+  "id": "beijing-tiananmen-square",
+  "cityId": "beijing",
+  "type": "square",
+  "lat": 39.9042,
+  "lng": 116.4074,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "天安门广场",
+  "name": {
+   "en": "Tiananmen Square",
+   "es": "Plaza de Tiananmen",
+   "fr": "Place Tian’anmen"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The huge square in the centre of Beijing. Entry needs an online booking and a passport check at security.",
+   "es": "La enorme plaza del centro de Pekín. Para entrar hace falta reserva en línea y control de pasaporte.",
+   "fr": "L’immense place au centre de Pékin. L’entrée demande une réservation en ligne et un contrôle de passeport."
+  },
+  "tripUrl": "https://www.trip.com/moments/poi-tiananmen-square-75594/"
+ },
+ {
+  "id": "beijing-forbidden-city",
+  "cityId": "beijing",
+  "type": "palace",
+  "lat": 39.9042,
+  "lng": 116.4074,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "故宫博物院",
+  "name": {
+   "en": "Forbidden City (Palace Museum)",
+   "es": "Ciudad Prohibida (Museo del Palacio)",
+   "fr": "Cité interdite (musée du Palais)"
+  },
+  "aliases": [
+   "Palace Museum",
+   "故宫"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "The imperial palace of the Ming and Qing emperors. Tickets are booked online ahead and often sell out.",
+   "es": "El palacio imperial de los emperadores Ming y Qing. Las entradas se reservan en línea y suelen agotarse.",
+   "fr": "Le palais impérial des empereurs Ming et Qing. Les billets se réservent en ligne et sont souvent épuisés."
+  },
+  "tripUrl": "https://www.trip.com/guide/attraction/forbidden-city-tickets.html"
+ },
+ {
+  "id": "beijing-shichahai",
+  "cityId": "beijing",
+  "type": "lake",
+  "lat": 39.9042,
+  "lng": 116.4074,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "什刹海",
+  "name": {
+   "en": "Shichahai",
+   "es": "Shichahai",
+   "fr": "Shichahai"
+  },
+  "aliases": [
+   "Houhai",
+   "Shichahai Scenic Area"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "Linked lakes surrounded by hutong lanes, bars and rickshaw tours.",
+   "es": "Lagos conectados rodeados de hutongs, bares y paseos en rickshaw.",
+   "fr": "Des lacs reliés entourés de hutong, de bars et de tours en pousse-pousse."
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/beijing/shichahai-100947/"
+ },
+ {
+  "id": "chengdu-tiexiangsi-water-street",
+  "cityId": "chengdu",
+  "type": "neighborhood",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "铁像寺水街",
+  "name": {
+   "en": "Tiexiangsi Water Street",
+   "es": "Calle del agua de Tiexiangsi",
+   "fr": "Rue d’eau de Tiexiangsi"
+  },
+  "aliases": [
+   "Tiexiangsi"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A new water-town style street of canals, teahouses and restaurants in south Chengdu.",
+   "es": "Una calle nueva al estilo de pueblo de agua, con canales, casas de té y restaurantes en el sur de Chengdu.",
+   "fr": "Une rue récente au style de ville d’eau, avec canaux, maisons de thé et restaurants au sud de Chengdu."
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/chengdu/tiexiangsi-water-street-30426028/"
+ },
+ {
+  "id": "chengdu-mount-qingcheng",
+  "cityId": "chengdu",
+  "type": "mountain",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "青城山",
+  "name": {
+   "en": "Mount Qingcheng",
+   "es": "Monte Qingcheng",
+   "fr": "Mont Qingcheng"
+  },
+  "aliases": [
+   "Qingcheng Mountain"
+  ],
+  "visitTime": "Full day",
+  "summary": {
+   "en": "A forested Taoist mountain near Dujiangyan with temples, stone paths and a cable car.",
+   "es": "Una montaña taoísta boscosa cerca de Dujiangyan, con templos, senderos de piedra y teleférico.",
+   "fr": "Une montagne taoïste boisée près de Dujiangyan, avec temples, sentiers de pierre et téléphérique."
+  },
+  "tripUrl": "https://us.trip.com/travel-guide/attraction/chengdu/mount-qingcheng-87301"
+ },
+ {
+  "id": "chengdu-dujiangyan-nanqiao",
+  "cityId": "chengdu",
+  "type": "waterfront",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "都江堰南桥",
+  "name": {
+   "en": "Dujiangyan South Bridge",
+   "es": "Puente Sur de Dujiangyan",
+   "fr": "Pont Sud de Dujiangyan"
+  },
+  "aliases": [
+   "Nanqiao"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A covered bridge over the fast river in Dujiangyan town, lit up at night.",
+   "es": "Un puente cubierto sobre el rápido río en la ciudad de Dujiangyan, iluminado de noche.",
+   "fr": "Un pont couvert au-dessus de la rivière rapide, dans la ville de Dujiangyan, illuminé le soir."
+  }
+ },
+ {
+  "id": "chengdu-weiding-jianghu",
+  "cityId": "chengdu",
+  "type": "restaurant",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "味鼎江湖小馆",
+  "name": {
+   "en": "Weiding Jianghu",
+   "es": "Weiding Jianghu",
+   "fr": "Weiding Jianghu"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A small Sichuan restaurant in Dujiangyan.",
+   "es": "Un pequeño restaurante de Sichuan en Dujiangyan.",
+   "fr": "Un petit restaurant sichuanais à Dujiangyan."
+  }
+ },
+ {
+  "id": "chengdu-panda-base",
+  "cityId": "chengdu",
+  "type": "park",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "成都大熊猫繁育研究基地",
+  "name": {
+   "en": "Chengdu Panda Base",
+   "es": "Base de pandas de Chengdu",
+   "fr": "Base des pandas de Chengdu"
+  },
+  "aliases": [
+   "Chengdu Research Base of Giant Panda Breeding"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A large park where giant and red pandas are bred and live; mornings are best to see them active.",
+   "es": "Un gran parque donde se crían y viven pandas gigantes y rojos; por la mañana están más activos.",
+   "fr": "Un grand parc où vivent et sont élevés pandas géants et pandas roux ; ils sont plus actifs le matin."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342/"
+ },
+ {
+  "id": "chengdu-peoples-park",
+  "cityId": "chengdu",
+  "type": "park",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "人民公园",
+  "name": {
+   "en": "People’s Park",
+   "es": "Parque del Pueblo",
+   "fr": "Parc du Peuple"
+  },
+  "aliases": [
+   "Renmin Park"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A central park where locals dance, play cards and drink tea.",
+   "es": "Un parque céntrico donde la gente baila, juega a las cartas y toma té.",
+   "fr": "Un parc central où l’on danse, joue aux cartes et boit du thé."
+  }
+ },
+ {
+  "id": "chengdu-shenyin-teahouse",
+  "cityId": "chengdu",
+  "type": "cafe",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "深荫茶园",
+  "name": {
+   "en": "Shenyin Tea Garden",
+   "es": "Jardín de té Shenyin",
+   "fr": "Jardin de thé Shenyin"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A shady outdoor teahouse with bamboo chairs, where you can also have your ears cleaned.",
+   "es": "Una casa de té al aire libre a la sombra, con sillas de bambú, donde también limpian los oídos.",
+   "fr": "Une maison de thé ombragée en plein air, avec chaises en bambou, où l’on peut aussi se faire nettoyer les oreilles."
+  }
+ },
+ {
+  "id": "chengdu-kuanzhai-alley",
+  "cityId": "chengdu",
+  "type": "street",
+  "lat": 30.6598,
+  "lng": 104.0668,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "宽窄巷子",
+  "name": {
+   "en": "Kuanzhai Alley",
+   "es": "Callejón Kuanzhai",
+   "fr": "Ruelles Kuanzhai"
+  },
+  "aliases": [
+   "Wide and Narrow Alleys"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "Restored Qing-era lanes with snacks such as spicy rabbit head, teahouses and shops.",
+   "es": "Callejones restaurados de la época Qing con aperitivos como cabeza de conejo picante, casas de té y tiendas.",
+   "fr": "Des ruelles de l’époque Qing restaurées, avec en-cas comme la tête de lapin épicée, maisons de thé et boutiques."
+  },
+  "tripUrl": "https://hk.trip.com/travel-guide/attraction/chengdu/kuanzhai-alley-10559156"
+ },
+ {
+  "id": "guangzhou-canton-fair",
+  "cityId": "guangzhou",
+  "type": "venue",
+  "lat": 23.1291,
+  "lng": 113.2644,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "广交会展馆",
+  "name": {
+   "en": "Canton Fair Complex",
+   "es": "Recinto de la Feria de Cantón",
+   "fr": "Parc des expositions de la foire de Canton"
+  },
+  "aliases": [
+   "China Import and Export Fair",
+   "广交会"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "The huge exhibition halls of the Canton Fair, China’s biggest trade fair, held each spring and autumn.",
+   "es": "Los enormes pabellones de la Feria de Cantón, la mayor feria comercial de China, en primavera y otoño.",
+   "fr": "Les immenses halls de la foire de Canton, le plus grand salon commercial de Chine, au printemps et à l’automne."
+  }
+ },
+ {
+  "id": "hongkong-star-ferry",
+  "cityId": "hong-kong",
+  "type": "transport",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "天星小輪",
+  "name": {
+   "en": "Star Ferry",
+   "es": "Star Ferry",
+   "fr": "Star Ferry"
+  },
+  "aliases": [],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "The old green-and-white ferry across Victoria Harbour between Tsim Sha Tsui and Central.",
+   "es": "El viejo ferry verde y blanco que cruza el puerto Victoria entre Tsim Sha Tsui y Central.",
+   "fr": "Le vieux ferry vert et blanc qui traverse le port Victoria entre Tsim Sha Tsui et Central."
+  },
+  "tripUrl": "https://us.trip.com/moments/poi-star-ferry-92178/"
+ },
+ {
+  "id": "hongkong-hang-fat-egg-waffles",
+  "cityId": "hong-kong",
+  "type": "restaurant",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "恆發雞蛋仔",
+  "name": {
+   "en": "Hang Fat Egg Waffles",
+   "es": "Gofres de huevo Hang Fat",
+   "fr": "Gaufres aux œufs Hang Fat"
+  },
+  "aliases": [],
+  "visitTime": "15 min",
+  "summary": {
+   "en": "A street stall for egg waffles, Hong Kong’s bubble-shaped waffle.",
+   "es": "Un puesto de gofres de huevo, el gofre de burbujas de Hong Kong.",
+   "fr": "Un stand de gaufres aux œufs, la gaufre à bulles de Hong Kong."
+  }
+ },
+ {
+  "id": "hongkong-islam-food",
+  "cityId": "hong-kong",
+  "type": "restaurant",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "清真牛肉館",
+  "name": {
+   "en": "Islam Food",
+   "es": "Islam Food",
+   "fr": "Islam Food"
+  },
+  "aliases": [],
+  "visitTime": "45 min",
+  "summary": {
+   "en": "A halal restaurant in Kowloon City known for beef pies.",
+   "es": "Un restaurante halal en Kowloon City conocido por sus empanadas de ternera.",
+   "fr": "Un restaurant halal de Kowloon City connu pour ses tourtes au bœuf."
+  }
+ },
+ {
+  "id": "hongkong-temple-street",
+  "cityId": "hong-kong",
+  "type": "market",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "廟街夜市",
+  "name": {
+   "en": "Temple Street Night Market",
+   "es": "Mercado nocturno de Temple Street",
+   "fr": "Marché de nuit de Temple Street"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A night market in Yau Ma Tei with stalls, fortune tellers and outdoor food.",
+   "es": "Un mercado nocturno en Yau Ma Tei con puestos, adivinos y comida al aire libre.",
+   "fr": "Un marché de nuit à Yau Ma Tei, avec stands, diseurs de bonne aventure et cuisine en plein air."
+  },
+  "tripUrl": "https://au.trip.com/travel-guide/attraction/hong-kong/temple-street-night-market-20905878"
+ },
+ {
+  "id": "hongkong-tst-promenade",
+  "cityId": "hong-kong",
+  "type": "waterfront",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "尖沙咀海濱花園",
+  "name": {
+   "en": "Tsim Sha Tsui Promenade",
+   "es": "Paseo de Tsim Sha Tsui",
+   "fr": "Promenade de Tsim Sha Tsui"
+  },
+  "aliases": [
+   "Avenue of Stars"
+  ],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "The harbourfront walk facing the Hong Kong Island skyline.",
+   "es": "El paseo marítimo frente al skyline de la isla de Hong Kong.",
+   "fr": "La promenade du front de mer face aux tours de l’île de Hong Kong."
+  }
+ },
+ {
+  "id": "hongkong-mong-kok",
+  "cityId": "hong-kong",
+  "type": "neighborhood",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "旺角",
+  "name": {
+   "en": "Mong Kok",
+   "es": "Mong Kok",
+   "fr": "Mong Kok"
+  },
+  "aliases": [],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "One of the densest neighbourhoods on earth, full of neon, street markets and snack shops.",
+   "es": "Uno de los barrios más densos del mundo, lleno de neones, mercados callejeros y tiendas de aperitivos.",
+   "fr": "L’un des quartiers les plus denses du monde, plein de néons, de marchés de rue et d’échoppes."
+  }
+ },
+ {
+  "id": "hongkong-lan-fong-yuen",
+  "cityId": "hong-kong",
+  "type": "cafe",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "蘭芳園",
+  "name": {
+   "en": "Lan Fong Yuen",
+   "es": "Lan Fong Yuen",
+   "fr": "Lan Fong Yuen"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "A classic cha chaan teng in Central known for silk-stocking milk tea and pork chop buns.",
+   "es": "Un clásico cha chaan teng en Central conocido por su té con leche y sus bocadillos de chuleta de cerdo.",
+   "fr": "Un cha chaan teng classique de Central, connu pour son thé au lait et ses sandwichs à la côtelette de porc."
+  }
+ },
+ {
+  "id": "hongkong-tai-kwun",
+  "cityId": "hong-kong",
+  "type": "museum",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "大館",
+  "name": {
+   "en": "Tai Kwun",
+   "es": "Tai Kwun",
+   "fr": "Tai Kwun"
+  },
+  "aliases": [
+   "Central Police Station"
+  ],
+  "visitTime": "1–2 h",
+  "summary": {
+   "en": "A former police station and prison in Central turned into galleries, shops and restaurants.",
+   "es": "Una antigua comisaría y prisión en Central convertida en galerías, tiendas y restaurantes.",
+   "fr": "Un ancien commissariat et une ancienne prison de Central devenus galeries, boutiques et restaurants."
+  },
+  "tripUrl": "https://us.trip.com/moments/poi-tai-kwun-13608402/"
+ },
+ {
+  "id": "hongkong-luk-on-kui",
+  "cityId": "hong-kong",
+  "type": "restaurant",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "六安居",
+  "name": {
+   "en": "Luk On Kui",
+   "es": "Luk On Kui",
+   "fr": "Luk On Kui"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "An old-style dim sum teahouse in Sheung Wan with push carts and shared tables.",
+   "es": "Una casa de té de dim sum a la antigua en Sheung Wan, con carritos y mesas compartidas.",
+   "fr": "Une maison de dim sum à l’ancienne à Sheung Wan, avec chariots et tables partagées."
+  }
+ },
+ {
+  "id": "hongkong-midlevels-escalator",
+  "cityId": "hong-kong",
+  "type": "transport",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "中環至半山自動扶手電梯",
+  "name": {
+   "en": "Central–Mid-Levels Escalator",
+   "es": "Escalera mecánica Central–Mid-Levels",
+   "fr": "Escalator Central–Mid-Levels"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "The world’s longest outdoor covered escalator, running up the hill from Central.",
+   "es": "La escalera mecánica cubierta al aire libre más larga del mundo, que sube la colina desde Central.",
+   "fr": "Le plus long escalator couvert en plein air du monde, qui monte la colline depuis Central."
+  }
+ },
+ {
+  "id": "hongkong-victoria-peak",
+  "cityId": "hong-kong",
+  "type": "viewpoint",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "太平山",
+  "name": {
+   "en": "Victoria Peak",
+   "es": "Pico Victoria",
+   "fr": "Pic Victoria"
+  },
+  "aliases": [
+   "The Peak",
+   "Lions View Point Pavilion"
+  ],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "The hill above Central with the classic view over the skyline and harbour.",
+   "es": "La colina sobre Central con la vista clásica del skyline y el puerto.",
+   "fr": "La colline au-dessus de Central, avec la vue classique sur les tours et le port."
+  },
+  "tripUrl": "https://www.trip.com/moments/poi-the-peak-76012"
+ },
+ {
+  "id": "hongkong-stanley-beach",
+  "cityId": "hong-kong",
+  "type": "waterfront",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "赤柱正灘",
+  "name": {
+   "en": "Stanley Main Beach",
+   "es": "Playa principal de Stanley",
+   "fr": "Plage principale de Stanley"
+  },
+  "aliases": [
+   "Stanley"
+  ],
+  "visitTime": "Half day",
+  "summary": {
+   "en": "A sandy beach by the seaside village of Stanley on the south side of Hong Kong Island.",
+   "es": "Una playa de arena junto al pueblo costero de Stanley, al sur de la isla de Hong Kong.",
+   "fr": "Une plage de sable près du village de Stanley, au sud de l’île de Hong Kong."
+  }
+ },
+ {
+  "id": "hongkong-sham-shui-po",
+  "cityId": "hong-kong",
+  "type": "neighborhood",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "深水埗",
+  "name": {
+   "en": "Sham Shui Po",
+   "es": "Sham Shui Po",
+   "fr": "Sham Shui Po"
+  },
+  "aliases": [],
+  "visitTime": "2 h",
+  "summary": {
+   "en": "A working-class district of street markets, electronics stalls and cheap local food.",
+   "es": "Un barrio obrero de mercados callejeros, puestos de electrónica y comida local barata.",
+   "fr": "Un quartier populaire de marchés de rue, d’étals d’électronique et de cuisine locale bon marché."
+  }
+ },
+ {
+  "id": "hongkong-kowloon-walled-city-park",
+  "cityId": "hong-kong",
+  "type": "park",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "九龍寨城公園",
+  "name": {
+   "en": "Kowloon Walled City Park",
+   "es": "Parque de la Ciudad Amurallada de Kowloon",
+   "fr": "Parc de la citadelle de Kowloon"
+  },
+  "aliases": [],
+  "visitTime": "1 h",
+  "summary": {
+   "en": "A Chinese garden on the site of the demolished Kowloon Walled City, with relics of the old yamen.",
+   "es": "Un jardín chino en el lugar de la desaparecida Ciudad Amurallada de Kowloon, con restos del antiguo yamen.",
+   "fr": "Un jardin chinois sur le site de l’ancienne citadelle de Kowloon, avec des vestiges du vieux yamen."
+  },
+  "tripUrl": "https://uk.trip.com/travel-guide/attraction/hong-kong/kowloon-walled-city-park-76034/"
+ },
+ {
+  "id": "hongkong-peak-tram",
+  "cityId": "hong-kong",
+  "type": "transport",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "coordSource": "city-approx",
+  "wikidataId": null,
+  "osmId": null,
+  "zh": "山頂纜車",
+  "name": {
+   "en": "Peak Tram",
+   "es": "Peak Tram",
+   "fr": "Peak Tram"
+  },
+  "aliases": [],
+  "visitTime": "30 min",
+  "summary": {
+   "en": "The steep funicular from Central up to Victoria Peak.",
+   "es": "El empinado funicular que sube de Central al Pico Victoria.",
+   "fr": "Le funiculaire très raide qui monte de Central au pic Victoria."
+  },
+  "tripUrl": "https://www.trip.com/travel-guide/attraction/hong-kong/the-peak-tram-92177/"
  }
 ]

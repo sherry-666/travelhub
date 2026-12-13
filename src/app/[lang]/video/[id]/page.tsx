@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { VideoRoute, type RouteStop } from '@/components/VideoRoute';
 import { Avatar, SampleTag } from '@/components/VideoCard';
 import { TagIcons } from '@/components/TagIcons';
+import { LangTag } from '@/components/LangTag';
 import { isApprox, poiTags, tagsOf } from '@/lib/tags';
 import { getCity, getCreator, getRoute, getTrip, getVideo } from '@/lib/data';
 import { dateFmt, fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
@@ -49,7 +50,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
           <Link href={href(lang, `/creator/${c.id}`)} className="flex items-center gap-2 no-underline text-ink font-semibold hover:underline">
             <Avatar initials={c.initials} tint={c.tint} src={c.avatar} size={36} />{c.name}
           </Link>
-          <span>· {v.language.toUpperCase()}</span>
+          <LangTag lang={v.language} d={d} className="bg-line-soft text-cobalt" />
           <span>· {fmt(d.common.stops, { n: stops.length })}</span>
           {trip && <span>· {d.video.partOfTrip}: <Link href={href(lang, `/creator/${c.id}?trip=${trip.id}`)}>{tr(trip.name, lang)}</Link></span>}
           {v.publishedAt && !v.sample && <span>· {fmt(d.video.published, { date: dateFmt(v.publishedAt, lang) })}</span>}

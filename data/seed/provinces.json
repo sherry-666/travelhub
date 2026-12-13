@@ -76,5 +76,35 @@
       "fr": "Pékin",
       "zh": "北京"
     }
+  },
+  {
+    "id": "shaanxi",
+    "wikidataId": null,
+    "name": {
+      "en": "Shaanxi",
+      "es": "Shaanxi",
+      "fr": "Shaanxi",
+      "zh": "陕西"
+    }
+  },
+  {
+    "id": "fujian",
+    "wikidataId": null,
+    "name": {
+      "en": "Fujian",
+      "es": "Fujian",
+      "fr": "Fujian",
+      "zh": "福建"
+    }
+  },
+  {
+    "id": "hong-kong",
+    "wikidataId": null,
+    "name": {
+      "en": "Hong Kong",
+      "es": "Hong Kong",
+      "fr": "Hong Kong",
+      "zh": "香港"
+    }
   }
 ]

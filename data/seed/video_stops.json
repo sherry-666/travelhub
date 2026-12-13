@@ -1584,5 +1584,1279 @@
   "source": "gemini",
   "confidence": 0.8,
   "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "chongqing-taoyuan-hotpot",
+  "seq": 1,
+  "startSec": 74,
+  "note": {
+   "en": "They walk up a hillside alley to eat spicy Chongqing hot pot with a scenic view over the river."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "hongyadong",
+  "seq": 2,
+  "startSec": 208,
+  "note": {
+   "en": "They visit the illuminated Hongyadong stilt house complex at night and take photos."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "chongqing-wadingding",
+  "seq": 3,
+  "startSec": 250,
+  "note": {
+   "en": "They visit a cafe overlooking the curved roofs of Luohan Temple and order coffee with mint cream served on a toothbrush."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "chongqing-kuixinglou-square",
+  "seq": 4,
+  "startSec": 348,
+  "note": {
+   "en": "They visit the famous footbridge connecting tall buildings high above ground level at Kuixing Tower."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "liziba",
+  "seq": 5,
+  "startSec": 394,
+  "note": {
+   "en": "They visit the crowded viewing area outside Liziba Station to watch the monorail pass through an apartment building."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "chongqing-beicang",
+  "seq": 6,
+  "startSec": 420,
+  "note": {
+   "en": "They explore the trendy shops, art workshops, and street stalls of Beicang Cultural and Creative Street."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "chongqing-shibati-dengdeng-mian",
+  "seq": 7,
+  "startSec": 554,
+  "note": {
+   "en": "They have dinner eating wanza mian (chickpea and minced meat noodles) at a noodle shop."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "chongqing-zhengnanbei",
+  "seq": 8,
+  "startSec": 619,
+  "note": {
+   "en": "They visit a cozy traditional breakfast shop with resident cats for douhua, youtiao, and porridge."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-chongqing",
+  "poiId": "chongqing-guanyinqiao",
+  "seq": 9,
+  "startSec": 760,
+  "note": {
+   "en": "They walk around the Guanyinqiao pedestrian area with the giant red chili statue and street photographers."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-shanghai",
+  "poiId": "shanghai-plusone",
+  "seq": 1,
+  "startSec": 43,
+  "note": {
+   "en": "They sit on the outdoor street terrace enjoying iced coffee and a pork floss mayonnaise tiramisu."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-shanghai",
+  "poiId": "shanghai-jinfugui",
+  "seq": 2,
+  "startSec": 260,
+  "note": {
+   "en": "They have dinner eating Hong Kong-style roast duck, crispy pork belly, and chicken rice."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-shanghai",
+  "poiId": "shanghai-pecher",
+  "seq": 3,
+  "startSec": 467,
+  "note": {
+   "en": "They eat at a fusion bistro, ordering wagyu beef rice with truffle and foie gras, spicy carbonara, and cocktails."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-shanghai",
+  "poiId": "shanghai-the-bund",
+  "seq": 4,
+  "startSec": 513,
+  "note": {
+   "en": "They pose and take photos along the promenade with the illuminated Lujiazui skyline across the river."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-shanghai",
+  "poiId": "shanghai-sandian",
+  "seq": 5,
+  "startSec": 711,
+  "note": {
+   "en": "They wait in line and enjoy Taiwanese lu rou fan, crispy fried eggs, and fried century eggs."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-shanghai",
+  "poiId": "shanghai-the-oranges",
+  "seq": 6,
+  "startSec": 794,
+  "note": {
+   "en": "They sit down at a cozy coffee shop for caramel puddings, latte art, and salted orange peel tonic."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-wenzhou",
+  "poiId": "wenzhou-nestfilm",
+  "seq": 1,
+  "startSec": 176,
+  "note": {
+   "en": "They get professional hair and makeup done and do photo shoots in traditional and fantasy themed sets."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-wenzhou",
+  "poiId": "wenzhou-rumi",
+  "seq": 2,
+  "startSec": 555,
+  "note": {
+   "en": "They enjoy drinks on an illuminated riverfront terrace bar and test camera features."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-wenzhou",
+  "poiId": "wenzhou-xiaocui-fried-rice",
+  "seq": 3,
+  "startSec": 630,
+  "note": {
+   "en": "They buy fried noodles from late-night street food carts and eat at folding tables outside."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-wenzhou",
+  "poiId": "wenzhou-moo-chill",
+  "seq": 4,
+  "startSec": 799,
+  "note": {
+   "en": "They relax at a serene aesthetic cafe with matcha drinks and cake."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "imperatrice-wenzhou",
+  "poiId": "wenzhou-xihe-yayuan",
+  "seq": 5,
+  "startSec": 819,
+  "note": {
+   "en": "They dine on roast Peking duck served with condiments and explain how to use Dazhong Dianping coupons."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-xiaonanmen-market",
+  "seq": 1,
+  "startSec": 95,
+  "note": {
+   "en": "Mark and his guide Michael arrive at the morning market along the ancient city wall to sample pickled vegetables, cured meats, and marinated tofu rolls."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-zhou-jianxiang",
+  "seq": 2,
+  "startSec": 395,
+  "note": {
+   "en": "Mark waits in a long line to try a famous juicy Xi'an pork burger loaded with tender braised pork and chili oil."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-laosi-zenggao",
+  "seq": 3,
+  "startSec": 566,
+  "note": {
+   "en": "Mark tries zhenggao, a warm sticky rice dessert steamed with red dates and kidney beans from a street vendor's cart."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-qingxiang-caihe",
+  "seq": 4,
+  "startSec": 665,
+  "note": {
+   "en": "They grab a freshly deep-fried vegetable pocket filled with chives and sweet potato noodles."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-laohejia-liangfen",
+  "seq": 5,
+  "startSec": 804,
+  "note": {
+   "en": "Mark tears flatbread into a bowl that is topped with mung bean jelly noodles, eggs, hot chicken broth, sesame sauce, and mustard."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-jiajia-hulatang",
+  "seq": 6,
+  "startSec": 1330,
+  "note": {
+   "en": "Mark eats hulatang, a thick, peppery soup packed with beef meatballs, vegetables, and chili oil."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-liuxin-paomo",
+  "seq": 7,
+  "startSec": 1595,
+  "note": {
+   "en": "They rip pita bread into small pieces to be stir-boiled over roaring flames in rich lamb broth and served as yangrou paomo."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-maer-dumplings",
+  "seq": 8,
+  "startSec": 2297,
+  "note": {
+   "en": "Mark visits a crowded dumpling shop to eat beef and chive dumplings served in sour vinegar and chili broth."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-great-mosque",
+  "seq": 9,
+  "startSec": 2523,
+  "note": {
+   "en": "Mark walks through the courtyards and traditional Chinese-Islamic architecture of the Great Mosque of Xi'an."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-liuxiang-noodles",
+  "seq": 10,
+  "startSec": 2591,
+  "note": {
+   "en": "Mark enjoys a large bowl of chewy hand-stretched noodles mixed with beef, vegetables, spicy sauce, and raw garlic cloves."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-xian",
+  "poiId": "xian-wangjiao-bbq",
+  "seq": 11,
+  "startSec": 3051,
+  "note": {
+   "en": "Mark and Michael finish their food tour with outdoor skewers of cumin-crusted grilled lamb, beef, and kidney paired with beer."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-shanghai",
+  "poiId": "shanghai-longmingxuan",
+  "seq": 1,
+  "startSec": 81,
+  "note": {
+   "en": "Mark and Aya eat various flavors of soup dumplings and a traditional egg dumpling glass noodle soup."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-shanghai",
+  "poiId": "shanghai-qiqi-egg-pancake",
+  "seq": 2,
+  "startSec": 480,
+  "note": {
+   "en": "They watch a fresh egg pancake prepared on a round griddle with toppings and savory sauce before tasting it."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-shanghai",
+  "poiId": "shanghai-huijie-crayfish",
+  "seq": 3,
+  "startSec": 643,
+  "note": {
+   "en": "They pick live crayfish from the tanks, watch them flash-fried and seasoned in woks, and sample four different flavor styles."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-shanghai",
+  "poiId": "shanghai-xiaoyangzhou-scallion-pancake",
+  "seq": 4,
+  "startSec": 1225,
+  "note": {
+   "en": "They buy freshly pan-fried and charcoal-baked scallion pancakes from a street cart vendor."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-shanghai",
+  "poiId": "shanghai-lantern-wonton",
+  "seq": 5,
+  "startSec": 1415,
+  "note": {
+   "en": "They visit a wonton parlor to try handmade shepherd's purse and pork wontons served in soup with crispy pork."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-shanghai",
+  "poiId": "shanghai-huang-ayi-guotie",
+  "seq": 6,
+  "startSec": 1660,
+  "note": {
+   "en": "They watch potstickers fried and steamed in massive lidded pans, then eat them paired with curry beef soup."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-shanghai",
+  "poiId": "shanghai-yongxing",
+  "seq": 7,
+  "startSec": 1736,
+  "note": {
+   "en": "They sit down at a classic lane restaurant to enjoy traditional Shanghainese dishes including duck roll, sweet and sour fish, and braised eel."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-shanghai",
+  "poiId": "shanghai-haiwang-chuanchuan",
+  "seq": 8,
+  "startSec": 2315,
+  "note": {
+   "en": "They mix custom dipping sauces and eat hot pot skewers straight from bubbling communal mala broth trays at a counter."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-hanzhong",
+  "poiId": "hanzhong-laoxie-mianpi",
+  "seq": 1,
+  "startSec": 43,
+  "note": {
+   "en": "Mark tries traditional Hanzhong steamed rice noodle sheets covered in chili oil along with peanut porridge and tofu."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-hanzhong",
+  "poiId": "hanzhong-chenji-guotie",
+  "seq": 2,
+  "startSec": 456,
+  "note": {
+   "en": "Mark watches the unique wok-frying and steaming process and eats crispy walnut-sesame filled guotie buns."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-hanzhong",
+  "poiId": "hanzhong-ningqiang-walnut-bread",
+  "seq": 3,
+  "startSec": 831,
+  "note": {
+   "en": "Mark buys and tastes savory, nutty Ningqiang walnut bread fresh from the oven."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-hanzhong",
+  "poiId": "hanzhong-yanba-fish",
+  "seq": 4,
+  "startSec": 975,
+  "note": {
+   "en": "Mark enjoys two styles of freshwater fish heavily seasoned with Sichuan peppercorns, dried chilies, and chili oil."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-hanzhong",
+  "poiId": "hanzhong-museum",
+  "seq": 5,
+  "startSec": 1731,
+  "note": {
+   "en": "Mark takes a scenic stroll around the historic courtyard grounds of Hanzhong Museum."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "mark-wiens-hanzhong",
+  "poiId": "hanzhong-xiaowang-malaji",
+  "seq": 6,
+  "startSec": 1756,
+  "note": {
+   "en": "Mark picks out an assortment of vegetables and chicken tossed in seasoned chili oil sauce from a food cart on the street."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-kuixinglou-square",
+  "seq": 1,
+  "startSec": 87,
+  "note": {
+   "en": "Drew explores a public square with traditional pavilions only to look over the railing and discover he is actually on the 22nd floor of a building complex."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "liziba",
+  "seq": 2,
+  "startSec": 138,
+  "note": {
+   "en": "Drew joins crowds of tourists on the viewing deck to watch monorail trains enter directly into an apartment building."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-zoo",
+  "seq": 3,
+  "startSec": 210,
+  "note": {
+   "en": "Drew meets up with local guide Joy and visits the zoo to see giant pandas eating bamboo."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-ciqikou",
+  "seq": 4,
+  "startSec": 280,
+  "note": {
+   "en": "Drew and Joy stroll through the ancient pedestrian town, sampling traditional mahua snacks and observing umbrella decorations."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-bashi-hotpot",
+  "seq": 5,
+  "startSec": 395,
+  "note": {
+   "en": "Joy explains the enormous pot of simmering spicy hot pot broth base cooking on the sidewalk in Ciqikou."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-bayi-food-street",
+  "seq": 6,
+  "startSec": 425,
+  "note": {
+   "en": "Drew and Joy begin a 100 RMB street food challenge along a bustling street food market."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-niupige-beef",
+  "seq": 7,
+  "startSec": 688,
+  "note": {
+   "en": "Drew and Joy relax in an open-air residential courtyard in Guanyinqiao, drinking beverages and discussing local apartment rents."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-jiefangbei",
+  "seq": 8,
+  "startSec": 848,
+  "note": {
+   "en": "Drew and Joy walk through Jiefangbei Square, discussing local people-watching culture while seeing a woman dance for her livestream."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-daijiaxiang-boardwalk",
+  "seq": 9,
+  "startSec": 895,
+  "note": {
+   "en": "Drew and Joy walk along the high cliffside boardwalk next to ancient city walls, overlooking the river and meeting girls dressed in traditional outfits."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-chongqing",
+  "poiId": "chongqing-exploration-deck",
+  "seq": 10,
+  "startSec": 988,
+  "note": {
+   "en": "Drew and Joy ascend to the top skybridge connecting skyscraper towers and step onto the transparent glass observation floor."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-tulou",
+  "poiId": "longyan-jiqing-lou",
+  "seq": 1,
+  "startSec": 61,
+  "note": {
+   "en": "Drew explores the massive circular earthen Hakka tulou, marveling at its thick rammed-earth exterior walls and interior wooden layout."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-tulou",
+  "poiId": "longyan-gengqing-lou",
+  "seq": 2,
+  "startSec": 354,
+  "note": {
+   "en": "Mr. Xu leads Drew up the wooden stairs to show him his private living quarters and bedrooms on the third floor of the tulou."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-tulou",
+  "poiId": "longyan-chuxi-tulou",
+  "seq": 3,
+  "startSec": 551,
+  "note": {
+   "en": "Drew and his companions walk through the cobblestone alleys of Chuxi village with Mr. Xu toward a neighboring gathering."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "drew-inner-mongolia",
+  "poiId": "chifeng-gaogesitai-naadam",
+  "seq": 1,
+  "startSec": 848,
+  "note": {
+   "en": "Drew attends the annual Naadam festival featuring horse races, food stalls, and traditional Mongolian wrestling matches."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-beijing",
+  "poiId": "beijing-qianmen-street",
+  "seq": 1,
+  "startSec": 30,
+  "note": {
+   "en": "The creators walk down Qianmen Street, viewing historic architecture, food stalls, and traditional shops."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-beijing",
+  "poiId": "beijing-tiananmen-square",
+  "seq": 2,
+  "startSec": 784,
+  "note": {
+   "en": "They explore Tiananmen Square, view the giant national celebration flower basket, and walk up to Tiananmen Gate."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-beijing",
+  "poiId": "beijing-forbidden-city",
+  "seq": 3,
+  "startSec": 1118,
+  "note": {
+   "en": "They pass through Tiananmen Gate into the Palace Museum forecourt and discover ticket entry is already closed for the day."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-beijing",
+  "poiId": "beijing-shichahai",
+  "seq": 4,
+  "startSec": 1374,
+  "note": {
+   "en": "They arrive at Shichahai lake, taking in the crowded bridge and sunset views over the water."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-shanghai",
+  "poiId": "shanghai-tianzifang",
+  "seq": 1,
+  "startSec": 22,
+  "note": {
+   "en": "Dana walks through the narrow alleyways of the artsy Shikumen neighborhood and explains the architecture and weather."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-shanghai",
+  "poiId": "shanghai-yuyuan-old-street",
+  "seq": 2,
+  "startSec": 491,
+  "note": {
+   "en": "They arrive at Shanghai Old Street near Yuyuan Mart and admire the traditional upturned eaves and architecture."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-shanghai",
+  "poiId": "shanghai-yu-garden",
+  "seq": 3,
+  "startSec": 713,
+  "note": {
+   "en": "They cross the bridge by Huxin Pavilion and Yu Garden pond while Dana shares the history of the garden."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-shanghai",
+  "poiId": "shanghai-city-god-temple",
+  "seq": 4,
+  "startSec": 1168,
+  "note": {
+   "en": "They purchase entry tickets and explore the historic Taoist City God Temple complex."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-shanghai",
+  "poiId": "shanghai-qiaojia-road",
+  "seq": 5,
+  "startSec": 2371,
+  "note": {
+   "en": "They walk through an authentic, unrenovated residential neighborhood with street vendors selling fresh seafood, vegetables, and fruit."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-thames-town",
+  "poiId": "shanghai-thames-town",
+  "seq": 1,
+  "startSec": 76,
+  "note": {
+   "en": "They showcase the town center plaza with the I LOVE THAMES installation in front of Starbucks and inspect the town map guide."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "dana-thames-town",
+  "poiId": "shanghai-thames-town-church",
+  "seq": 2,
+  "startSec": 512,
+  "note": {
+   "en": "They walk up to the town's gothic Catholic church, which is under renovation covered in scaffolding and netting."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chengdu-tiexiangsi-water-street",
+  "seq": 1,
+  "startSec": 59,
+  "note": {
+   "en": "The creators walk through a traditional-style commercial pedestrian street and meet their local guide."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chengdu-mount-qingcheng",
+  "seq": 2,
+  "startSec": 253,
+  "note": {
+   "en": "They hike up the mountain trail, visiting ancient Taoist shrines and temples."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chengdu-dujiangyan-nanqiao",
+  "seq": 3,
+  "startSec": 466,
+  "note": {
+   "en": "They marvel at the illuminated blue river waters and browse the riverside food promenade."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chengdu-weiding-jianghu",
+  "seq": 4,
+  "startSec": 544,
+  "note": {
+   "en": "They drink Chinese baijiu and eat a local home-style dinner."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chengdu-panda-base",
+  "seq": 5,
+  "startSec": 631,
+  "note": {
+   "en": "They observe giant pandas and red pandas up close in the bamboo forest reserve."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chengdu-peoples-park",
+  "seq": 6,
+  "startSec": 743,
+  "note": {
+   "en": "They print a dating profile for Cam and pitch him to prospective matchmakers at the marriage market."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chengdu-shenyin-teahouse",
+  "seq": 7,
+  "startSec": 923,
+  "note": {
+   "en": "They relax at an outdoor teahouse pavilion and receive a traditional ear cleaning treatment."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chengdu-kuanzhai-alley",
+  "seq": 8,
+  "startSec": 1026,
+  "note": {
+   "en": "They walk along the bustling historic alley and sample spicy rabbit heads."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chongqing-bayi-food-street",
+  "seq": 9,
+  "startSec": 1311,
+  "note": {
+   "en": "They stroll into the brightly lit food street upon arriving in Chongqing at night."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "hongyadong",
+  "seq": 10,
+  "startSec": 1321,
+  "note": {
+   "en": "They admire the glittering traditional architecture of Hongyadong from the Qiansimen bridge."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "liziba",
+  "seq": 11,
+  "startSec": 1622,
+  "note": {
+   "en": "They watch the famous Chongqing monorail train pass right through a residential building."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "chongqing-kuixinglou-square",
+  "seq": 12,
+  "startSec": 1653,
+  "note": {
+   "en": "They visit the multi-layered square and pedestrian skybridge high above ground level."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-china",
+  "poiId": "guangzhou-canton-fair",
+  "seq": 13,
+  "startSec": 1692,
+  "note": {
+   "en": "They attend the massive international Canton trade fair in Guangzhou."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-star-ferry",
+  "seq": 1,
+  "startSec": 118,
+  "note": {
+   "en": "Christian rides the ferry across Victoria Harbour to Kowloon."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-hang-fat-egg-waffles",
+  "seq": 2,
+  "startSec": 136,
+  "note": {
+   "en": "Christian queues up to buy freshly made egg waffles."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-islam-food",
+  "seq": 3,
+  "startSec": 198,
+  "note": {
+   "en": "Christian meets Leon and an elder named Bao for halal beef buns and mutton soup."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-temple-street",
+  "seq": 4,
+  "startSec": 281,
+  "note": {
+   "en": "Christian walks through the night market stalls and greets dogs in a stroller."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-tst-promenade",
+  "seq": 5,
+  "startSec": 307,
+  "note": {
+   "en": "Christian watches the nightly skyline light show from the promenade."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-mong-kok",
+  "seq": 6,
+  "startSec": 346,
+  "note": {
+   "en": "Christian meets Joey to discuss the disappearing neon signs of Hong Kong."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-lan-fong-yuen",
+  "seq": 7,
+  "startSec": 484,
+  "note": {
+   "en": "Shane takes Christian for stocking milk tea, French toast, and a pineapple bun."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-tai-kwun",
+  "seq": 8,
+  "startSec": 568,
+  "note": {
+   "en": "Shane guides Christian through the preserved former prison halls of Tai Kwun."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-luk-on-kui",
+  "seq": 9,
+  "startSec": 642,
+  "note": {
+   "en": "Shane teaches Christian how to sanitize utensils with hot tea before eating roast meats."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-midlevels-escalator",
+  "seq": 10,
+  "startSec": 796,
+  "note": {
+   "en": "Christian, Jer, and Nick ride the world's longest outdoor covered escalator system."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-victoria-peak",
+  "seq": 11,
+  "startSec": 891,
+  "note": {
+   "en": "Christian completes a steep hike up through lush greenery to reach the summit view."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-stanley-beach",
+  "seq": 12,
+  "startSec": 1148,
+  "note": {
+   "en": "Christian joins a dragon boat crew for an intense training session and beach race."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-sham-shui-po",
+  "seq": 13,
+  "startSec": 1207,
+  "note": {
+   "en": "Christian examines an authentic subdivided coffin cubicle and stacked cage homes."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-kowloon-walled-city-park",
+  "seq": 14,
+  "startSec": 1405,
+  "note": {
+   "en": "Christian inspects the bronze model and historical displays of the demolished enclave."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
+ },
+ {
+  "videoId": "lostleblanc-hongkong",
+  "poiId": "hongkong-peak-tram",
+  "seq": 15,
+  "startSec": 1503,
+  "note": {
+   "en": "Christian rides the funicular railway up the mountainside to Victoria Peak."
+  },
+  "legToNext": null,
+  "source": "gemini",
+  "confidence": 0.8,
+  "reviewStatus": "approved"
  }
 ]

@@ -14,6 +14,9 @@ export const isFallback = (text: I18nText | null | undefined, locale: Locale) =>
 const en = {
   nav: { destinations: 'Destinations', routes: 'Routes', creators: 'Creators', search: 'Search a city, sight or creator', searchLabel: 'Search' },
   langName: { en: 'English', es: 'Español', fr: 'Français' },
+  /** A video's spoken language, named in the site's language. */
+  videoLang: { en: 'English', es: 'Spanish', fr: 'French' },
+  videoLangLabel: 'Video language: {lang}',
   home: {
     eyebrow: '{cities} cities · {creators} creators · {routes} mapped routes',
     title: 'Find and plan your next trip with Go China',
@@ -80,6 +83,8 @@ export type Dict = typeof en;
 const es: Dict = {
   nav: { destinations: 'Destinos', routes: 'Rutas', creators: 'Creadores', search: 'Busca una ciudad, lugar o creador', searchLabel: 'Buscar' },
   langName: en.langName,
+  videoLang: { en: 'Inglés', es: 'Español', fr: 'Francés' },
+  videoLangLabel: 'Idioma del vídeo: {lang}',
   home: {
     eyebrow: '{cities} ciudades · {creators} creadores · {routes} rutas en el mapa',
     title: 'Encuentra y planea tu próximo viaje con Go China',
@@ -145,6 +150,8 @@ const es: Dict = {
 const fr: Dict = {
   nav: { destinations: 'Destinations', routes: 'Itinéraires', creators: 'Créateurs', search: 'Chercher une ville, un site ou un créateur', searchLabel: 'Rechercher' },
   langName: en.langName,
+  videoLang: { en: 'Anglais', es: 'Espagnol', fr: 'Français' },
+  videoLangLabel: 'Langue de la vidéo : {lang}',
   home: {
     eyebrow: '{cities} villes · {creators} créateurs · {routes} itinéraires cartographiés',
     title: 'Trouvez et préparez votre prochain voyage avec Go China',

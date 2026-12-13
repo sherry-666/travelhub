@@ -734,5 +734,229 @@
       "fr": "De mars à mai et de septembre à novembre"
     },
     "daysSuggested": "3–4"
+  },
+  {
+    "id": "wenzhou",
+    "provinceId": "zhejiang",
+    "wikidataId": null,
+    "zh": "温州",
+    "seal": "温",
+    "lng": 120.6994,
+    "lat": 28.0006,
+    "zoom": 12,
+    "tint": "#1A4596",
+    "name": {
+      "en": "Wenzhou",
+      "es": "Wenzhou",
+      "fr": "Wenzhou"
+    },
+    "tagline": {
+      "en": "A trading city on the south Zhejiang coast, with riverside bars and photo studios.",
+      "es": "Una ciudad comercial en la costa sur de Zhejiang, con bares junto al río y estudios de fotografía.",
+      "fr": "Une ville commerçante de la côte sud du Zhejiang, avec ses bars au bord du fleuve et ses studios photo."
+    },
+    "intro": {
+      "en": "Wenzhou sits on the Ou River near the coast of southern Zhejiang and is known across China for its business families. Few foreign tourists come, so it is a relaxed place for cafés, seafood, late-night fried rice stalls and studio photo shoots.",
+      "es": "Wenzhou está a orillas del río Ou, cerca de la costa del sur de Zhejiang, y es conocida en toda China por sus familias de comerciantes. Vienen pocos turistas extranjeros, así que es un lugar tranquilo para cafés, marisco, puestos nocturnos de arroz frito y sesiones de fotos en estudio.",
+      "fr": "Wenzhou se trouve sur la rivière Ou, près de la côte du sud du Zhejiang, et elle est connue dans toute la Chine pour ses familles de commerçants. Peu de touristes étrangers y viennent : c’est un endroit détendu pour les cafés, les fruits de mer, le riz sauté de fin de soirée et les séances photo en studio."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "2"
+  },
+  {
+    "id": "xian",
+    "provinceId": "shaanxi",
+    "wikidataId": null,
+    "zh": "西安",
+    "seal": "秦",
+    "lng": 108.9398,
+    "lat": 34.3416,
+    "zoom": 12,
+    "tint": "#1F4FA8",
+    "name": {
+      "en": "Xi'an",
+      "es": "Xi’an",
+      "fr": "Xi’an"
+    },
+    "tagline": {
+      "en": "The old capital of the Terracotta Army, the city wall and the Muslim Quarter food streets.",
+      "es": "La antigua capital de los Guerreros de Terracota, la muralla y las calles de comida del barrio musulmán.",
+      "fr": "L’ancienne capitale de l’armée de terre cuite, des remparts et des rues gourmandes du quartier musulman."
+    },
+    "intro": {
+      "en": "Xi’an was China’s capital for over a thousand years and the eastern end of the Silk Road. Visitors walk or cycle the Ming city wall, eat their way through the Muslim Quarter, visit the Great Mosque and take a day trip to the Terracotta Army.",
+      "es": "Xi’an fue la capital de China durante más de mil años y el extremo oriental de la Ruta de la Seda. Los visitantes recorren a pie o en bici la muralla Ming, comen en el barrio musulmán, visitan la Gran Mezquita y hacen una excursión a los Guerreros de Terracota.",
+      "fr": "Xi’an fut la capitale de la Chine pendant plus de mille ans et le point de départ oriental de la route de la Soie. On parcourt à pied ou à vélo les remparts Ming, on mange dans le quartier musulman, on visite la Grande Mosquée et on fait l’excursion jusqu’à l’armée de terre cuite."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "3"
+  },
+  {
+    "id": "hanzhong",
+    "provinceId": "shaanxi",
+    "wikidataId": null,
+    "zh": "汉中",
+    "seal": "汉",
+    "lng": 107.0238,
+    "lat": 33.0676,
+    "zoom": 12,
+    "tint": "#24539F",
+    "name": {
+      "en": "Hanzhong",
+      "es": "Hanzhong",
+      "fr": "Hanzhong"
+    },
+    "tagline": {
+      "en": "A green basin in south Shaanxi known for steamed rice noodles and spicy fish.",
+      "es": "Una cuenca verde en el sur de Shaanxi conocida por sus fideos de arroz al vapor y su pescado picante.",
+      "fr": "Un bassin verdoyant au sud du Shaanxi, connu pour ses nouilles de riz vapeur et son poisson épicé."
+    },
+    "intro": {
+      "en": "Hanzhong lies between the Qinling and Daba mountains in southern Shaanxi, where the Han dynasty took its name. It is a quiet food city: steamed rice noodle sheets with chili oil, guotie buns, Ningqiang walnut bread and fish cooked with Sichuan pepper.",
+      "es": "Hanzhong está entre las montañas Qinling y Daba, en el sur de Shaanxi, donde la dinastía Han tomó su nombre. Es una tranquila ciudad gastronómica: láminas de fideo de arroz al vapor con aceite de chile, bollos guotie, pan de nuez de Ningqiang y pescado con pimienta de Sichuan.",
+      "fr": "Hanzhong se trouve entre les monts Qinling et Daba, au sud du Shaanxi, là où la dynastie Han a pris son nom. C’est une ville gourmande et calme : feuilles de nouilles de riz vapeur à l’huile pimentée, petits pains guotie, pain aux noix de Ningqiang et poisson au poivre du Sichuan."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1–2"
+  },
+  {
+    "id": "longyan",
+    "provinceId": "fujian",
+    "wikidataId": null,
+    "zh": "龙岩",
+    "seal": "龙",
+    "lng": 117.0174,
+    "lat": 25.0755,
+    "zoom": 12,
+    "tint": "#2C5DB5",
+    "name": {
+      "en": "Longyan",
+      "es": "Longyan",
+      "fr": "Longyan"
+    },
+    "tagline": {
+      "en": "Hakka country in west Fujian, home of the round earthen tulou.",
+      "es": "Tierra hakka en el oeste de Fujian, hogar de los tulou redondos de tierra.",
+      "fr": "Le pays hakka de l’ouest du Fujian, berceau des tulou ronds en terre."
+    },
+    "intro": {
+      "en": "Longyan in western Fujian covers Yongding county, where Hakka families built huge round and square earthen houses called tulou, some home to hundreds of people. Several clusters, such as Chuxi, are UNESCO World Heritage sites, and some still have families living inside.",
+      "es": "Longyan, en el oeste de Fujian, incluye el condado de Yongding, donde las familias hakka construyeron enormes casas redondas y cuadradas de tierra llamadas tulou, algunas habitadas por cientos de personas. Varios conjuntos, como Chuxi, son Patrimonio de la Humanidad, y en algunos todavía viven familias.",
+      "fr": "Longyan, à l’ouest du Fujian, englobe le district de Yongding, où les familles hakka ont bâti d’immenses maisons de terre rondes ou carrées, les tulou, dont certaines abritaient des centaines de personnes. Plusieurs ensembles, comme Chuxi, sont inscrits au patrimoine mondial, et des familles vivent encore dans certains."
+    },
+    "bestTime": {
+      "en": "March to May, September to November",
+      "es": "De marzo a mayo y de septiembre a noviembre",
+      "fr": "De mars à mai et de septembre à novembre"
+    },
+    "daysSuggested": "1–2"
+  },
+  {
+    "id": "chifeng",
+    "provinceId": "inner-mongolia",
+    "wikidataId": null,
+    "zh": "赤峰",
+    "seal": "赤",
+    "lng": 118.8869,
+    "lat": 42.2578,
+    "zoom": 12,
+    "tint": "#3F74C0",
+    "name": {
+      "en": "Chifeng",
+      "es": "Chifeng",
+      "fr": "Chifeng"
+    },
+    "tagline": {
+      "en": "Grasslands of east Inner Mongolia, with summer Naadam festivals.",
+      "es": "Praderas del este de Mongolia Interior, con festivales Naadam en verano.",
+      "fr": "Les prairies de l’est de la Mongolie-Intérieure, avec leurs fêtes du Naadam en été."
+    },
+    "intro": {
+      "en": "Chifeng in eastern Inner Mongolia stretches from farm towns to open grassland in banners such as Ar Horqin. In summer, herding communities hold Naadam festivals with wrestling, horse racing and archery, and travellers stay in yurts.",
+      "es": "Chifeng, en el este de Mongolia Interior, va de pueblos agrícolas a praderas abiertas en estandartes como Ar Horqin. En verano, las comunidades de pastores celebran festivales Naadam con lucha, carreras de caballos y tiro con arco, y los viajeros se alojan en yurtas.",
+      "fr": "Chifeng, à l’est de la Mongolie-Intérieure, s’étend des bourgs agricoles aux prairies des bannières comme Ar Horqin. En été, les éleveurs y organisent des fêtes du Naadam avec lutte, courses de chevaux et tir à l’arc, et l’on dort sous la yourte."
+    },
+    "bestTime": {
+      "en": "May to October",
+      "es": "De mayo a octubre",
+      "fr": "De mai à octobre"
+    },
+    "daysSuggested": "2–3"
+  },
+  {
+    "id": "guangzhou",
+    "provinceId": "guangdong",
+    "wikidataId": null,
+    "zh": "广州",
+    "seal": "穗",
+    "lng": 113.2644,
+    "lat": 23.1291,
+    "zoom": 12,
+    "tint": "#4A79C4",
+    "name": {
+      "en": "Guangzhou",
+      "es": "Cantón",
+      "fr": "Canton"
+    },
+    "tagline": {
+      "en": "South China’s trading hub, home of dim sum and the Canton Fair.",
+      "es": "El gran centro comercial del sur de China, cuna del dim sum y de la Feria de Cantón.",
+      "fr": "La grande ville marchande du sud de la Chine, patrie du dim sum et de la foire de Canton."
+    },
+    "intro": {
+      "en": "Guangzhou on the Pearl River has traded with the world for centuries and still hosts the Canton Fair twice a year. Visitors come for Cantonese food and morning dim sum, the old Xiguan streets, Shamian Island and the Canton Tower.",
+      "es": "Cantón, a orillas del río de las Perlas, comercia con el mundo desde hace siglos y sigue acogiendo la Feria de Cantón dos veces al año. Los visitantes vienen por la comida cantonesa y el dim sum matinal, las viejas calles de Xiguan, la isla de Shamian y la Torre de Cantón.",
+      "fr": "Canton, sur la rivière des Perles, commerce avec le monde depuis des siècles et accueille toujours la foire de Canton deux fois par an. On y vient pour la cuisine cantonaise et le dim sum du matin, les vieilles rues de Xiguan, l’île de Shamian et la tour de Canton."
+    },
+    "bestTime": {
+      "en": "October to April",
+      "es": "De octubre a abril",
+      "fr": "D’octobre à avril"
+    },
+    "daysSuggested": "2–3"
+  },
+  {
+    "id": "hong-kong",
+    "provinceId": "hong-kong",
+    "wikidataId": null,
+    "zh": "香港",
+    "seal": "港",
+    "lng": 114.1694,
+    "lat": 22.3193,
+    "zoom": 12,
+    "tint": "#5C88CC",
+    "name": {
+      "en": "Hong Kong",
+      "es": "Hong Kong",
+      "fr": "Hong Kong"
+    },
+    "tagline": {
+      "en": "Harbour views, trams, dim sum and night markets packed into one city.",
+      "es": "Vistas del puerto, tranvías, dim sum y mercados nocturnos en una sola ciudad.",
+      "fr": "Vues sur le port, tramways, dim sum et marchés de nuit réunis dans une seule ville."
+    },
+    "intro": {
+      "en": "Hong Kong packs skyscrapers, steep hills and beaches around Victoria Harbour. Visitors ride the Star Ferry and the Peak Tram, eat egg waffles and milk tea, shop the Temple Street and Mong Kok markets and take the bus to Stanley on the south side of the island.",
+      "es": "Hong Kong reúne rascacielos, colinas empinadas y playas alrededor del puerto Victoria. Los visitantes toman el Star Ferry y el Peak Tram, comen gofres de huevo y té con leche, compran en los mercados de Temple Street y Mong Kok y van en autobús a Stanley, al sur de la isla.",
+      "fr": "Hong Kong concentre gratte-ciel, collines escarpées et plages autour du port Victoria. On prend le Star Ferry et le Peak Tram, on mange des gaufres aux œufs et du thé au lait, on fait les marchés de Temple Street et de Mong Kok et on prend le bus jusqu’à Stanley, au sud de l’île."
+    },
+    "bestTime": {
+      "en": "October to April",
+      "es": "De octubre a abril",
+      "fr": "D’octobre à avril"
+    },
+    "daysSuggested": "3–4"
   }
 ]

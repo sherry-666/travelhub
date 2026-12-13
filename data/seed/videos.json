@@ -421,5 +421,203 @@
   ],
   "tripId": "ludwig-tip2tip-china",
   "status": "published"
+ },
+ {
+  "id": "imperatrice-chongqing",
+  "youtubeVideoId": "12MvFOUhXM4",
+  "creatorId": "imperatrice-wu",
+  "language": "fr",
+  "title": "la vérité sur CHONGQING (Chine EP3)",
+  "durationSec": 1079,
+  "publishedAt": "2026-10-03T00:00:00Z",
+  "cityIds": [
+   "chongqing"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "imperatrice-shanghai",
+  "youtubeVideoId": "k23hAaMpsbI",
+  "creatorId": "imperatrice-wu",
+  "language": "fr",
+  "title": "2 jours à SHANGHAI : durian, cafés, RELOOKING extrême…",
+  "durationSec": 1030,
+  "publishedAt": "2026-11-07T00:00:00Z",
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "imperatrice-wenzhou",
+  "youtubeVideoId": "p3bBQIeifao",
+  "creatorId": "imperatrice-wu",
+  "language": "fr",
+  "title": "photoshoot CHINOIS raté, canard laqué à 6€…",
+  "durationSec": 1100,
+  "publishedAt": "2026-11-21T00:00:00Z",
+  "cityIds": [
+   "wenzhou"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "mark-wiens-xian",
+  "youtubeVideoId": "R4x9QJBfhXg",
+  "creatorId": "mark-wiens",
+  "language": "en",
+  "title": "China Street Food Heaven!! 14-Hour CHINESE FOOD TOUR in Xi’an, China!!",
+  "durationSec": 3310,
+  "publishedAt": "2024-11-02T00:00:00Z",
+  "cityIds": [
+   "xian"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "mark-wiens-shanghai",
+  "youtubeVideoId": "4OJcNbiixEQ",
+  "creatorId": "mark-wiens",
+  "language": "en",
+  "title": "Chinese Street Food!! 24-Hour CHINESE FOOD TOUR in Shanghai, China!!",
+  "durationSec": 2565,
+  "publishedAt": "2025-08-20T00:00:00Z",
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "mark-wiens-hanzhong",
+  "youtubeVideoId": "OjEa9jmi4T0",
+  "creatorId": "mark-wiens",
+  "language": "en",
+  "title": "Death by Chili!! SPICIEST CHINESE FOOD in Hanzhong, China!",
+  "durationSec": 2100,
+  "publishedAt": "2024-11-12T00:00:00Z",
+  "cityIds": [
+   "hanzhong"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "drew-chongqing",
+  "youtubeVideoId": "vNR9QjmhH00",
+  "creatorId": "drew-binsky",
+  "language": "en",
+  "title": "Entering the World's Largest City (Chongqing, China)",
+  "durationSec": 1438,
+  "publishedAt": "2024-12-22T00:00:00Z",
+  "cityIds": [
+   "chongqing"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "drew-tulou",
+  "youtubeVideoId": "eRDFAQHkUMI",
+  "creatorId": "drew-binsky",
+  "language": "en",
+  "title": "Inside the World's Largest Family Home (1,000 Relatives)",
+  "durationSec": 1524,
+  "publishedAt": "2026-11-28T00:00:00Z",
+  "cityIds": [
+   "longyan"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "drew-inner-mongolia",
+  "youtubeVideoId": "V2AATIsZXcY",
+  "creatorId": "drew-binsky",
+  "language": "en",
+  "title": "I Got Lost in Rural China (No English & Off The Grid)",
+  "durationSec": 1403,
+  "publishedAt": "2025-04-12T00:00:00Z",
+  "cityIds": [
+   "chifeng"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "dana-beijing",
+  "youtubeVideoId": "V15XoUBILfk",
+  "creatorId": "dana-lucia",
+  "language": "es",
+  "title": "THIS IS THE REALITY OF VISITING CHINA TODAY",
+  "durationSec": 1991,
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "cityIds": [
+   "beijing"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "dana-shanghai",
+  "youtubeVideoId": "Z72vkHyKXII",
+  "creatorId": "dana-lucia",
+  "language": "es",
+  "title": "THIS IS WHAT THEY DON'T SHOW YOU ABOUT CHINA",
+  "durationSec": 2642,
+  "publishedAt": "2025-08-14T00:00:00Z",
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "dana-thames-town",
+  "youtubeVideoId": "EDwmvRtGtRk",
+  "creatorId": "dana-lucia",
+  "language": "es",
+  "title": "CHINA COPIES EVERYTHING AND THINGS DON'T WORK OUT WELL FOR IT",
+  "durationSec": 1896,
+  "publishedAt": "2025-08-31T00:00:00Z",
+  "cityIds": [
+   "shanghai"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "lostleblanc-china",
+  "youtubeVideoId": "gBirt77qrmM",
+  "creatorId": "lost-leblanc",
+  "language": "en",
+  "title": "Why Is Everyone Suddenly Going to China?",
+  "durationSec": 1823,
+  "publishedAt": "2026-12-05T00:00:00Z",
+  "cityIds": [
+   "chengdu",
+   "chongqing",
+   "guangzhou"
+  ],
+  "tripId": null,
+  "status": "published"
+ },
+ {
+  "id": "lostleblanc-hongkong",
+  "youtubeVideoId": "K8DhtlIsfAY",
+  "creatorId": "lost-leblanc",
+  "language": "en",
+  "title": "The most CHAOTIC and EPIC City (Hong Kong)",
+  "durationSec": 1723,
+  "publishedAt": "2025-07-01T00:00:00Z",
+  "cityIds": [
+   "hong-kong"
+  ],
+  "tripId": null,
+  "status": "published"
  }
 ]

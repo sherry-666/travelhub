@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { StaticPinMap } from '@/components/StaticPinMap';
 import { Avatar, SampleTag } from '@/components/VideoCard';
+import { LangTag } from '@/components/LangTag';
 import { TagIcons } from '@/components/TagIcons';
 import { isApprox, isNear, poiTags, tagsOf } from '@/lib/tags';
 import { getCity, getCreator, getPoi, getPois, getPoisByCity, getRoute, getVideosAtPoi } from '@/lib/data';
@@ -92,7 +93,7 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
                     <Avatar initials={c.initials} tint={c.tint} src={c.avatar} />
                     <span className="min-w-0 flex-1">
                       <span className="block font-semibold leading-snug">{video.title}</span>
-                      <span className="flex items-center gap-2 text-[13px] text-muted mt-0.5">{c.name} · {video.language.toUpperCase()}<TagIcons tags={tagsOf(getRoute(video.id).map((s) => s.poi))} labels={d.tags} size={22} /></span>
+                      <span className="flex items-center gap-2 text-[13px] text-muted mt-0.5">{c.name}<LangTag lang={video.language} d={d} className="bg-line-soft text-cobalt" /><TagIcons tags={tagsOf(getRoute(video.id).map((s) => s.poi))} labels={d.tags} size={22} /></span>
                     </span>
                     <span className="shrink-0 h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold inline-flex items-center">▶ {fmt(d.poi.jumpAt, { t: mmss(t) })}</span>
                   </Link>

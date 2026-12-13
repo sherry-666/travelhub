@@ -3,6 +3,7 @@ import type { Dict } from '@/lib/i18n';
 import { fmt, mmss } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
 import { TagIcons } from './TagIcons';
+import { LangTag } from './LangTag';
 
 export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?: React.ReactNode }) {
   return (
@@ -18,7 +19,7 @@ export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?:
           {v.thumbPts.split(' ').map((p, i) => { const [x, y] = p.split(','); return <circle key={i} cx={x} cy={y} r="2.6" fill="#fff" />; })}
         </svg>
       )}
-      <span className="absolute left-2.5 top-2.5 bg-white text-ink text-xs font-bold px-2 py-1 rounded-md">{v.lang.toUpperCase()}</span>
+      <LangTag lang={v.lang} d={d} className="absolute left-2.5 top-2.5 bg-white text-ink" />
       {badge}
       <span className="absolute right-2.5 bottom-2.5 bg-[rgba(16,34,63,.85)] text-white text-xs font-semibold px-2 py-1 rounded-md">
         {mmss(v.durationSec)} · {fmt(d.common.stops, { n: v.stopCount })}
