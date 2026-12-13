@@ -30,7 +30,7 @@ export default async function SearchPage({ params }: PageProps<'/[lang]/search'>
     ...getCreators().map((c) => ({ kind: 'creator' as const, title: c.name, sub: c.bio, href: href(lang, `/creator/${c.id}`), text: norm(`${c.name} ${c.bio}`) })),
     ...getVideos().map((v) => ({ kind: 'video' as const, title: v.title, sub: getCreator(v.creatorId)!.name, href: href(lang, `/video/${v.id}`), text: norm(`${v.title} ${getCreator(v.creatorId)!.name} ${v.cityIds.map((id) => all(getCity(id)!.name)).join(' ')}`) })),
   ];
-  const kindLabels = { city: d.nav.destinations, sight: d.city.sightGuide, creator: d.nav.creators, video: d.nav.routes };
+  const kindLabels = { city: d.lists.kindCity, sight: d.city.sightGuide, creator: d.nav.creators, video: d.nav.routes };
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
       <h1 className="font-serif text-[44px]">{d.lists.searchTitle}</h1>

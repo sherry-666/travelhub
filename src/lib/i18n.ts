@@ -12,7 +12,7 @@ export const isFallback = (text: I18nText | null | undefined, locale: Locale) =>
   !!text && locale !== 'en' && !text[locale];
 
 const en = {
-  nav: { destinations: 'Destinations', routes: 'Routes', creators: 'Creators', search: 'Search a city, sight or creator', searchLabel: 'Search' },
+  nav: { destinations: 'Explore', routes: 'Routes', creators: 'Creators', search: 'Search a city, sight or creator', searchLabel: 'Search' },
   langName: { en: 'English', es: 'Español', fr: 'Français' },
   /** A video's spoken language, named in the site's language. */
   videoLang: { en: 'English', es: 'Spanish', fr: 'French' },
@@ -66,7 +66,7 @@ const en = {
     otherSights: 'More in {city}', coords: 'Coordinates (WGS-84)',
   },
   lists: {
-    destinationsTitle: 'Destinations', destinationsSub: '{n} cities so far. More are added as new videos are mapped.',
+    destinationsTitle: 'Explore', allTitle: 'All destinations', kindCity: 'Destination', destinationsSub: '{n} cities so far. More are added as new videos are mapped.',
     creatorsTitle: 'Creators', creatorsSub: 'The travelers whose videos are mapped here.',
     searchTitle: 'Search', searchNone: 'Nothing found for “{q}”.', searchHint: 'Try a city, a sight or a creator name.',
     filterLang: 'Video language', filterCity: 'City',
@@ -81,7 +81,7 @@ const en = {
 export type Dict = typeof en;
 
 const es: Dict = {
-  nav: { destinations: 'Destinos', routes: 'Rutas', creators: 'Creadores', search: 'Busca una ciudad, lugar o creador', searchLabel: 'Buscar' },
+  nav: { destinations: 'Explorar', routes: 'Rutas', creators: 'Creadores', search: 'Busca una ciudad, lugar o creador', searchLabel: 'Buscar' },
   langName: en.langName,
   videoLang: { en: 'Inglés', es: 'Español', fr: 'Francés' },
   videoLangLabel: 'Idioma del vídeo: {lang}',
@@ -134,7 +134,7 @@ const es: Dict = {
     otherSights: 'Más en {city}', coords: 'Coordenadas (WGS-84)',
   },
   lists: {
-    destinationsTitle: 'Destinos', destinationsSub: '{n} ciudades por ahora. Se añaden más a medida que se mapean nuevos vídeos.',
+    destinationsTitle: 'Explorar', allTitle: 'Todos los destinos', kindCity: 'Destino', destinationsSub: '{n} ciudades por ahora. Se añaden más a medida que se mapean nuevos vídeos.',
     creatorsTitle: 'Creadores', creatorsSub: 'Los viajeros cuyos vídeos están mapeados aquí.',
     searchTitle: 'Buscar', searchNone: 'No hay resultados para «{q}».', searchHint: 'Prueba con una ciudad, un lugar o un creador.',
     filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
@@ -148,7 +148,7 @@ const es: Dict = {
 };
 
 const fr: Dict = {
-  nav: { destinations: 'Destinations', routes: 'Itinéraires', creators: 'Créateurs', search: 'Chercher une ville, un site ou un créateur', searchLabel: 'Rechercher' },
+  nav: { destinations: 'Explorer', routes: 'Itinéraires', creators: 'Créateurs', search: 'Chercher une ville, un site ou un créateur', searchLabel: 'Rechercher' },
   langName: en.langName,
   videoLang: { en: 'Anglais', es: 'Espagnol', fr: 'Français' },
   videoLangLabel: 'Langue de la vidéo : {lang}',
@@ -201,7 +201,7 @@ const fr: Dict = {
     otherSights: 'Autres sites à {city}', coords: 'Coordonnées (WGS-84)',
   },
   lists: {
-    destinationsTitle: 'Destinations', destinationsSub: '{n} villes pour l’instant. D’autres s’ajoutent au fil des nouvelles vidéos.',
+    destinationsTitle: 'Explorer', allTitle: 'Toutes les destinations', kindCity: 'Destination', destinationsSub: '{n} villes pour l’instant. D’autres s’ajoutent au fil des nouvelles vidéos.',
     creatorsTitle: 'Créateurs', creatorsSub: 'Les voyageurs dont les vidéos sont cartographiées ici.',
     searchTitle: 'Recherche', searchNone: 'Aucun résultat pour « {q} ».', searchHint: 'Essayez une ville, un site ou un créateur.',
     filterLang: 'Langue de la vidéo', filterCity: 'Ville',
