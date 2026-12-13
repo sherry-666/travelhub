@@ -14,6 +14,7 @@ const LIST = {
   "drew-binsky": { video: "vNR9QjmhH00" },
   "dana-lucia": { video: "Z72vkHyKXII" },
   "lost-leblanc": { video: "gBirt77qrmM" },
+  "the-china-traveller": { channel: "@TravelinChina", video: "8ziQcOx8ypQ" },
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = async (s) => { console.log(s); await sleep(30); };
