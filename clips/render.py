@@ -388,7 +388,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             failed.append(clip['trip'])
             print('FAILED', clip['trip'], repr(e))
-        page = lambda f: commons(f).replace('index.php?title=Special:FilePath/', 'wiki/File:')  # noqa: E731
+        page = lambda f: commons(f).replace('w/index.php?title=Special:FilePath/', 'wiki/File:')  # noqa: E731
         credits.append(f"{clip['trip']}.mp4 ({clip['name']})")
         for p in clip['photos']:
             credits.append(f"  Photo: {p['shows']} by {p['artist']}, {p['licence']}, {page(p['file'])}")

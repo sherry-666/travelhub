@@ -54,37 +54,48 @@ def shot_frames(img, box, n, push):
 
 
 def title_place(frame):
+    """Find the calmest band for the name, scanning top to bottom. The middle of the frame holds the
+    curve and the subject, so it counts as busier. Returns (baseline, dark text?, needs a shade?)."""
     a = R.luma(np.asarray(frame.resize((270, 480)), np.float32) / 255)
     e = np.abs(np.diff(a, axis=1))[:-1] + np.abs(np.diff(a, axis=0))[:, :-1]
     best = None
-    for base, weight in ((0.17, 1.0), (0.80, 1.0), (0.62, 1.15)):
-        y0, y1 = int((base - 0.06) * 480), int((base + 0.06) * 480)
-        be = e[y0:y1, 30:240].mean() * weight
+    for base in np.arange(0.10, 0.89, 0.02):
+        y0, y1 = int((base - 0.05) * 480), int((base + 0.06) * 480)
+        be = e[y0:y1, 20:250].mean()
+        be *= 1.35 if 0.32 < base < 0.68 else (1.1 if 0.24 < base < 0.76 else 1.0)
         if best is None or be < best[0]:
-            best = (be, base, a[y0:y1, 30:240].mean())
-    busy, base, light = best
-    return H * base, light > 0.6, busy > 0.035
+            best = (be, base, a[y0:y1, 20:250].mean(), a[y0:y1, 20:250].std())
+    busy, base, light, spread = best
+    return H * base, light > 0.6, busy > 0.03 or spread > 0.12
 
 
-def title_layer(name, zh, baseline, dark):
+def title_layer(name, zh, baseline, dark, shade):
     ink = (24, 28, 36, 255) if dark else (255, 255, 255, 255)
     halo = (255, 255, 255) if dark else (0, 0, 0)
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    size = 92
+    size = 96
     while size > 50:
         f = R.font(R.FONT_EN, size)
         if sum(d.textlength(ch, font=f) for ch in name) + 3 * len(name) <= W * 0.84:
             break
         size -= 4
     R.spaced(d, (W / 2, baseline), name, f, 3, ink)
-    zf = R.font(R.FONT_ZH, 44)
+    zf = R.font(R.FONT_ZH, 46)
     if zf is not None and zh:
-        R.spaced(d, (W / 2, baseline + 74), zh.replace(' · ', '  ·  '), zf, 10, ink[:3] + (225,))
+        R.spaced(d, (W / 2, baseline + 78), zh.replace(' · ', '  ·  '), zf, 10, ink[:3] + (225,))
     alpha = layer.split()[3].filter(ImageFilter.GaussianBlur(16))
     glow = Image.new('RGBA', (W, H), halo + (0,))
     glow.putalpha(alpha.point(lambda v: min(255, int(v * 0.85))))
-    return Image.alpha_composite(glow, layer)
+    out = Image.alpha_composite(glow, layer)
+    if shade:  # a soft full-width band behind the name, no hard edges
+        yy = np.arange(H, dtype=np.float32)
+        mid = baseline + 10
+        band = np.exp(-((yy - mid) / 120) ** 2) * (0.42 if not dark else 0.5)
+        sh = Image.new('RGBA', (W, H), halo + (0,))
+        sh.putalpha(Image.fromarray(np.repeat((band * 255).astype(np.uint8)[:, None], W, axis=1)))
+        out = Image.alpha_composite(sh, out)
+    return out
 
 
 def vignette():
@@ -159,7 +170,7 @@ def render(clip, picks):
     last = list(shot_frames(hero['img'], hero['box'], n_title, 0.05))[-1]
     baseline, dark, busy = title_place(last)
     print('  title at', round(baseline), 'dark' if dark else 'light', 'busy' if busy else '')
-    title = title_layer(clip['name'], clip.get('zh', ''), baseline, dark)
+    title = title_layer(clip['name'], clip.get('zh', ''), baseline, dark, busy)
     out = os.path.join(OUT, f'{trip}.mp4')
     enc = subprocess.Popen(
         ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
@@ -198,7 +209,7 @@ def main():
         only = set(open(os.path.join(HERE, 'only.txt')).read().split())
     os.makedirs(OUT, exist_ok=True)
     credits, failed = [], []
-    page = lambda f: R.commons(f).replace('index.php?title=Special:FilePath/', 'wiki/File:')  # noqa: E731
+    page = lambda f: R.commons(f).replace('w/index.php?title=Special:FilePath/', 'wiki/File:')  # noqa: E731
     for clip in clips:
         trip = clip['trip']
         if (only and trip not in only) or trip not in picks:
