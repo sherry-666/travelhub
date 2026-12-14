@@ -75,7 +75,6 @@ db/schema.sql           Postgres + PostGIS schema for production
 |---|---|---|
 | YouTube Data API key | fetch real videos' titles, descriptions, chapters | `YOUTUBE_API_KEY` |
 | Claude API access | extract routes from descriptions | `ANTHROPIC_API_KEY` or `ant auth login` |
-| Map tile provider key | OpenStreetMap's public tiles are for testing only | `NEXT_PUBLIC_TILE_URL` |
 | Postgres + PostGIS | real data store once videos are added regularly | `db/schema.sql` |
 | List of real creator channels | the content itself; ask creators before featuring them | MongoDB `creators` collection |
 
@@ -104,7 +103,7 @@ Every push to `main` deploys again. Optional service variables (**Variables** ta
 
 | Variable | Effect |
 |---|---|
-| `NEXT_PUBLIC_TILE_URL` | Map tile URL for production (OpenStreetMap's public tiles are for testing only). It is built into the pages, so redeploy after changing it. |
+| `NEXT_PUBLIC_TILE_URL` | Optional. Unset: OpenFreeMap vector tiles (free, no key) with place names in the page's language. A raster tile URL uses that provider instead; `none` shows only the land outline. It is built into the pages, so redeploy after changing it. |
 | `NEXT_TELEMETRY_DISABLED=1` | Turns off Next.js's anonymous build telemetry. |
 
 The pipeline keys (`YOUTUBE_API_KEY`, `ANTHROPIC_API_KEY`) are not used by the website,

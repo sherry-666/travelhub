@@ -1,8 +1,9 @@
 'use client';
 import { useEffect, useRef } from 'react';
-import { useRouter } from 'next/navigation';
+import { useParams, useRouter } from 'next/navigation';
 import * as maplibregl from 'maplibre-gl';
-import type { StyleSpecification } from 'maplibre-gl';
+import type { LayerSpecification, StyleSpecification } from 'maplibre-gl';
+import { LOCALES, type Locale } from '@/lib/types';
 
 export type MapPoint = {
   id: string; lng: number; lat: number;
@@ -21,12 +22,85 @@ export type MapPoint = {
 };
 export type MapLine = { id: string; coords: [number, number][]; color: string; width?: number; dashed?: boolean; opacity?: number };
 
-// Raster tiles under our own layers. OSM's public tiles are fine for local
-// development only; set NEXT_PUBLIC_TILE_URL to a provider (MapTiler, Stadia,
-// self-hosted Protomaps) before launch. Set it to "none" to show only the land outline.
-const TILE_URL = process.env.NEXT_PUBLIC_TILE_URL ?? 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+// Base map. By default we draw OpenFreeMap's free vector tiles (OpenStreetMap data, no key,
+// commercial use allowed) with our own porcelain-blue style, so place and road names can be
+// shown in the site's language. Set NEXT_PUBLIC_TILE_URL to a raster tile URL to use that
+// instead (its labels are whatever the provider draws), or to "none" for the land outline only.
+const TILE_URL = process.env.NEXT_PUBLIC_TILE_URL ?? '';
+const VECTOR_URL = 'https://tiles.openfreemap.org/planet';
+const GLYPHS_URL = 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf';
 
-function baseStyle(): StyleSpecification {
+/** Name in the site's language, then English, then a Latin spelling, then the local name. */
+function nameExpr(lang: Locale) {
+  const keys = lang === 'en' ? ['name:en', 'name_en'] : [`name:${lang}`, 'name:en', 'name_en'];
+  return ['coalesce', ...keys.map((k) => ['get', k]), ['get', 'name:latin'], ['get', 'name']];
+}
+
+// Symbol layers whose text follows the site's language.
+const LABEL_LAYERS = ['water-name', 'road-name', 'place-minor', 'place-town', 'place-city', 'place-state', 'place-country'];
+
+const INK = '#33476B', HALO = 'rgba(247,250,254,0.92)';
+const textPaint = (color = INK) => ({ 'text-color': color, 'text-halo-color': HALO, 'text-halo-width': 1.4 });
+
+function vectorLayers(lang: Locale): LayerSpecification[] {
+  const name = nameExpr(lang) as never;
+  const s = 'omt';
+  const road = (classes: string[]) => ['match', ['get', 'class'], classes, true, false] as never;
+  return [
+    { id: 'landuse-res', type: 'fill', source: s, 'source-layer': 'landuse', filter: ['==', ['get', 'class'], 'residential'] as never,
+      paint: { 'fill-color': '#EEF3FA', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 9, 0, 12, 1] as never } },
+    { id: 'park', type: 'fill', source: s, 'source-layer': 'park', paint: { 'fill-color': '#E4EFEC', 'fill-opacity': 0.8 } },
+    { id: 'wood', type: 'fill', source: s, 'source-layer': 'landcover', filter: ['match', ['get', 'class'], ['wood', 'grass'], true, false] as never,
+      paint: { 'fill-color': '#E8F1EE', 'fill-opacity': 0.6 } },
+    { id: 'water', type: 'fill', source: s, 'source-layer': 'water', filter: ['!=', ['get', 'brunnel'], 'tunnel'] as never,
+      paint: { 'fill-color': '#D3E2F5' } },
+    { id: 'waterway', type: 'line', source: s, 'source-layer': 'waterway', filter: ['!=', ['get', 'brunnel'], 'tunnel'] as never,
+      paint: { 'line-color': '#C3D6F0', 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 0.5, 14, 2.5] as never } },
+    { id: 'building', type: 'fill', source: s, 'source-layer': 'building', minzoom: 14,
+      paint: { 'fill-color': '#E6EDF7', 'fill-outline-color': '#D6E0EE' } },
+    { id: 'road-minor', type: 'line', source: s, 'source-layer': 'transportation', minzoom: 12,
+      filter: road(['minor', 'service', 'track']), layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: { 'line-color': '#FFFFFF', 'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 12, 0.5, 18, 10] as never } },
+    { id: 'road-major-casing', type: 'line', source: s, 'source-layer': 'transportation', minzoom: 7,
+      filter: road(['motorway', 'trunk', 'primary', 'secondary', 'tertiary']), layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: { 'line-color': '#D2DEEE', 'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 7, 1, 18, 22] as never } },
+    { id: 'road-major', type: 'line', source: s, 'source-layer': 'transportation', minzoom: 7,
+      filter: road(['motorway', 'trunk', 'primary', 'secondary', 'tertiary']), layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: { 'line-color': ['match', ['get', 'class'], ['motorway', 'trunk'], '#C9DAF2', '#FFFFFF'] as never,
+        'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 7, 0.6, 18, 18] as never } },
+    { id: 'rail', type: 'line', source: s, 'source-layer': 'transportation', minzoom: 10, filter: road(['rail', 'transit']),
+      paint: { 'line-color': '#BCCBE0', 'line-width': 1, 'line-dasharray': [3, 2] } },
+    { id: 'boundary-province', type: 'line', source: s, 'source-layer': 'boundary', minzoom: 4,
+      filter: ['all', ['==', ['get', 'admin_level'], 4], ['!=', ['get', 'maritime'], 1]] as never,
+      paint: { 'line-color': '#B9CBE6', 'line-width': 0.8, 'line-dasharray': [3, 2] } },
+    { id: 'boundary-country', type: 'line', source: s, 'source-layer': 'boundary',
+      filter: ['all', ['==', ['get', 'admin_level'], 2], ['!=', ['get', 'maritime'], 1]] as never,
+      paint: { 'line-color': '#9FB8DE', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.8, 10, 1.6] as never,
+        'line-dasharray': ['case', ['==', ['get', 'disputed'], 1], ['literal', [2, 2]], ['literal', [1, 0]]] as never } },
+    { id: 'water-name', type: 'symbol', source: s, 'source-layer': 'water_name',
+      layout: { 'text-field': name, 'text-font': ['Noto Sans Italic'], 'text-size': 12, 'text-max-width': 6 },
+      paint: textPaint('#5C7DB0') },
+    { id: 'road-name', type: 'symbol', source: s, 'source-layer': 'transportation_name', minzoom: 13,
+      layout: { 'text-field': name, 'text-font': ['Noto Sans Regular'], 'symbol-placement': 'line', 'text-size': 11, 'text-rotation-alignment': 'map' },
+      paint: textPaint('#5A6B88') },
+    { id: 'place-minor', type: 'symbol', source: s, 'source-layer': 'place', minzoom: 11,
+      filter: ['match', ['get', 'class'], ['village', 'suburb', 'quarter', 'neighbourhood', 'hamlet'], true, false] as never,
+      layout: { 'text-field': name, 'text-font': ['Noto Sans Regular'], 'text-size': 11, 'text-max-width': 8 }, paint: textPaint('#4C5F80') },
+    { id: 'place-town', type: 'symbol', source: s, 'source-layer': 'place', minzoom: 8, filter: ['==', ['get', 'class'], 'town'] as never,
+      layout: { 'text-field': name, 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-max-width': 8 }, paint: textPaint() },
+    { id: 'place-city', type: 'symbol', source: s, 'source-layer': 'place', filter: ['==', ['get', 'class'], 'city'] as never,
+      layout: { 'text-field': name, 'text-font': ['Noto Sans Bold'], 'text-max-width': 8,
+        'text-size': ['interpolate', ['linear'], ['zoom'], 4, 11, 12, 16] as never, 'symbol-sort-key': ['get', 'rank'] as never },
+      paint: textPaint() },
+    { id: 'place-state', type: 'symbol', source: s, 'source-layer': 'place', minzoom: 4, maxzoom: 8, filter: ['==', ['get', 'class'], 'state'] as never,
+      layout: { 'text-field': name, 'text-font': ['Noto Sans Italic'], 'text-size': 12, 'text-transform': 'uppercase', 'text-letter-spacing': 0.08, 'text-max-width': 8 },
+      paint: textPaint('#6E86AD') },
+    { id: 'place-country', type: 'symbol', source: s, 'source-layer': 'place', maxzoom: 6, filter: ['==', ['get', 'class'], 'country'] as never,
+      layout: { 'text-field': name, 'text-font': ['Noto Sans Bold'], 'text-size': 13, 'text-max-width': 8 }, paint: textPaint('#3E5A8C') },
+  ];
+}
+
+function baseStyle(lang: Locale): StyleSpecification {
   const style: StyleSpecification = {
     version: 8,
     sources: {
@@ -38,13 +112,18 @@ function baseStyle(): StyleSpecification {
       { id: 'coast', type: 'line', source: 'land', paint: { 'line-color': '#A9C1E3', 'line-width': 1 } },
     ],
   };
-  if (TILE_URL !== 'none') {
+  if (TILE_URL === 'none') return style;
+  if (TILE_URL) {
     style.sources.tiles = { type: 'raster', tiles: [TILE_URL], tileSize: 256, maxzoom: 19, attribution: '© OpenStreetMap contributors' };
     // Desaturate and lift the tiles so they read as porcelain blue over the pale ground.
     style.layers.push({ id: 'tiles', type: 'raster', source: 'tiles', paint: {
       'raster-saturation': -0.75, 'raster-contrast': -0.15, 'raster-brightness-min': 0.12, 'raster-opacity': 0.82, 'raster-hue-rotate': 200,
     } });
+    return style;
   }
+  style.glyphs = GLYPHS_URL;
+  style.sources.omt = { type: 'vector', url: VECTOR_URL };
+  style.layers.push(...vectorLayers(lang));
   return style;
 }
 
@@ -70,6 +149,8 @@ export function MapView({
   const markers = useRef<maplibregl.Marker[]>([]);
   const ready = useRef(false);
   const router = useRouter();
+  const params = useParams<{ lang?: string }>();
+  const lang: Locale = (LOCALES as readonly string[]).includes(params?.lang ?? '') ? (params!.lang as Locale) : 'en';
   const clickRef = useRef(onPointClick);
   const latest = useRef({ points, lines });
   // Keep the newest props for map callbacks (runs before the effects below).
@@ -79,7 +160,7 @@ export function MapView({
   useEffect(() => {
     if (!el.current) return;
     const m = new maplibregl.Map({
-      container: el.current, style: baseStyle(), center: center ?? [104.5, 34], zoom: zoom ?? 3.2,
+      container: el.current, style: baseStyle(lang), center: center ?? [104.5, 34], zoom: zoom ?? 3.2,
       attributionControl: { compact: true }, cooperativeGestures: true, dragRotate: false, pitchWithRotate: false,
     });
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
@@ -97,6 +178,14 @@ export function MapView({
     return () => { ready.current = false; markers.current.forEach((mk) => mk.remove()); m.remove(); map.current = null; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Labels follow the site's language when it changes.
+  useEffect(() => {
+    const m = map.current;
+    if (!m || TILE_URL) return;
+    const apply = () => LABEL_LAYERS.forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'text-field', nameExpr(lang) as never); });
+    if (ready.current) apply(); else m.once('load', apply);
+  }, [lang]);
 
   // Lines.
   useEffect(() => {
