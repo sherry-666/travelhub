@@ -104,7 +104,7 @@ def render(v):
     n_title = round(LENGTH * FPS) - round(t_title * FPS)
     last = list(shot_frames(clip_path(hero_id), hero_in, n_title, 0.05))[-1]
     baseline, dark, busy = V.title_place(last)
-    title = V.title_layer('SHANGHAI', '上海', baseline, dark, busy)
+    title = V.title_layer(*v.get('title', ['SHANGHAI', '上海']), baseline, dark, busy)
     out = os.path.join(OUT, v['name'] + '.mp4')
     vin = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
            '-i', '-']
