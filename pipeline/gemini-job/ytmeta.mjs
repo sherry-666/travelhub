@@ -9,10 +9,19 @@ for (const id of ids) {
   try {
     const r = await fetch(`https://www.youtube.com/watch?v=${id}`, { headers: H });
     const html = r.ok ? await r.text() : "";
-    const pub = (html.match(/"publishDate":"([^"]+)"/) || html.match(/"uploadDate":"([^"]+)"/) || [])[1] || "?";
-    const len = (html.match(/"lengthSeconds":"(\d+)"/) || [])[1] || "?";
+    const pub = (html.match(/"publishDate":"([^"]+)"/) || html.match(/"uploadDate":"([^"]+)"/) || html.match(/itemprop="datePublished" content="([^"]+)"/) || html.match(/"dateText":\{"simpleText":"([^"]+)"/) || [])[1] || "?";
+    const len = (html.match(/"lengthSeconds":"(\d+)"/) || html.match(/"approxDurationMs":"(\d+)"/) || [])[1] || "?";
+    if (pub === "?" || len === "?") console.log(`YTMETA_DIAG ${id} status=${r.status} len=${html.length} title=${JSON.stringify((html.match(/<title>([^<]*)<\/title>/) || [])[1] || "")} bot=${/not a bot/i.test(html)}`);
     console.log(`YTMETA ${id} ${pub} ${len}`);
     const title = (html.match(/<meta name="title" content="([^"]*)"/) || [])[1];
+    let t2 = title;
+    if (!t2) {
+      try {
+        const o = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${id}`, { headers: H });
+        if (o.ok) t2 = (await o.json()).title;
+      } catch {}
+    }
+    if (t2 && !title) console.log(`YTMETA_TITLE ${id} ${JSON.stringify(t2)}`);
     if (title) console.log(`YTMETA_TITLE ${id} ${JSON.stringify(title.replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"'))}`);
     const ch = (html.match(/"channelId":"(UC[\w-]{22})"/) || [])[1];
     if (ch) console.log(`YTMETA_CHANNEL ${id} ${ch}`);
