@@ -3,7 +3,8 @@ import Link from 'next/link';
 import { LogoMark } from '@/components/Logo';
 import { usePathname } from 'next/navigation';
 import type { Dict } from '@/lib/i18n';
-import { LOCALES, type Locale } from '@/lib/types';
+import type { Locale } from '@/lib/types';
+import { LangMenu } from '@/components/LangMenu';
 
 export function Header({ lang, d, langNames }: { lang: Locale; d: Dict['nav']; langNames: Dict['langName'] }) {
   const pathname = usePathname() ?? `/${lang}`;
@@ -37,14 +38,7 @@ export function Header({ lang, d, langNames }: { lang: Locale; d: Dict['nav']; l
             <input id="site-search" name="q" type="search" placeholder={d.search}
               className="bg-transparent outline-none text-[15px] w-full min-w-0 placeholder:text-muted-2" />
           </form>
-          <div role="group" aria-label="Language" className="flex bg-[#E8EEF7] rounded-full p-[3px]">
-            {LOCALES.map((l) => (
-              <Link key={l} href={`/${l}${rest}`} hrefLang={l} lang={l} title={langNames[l]} aria-current={l === lang ? 'true' : undefined}
-                className={`no-underline h-9 min-w-11 px-2.5 inline-flex items-center justify-center rounded-full text-[13px] font-semibold ${l === lang ? 'bg-white text-ink shadow-sm' : 'text-muted'}`}>
-                {l.toUpperCase()}
-              </Link>
-            ))}
-          </div>
+          <LangMenu lang={lang} rest={rest} names={langNames} />
         </div>
       </div>
       <nav aria-label="Main mobile" className="md:hidden flex gap-1 px-4 pb-2 overflow-x-auto">
