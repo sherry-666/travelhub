@@ -62,7 +62,7 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     music: 'Mureka',
   },
   yunnan: {
-    footage: [36117621, 39894903, 38231952, 41656528, 41120103, 39288259, 36591534].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [36117621, 39894903, 41656528, 41120103, 39288259, 36591534].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
 };
