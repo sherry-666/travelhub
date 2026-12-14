@@ -97,7 +97,7 @@ def render(v):
             start = best_start(music)
         cuts = cuts_for(R.onsets(music, start), len(shots))
     bounds = [0.0] + cuts + [LENGTH]
-    print(v['name'], 'music', v['music'], 'start', start, 'cuts', cuts, flush=True)
+    print(v['name'], 'music', v.get('music'), 'start', start, 'cuts', cuts, flush=True)
     vig, grain = V.vignette(), V.grains()
     hero_id, hero_in = shots[-1]
     t_title = bounds[-2]
