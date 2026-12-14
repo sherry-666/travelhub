@@ -1,0 +1,64 @@
+"""Fetch candidate Pexels clips for one trip and make a contact sheet to choose from."""
+import json, os, subprocess, urllib.request
+from PIL import Image, ImageDraw, ImageFont
+HERE = os.path.dirname(os.path.abspath(__file__))
+IDS = json.load(open(os.path.join(HERE, 'footage_ids.json')))
+OUT = os.path.join(HERE, 'foot'); os.makedirs(OUT, exist_ok=True)
+TMP = '/tmp/foot'; os.makedirs(TMP, exist_ok=True)
+UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36'}
+
+def ok(url):
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(url, method='HEAD', headers=UA), timeout=20)
+        return r.status == 200
+    except Exception:
+        return False
+
+def find(i):
+    for size in ('hd_1080_1920', 'uhd_2160_3840', 'hd_720_1280', 'uhd_1440_2560'):
+        for fps in (30, 25, 24, 60, 50, 29, 23):
+            u = f'https://videos.pexels.com/video-files/{i}/{i}-{size}_{fps}fps.mp4'
+            if ok(u): return u
+    return None
+
+def probe(p):
+    r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                        'stream=width,height,r_frame_rate:format=duration', '-of', 'json', p], capture_output=True, text=True)
+    j = json.loads(r.stdout); s = j['streams'][0]
+    return s['width'], s['height'], s['r_frame_rate'], float(j['format']['duration'])
+
+def frame(p, t):
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(t), '-i', p, '-frames:v', '1',
+                          '-vf', 'scale=150:-2', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True).stdout
+    import io
+    return Image.open(io.BytesIO(raw)).convert('RGB')
+
+meta = {}
+tiles = []
+for group, ids in IDS.items():
+    for i in ids:
+        u = find(i)
+        print(i, u, flush=True)
+        if not u:
+            meta[str(i)] = {'group': group, 'url': None}; continue
+        p = os.path.join(TMP, f'{i}.mp4')
+        if not os.path.exists(p):
+            urllib.request.urlretrieve(u, p) if False else open(p, 'wb').write(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read())
+        w, h, fr, d = probe(p)
+        meta[str(i)] = {'group': group, 'url': u, 'w': w, 'h': h, 'fps': fr, 'dur': round(d, 2)}
+        fr3 = [frame(p, d * f) for f in (0.1, 0.5, 0.9)]
+        th = fr3[0].height
+        tile = Image.new('RGB', (450, th + 22), 'white')
+        for k, im in enumerate(fr3): tile.paste(im, (k * 150, 22))
+        ImageDraw.Draw(tile).text((4, 4), f'{i}  {group}  {w}x{h} {d:.0f}s', fill='black',
+                                  font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 13))
+        tiles.append(tile)
+json.dump(meta, open(os.path.join(OUT, 'meta.json'), 'w'), indent=1)
+cols = 4
+H = max(t.height for t in tiles)
+for s in range(0, len(tiles), 12):
+    part = tiles[s:s + 12]
+    rows = (len(part) + cols - 1) // cols
+    sheet = Image.new('RGB', (cols * 460, rows * (H + 10)), (230, 230, 230))
+    for k, t in enumerate(part): sheet.paste(t, ((k % cols) * 460, (k // cols) * (H + 10)))
+    sheet.save(os.path.join(OUT, f'sheet-{s // 12 + 1}.jpg'), quality=82)
