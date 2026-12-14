@@ -17,7 +17,7 @@ const DAY = 86400_000;
 const TICK = 250;          // ms between checks
 const FIRST = 2500;        // wait before the first card
 const SHOW = 5000;         // how long a card stays up
-const LEAVE = 350;         // fade-out (matches .lx-pop-out)
+const LEAVE = 1200;        // slow fade-out (matches .lx-pop-out)
 const GAP = 3000;          // quiet time between cards
 const QUIET_AFTER_TOUCH = 10_000; // after the reader touches the map, wait this long before resuming
 
