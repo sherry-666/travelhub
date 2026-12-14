@@ -62,3 +62,21 @@ for s in range(0, len(tiles), 12):
     sheet = Image.new('RGB', (cols * 460, rows * (H + 10)), (230, 230, 230))
     for k, t in enumerate(part): sheet.paste(t, ((k % cols) * 460, (k // cols) * (H + 10)))
     sheet.save(os.path.join(OUT, f'sheet-{s // 12 + 1}.jpg'), quality=82)
+
+# Music: find each Pixabay track's mp3 on its page and save it.
+import re
+MUS = json.load(open(os.path.join(HERE, 'music_f.json')))
+MD = os.path.join(HERE, 'music_f'); os.makedirs(MD, exist_ok=True)
+mlog = {}
+for name, page in MUS.items():
+    try:
+        html = urllib.request.urlopen(urllib.request.Request(page, headers={**UA, 'Accept': 'text/html', 'Accept-Language': 'en'}), timeout=30).read().decode('utf-8', 'ignore')
+        urls = sorted(set(re.findall(r'https://cdn\.pixabay\.com/(?:download/)?audio/[^"\'\s<>\\]+?\.mp3', html)))
+        print(name, len(html), urls[:5], flush=True)
+        mlog[name] = urls
+        if urls:
+            data = urllib.request.urlopen(urllib.request.Request(urls[0], headers={**UA, 'Referer': page}), timeout=60).read()
+            open(os.path.join(MD, name + '.mp3'), 'wb').write(data)
+    except Exception as e:
+        print(name, 'ERR', e, flush=True); mlog[name] = str(e)
+json.dump(mlog, open(os.path.join(MD, 'log.json'), 'w'), indent=1)

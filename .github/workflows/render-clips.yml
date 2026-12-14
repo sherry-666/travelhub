@@ -2,7 +2,7 @@ name: Render trip clips
 on:
   push:
     branches: [clip-videos]
-    paths: ['clips/job.txt', 'clips/clips.json', 'clips/render.py', 'clips/candidates.py', 'clips/queries.json','clips/render_v.py','clips/picks.json','clips/footage.py','clips/footage_ids.json','clips/footage_render.py', '.github/workflows/render-clips.yml']
+    paths: ['clips/job.txt', 'clips/clips.json', 'clips/render.py', 'clips/candidates.py', 'clips/queries.json','clips/render_v.py','clips/picks.json','clips/footage.py','clips/footage_ids.json','clips/footage_render.py','clips/music_f.json', '.github/workflows/render-clips.yml']
 permissions:
   contents: write
 jobs:
@@ -19,6 +19,6 @@ jobs:
           ls -la clips/out || true
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add clips/out_v clips/foot clips/out_f 2>/dev/null; git add clips/out clips/cand 2>/dev/null || git add clips/out || git add clips/cand
+          git add -A clips || true
           git commit -m "Rendered trip clips" || exit 0
           git push origin HEAD:clip-videos
