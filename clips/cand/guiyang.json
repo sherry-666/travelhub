@@ -1,16 +1,16 @@
 [
  {
-  "file": "File:Qingyan Ancient Town 86295-Guiyang (29658448957).jpg",
-  "w": 3000,
-  "h": 2000,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "86295-Guiyang",
-  "query": "Qingyan ancient town",
+  "file": "File:Guiyang Airport CAAC Chart.png",
+  "w": 2964,
+  "h": 3342,
+  "licence": "Public domain",
+  "artist": "Civil Aviation Administration of China",
+  "desc": "CAAC aerodrome chart of Guiyang Longdongbao International Airport.",
+  "query": "Guiyang",
   "good": false,
   "arc": [
-   0.756,
-   0.05,
+   0.824,
+   0.0208,
    0.0,
    0.0
   ],
@@ -18,139 +18,777 @@
    0.0,
    0.5625
   ],
-  "score": 0.755978221243078,
+  "score": 0.8238934427112728,
   "n": 1
  },
  {
-  "file": "File:Qingyan Ancient Town 86110-Guiyang (49047232247).jpg",
-  "w": 3000,
-  "h": 2000,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "Qingyan Ancient Town, one of the most famous historical and cultural towns in Guizhou Province, lies in the southern suburb of Guiyang.",
-  "query": "Qingyan ancient town",
+  "file": "File:Zhaoxing, Guizhou in 2026 5.jpg",
+  "w": 4096,
+  "h": 2304,
+  "licence": "CC0",
+  "artist": "Renek78",
+  "desc": "Zhaoxing, Guizhou in 2026",
+  "query": "Zhaoxing",
   "good": false,
   "arc": [
-   0.569,
-   0.2833,
+   0.755,
+   0.1875,
    0.0675,
-   -0.0844
+   0.0
   ],
   "crop": [
-   0.0156,
+   0.0,
    0.5625
   ],
-  "score": 0.5687190158800646,
+  "score": 0.7548530925403941,
   "n": 2
  },
  {
-  "file": "File:Qingyan Ancient Town 86248-Guiyang (44596325901).jpg",
-  "w": 3000,
-  "h": 2051,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "86248-Guiyang",
-  "query": "Qingyan ancient town",
+  "file": "File:Dīpankara Buddha, Mount Fanjing, 31 March 2020.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Statue of Dīpankara Buddha on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
   "good": false,
   "arc": [
-   0.508,
-   1.4208,
+   0.731,
+   0.5292,
    0.0,
    0.0
   ],
   "crop": [
-   0.9,
+   0.1875,
    0.5625
   ],
-  "score": 0.5077655114136733,
+  "score": 0.7312665581703186,
   "n": 3
  },
  {
-  "file": "File:Qingyan Ancient Town 86163-Guiyang (44546347322).jpg",
-  "w": 3000,
-  "h": 2000,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "86163-Guiyang",
-  "query": "Qingyan ancient town",
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture063.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu",
   "good": false,
   "arc": [
-   0.46,
-   1.4167,
-   0.0,
+   0.663,
+   1.0375,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.7562,
+   0.5625
+  ],
+  "score": 0.6634692000104235,
+  "n": 4
+ },
+ {
+  "file": "File:西江苗族博物馆内的苗族银饰.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Liuxingy",
+  "desc": "​西江苗族博物馆内的苗族银饰",
+  "query": "Xijiang Miao",
+  "good": false,
+  "arc": [
+   0.637,
+   1.2625,
+   -0.045,
    0.0
   ],
   "crop": [
    0.9375,
    0.5625
   ],
-  "score": 0.45959106265724475,
-  "n": 4
- },
- {
-  "file": "File:1 li jiang guilin yangshuo 2011.jpg",
-  "w": 3983,
-  "h": 2640,
-  "licence": "CC BY-SA 4.0",
-  "artist": "chensiyuan",
-  "desc": "li jiang li river guilin yangshuo china 2011 karst raft",
-  "query": "Guizhou karst",
-  "good": true,
-  "arc": [
-   0.187,
-   0.6917,
-   -0.045,
-   0.1688
-  ],
-  "crop": [
-   0.4074,
-   0.5625
-  ],
-  "score": 0.18724540103372045,
+  "score": 0.6369112005481472,
   "n": 5
  },
  {
-  "file": "File:Qingyan Ancient Town 86291-Guiyang (49046523773).jpg",
-  "w": 3000,
-  "h": 2000,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "Qingyan Ancient Town, one of the most famous historical and cultural towns in Guizhou Province, lies in the southern suburb of Guiyang.",
-  "query": "Qingyan ancient town",
-  "good": false,
+  "file": "File:20260215 Jianhe Miao female clothing in the Liuzhou Museum.jpg",
+  "w": 4096,
+  "h": 3072,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Yumeto",
+  "desc": "Jianhe (county of the Guizhou Province) Miao female clothing in the Liuzhou Museum",
+  "query": "Guizhou",
+  "good": true,
   "arc": [
-   0.435,
-   1.2167,
-   0.0225,
-   0.0
+   0.375,
+   0.6208,
+   -0.0225,
+   -0.0563
   ],
   "crop": [
-   0.9354,
+   0.3418,
    0.5625
   ],
-  "score": 0.4350627106505555,
+  "score": 0.3751590265469118,
   "n": 6
  },
  {
-  "file": "File:Ground Opera Troupe at Qingyan Ancient Town, Guiyang.jpg",
-  "w": 3000,
-  "h": 2000,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "Ground Opera Troupe at Qingyan Ancient Town, Guiyang. Taken on 9 June 2018.",
-  "query": "Qingyan ancient town",
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture093.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu",
   "good": false,
   "arc": [
-   0.427,
-   0.5083,
+   0.625,
+   1.05,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.7508,
+   0.5625
+  ],
+  "score": 0.6245276798933614,
+  "n": 7
+ },
+ {
+  "file": "File:Stele of Chinese character Golden Summit Foot Bridge, Mount Fanjing, 21 October 2020B.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Stele of Chinese character \"Golden Summit Foot Bridge\" on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "good": false,
+  "arc": [
+   0.582,
+   0.5833,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.5820364605296742,
+  "n": 8
+ },
+ {
+  "file": "File:坝陵河大桥， 贵州 202403 2.jpg",
+  "w": 2720,
+  "h": 2080,
+  "licence": "CC BY-SA 4.0",
+  "artist": "FN-082",
+  "desc": "坝陵河大桥 ，贵州 202403",
+  "query": "Guizhou",
+  "good": false,
+  "arc": [
+   0.565,
+   0.6,
    0.0,
    0.0
   ],
   "crop": [
-   0.2271,
+   0.3187,
    0.5625
   ],
-  "score": 0.42690684021293346,
-  "n": 7
+  "score": 0.5649646618149498,
+  "n": 9
+ },
+ {
+  "file": "File:DushanTappe.jpg",
+  "w": 2133,
+  "h": 2301,
+  "licence": "Public domain",
+  "artist": "Kamal-ol-molk",
+  "desc": "Doushan Tappeh avenue",
+  "query": "Zhaoxing",
+  "good": true,
+  "arc": [
+   0.308,
+   0.2042,
+   -0.0675,
+   0.1125
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.30764892078065254,
+  "n": 10
+ },
+ {
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture085.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu",
+  "good": false,
+  "arc": [
+   0.557,
+   0.9958,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.6966,
+   0.5625
+  ],
+  "score": 0.5565559151626769,
+  "n": 11
+ },
+ {
+  "file": "File:西江千户苗寨苗寨银饰传习馆中的苗语 01.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Liuxingy",
+  "desc": "​西江千户苗寨苗寨银饰传习馆中的苗语",
+  "query": "Xijiang Miao",
+  "good": false,
+  "arc": [
+   0.553,
+   0.125,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5527075827895821,
+  "n": 12
+ },
+ {
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture038.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu",
+  "good": false,
+  "arc": [
+   0.55,
+   1.0458,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.7466,
+   0.5625
+  ],
+  "score": 0.5504990586470732,
+  "n": 13
+ },
+ {
+  "file": "File:Barracudasauroides panxianensis MHNT Chine.jpg",
+  "w": 5240,
+  "h": 2667,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Didier Descouens",
+  "desc": "Barracudasauroides panxianensis\nStage :  Anisian from 247.2 million years ago until ~242 million years ago\nSize and weight : 118x62x545 cm – 79.4 Kg",
+  "query": "Guizhou",
+  "good": true,
+  "arc": [
+   0.299,
+   0.6708,
+   -0.0225,
+   -0.1688
+  ],
+  "crop": [
+   0.3903,
+   0.5625
+  ],
+  "score": 0.29876234856518835,
+  "n": 14
+ },
+ {
+  "file": "File:Guang Yutu 1558 Vol 1 Pg 60 Guizhou 3.jpg",
+  "w": 4420,
+  "h": 4658,
+  "licence": "Public domain",
+  "artist": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+  "desc": "Details on the \"Guizhou Map\" (Guizhou Yutu) from Luo Hongxian's Enlarged Atlas, Vol. 1, based on the maps first drafted by Zhu Siben. Library of Congress copy o",
+  "query": "Guizhou",
+  "good": false,
+  "arc": [
+   0.548,
+   0.8875,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.3854,
+   0.5625
+  ],
+  "score": 0.5476864406040737,
+  "n": 15
+ },
+ {
+  "file": "File:坝陵河大桥， 贵州 202403.jpg",
+  "w": 3872,
+  "h": 2904,
+  "licence": "CC BY-SA 4.0",
+  "artist": "FN-082",
+  "desc": "​坝陵河大桥 ，贵州 202403",
+  "query": "Guizhou",
+  "good": false,
+  "arc": [
+   0.547,
+   0.6875,
+   0.0225,
+   0.0
+  ],
+  "crop": [
+   0.4062,
+   0.5625
+  ],
+  "score": 0.5470123879321209,
+  "n": 16
+ },
+ {
+  "file": "File:Guang Yutu 1558 Vol 1 Pg 58 Guizhou 1.jpg",
+  "w": 4400,
+  "h": 4658,
+  "licence": "Public domain",
+  "artist": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+  "desc": "The \"Guizhou Map\" (Guizhou Yutu) from Luo Hongxian's Enlarged Atlas, Vol. 1, based on the maps first drafted by Zhu Siben. Library of Congress copy of Hu Song's",
+  "query": "Guizhou",
+  "good": false,
+  "arc": [
+   0.532,
+   0.8875,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.3833,
+   0.5625
+  ],
+  "score": 0.5318155412550096,
+  "n": 17
+ },
+ {
+  "file": "File:甲秀楼06163.jpg",
+  "w": 3171,
+  "h": 4755,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Augustohai",
+  "desc": "​甲秀楼重修碑记",
+  "query": "Jiaxiu Pavilion",
+  "good": false,
+  "arc": [
+   0.53,
+   0.1583,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.529971844809396,
+  "n": 18
+ },
+ {
+  "file": "File:Stone steps, Mount Fanjing, Picture14.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Stone steps on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "good": false,
+  "arc": [
+   0.512,
+   0.3458,
+   0.045,
+   -0.0844
+  ],
+  "crop": [
+   0.0706,
+   0.5625
+  ],
+  "score": 0.512158565223217,
+  "n": 19
+ },
+ {
+  "file": "File:西江千户苗寨之银簪.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Liuxingy",
+  "desc": "​西江千户苗寨之银簪",
+  "query": "Xijiang Miao",
+  "good": false,
+  "arc": [
+   0.501,
+   0.8875,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.6062,
+   0.5625
+  ],
+  "score": 0.5012780635387867,
+  "n": 20
+ },
+ {
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture032.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu",
+  "good": false,
+  "arc": [
+   0.5,
+   0.9792,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.6799,
+   0.5625
+  ],
+  "score": 0.4997995778853759,
+  "n": 21
+ },
+ {
+  "file": "File:Stone steps, Mount Fanjing, Picture2.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Stone steps on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "good": false,
+  "arc": [
+   0.487,
+   0.4958,
+   -0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.4870021739950428,
+  "n": 22
+ },
+ {
+  "file": "File:甲秀楼06161.jpg",
+  "w": 5015,
+  "h": 3345,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Augustohai",
+  "desc": "​甲秀楼 题字",
+  "query": "Jiaxiu Pavilion",
+  "good": false,
+  "arc": [
+   0.465,
+   0.2833,
+   0.0225,
+   -0.0844
+  ],
+  "crop": [
+   0.0036,
+   0.5625
+  ],
+  "score": 0.4647284306876071,
+  "n": 23
+ },
+ {
+  "file": "File:Stone steps, Mount Fanjing, 31 March 2020.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Stone steps on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "good": false,
+  "arc": [
+   0.464,
+   0.4583,
+   0.0225,
+   0.1406
+  ],
+  "crop": [
+   0.1762,
+   0.5625
+  ],
+  "score": 0.46437162973664026,
+  "n": 24
+ },
+ {
+  "file": "File:Huangguoshu Waterfall - Pixabay.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC0",
+  "artist": "Robinliu",
+  "desc": "​黄果树瀑布",
+  "query": "Huangguoshu",
+  "good": false,
+  "arc": [
+   0.458,
+   1.0375,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.7383,
+   0.5625
+  ],
+  "score": 0.4576727208508041,
+  "n": 25
+ },
+ {
+  "file": "File:Miao batik 苗族蜡染, Guizhou, 2016 (52411217986).jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 2.0",
+  "artist": "JL Cogburn",
+  "desc": "Miao batik 苗族蜡染, Guizhou, 2016",
+  "query": "Miao people Guizhou",
+  "good": false,
+  "arc": [
+   0.457,
+   0.4333,
+   0.045,
+   -0.0844
+  ],
+  "crop": [
+   0.1581,
+   0.5625
+  ],
+  "score": 0.45722511275248096,
+  "n": 26
+ },
+ {
+  "file": "File:西江千户苗寨苗寨银饰传习馆中的苗语 02.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Liuxingy",
+  "desc": "​西江千户苗寨苗寨银饰传习馆中的苗语",
+  "query": "Xijiang Miao",
+  "good": false,
+  "arc": [
+   0.449,
+   0.6708,
+   -0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.3761,
+   0.5625
+  ],
+  "score": 0.4493016236788267,
+  "n": 27
+ },
+ {
+  "file": "File:Guiyang, Guizhou 贵州贵阳 (28819387841).jpg",
+  "w": 2448,
+  "h": 3264,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+  "desc": "Guiyang, Guizhou / 贵州贵阳",
+  "query": "Guiyang",
+  "good": false,
+  "arc": [
+   0.435,
+   0.6792,
+   0.0225,
+   -0.0563
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.43473213007955847,
+  "n": 28
+ },
+ {
+  "file": "File:Duyun Xie Bridge 20250118.jpg",
+  "w": 4032,
+  "h": 2268,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Gmbsfd",
+  "desc": "​都匀市斜桥",
+  "query": "Miao people Guizhou",
+  "good": false,
+  "arc": [
+   0.433,
+   0.8792,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.5979,
+   0.5625
+  ],
+  "score": 0.43294839425520465,
+  "n": 29
+ },
+ {
+  "file": "File:Guiyang, Guizhou 贵州贵阳 (28894547105).jpg",
+  "w": 3264,
+  "h": 2448,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+  "desc": "Guiyang, Guizhou / 贵州贵阳",
+  "query": "Guiyang",
+  "good": false,
+  "arc": [
+   0.429,
+   0.85,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.5508,
+   0.5625
+  ],
+  "score": 0.4285705438875533,
+  "n": 30
+ },
+ {
+  "file": "File:西江千户苗寨-平寨亭之走廊 01.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Liuxingy",
+  "desc": "​西江千户苗寨-平寨亭之走廊",
+  "query": "Xijiang Miao",
+  "good": false,
+  "arc": [
+   0.411,
+   1.3792,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.9375,
+   0.5625
+  ],
+  "score": 0.41090974018171234,
+  "n": 31
+ },
+ {
+  "file": "File:Child's festival skirt, Miao people, Honolulu Museum of Art 11138.1.JPG",
+  "w": 3005,
+  "h": 3205,
+  "licence": "CC0",
+  "artist": "Hiart",
+  "desc": "Child's festival skirt from Guizhou, China, Huangping, Miao people, 20th century, cotton, plain weave, wax resist, indigo, embroidery, Honolulu Museum of Art, a",
+  "query": "Miao people Guizhou",
+  "good": false,
+  "arc": [
+   0.409,
+   0.9083,
+   -0.045,
+   -0.1688
+  ],
+  "crop": [
+   0.375,
+   0.5625
+  ],
+  "score": 0.4085239332604718,
+  "n": 32
+ },
+ {
+  "file": "File:Miao Minority Wood Dragon, Guizhou 02.jpg",
+  "w": 4752,
+  "h": 3168,
+  "licence": "CC0",
+  "artist": "Gary Lee Todd, Ph.D.",
+  "desc": "Shanghai Museum Minorities Gallery. Complete indexed photo collection at www.WorldHistoryPics.com.",
+  "query": "Miao people Guizhou",
+  "good": false,
+  "arc": [
+   0.407,
+   0.825,
+   -0.045,
+   -0.1406
+  ],
+  "crop": [
+   0.5474,
+   0.5625
+  ],
+  "score": 0.40721030107566286,
+  "n": 33
+ },
+ {
+  "file": "File:Bridge on Red Clouds Golden Summit, Mount Fanjing, 31 March 2020d.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "A Bridge on Red Clouds Golden Summit of Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "good": false,
+  "arc": [
+   0.406,
+   0.2375,
+   0.045,
+   0.0562
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.40641970119693055,
+  "n": 34
+ },
+ {
+  "file": "File:云岩区太平路，贵阳市 202403 2.jpg",
+  "w": 3264,
+  "h": 2448,
+  "licence": "CC BY-SA 4.0",
+  "artist": "FN-082",
+  "desc": "云岩区太平路，贵阳市 202403",
+  "query": "Guiyang",
+  "good": false,
+  "arc": [
+   0.397,
+   0.975,
+   -0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.7073,
+   0.5625
+  ],
+  "score": 0.3971559823333443,
+  "n": 35
+ },
+ {
+  "file": "File:Duyun Maosha Well 20250119-2.jpg",
+  "w": 2268,
+  "h": 4032,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Gmbsfd",
+  "desc": "​都匀市剑江河畔冒沙井",
+  "query": "Miao people Guizhou",
+  "good": false,
+  "arc": [
+   0.393,
+   0.225,
+   0.0675,
+   -0.1688
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.39252186905254016,
+  "n": 36
  }
 ]

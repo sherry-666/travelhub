@@ -1,522 +1,742 @@
 [
  {
-  "file": "File:Portrait of a Bear, Lake Clark National Park.jpg",
-  "w": 3527,
-  "h": 3500,
-  "licence": "CC BY-SA 2.0",
-  "artist": "Eric Kilby from Somerville, MA, USA",
-  "desc": "Ursus arctos in Lake Clark National Park",
-  "query": "Crescent Lake Dunhuang",
+  "file": "File:St. Wolfgang kath. Pfarrkirche Pacher-Altar Hochzeit zu Kana 01.jpg",
+  "w": 3630,
+  "h": 4392,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Uoaei1",
+  "desc": "The Wedding at Cana at the St. Wolfgang Altarpiece of the Catholic parish- and pilgrimage church St. Wolfgang im Salzkammergut, Upper Austria. Michael Pacher, 1",
+  "query": "Kanas",
   "good": true,
   "arc": [
-   0.384,
-   0.7292,
-   -0.0225,
-   -0.0844
+   0.905,
+   0.05,
+   0.0,
+   0.0
   ],
   "crop": [
-   0.4458,
+   0.0,
    0.5625
   ],
-  "score": 0.38402133386630516,
+  "score": 0.9052078457621785,
   "n": 1
  },
  {
-  "file": "File:Bear and Branch (54242969907).jpg",
-  "w": 3912,
-  "h": 2606,
-  "licence": "CC BY-SA 2.0",
-  "artist": "Eric Kilby from Somerville, MA, USA",
-  "desc": "Ursus arctos in Lake Clark National Park",
-  "query": "Crescent Lake Dunhuang",
+  "file": "File:Hallstatt kath. Kirche Marienaltar Hochzeit zu Kana 01.jpg",
+  "w": 3651,
+  "h": 4637,
+  "licence": "Public domain",
+  "artist": "Lienhart Astl",
+  "desc": "Wing of the Altar of Our Lady, view for weekdays with closed wings.",
+  "query": "Kanas",
   "good": true,
   "arc": [
-   0.31,
-   0.3458,
-   -0.0225,
-   0.1125
+   0.877,
+   0.7375,
+   0.0,
+   0.0
   ],
   "crop": [
-   0.0635,
+   0.225,
    0.5625
   ],
-  "score": 0.3101291019808162,
+  "score": 0.8773445262537374,
   "n": 2
  },
  {
-  "file": "File:Kanas Lake-Xinjiang-Chin-Darwings.jpg",
-  "w": 1460,
-  "h": 2000,
+  "file": "File:Hoogstraten Sint-Katharinakerk gebrandschilderd raam - De bruiloft te Kana close-up.jpg",
+  "w": 3600,
+  "h": 5100,
+  "licence": "CC BY 4.0",
+  "artist": "Renée Kools",
+  "desc": "Stained-glass window of the Wedding at Cana",
+  "query": "Kanas",
+  "good": true,
+  "arc": [
+   0.783,
+   0.5708,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.1437,
+   0.5625
+  ],
+  "score": 0.783467116293969,
+  "n": 3
+ },
+ {
+  "file": "File:Die Hochzeit zu Kana (Unterlindenmuseum Colmar) jm01319.jpg",
+  "w": 4436,
+  "h": 4614,
   "licence": "CC BY-SA 3.0",
-  "artist": "罗一丁",
-  "desc": "Kanas Lake, Xinjiang, China. Darwings.",
-  "query": "Kanas Lake",
+  "artist": "joergens.mi",
+  "desc": "",
+  "query": "Kanas",
+  "good": true,
+  "arc": [
+   0.767,
+   0.0583,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.7667682313299798,
+  "n": 4
+ },
+ {
+  "file": "File:C14 Chinese medication chart; Heatstroke etc. Wellcome L0039603.jpg",
+  "w": 2083,
+  "h": 3125,
+  "licence": "CC BY 4.0",
+  "artist": "",
+  "desc": "Medication chart: Heatstroke, damp-warm, warm diseases, warm ague and wind-warm. From a manuscript copy ofShanghan diandian jin shu(The Gold-dust Book of Cold D",
+  "query": "Mingsha",
   "good": false,
   "arc": [
-   0.556,
-   0.6917,
+   0.995,
+   0.025,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.9951854348182678,
+  "n": 5
+ },
+ {
+  "file": "File:Laon Cathedral Northwest Tower 01.JPG",
+  "w": 3709,
+  "h": 5564,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Uoaei1",
+  "desc": "Northwest tower of Laon Cathedral Notre-Dame, Picardy, France (view from southwest tower)",
+  "query": "Xinjiang",
+  "good": true,
+  "arc": [
+   0.662,
+   0.1042,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.661546304938081,
+  "n": 6
+ },
+ {
+  "file": "File:C14 Chinese medication chart; Excess wind etc. Wellcome L0039605.jpg",
+  "w": 2069,
+  "h": 3104,
+  "licence": "CC BY 4.0",
+  "artist": "",
+  "desc": "Medication chart: Excess wind, middle Qi, excess cold and wind-damp syndromes. From a manuscript copy ofShanghan diandian jin shu(The Gold-dust Book of Cold Dam",
+  "query": "Mingsha",
+  "good": false,
+  "arc": [
+   0.899,
+   0.6458,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.1042,
+   0.5625
+  ],
+  "score": 0.8991904258728027,
+  "n": 7
+ },
+ {
+  "file": "File:八十七神仙卷.png",
+  "w": 37992,
+  "h": 2622,
+  "licence": "Public domain",
+  "artist": "AnonymousUnknown author",
+  "desc": "The Scroll of Eighty-Seven Immortals, drawn by an unknown painter, measuring 30cm high and 292cm wide, is a line-drawing Chinese figure painting. Drawn on a lon",
+  "query": "Mogao",
+  "good": true,
+  "arc": [
+   0.604,
+   10.3417,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   10.0604,
+   0.5625
+  ],
+  "score": 0.6043980121612549,
+  "n": 8
+ },
+ {
+  "file": "File:Urumqi Airport CAAC Chart.png",
+  "w": 5445,
+  "h": 3352,
+  "licence": "Public domain",
+  "artist": "Civil Aviation Administration of China",
+  "desc": "CAAC aerodrome chart of Urumqi Tianshan International Airport.",
+  "query": "Urumqi",
+  "good": false,
+  "arc": [
+   0.853,
+   0.0208,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.8531655909179093,
+  "n": 9
+ },
+ {
+  "file": "File:Protests opposing Venezuelan Bolivarian Revolution in Avenida Paulista, São Paulo, Brazil.jpg",
+  "w": 5960,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "desc": "Protests opposing Venezuelan Bolivarian Revolution in Avenida Paulista, São Paulo, Brazil",
+  "query": "Xinjiang",
+  "good": true,
+  "arc": [
+   0.581,
+   0.0167,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5805064114657315,
+  "n": 10
+ },
+ {
+  "file": "File:Soccer Ground of Urumqi Senior High School.jpg",
+  "w": 4032,
+  "h": 2016,
+  "licence": "CC BY-SA 4.0",
+  "artist": "GangstonTech",
+  "desc": "Soccer Ground of Urumqi Senior High School",
+  "query": "Urumqi",
+  "good": false,
+  "arc": [
+   0.813,
+   0.7917,
+   -0.0225,
+   0.0
+  ],
+  "crop": [
+   0.5104,
+   0.5625
+  ],
+  "score": 0.812741790499006,
+  "n": 11
+ },
+ {
+  "file": "File:Serednikovo Estate Northwest Wing 2023-11-18 8859.jpg",
+  "w": 5682,
+  "h": 3788,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Mike1979 Russia",
+  "desc": "This image was uploaded as part of Wiki Loves Monuments 2026.",
+  "query": "Xinjiang",
+  "good": true,
+  "arc": [
+   0.478,
+   1.4792,
+   -0.045,
+   -0.0844
+  ],
+  "crop": [
+   0.9375,
+   0.5625
+  ],
+  "score": 0.47827460471685834,
+  "n": 12
+ },
+ {
+  "file": "File:Han Bamboo Slips of Dunhuang and Changsha (10194959815).jpg",
+  "w": 5184,
+  "h": 3456,
+  "licence": "CC0",
+  "artist": "Gary Todd from Xinzheng, China",
+  "desc": "Chinese Writing Museum, Anyang. Complete indexed photo collection at WorldHistoryPics.com.",
+  "query": "Dunhuang",
+  "good": false,
+  "arc": [
+   0.662,
+   0.7583,
    0.0,
    -0.0281
   ],
   "crop": [
-   0.1667,
+   0.4771,
    0.5625
   ],
-  "score": 0.555540125865441,
-  "n": 3
+  "score": 0.6622073735251572,
+  "n": 13
  },
  {
-  "file": "File:Gatchina. Priory Palace on the Black Lake 2.jpg",
-  "w": 3065,
-  "h": 4672,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Canes",
-  "desc": "Gatchina. Priory Palace on the Black Lake",
-  "query": "Karakul Lake",
+  "file": "File:Tabor Church, Tanunda, Northwest view 20230207.jpg",
+  "w": 4187,
+  "h": 6281,
+  "licence": "CC BY-SA 4.0",
+  "artist": "User:DXR",
+  "desc": "A northwest view of Tabor Church, Tanunda",
+  "query": "Xinjiang",
   "good": true,
   "arc": [
-   0.301,
-   0.1417,
-   0.0225,
-   -0.0563
+   0.409,
+   0.2917,
+   0.0675,
+   0.1406
   ],
   "crop": [
-   0.0,
+   0.0023,
    0.5625
   ],
-  "score": 0.301459874257897,
-  "n": 4
+  "score": 0.4085186712153546,
+  "n": 14
  },
  {
-  "file": "File:Ice structure no. 2.jpg",
-  "w": 3583,
-  "h": 2417,
-  "licence": "CC BY-SA 4.0",
-  "artist": "BogTar201213",
-  "desc": "Ice structure on Czarny Staw Pod Rysami (Black Lake below Mount Rysy) in the Tatra Mountains, Poland.",
-  "query": "Karakul Lake",
+  "file": "File:Greetsieler Zwillingsmühlen 2010.jpg",
+  "w": 3004,
+  "h": 3203,
+  "licence": "CC BY-SA 3.0 de",
+  "artist": "kaʁstn Disk/Cat",
+  "desc": "The twin mills of Greetsiel, East Frisia, Germany, seen from west. It's a stitching of two images, made during an evening in June 2010.",
+  "query": "Xinjiang",
   "good": true,
   "arc": [
-   0.287,
-   0.4667,
-   -0.0675,
+   0.405,
+   0.2333,
+   -0.0225,
    0.0844
   ],
   "crop": [
-   0.1719,
-   0.5625
-  ],
-  "score": 0.2865579352750407,
-  "n": 5
- },
- {
-  "file": "File:Гедін Свен. Крізь пустинї Азиї. II. В країнї гробової тишини. 1907 - p25 - page 25 plate.png",
-  "w": 4043,
-  "h": 2575,
-  "licence": "Public domain",
-  "artist": "David Ljungdahl (1870–1940)",
-  "desc": "Three men digging a pit in the sand among the dunes of the Taklamakan Desert, with a caravan of loaded Bactrian camels resting at some distance. Halftone plate ",
-  "query": "Taklamakan desert dune",
-  "good": false,
-  "arc": [
-   0.532,
-   1.55,
    0.0,
-   0.0
-  ],
-  "crop": [
-   1.0083,
    0.5625
   ],
-  "score": 0.5317956936823858,
-  "n": 6
+  "score": 0.4052651032998965,
+  "n": 15
  },
  {
-  "file": "File:Offering Bodhisattva from Cave 401, Mogao Caves, Dunhuang.jpg",
-  "w": 1536,
-  "h": 2106,
-  "licence": "Public domain",
-  "artist": "Unknown authorUnknown author (artwork)",
-  "desc": "Ancient wall painting of a bodhisattva in Mogao Caves",
-  "query": "Mogao Caves",
-  "good": false,
+  "file": "File:Burgruine Falkenstein, Northwest view 20220305 1.jpg",
+  "w": 7114,
+  "h": 5274,
+  "licence": "CC BY-SA 4.0",
+  "artist": "DXR",
+  "desc": "A northwest view of Burgruine Falkenstein",
+  "query": "Xinjiang",
+  "good": true,
   "arc": [
-   0.489,
-   0.4875,
-   -0.0675,
+   0.405,
+   0.5333,
+   -0.0225,
    -0.0844
   ],
   "crop": [
-   0.1667,
+   0.2536,
    0.5625
   ],
-  "score": 0.489493384763792,
-  "n": 7
+  "score": 0.404682784498512,
+  "n": 16
  },
  {
-  "file": "File:View of the southern part of Lake Yue, Ningbo 20120531 1.jpg",
-  "w": 4701,
-  "h": 3114,
-  "licence": "CC BY-SA 4.0",
-  "artist": "DXR",
-  "desc": "A view of the southern part of Yuehu or Lake Yue in Ningbo as seen from the road that divides the lake.",
-  "query": "Crescent Lake Dunhuang",
-  "good": true,
-  "arc": [
-   0.235,
-   0.1125,
-   0.0225,
-   -0.1125
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.23503126542676583,
-  "n": 8
- },
- {
-  "file": "File:Crno jezero - 2.jpg",
-  "w": 17017,
-  "h": 5874,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ingo Mehling",
-  "desc": "Crno Jezero (Black Lake) in Durmitor National Park / Montenegro",
-  "query": "Karakul Lake",
-  "good": true,
-  "arc": [
-   0.216,
-   2.7167,
-   0.0,
-   0.0844
-  ],
-  "crop": [
-   2.3333,
-   0.5625
-  ],
-  "score": 0.2155639204111966,
-  "n": 9
- },
- {
-  "file": "File:Lac Noir, La Grave, Frankrijk (2450 m.) 01.JPG",
-  "w": 5045,
-  "h": 2154,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Dominicus Johannes Bergsma",
-  "desc": "Lac Noir (Black lake), La Grave, Hautes-Alpes, France (2450 m)",
-  "query": "Karakul Lake",
-  "good": true,
-  "arc": [
-   0.196,
-   2.0417,
-   0.0,
-   0.0844
-  ],
-  "crop": [
-   1.7604,
-   0.5625
-  ],
-  "score": 0.196375466205857,
-  "n": 10
- },
- {
-  "file": "File:Dunhuang Mogao Ku 2013.12.31 09-32-51.jpg",
-  "w": 5472,
-  "h": 3648,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Zhangzhugang",
-  "desc": "敦煌莫高窟",
-  "query": "Mogao Caves",
+  "file": "File:Guang yu tu - er juan LOC 2008623187-16.jpg",
+  "w": 4340,
+  "h": 4658,
+  "licence": "Public domain",
+  "artist": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+  "desc": "The \"Map of Ningxia, Guyuan, and Lanzhou\" (Ningxia Gu Lan Biantu) from Luo Hongxian's Enlarged Atlas, Vol. 2, based on the maps first drafted by Zhu Siben. Libr",
+  "query": "Mingsha",
   "good": false,
   "arc": [
-   0.432,
-   1.075,
+   0.637,
+   0.8792,
    0.0,
    0.0
   ],
   "crop": [
-   0.7937,
+   0.3688,
    0.5625
   ],
-  "score": 0.43195818771015515,
-  "n": 11
+  "score": 0.63678809187629,
+  "n": 17
  },
  {
-  "file": "File:阿勒泰喀纳斯景区 04.jpg",
-  "w": 3648,
-  "h": 2736,
+  "file": "File:SZ Shenzhen 南山 Nanshan 桃園路 Taoyuan Road 巴士站 bus stop sign October 2023 R12S 03 map n nearby buildings.jpg",
+  "w": 4000,
+  "h": 3000,
   "licence": "CC BY-SA 4.0",
-  "artist": "Liuxingy",
-  "desc": "​中华人民共和国新疆维吾尔自治区阿勒泰喀纳斯景区",
-  "query": "Kanas Lake",
+  "artist": "KWUNGAM Haueng Chanem",
+  "desc": "SZ Shenzhen 南山 Nanshan 桃園路 Taoyuan Road 巴士站 bus stop sign in October 2023 \n南頭大廈 Nantou Building\n大新大廈 Daxin Building\n蘇豪名廈 Suhao Mingsha\n金桃園大廈 Jintao Yuan\n南海台大廈 N",
+  "query": "Mingsha",
   "good": false,
   "arc": [
-   0.429,
-   0.1208,
-   -0.045,
+   0.63,
+   0.4167,
+   -0.0225,
+   -0.0281
+  ],
+  "crop": [
+   0.1399,
+   0.5625
+  ],
+  "score": 0.6300937703677588,
+  "n": 18
+ },
+ {
+  "file": "File:Windows Iglesia de El Salvador - Santa Cruz de La Palma.jpg",
+  "w": 11401,
+  "h": 5401,
+  "licence": "CC BY-SA 3.0",
+  "artist": "H. Zell",
+  "desc": "Stained glass windows in the Iglesia de El Salvador, Santa Cruz de La Palma, Canary Islands, Spain. From left to right:Baptism of JesusParable of the Prodigal S",
+  "query": "Kanas",
+  "good": true,
+  "arc": [
+   0.374,
+   0.9208,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.6396,
+   0.5625
+  ],
+  "score": 0.37404274027068896,
+  "n": 19
+ },
+ {
+  "file": "File:مسجد کاروانسرای دیر گچین که در محل چهارطاقی قدیم دیر ساخته شده - جاذبه های گردشگری استان قم - میراث ملی 17.jpg",
+  "w": 5472,
+  "h": 3648,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Mostafameraji",
+  "desc": "This is a photo of a monument in Iran identified by the ID",
+  "query": "Kashgar",
+  "good": true,
+  "arc": [
+   0.371,
+   0.9917,
+   -0.0675,
    0.0562
   ],
   "crop": [
-   0.0,
+   0.6902,
    0.5625
   ],
-  "score": 0.42879774444030994,
-  "n": 12
+  "score": 0.37113580450867156,
+  "n": 20
  },
  {
-  "file": "File:In Lake Sayram Scenic Spot, Xinjiang, China 28.jpg",
-  "w": 4896,
-  "h": 3672,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Tomskyhaha",
-  "desc": "Scenery in Lake Sayram Scenic Spot, Xinjiang, China.",
-  "query": "Sayram Lake",
+  "file": "File:Lier Zimmertoren.JPG",
+  "w": 2592,
+  "h": 1944,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Tfa1964",
+  "desc": "Upper part of the northwest side of the Zimmer tower (former Cornelius tower) at Lier, Belgium, on 19 February 2005 at 13:57, with the Jubilée clock (installed ",
+  "query": "Crescent Moon Spring",
   "good": false,
   "arc": [
-   0.428,
+   0.616,
    0.3583,
-   0.0,
-   0.0844
+   -0.0225,
+   0.0
   ],
   "crop": [
    0.0771,
    0.5625
   ],
-  "score": 0.4283552475563892,
-  "n": 13
- },
- {
-  "file": "File:Dunhuang (54532845195).jpg",
-  "w": 1707,
-  "h": 2560,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "Dunhuang, a city steeped in history, is located in the northwestern province of Gansu, China. It is renowned for its proximity to the Mogao Caves, a treasure tr",
-  "query": "Mingsha Shan dunes",
-  "good": false,
-  "arc": [
-   0.41,
-   0.625,
-   -0.0675,
-   -0.0844
-  ],
-  "crop": [
-   0.1042,
-   0.5625
-  ],
-  "score": 0.41017892279408197,
-  "n": 14
- },
- {
-  "file": "File:Akkol3.jpg",
-  "w": 4000,
-  "h": 2497,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Alexandr frolov",
-  "desc": "Lake Akkul and Karakul Lake in the valley of the Akkol River. Altai Republic",
-  "query": "Karakul Lake",
-  "good": true,
-  "arc": [
-   0.156,
-   0.0333,
-   -0.0675,
-   0.0844
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.1561919812645231,
-  "n": 15
- },
- {
-  "file": "File:Reproduced Mural of 220 cave, Mogao caves, Dunhuang.jpg",
-  "w": 3910,
-  "h": 2930,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Hiroooooo",
-  "desc": "lots of buddhas",
-  "query": "Mogao Caves",
-  "good": false,
-  "arc": [
-   0.401,
-   1.1,
-   -0.045,
-   0.0844
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.4006302496055504,
-  "n": 16
- },
- {
-  "file": "File:Karakul.jpg",
-  "w": 4228,
-  "h": 1980,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Alexandr frolov",
-  "desc": "Karakul Lake (Black Lake). Lake in the Altai Mountains",
-  "query": "Karakul Lake",
-  "good": true,
-  "arc": [
-   0.148,
-   1.225,
-   -0.045,
-   0.1688
-  ],
-  "crop": [
-   0.9407,
-   0.5625
-  ],
-  "score": 0.14787296389604543,
-  "n": 17
- },
- {
-  "file": "File:Caves 16-17 of Mogao Grottoes (20230918142815).jpg",
-  "w": 7046,
-  "h": 4697,
-  "licence": "CC BY-SA 4.0",
-  "artist": "N509FZ",
-  "desc": "Cave 17 is actually embedded inside Cave 16.",
-  "query": "Mogao Caves",
-  "good": false,
-  "arc": [
-   0.389,
-   1.2042,
-   -0.0225,
-   0.0844
-  ],
-  "crop": [
-   0.9214,
-   0.5625
-  ],
-  "score": 0.38935427541856643,
-  "n": 18
- },
- {
-  "file": "File:Taklamakan Shrouded in Dust (MODIS 2022-04-20).jpg",
-  "w": 6770,
-  "h": 5050,
-  "licence": "Public domain",
-  "artist": "MODIS Land Rapid Response Team, NASA GSFC",
-  "desc": "Sitting in western China and cradled on three sides by tall mountain ranges, the Taklamakan Desert is one of the most barren and driest areas on Earth. Created ",
-  "query": "Taklamakan desert dune",
-  "good": false,
-  "arc": [
-   0.357,
-   0.0167,
-   0.0,
-   0.1406
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.35658680386357494,
-  "n": 19
- },
- {
-  "file": "File:Sayram Lake stele (59878162).jpg",
-  "w": 2592,
-  "h": 1944,
-  "licence": "CC BY 3.0",
-  "artist": "罗布泊",
-  "desc": "​赛里木湖湖名石碑。",
-  "query": "Sayram Lake",
-  "good": false,
-  "arc": [
-   0.351,
-   0.8292,
-   0.0,
-   -0.0844
-  ],
-  "crop": [
-   0.5479,
-   0.5625
-  ],
-  "score": 0.3510209055883544,
-  "n": 20
- },
- {
-  "file": "File:In Lake Sayram Scenic Spot, Xinjiang, China 12.jpg",
-  "w": 4896,
-  "h": 3672,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Tomskyhaha",
-  "desc": "Scenery in Lake Sayram Scenic Spot, Xinjiang, China.",
-  "query": "Sayram Lake",
-  "good": false,
-  "arc": [
-   0.343,
-   0.3,
-   0.0675,
-   -0.0844
-  ],
-  "crop": [
-   0.0322,
-   0.5625
-  ],
-  "score": 0.3432215005159378,
+  "score": 0.6159018055185096,
   "n": 21
  },
  {
-  "file": "File:Dust Storm in the Taklimakan Desert (MODIS 2021-05-04).jpg",
-  "w": 6514,
-  "h": 5191,
+  "file": "File:Marchands, dynastie Tang.jpg",
+  "w": 4601,
+  "h": 2892,
   "licence": "Public domain",
-  "artist": "MODIS Land Rapid Response Team, NASA GSFC",
-  "desc": "The Taklimakan Desert was surrounded by snow and shrouded by dust in early May 2021. The Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA’s A",
-  "query": "Taklamakan desert dune",
-  "good": false,
+  "artist": "Unknown authorUnknown author",
+  "desc": "Tradesmen, Tang dynasty, Bezeklik Thousand Buddha Caves, China. Painted on south wall in cave #45, 0.64 x 1.14 m.",
+  "query": "Taklamakan",
+  "good": true,
   "arc": [
-   0.341,
-   0.025,
+   0.363,
+   0.9875,
    0.0225,
-   0.1688
+   0.0281
   ],
   "crop": [
-   0.0,
+   0.7017,
    0.5625
   ],
-  "score": 0.34096297892657196,
+  "score": 0.36296729673167843,
   "n": 22
  },
  {
-  "file": "File:Dust in the Taklimakan Desert (MODIS 2018-07-18).jpg",
-  "w": 6911,
-  "h": 5354,
+  "file": "File:Guang yu tu - er juan LOC 2008623187-34.jpg",
+  "w": 4360,
+  "h": 4658,
   "licence": "Public domain",
-  "artist": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-  "desc": "The Taklimakan Desert in northwest China is one of the largest sand-filled deserts in the world. The tan-colored, rolling sand dunes cover an area of about 123,",
-  "query": "Taklamakan desert dune",
+  "artist": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+  "desc": "The upper course of the Yellow River from Qinghai past Gansu and Ningxia, around the Ordos Loop, and past Shaanxi and Shanxi, the 3rd \"Yellow River Map\" (Huangh",
+  "query": "Mingsha",
   "good": false,
   "arc": [
-   0.34,
-   0.0417,
-   -0.0225,
-   0.0844
+   0.612,
+   0.0583,
+   0.0,
+   0.0
   ],
   "crop": [
    0.0,
    0.5625
   ],
-  "score": 0.3395227720211079,
+  "score": 0.6122357097539034,
   "n": 23
  },
  {
-  "file": "File:Dust storm in Taklimakan Desert, western China - November 17, 2013.jpg",
-  "w": 5800,
-  "h": 4400,
-  "licence": "Public domain",
-  "artist": "Jeff Schmaltz\nMODIS Land Rapid Response Team,\n\nNASA GSFC",
-  "desc": "NASA’s Aqua satellite flew over western China on November 17, 2013, allowing the Moderate Resolution Imaging Spectroradiometer (MODIS) aboard to capture a strik",
-  "query": "Taklamakan desert dune",
+  "file": "File:Monte Palace Tropical Garden - Azulejo 04.jpg",
+  "w": 4236,
+  "h": 3887,
+  "licence": "CC BY-SA 3.0",
+  "artist": "H. Zell",
+  "desc": "Azulejo panel \"Nuptiae factae sunt in Cana\" according to the Gospel of St. John chapt. 2 verse 1: \" And the third day there was a marriage in Cana of Galilee; a",
+  "query": "Kanas",
+  "good": true,
+  "arc": [
+   0.354,
+   0.3792,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0979,
+   0.5625
+  ],
+  "score": 0.35374096709412417,
+  "n": 24
+ },
+ {
+  "file": "File:Faux street sign at a Chlitina store at Wenmiao Alley, Dunhuang (20230918173949).jpg",
+  "w": 3657,
+  "h": 2438,
+  "licence": "CC BY-SA 4.0",
+  "artist": "N509FZ",
+  "desc": "Well that's no surprise.",
+  "query": "Dunhuang",
   "good": false,
   "arc": [
-   0.332,
-   0.0792,
+   0.603,
+   0.2917,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.0104,
+   0.5625
+  ],
+  "score": 0.6034181508150968,
+  "n": 25
+ },
+ {
+  "file": "File:Turpan covered up Islamic imagery 3.jpg",
+  "w": 4608,
+  "h": 3456,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Kubilayaxun",
+  "desc": "A household in a predominantly Uyghur neighbourhood. Above the door, there are pictures of mosques, but these have been painted over. There are numerous other h",
+  "query": "Turpan",
+  "good": false,
+  "arc": [
+   0.597,
+   0.2708,
+   -0.0225,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5971412898658157,
+  "n": 26
+ },
+ {
+  "file": "File:Turpan covered up Islamic imagery 6.jpg",
+  "w": 4608,
+  "h": 3456,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Kubilayaxun",
+  "desc": "A household in a predominantly Uyghur neighbourhood. Above the door, there are pictures of mosques, but these have been painted over. There are numerous other h",
+  "query": "Turpan",
+  "good": false,
+  "arc": [
+   0.573,
+   0.9708,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.6896,
+   0.5625
+  ],
+  "score": 0.5725137622325451,
+  "n": 27
+ },
+ {
+  "file": "File:Guang yu tu - er juan LOC 2008623187-1.jpg",
+  "w": 4380,
+  "h": 4658,
+  "licence": "Public domain",
+  "artist": "Zhu Siben, redone and revised by Luo Hongxian",
+  "desc": "An overview map of the imperial defenses of China during the Ming dynasty, with 500×500 li squares (about 166×166 km or 100×100 mi).",
+  "query": "Mingsha",
+  "good": false,
+  "arc": [
+   0.566,
+   0.875,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.3771,
+   0.5625
+  ],
+  "score": 0.5658909998930893,
+  "n": 28
+ },
+ {
+  "file": "File:Melanitta nigra MHNT.ZOO.2010.11.19.5.jpg",
+  "w": 5228,
+  "h": 3488,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Roger Culos",
+  "desc": "Eggs of common scoter Two specimens of the same spawn ; collection of Jacques Perrin de Brichambaut.",
+  "query": "Turpan",
+  "good": true,
+  "arc": [
+   0.312,
+   0.8542,
+   -0.045,
+   0.1688
+  ],
+  "crop": [
+   0.5699,
+   0.5625
+  ],
+  "score": 0.3122062466361306,
+  "n": 29
+ },
+ {
+  "file": "File:کاروانسرای دیر گچین یا مادر، بزرگترین کاروانسرای خشتی گچی ایران در مرکز پارک ملی کویر- استان قم 44.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Mostafameraji",
+  "desc": "This is a photo of a monument in Iran identified by the ID",
+  "query": "Kashgar",
+  "good": true,
+  "arc": [
+   0.298,
+   1.0708,
+   0.0,
+   -0.0281
+  ],
+  "crop": [
+   0.7896,
+   0.5625
+  ],
+  "score": 0.2984507319731114,
+  "n": 30
+ },
+ {
+  "file": "File:Aerial view from a helicopter of glaciated peaks above South Engilchek Glacier, Central Tian Shan, Kyrgyzstan.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Maryliflower",
+  "desc": "Aerial view from a helicopter over the South Engilchek Glacier area in the Central Tian Shan, Kyrgyzstan. The photograph shows snow-covered mountain peaks, stee",
+  "query": "Tianshan",
+  "good": true,
+  "arc": [
+   0.297,
+   0.1167,
+   0.0675,
+   -0.1406
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.29740689114316715,
+  "n": 31
+ },
+ {
+  "file": "File:Flowers of the Sayram-Ugam National Park.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Jupiterjo",
+  "desc": "White Wild flower",
+  "query": "Sayram",
+  "good": false,
+  "arc": [
+   0.541,
+   0.5458,
+   0.045,
+   0.0844
+  ],
+  "crop": [
+   0.2586,
+   0.5625
+  ],
+  "score": 0.5412634932375573,
+  "n": 32
+ },
+ {
+  "file": "File:DSC - Sailboats on the Sayram Lake.jpg",
+  "w": 3936,
+  "h": 2624,
+  "licence": "CC BY 4.0",
+  "artist": "User:CatOnMars",
+  "desc": "​赛里木湖上的帆船",
+  "query": "Sayram",
+  "good": false,
+  "arc": [
+   0.537,
+   0.9833,
+   0.0,
+   -0.0281
+  ],
+  "crop": [
+   0.7021,
+   0.5625
+  ],
+  "score": 0.5369233252940241,
+  "n": 33
+ },
+ {
+  "file": "File:مسجد کاروانسرای دیر گچین که در محل چهارطاقی قدیم دیر ساخته شده - جاذبه های گردشگری استان قم - میراث ملی 14.jpg",
+  "w": 5472,
+  "h": 3648,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Mostafameraji",
+  "desc": "This is a photo of a monument in Iran identified by the ID",
+  "query": "Kashgar",
+  "good": true,
+  "arc": [
+   0.286,
+   0.2833,
    -0.0675,
    0.1688
   ],
@@ -524,271 +744,51 @@
    0.0,
    0.5625
   ],
-  "score": 0.3321336074308916,
-  "n": 24
- },
- {
-  "file": "File:Dust storm in Taklimakan Desert, Western China (MODIS 2018-04-08).jpg",
-  "w": 5800,
-  "h": 4400,
-  "licence": "Public domain",
-  "artist": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-  "desc": "Strong winds continued to raise dust across western China’s Taklimakan Desert in early April 2018. The Moderate Resolution Imaging Spectroradiometer (MODIS) on ",
-  "query": "Taklamakan desert dune",
-  "good": false,
-  "arc": [
-   0.329,
-   0.075,
-   0.0,
-   0.0844
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.32903464370733737,
-  "n": 25
- },
- {
-  "file": "File:Dunhuang Mogao Ku 2013.12.31 12-30-18.jpg",
-  "w": 5472,
-  "h": 3648,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Zhangzhugang",
-  "desc": "Dunhuang Mogao Grottoes",
-  "query": "Mogao Caves",
-  "good": false,
-  "arc": [
-   0.329,
-   0.5208,
-   -0.0675,
-   0.0562
-  ],
-  "crop": [
-   0.2193,
-   0.5625
-  ],
-  "score": 0.32884692351023354,
-  "n": 26
- },
- {
-  "file": "File:Mogao Caves (23888547351).jpg",
-  "w": 3456,
-  "h": 4608,
-  "licence": "CC BY-SA 2.0",
-  "artist": "Laika ac from UK",
-  "desc": "Mogao Caves",
-  "query": "Mogao Caves",
-  "good": false,
-  "arc": [
-   0.315,
-   0.0167,
-   -0.0675,
-   0.0844
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.3153104255725811,
-  "n": 27
- },
- {
-  "file": "File:敦煌民俗博物馆 (54531617087).jpg",
-  "w": 1707,
-  "h": 2560,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "Dunhuang, a city steeped in history, is located in the northwestern province of Gansu, China. It is renowned for its proximity to the Mogao Caves, a treasure tr",
-  "query": "Mingsha Shan dunes",
-  "good": false,
-  "arc": [
-   0.309,
-   0.5958,
-   0.0225,
-   -0.0281
-  ],
-  "crop": [
-   0.1042,
-   0.5625
-  ],
-  "score": 0.3087155379000165,
-  "n": 28
- },
- {
-  "file": "File:CrescentLake.jpg",
-  "w": 2560,
-  "h": 1920,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Fanghong",
-  "desc": "Crescent Lake in Dunhuang,China",
-  "query": "Crescent Lake Dunhuang",
-  "good": false,
-  "arc": [
-   0.306,
-   0.4458,
-   0.045,
-   0.1125
-  ],
-  "crop": [
-   0.1601,
-   0.5625
-  ],
-  "score": 0.3056563835639458,
-  "n": 29
- },
- {
-  "file": "File:Dunhuang Gisela Brantl 11.JPG",
-  "w": 3264,
-  "h": 2448,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Immanuel Giel",
-  "desc": "Dūnhuáng (敦煌;炖煌; in ancient times meaning 'Blazing Beacon') is a county-level city in northwestern Gansu province, Western China. It was a major stop on the anc",
-  "query": "Crescent Lake Dunhuang",
-  "good": false,
-  "arc": [
-   0.258,
-   1.2792,
-   0.0,
-   -0.0844
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.25839830277028025,
-  "n": 30
- },
- {
-  "file": "File:喀纳斯景区月亮湾.jpg",
-  "w": 5408,
-  "h": 3680,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Yanxutong1215",
-  "desc": "​喀纳斯景区月亮湾",
-  "query": "Kanas Lake",
-  "good": false,
-  "arc": [
-   0.249,
-   0.4542,
-   -0.0675,
-   0.1125
-  ],
-  "crop": [
-   0.1628,
-   0.5625
-  ],
-  "score": 0.24865297024900268,
-  "n": 31
- },
- {
-  "file": "File:LakeKanas2.jpg",
-  "w": 2560,
-  "h": 1920,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Fanghong",
-  "desc": "Lake Kanas in Xinjiang, western China",
-  "query": "Kanas Lake",
-  "good": false,
-  "arc": [
-   0.244,
-   0.5208,
-   0.0225,
-   -0.0844
-  ],
-  "crop": [
-   0.2411,
-   0.5625
-  ],
-  "score": 0.24355716819499998,
-  "n": 32
- },
- {
-  "file": "File:In Lake Sayram Scenic Spot, Xinjiang, China 41.jpg",
-  "w": 4896,
-  "h": 3672,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Tomskyhaha",
-  "desc": "Scenery in Lake Sayram Scenic Spot, Xinjiang, China.",
-  "query": "Sayram Lake",
-  "good": false,
-  "arc": [
-   0.242,
-   0.5375,
-   -0.0225,
-   0.1125
-  ],
-  "crop": [
-   0.2551,
-   0.5625
-  ],
-  "score": 0.24204256859692663,
-  "n": 33
- },
- {
-  "file": "File:In Lake Sayram Scenic Spot, Xinjiang, China 50.jpg",
-  "w": 3672,
-  "h": 4896,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Tomskyhaha",
-  "desc": "Scenery in Lake Sayram Scenic Spot, Xinjiang, China.",
-  "query": "Sayram Lake",
-  "good": false,
-  "arc": [
-   0.238,
-   0.1375,
-   0.0,
-   -0.1406
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.2375091701358944,
+  "score": 0.2863871873199165,
   "n": 34
  },
  {
-  "file": "File:LakeKanas.jpg",
-  "w": 2560,
-  "h": 1920,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Fanghong",
-  "desc": "Lake Kanas in the Altai Mountains.\n\nLocated in the Xinjiang Uygur Autonomous Region of western China, Central Asia.",
-  "query": "Kanas Lake",
+  "file": "File:Room with a View, Yang Guan Hotel, Dunhuang, Gansu, China, June 6, 2010 - panoramio.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Randy Rambo",
+  "desc": "Room with a View, Yang Guan Hotel, Dunhuang, Gansu, China, June 6, 2010",
+  "query": "Dunhuang",
   "good": false,
   "arc": [
-   0.232,
-   0.4125,
-   0.045,
-   -0.1406
+   0.535,
+   0.75,
+   0.0,
+   0.0
   ],
   "crop": [
-   0.1349,
+   0.4688,
    0.5625
   ],
-  "score": 0.23190639380897798,
+  "score": 0.5354868752615792,
   "n": 35
  },
  {
-  "file": "File:Kanas Lake, Altay, China (Unsplash).jpg",
-  "w": 4096,
-  "h": 2726,
-  "licence": "CC0",
-  "artist": "Muye Ma muyema",
-  "desc": "Kanas Lake, Altay, China",
-  "query": "Kanas Lake",
-  "good": false,
+  "file": "File:Сайрам угам 2.jpg",
+  "w": 9280,
+  "h": 6944,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Bake2023",
+  "desc": "Road in Sairam-Ugam national park. Turkistan Region, Kazakhstan.",
+  "query": "Sayram",
+  "good": true,
   "arc": [
-   0.231,
-   0.7292,
-   0.045,
-   0.1125
+   0.284,
+   0.55,
+   -0.045,
+   -0.0844
   ],
   "crop": [
-   0.4434,
+   0.2747,
    0.5625
   ],
-  "score": 0.23132431778040802,
+  "score": 0.2836823318298761,
   "n": 36
  }
 ]
