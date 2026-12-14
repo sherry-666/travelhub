@@ -21,7 +21,7 @@ const LEAVE = 1200;        // slow fade-out (matches .lx-pop-out)
 const GAP = 3000;          // quiet time between cards
 const QUIET_AFTER_TOUCH = 10_000; // after the reader touches the map, wait this long before resuming
 
-/** Home page big map: videos uploaded in the last 7 days; a click on a dot opens a card at the dot,
+/** Home page big map: videos uploaded in the last 2 months; a click on a dot opens a card at the dot,
  *  and while nobody is using the map, each recent video's card pops up at its dot in turn. */
 export function HomeExplorer({ d, lang, recent }: { d: Dict; lang: Locale; recent: RecentPin[] }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -29,9 +29,9 @@ export function HomeExplorer({ d, lang, recent }: { d: Dict; lang: Locale; recen
   const labels = agoLabels(d);
   const close = useCallback(() => setSelected(null), []);
 
-  // The server sends roughly the last week; the browser trims to exactly 7 days by its own clock.
+  // The server sends roughly the last 2 months; the browser trims to exactly 60 days by its own clock.
   const pins = useMemo(
-    () => (now == null ? recent : recent.filter((r) => now - Date.parse(r.card.publishedAt) < 7 * DAY)),
+    () => (now == null ? recent : recent.filter((r) => now - Date.parse(r.card.publishedAt) < 60 * DAY)),
     [recent, now],
   );
 

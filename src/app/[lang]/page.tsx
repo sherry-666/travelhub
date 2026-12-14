@@ -2,11 +2,12 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { HomeExplorer, type RecentPin } from '@/components/HomeExplorer';
 import { TopDestinations } from '@/components/TopDestinations';
+import { VideoCard } from '@/components/VideoCard';
 import { videoCard } from '@/lib/cards';
 import { getRoute, getVideos, loadData } from '@/lib/data';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
-// "Ago" labels and the 7-day highlight depend on the current time, so refresh hourly.
+// "Ago" labels and the 2-month map window depend on the current time, so refresh hourly.
 export const revalidate = 3600;
 
 const daysAgo = (n: number) => Date.now() - n * 86400_000;
@@ -17,10 +18,12 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
 
-  // Pin the last week's videos where they end (their last stop). A day of slack covers the
-  // hourly cache; the browser trims to exactly 7 days.
-  const since = daysAgo(8);
-  const recent: RecentPin[] = getVideos().filter((v) => Date.parse(v.publishedAt!) >= since).flatMap((v) => {
+  const newestFirst = [...getVideos()].sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!));
+
+  // Pin the last 2 months' videos where they end (their last stop). A day of slack covers the
+  // hourly cache; the browser trims to exactly 60 days.
+  const since = daysAgo(61);
+  const recent: RecentPin[] = newestFirst.filter((v) => Date.parse(v.publishedAt!) >= since).flatMap((v) => {
     const last = getRoute(v.id).at(-1);
     return last ? [{ card: videoCard(v, lang), lng: last.poi.lng, lat: last.poi.lat, placeName: tr(last.poi.name, lang) }] : [];
   });
@@ -30,6 +33,13 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
       <h1 className="font-serif text-[32px] sm:text-[44px] leading-[1.1] text-ink -mb-4">{d.home.title}</h1>
 
       <HomeExplorer d={d} lang={lang} recent={recent} />
+
+      <section className="flex flex-col gap-4" aria-labelledby="recent-videos-title">
+        <h2 id="recent-videos-title" className="font-serif text-3xl">{d.home.recentVideos}</h2>
+        <div className="grid gap-3 sm:gap-4 grid-cols-2 lg:grid-cols-3">
+          {newestFirst.slice(0, 6).map((v) => <VideoCard key={v.id} v={videoCard(v, lang)} d={d} />)}
+        </div>
+      </section>
 
       <TopDestinations lang={lang} d={d} />
 
