@@ -3,9 +3,10 @@ import { notFound } from 'next/navigation';
 import { HomeExplorer, type RecentPin } from '@/components/HomeExplorer';
 import { TopDestinations } from '@/components/TopDestinations';
 import { VideoCard } from '@/components/VideoCard';
+import { Ago } from '@/components/Ago';
 import { videoCard } from '@/lib/cards';
 import { getRoute, getVideos, loadData } from '@/lib/data';
-import { getDict, href, isLocale, tr } from '@/lib/i18n';
+import { agoLabels, getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // "Ago" labels and the 2-month map window depend on the current time, so refresh hourly.
 export const revalidate = 3600;
@@ -37,7 +38,13 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
       <section className="flex flex-col gap-4" aria-labelledby="recent-videos-title">
         <h2 id="recent-videos-title" className="font-serif text-3xl">{d.home.recentVideos}</h2>
         <div className="grid gap-3 sm:gap-4 grid-cols-2 lg:grid-cols-3">
-          {newestFirst.slice(0, 6).map((v) => <VideoCard key={v.id} v={videoCard(v, lang)} d={d} />)}
+          {newestFirst.slice(0, 6).map((v) => (
+            <VideoCard key={v.id} v={videoCard(v, lang)} d={d} badge={
+              <span className="absolute right-2.5 top-2.5 bg-white text-ink text-xs font-semibold px-2 py-1 rounded-md has-[time:empty]:hidden">
+                <Ago iso={v.publishedAt!} t={agoLabels(d)} />
+              </span>
+            } />
+          ))}
         </div>
       </section>
 
