@@ -73,8 +73,8 @@ const en = {
     filterLang: 'Video language', filterCity: 'City',
   },
   explore: {
-    tabsLabel: 'Ways to explore', tabProvinces: 'Explore provinces', tabTop: 'Top destinations', tabFind: 'Find my favorites',
-    findTitle: 'Find my favorites', findSub: 'Tell us when you’re going, then pick between two kinds of trip {n} times. Slide toward the one you prefer, or leave it in the middle if you like both. We’ll match you with the places in China that fit you best.',
+    tabProvinces: 'Explore provinces', close: 'Close',
+    findTitle: 'Find my trip', findSub: 'Tell us when you’re going, then pick between two kinds of trip {n} times. Slide toward the one you prefer, or leave it in the middle if you like both. We’ll match you with the places in China that fit you best.',
     start: 'Start', back: 'Back', next: 'Next', seeMatches: 'See my matches', again: 'Start over',
     qOf: 'Question {i} of {n}', seasonQ: 'When are you going?', pairQ: 'Which do you prefer?',
     spring: 'Spring', summer: 'Summer', autumn: 'Autumn', winter: 'Winter', notSure: 'I don’t know yet', notSureSub: 'We’ll suggest the best time to go.',
@@ -152,8 +152,8 @@ const es: Dict = {
     filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
   },
   explore: {
-    tabsLabel: 'Formas de explorar', tabProvinces: 'Explorar provincias', tabTop: 'Destinos más populares', tabFind: 'Encontrar mis favoritos',
-    findTitle: 'Encontrar mis favoritos', findSub: 'Dinos cuándo vas y elige entre dos tipos de viaje {n} veces. Desliza hacia el que prefieras, o déjalo en el centro si te gustan los dos. Te diremos qué lugares de China encajan mejor contigo.',
+    tabProvinces: 'Explorar provincias', close: 'Cerrar',
+    findTitle: 'Encontrar mi viaje', findSub: 'Dinos cuándo vas y elige entre dos tipos de viaje {n} veces. Desliza hacia el que prefieras, o déjalo en el centro si te gustan los dos. Te diremos qué lugares de China encajan mejor contigo.',
     start: 'Empezar', back: 'Atrás', next: 'Siguiente', seeMatches: 'Ver mis resultados', again: 'Empezar de nuevo',
     qOf: 'Pregunta {i} de {n}', seasonQ: '¿Cuándo vas a ir?', pairQ: '¿Qué prefieres?',
     spring: 'Primavera', summer: 'Verano', autumn: 'Otoño', winter: 'Invierno', notSure: 'Aún no lo sé', notSureSub: 'Te diremos la mejor época para ir.',
@@ -230,8 +230,8 @@ const fr: Dict = {
     filterLang: 'Langue de la vidéo', filterCity: 'Ville',
   },
   explore: {
-    tabsLabel: 'Façons d’explorer', tabProvinces: 'Explorer les provinces', tabTop: 'Destinations phares', tabFind: 'Trouver mes coups de cœur',
-    findTitle: 'Trouver mes coups de cœur', findSub: 'Dites-nous quand vous partez, puis choisissez entre deux types de voyage {n} fois. Glissez vers celui que vous préférez, ou laissez au milieu si vous aimez les deux. Nous vous dirons quels endroits de Chine vous correspondent le mieux.',
+    tabProvinces: 'Explorer les provinces', close: 'Fermer',
+    findTitle: 'Trouver mon voyage', findSub: 'Dites-nous quand vous partez, puis choisissez entre deux types de voyage {n} fois. Glissez vers celui que vous préférez, ou laissez au milieu si vous aimez les deux. Nous vous dirons quels endroits de Chine vous correspondent le mieux.',
     start: 'Commencer', back: 'Retour', next: 'Suivant', seeMatches: 'Voir mes résultats', again: 'Recommencer',
     qOf: 'Question {i} sur {n}', seasonQ: 'Quand partez-vous ?', pairQ: 'Que préférez-vous ?',
     spring: 'Printemps', summer: 'Été', autumn: 'Automne', winter: 'Hiver', notSure: 'Je ne sais pas encore', notSureSub: 'Nous vous dirons la meilleure saison pour y aller.',
