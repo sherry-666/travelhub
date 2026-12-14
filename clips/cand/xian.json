@@ -1,236 +1,5 @@
 [
  {
-  "file": "File:Xi'an city walls (83833).jpg",
-  "w": 4080,
-  "h": 3060,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ideophagous",
-  "desc": "Xi'an city walls",
-  "query": "Xi'an City Wall",
-  "arc": [
-   0.808,
-   0.1417,
-   -0.045,
-   0.0
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.808084819378791,
-  "n": 1
- },
- {
-  "file": "File:Terracotta warriors (43288).jpg",
-  "w": 4080,
-  "h": 3060,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ideophagous",
-  "desc": "terracotta warriors",
-  "query": "Terracotta Army",
-  "arc": [
-   0.713,
-   0.2667,
-   -0.045,
-   0.0
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.7131045047338906,
-  "n": 2
- },
- {
-  "file": "File:Terracotta warriors (49796).jpg",
-  "w": 4080,
-  "h": 3060,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ideophagous",
-  "desc": "terracotta warriors",
-  "query": "Terracotta Army",
-  "arc": [
-   0.589,
-   0.7167,
-   0.0,
-   0.0
-  ],
-  "crop": [
-   0.4354,
-   0.5625
-  ],
-  "score": 0.589448653567921,
-  "n": 3
- },
- {
-  "file": "File:Terracotta warriors (66142).jpg",
-  "w": 3060,
-  "h": 4080,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ideophagous",
-  "desc": "terracotta warriors",
-  "query": "Terracotta Army",
-  "arc": [
-   0.571,
-   0.3458,
-   -0.0225,
-   0.0
-  ],
-  "crop": [
-   0.0646,
-   0.5625
-  ],
-  "score": 0.570669920413525,
-  "n": 4
- },
- {
-  "file": "File:Xi'an city walls (70011).jpg",
-  "w": 3060,
-  "h": 4080,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ideophagous",
-  "desc": "Xi'an city walls",
-  "query": "Xi'an City Wall",
-  "arc": [
-   0.554,
-   0.4167,
-   0.0,
-   0.0
-  ],
-  "crop": [
-   0.1354,
-   0.5625
-  ],
-  "score": 0.5535203207622874,
-  "n": 5
- },
- {
-  "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911818096).jpg",
-  "w": 4752,
-  "h": 3168,
-  "licence": "CC0",
-  "artist": "Gary Todd from Xinzheng, China",
-  "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
-  "query": "Small Wild Goose Pagoda",
-  "arc": [
-   0.547,
-   1.2375,
-   0.0225,
-   -0.0563
-  ],
-  "crop": [
-   0.9375,
-   0.5625
-  ],
-  "score": 0.5471017469059338,
-  "n": 6
- },
- {
-  "file": "File:Xi'an city walls (75726).jpg",
-  "w": 3060,
-  "h": 4080,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ideophagous",
-  "desc": "Xi'an city walls",
-  "query": "Xi'an City Wall",
-  "arc": [
-   0.512,
-   0.3333,
-   0.0,
-   0.0
-  ],
-  "crop": [
-   0.0521,
-   0.5625
-  ],
-  "score": 0.5118763192907557,
-  "n": 7
- },
- {
-  "file": "File:1 mount hua shan steps 2011.JPG",
-  "w": 2832,
-  "h": 4256,
-  "licence": "CC BY-SA 4.0",
-  "artist": "chensiyuan",
-  "desc": "Mount Hua Shan peak steps China 2011",
-  "query": "Mount Hua",
-  "arc": [
-   0.487,
-   0.3667,
-   0.045,
-   0.1406
-  ],
-  "crop": [
-   0.0818,
-   0.5625
-  ],
-  "score": 0.4874535214591336,
-  "n": 8
- },
- {
-  "file": "File:2023-10-10 Giant Wild Goose Pagoda 大雁塔 04.jpg",
-  "w": 4096,
-  "h": 3072,
-  "licence": "CC BY-SA 4.0",
-  "artist": "源義信",
-  "desc": "Giant Wild Goose Pagoda",
-  "query": "Giant Wild Goose Pagoda",
-  "arc": [
-   0.481,
-   0.2875,
-   -0.0225,
-   -0.0281
-  ],
-  "crop": [
-   0.0107,
-   0.5625
-  ],
-  "score": 0.4814503104397746,
-  "n": 9
- },
- {
-  "file": "File:North Peak, Mount Hua 4.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC0",
-  "artist": "H2v5o68z",
-  "desc": "​North Peak, Mount Hua",
-  "query": "Mount Hua",
-  "arc": [
-   0.478,
-   1.0542,
-   0.0675,
-   0.0281
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.4775420815526665,
-  "n": 10
- },
- {
-  "file": "File:Xi'an city walls (22019).jpg",
-  "w": 4080,
-  "h": 3060,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ideophagous",
-  "desc": "Xi'an city walls",
-  "query": "Xi'an City Wall",
-  "arc": [
-   0.464,
-   1.1292,
-   0.0,
-   0.0281
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.46353846979347657,
-  "n": 11
- },
- {
   "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911782295).jpg",
   "w": 3168,
   "h": 4752,
@@ -238,6 +7,7 @@
   "artist": "Gary Todd from Xinzheng, China",
   "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
   "query": "Small Wild Goose Pagoda",
+  "good": false,
   "arc": [
    0.458,
    0.1042,
@@ -249,7 +19,7 @@
    0.5625
   ],
   "score": 0.45829429254903425,
-  "n": 12
+  "n": 1
  },
  {
   "file": "File:Terracotta Army, View of Pit 1.jpg",
@@ -259,6 +29,7 @@
   "artist": "Jmhullot",
   "desc": "Pit one, which is 230 metres (750 ft) long and 62 metres (203 ft) wide,[30] contains the main army of more than 6,000 figures.[31] Pit one has 11 corridors, mos",
   "query": "Terracotta Army",
+  "good": false,
   "arc": [
    0.449,
    0.6792,
@@ -270,7 +41,7 @@
    0.5625
   ],
   "score": 0.44949140670624654,
-  "n": 13
+  "n": 2
  },
  {
   "file": "File:Terracotta army (44439).jpg",
@@ -280,6 +51,7 @@
   "artist": "Ideophagous",
   "desc": "terracotta army",
   "query": "Terracotta Army",
+  "good": false,
   "arc": [
    0.448,
    0.6958,
@@ -291,49 +63,7 @@
    0.5625
   ],
   "score": 0.44760819469695484,
-  "n": 14
- },
- {
-  "file": "File:Mount Hua, May, 2018-11.jpg",
-  "w": 5499,
-  "h": 3666,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Alexey Komarov",
-  "desc": "Mount Hua, May, 2018",
-  "query": "Mount Hua",
-  "arc": [
-   0.439,
-   0.8792,
-   0.0675,
-   0.0844
-  ],
-  "crop": [
-   0.5844,
-   0.5625
-  ],
-  "score": 0.43852349361041926,
-  "n": 15
- },
- {
-  "file": "File:Xi'an city walls (76657).jpg",
-  "w": 4080,
-  "h": 3060,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ideophagous",
-  "desc": "Xi'an city walls",
-  "query": "Xi'an City Wall",
-  "arc": [
-   0.435,
-   1.2125,
-   0.045,
-   0.0562
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.43524833068703156,
-  "n": 16
+  "n": 3
  },
  {
   "file": "File:Giant Wild Goose Pagoda 20240806 15.jpg",
@@ -343,6 +73,7 @@
   "artist": "沈澄心",
   "desc": "Giant Wild Goose Pagoda",
   "query": "Giant Wild Goose Pagoda",
+  "good": false,
   "arc": [
    0.418,
    0.6083,
@@ -354,7 +85,7 @@
    0.5625
   ],
   "score": 0.4182972259335704,
-  "n": 17
+  "n": 4
  },
  {
   "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911881194).jpg",
@@ -364,6 +95,7 @@
   "artist": "Gary Todd from Xinzheng, China",
   "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
   "query": "Small Wild Goose Pagoda",
+  "good": false,
   "arc": [
    0.417,
    0.2458,
@@ -375,112 +107,205 @@
    0.5625
   ],
   "score": 0.4171874546385431,
-  "n": 18
+  "n": 5
  },
  {
-  "file": "File:Mount Hua in 2026 - 2.jpg",
-  "w": 2304,
-  "h": 4096,
-  "licence": "CC0",
-  "artist": "Renek78",
-  "desc": "Mount Hua in 2026",
-  "query": "Mount Hua",
+  "file": "File:Terracotta army (32472).jpg",
+  "w": 4080,
+  "h": 3060,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ideophagous",
+  "desc": "terracotta army",
+  "query": "Terracotta Army",
+  "good": false,
   "arc": [
-   0.409,
-   0.25,
-   0.045,
+   0.41,
+   0.625,
+   -0.0675,
    -0.0563
+  ],
+  "crop": [
+   0.364,
+   0.5625
+  ],
+  "score": 0.41033382704763705,
+  "n": 6
+ },
+ {
+  "file": "File:Xi'an Drum Tower walkway.JPG",
+  "w": 1704,
+  "h": 2272,
+  "licence": "CC BY-SA 3.0",
+  "artist": "BrokenSphere",
+  "desc": "The pedestrian walkway that leads through the base of the Xi'an Drum Tower in Xi'an, PRC.",
+  "query": "Xi'an Drum Tower",
+  "good": false,
+  "arc": [
+   0.398,
+   0.1375,
+   0.0,
+   0.0562
   ],
   "crop": [
    0.0,
    0.5625
   ],
-  "score": 0.4088681737581889,
-  "n": 19
+  "score": 0.3982198651089813,
+  "n": 7
  },
  {
-  "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911916693).jpg",
-  "w": 3168,
-  "h": 4752,
+  "file": "File:Terracotta warriors (81726).jpg",
+  "w": 4080,
+  "h": 3060,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ideophagous",
+  "desc": "terracotta warriors",
+  "query": "Terracotta Army",
+  "good": false,
+  "arc": [
+   0.397,
+   0.6125,
+   0.0225,
+   -0.1406
+  ],
+  "crop": [
+   0.3322,
+   0.5625
+  ],
+  "score": 0.3974362317617838,
+  "n": 8
+ },
+ {
+  "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911791705).jpg",
+  "w": 4752,
+  "h": 3168,
   "licence": "CC0",
   "artist": "Gary Todd from Xinzheng, China",
   "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
   "query": "Small Wild Goose Pagoda",
+  "good": false,
   "arc": [
-   0.396,
-   0.6167,
-   0.0,
-   0.0281
+   0.391,
+   0.7,
+   -0.045,
+   -0.1406
+  ],
+  "crop": [
+   0.4224,
+   0.5625
+  ],
+  "score": 0.3914911665699699,
+  "n": 9
+ },
+ {
+  "file": "File:Terracotta warriors (56810).jpg",
+  "w": 4080,
+  "h": 3060,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ideophagous",
+  "desc": "terracotta warriors",
+  "query": "Terracotta Army",
+  "good": false,
+  "arc": [
+   0.38,
+   0.8417,
+   0.045,
+   0.0844
+  ],
+  "crop": [
+   0.5544,
+   0.5625
+  ],
+  "score": 0.38011963413907335,
+  "n": 10
+ },
+ {
+  "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911959443).jpg",
+  "w": 4752,
+  "h": 3168,
+  "licence": "CC0",
+  "artist": "Gary Todd from Xinzheng, China",
+  "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
+  "query": "Small Wild Goose Pagoda",
+  "good": false,
+  "arc": [
+   0.363,
+   0.5625,
+   -0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.2677,
+   0.5625
+  ],
+  "score": 0.36342882345636174,
+  "n": 11
+ },
+ {
+  "file": "File:Small Wild Goose Pagoda 2024 02.jpg",
+  "w": 1707,
+  "h": 2560,
+  "licence": "CC BY 4.0",
+  "artist": "xiquinhosilva",
+  "desc": "Small Wild Goose Pagoda in Xi'an China",
+  "query": "Small Wild Goose Pagoda",
+  "good": false,
+  "arc": [
+   0.357,
+   0.5625,
+   0.045,
+   -0.1688
   ],
   "crop": [
    0.1042,
    0.5625
   ],
-  "score": 0.39616482985484136,
-  "n": 20
+  "score": 0.35717924839103377,
+  "n": 12
  },
  {
-  "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911795996).jpg",
+  "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911778296).jpg",
   "w": 3168,
   "h": 4752,
   "licence": "CC0",
   "artist": "Gary Todd from Xinzheng, China",
   "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
   "query": "Small Wild Goose Pagoda",
+  "good": false,
   "arc": [
-   0.395,
-   0.2083,
-   -0.0225,
-   0.0844
+   0.357,
+   0.1292,
+   -0.045,
+   0.1688
   ],
   "crop": [
    0.0,
    0.5625
   ],
-  "score": 0.39471229407694436,
-  "n": 21
+  "score": 0.3565748809994041,
+  "n": 13
  },
  {
-  "file": "File:Mount Hua 1.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC0",
-  "artist": "H2v5o68z",
-  "desc": "​Mount Hua",
-  "query": "Mount Hua",
+  "file": "File:Terracotta warriors.jpg",
+  "w": 3024,
+  "h": 4032,
+  "licence": "CC BY-SA 4.0",
+  "artist": "TarnishedPath",
+  "desc": "Photo of terracotta warriors taken at Emperor Qinshihuang's Mausoleum Site Museum in Xi'an.",
+  "query": "Terracotta Army",
+  "good": false,
   "arc": [
-   0.39,
-   0.65,
-   0.0675,
-   -0.1406
+   0.351,
+   0.3458,
+   -0.045,
+   -0.0281
   ],
   "crop": [
-   0.3768,
+   0.0826,
    0.5625
   ],
-  "score": 0.3903740373524753,
-  "n": 22
- },
- {
-  "file": "File:Giant Wild Goose Pagoda, 2008.JPG",
-  "w": 1290,
-  "h": 2000,
-  "licence": "CC BY 2.0 de",
-  "artist": "High Contrast",
-  "desc": "The Giant Wild Goose Pagoda in Xi'an.",
-  "query": "Giant Wild Goose Pagoda",
-  "arc": [
-   0.339,
-   0.1208,
-   -0.0675,
-   0.0844
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.3389295179929052,
-  "n": 23
+  "score": 0.35082082194941394,
+  "n": 14
  },
  {
   "file": "File:Giant Wild Goose Pagoda.jpg",
@@ -490,6 +315,7 @@
   "artist": "Alex Kwok",
   "desc": "Giant Wild Goose Pagoda at Xi'an",
   "query": "Giant Wild Goose Pagoda",
+  "good": false,
   "arc": [
    0.331,
    0.4792,
@@ -501,6 +327,204 @@
    0.5625
   ],
   "score": 0.3308567758246418,
+  "n": 15
+ },
+ {
+  "file": "File:Xi'an Drum Tower (9912577224).jpg",
+  "w": 4752,
+  "h": 3168,
+  "licence": "CC0",
+  "artist": "Gary Todd from Xinzheng, China",
+  "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
+  "query": "Xi'an Drum Tower",
+  "good": false,
+  "arc": [
+   0.3,
+   1.1167,
+   0.0225,
+   -0.0281
+  ],
+  "crop": [
+   0.8399,
+   0.5625
+  ],
+  "score": 0.299955436535728,
+  "n": 16
+ },
+ {
+  "file": "File:2023-10-10 Giant Wild Goose Pagoda 大雁塔 03.jpg",
+  "w": 4096,
+  "h": 3072,
+  "licence": "CC BY-SA 4.0",
+  "artist": "源義信",
+  "desc": "Giant Wild Goose Pagoda",
+  "query": "Giant Wild Goose Pagoda",
+  "good": false,
+  "arc": [
+   0.294,
+   0.875,
+   0.0225,
+   -0.1688
+  ],
+  "crop": [
+   0.5945,
+   0.5625
+  ],
+  "score": 0.29392005251599596,
+  "n": 17
+ },
+ {
+  "file": "File:Xi'an Drum Tower (9912489945).jpg",
+  "w": 4752,
+  "h": 3168,
+  "licence": "CC0",
+  "artist": "Gary Todd from Xinzheng, China",
+  "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
+  "query": "Xi'an Drum Tower",
+  "good": false,
+  "arc": [
+   0.258,
+   1.0875,
+   -0.0225,
+   -0.0844
+  ],
+  "crop": [
+   0.8078,
+   0.5625
+  ],
+  "score": 0.25835401748681996,
+  "n": 18
+ },
+ {
+  "file": "File:Giant Wild Goose Pagoda 20240806 14.jpg",
+  "w": 3904,
+  "h": 2928,
+  "licence": "CC0",
+  "artist": "沈澄心",
+  "desc": "Giant Wild Goose Pagoda",
+  "query": "Giant Wild Goose Pagoda",
+  "good": false,
+  "arc": [
+   0.245,
+   0.5708,
+   -0.0675,
+   0.1688
+  ],
+  "crop": [
+   0.2828,
+   0.5625
+  ],
+  "score": 0.24547269669446078,
+  "n": 19
+ },
+ {
+  "file": "File:Giant Wild Goose Pagoda 20240806 02.jpg",
+  "w": 3904,
+  "h": 2928,
+  "licence": "CC0",
+  "artist": "沈澄心",
+  "desc": "Giant Wild Goose Pagoda",
+  "query": "Giant Wild Goose Pagoda",
+  "good": false,
+  "arc": [
+   0.244,
+   0.7542,
+   -0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.4864,
+   0.5625
+  ],
+  "score": 0.24422347390806523,
+  "n": 20
+ },
+ {
+  "file": "File:View from Xi'an Drum Tower Bell Tower (9912537666).jpg",
+  "w": 4752,
+  "h": 3168,
+  "licence": "CC0",
+  "artist": "Gary Todd from Xinzheng, China",
+  "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
+  "query": "Xi'an Drum Tower",
+  "good": false,
+  "arc": [
+   0.232,
+   0.4333,
+   0.0,
+   -0.1688
+  ],
+  "crop": [
+   0.1521,
+   0.5625
+  ],
+  "score": 0.23211425813761624,
+  "n": 21
+ },
+ {
+  "file": "File:Giant Wild Goose Pagoda 20240806 13.jpg",
+  "w": 3904,
+  "h": 2928,
+  "licence": "CC0",
+  "artist": "沈澄心",
+  "desc": "Giant Wild Goose Pagoda",
+  "query": "Giant Wild Goose Pagoda",
+  "good": false,
+  "arc": [
+   0.232,
+   0.1417,
+   -0.0675,
+   -0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.2317213426549714,
+  "n": 22
+ },
+ {
+  "file": "File:Xi'an Drum Tower northwest view.JPG",
+  "w": 1704,
+  "h": 2272,
+  "licence": "CC BY-SA 3.0",
+  "artist": "BrokenSphere",
+  "desc": "The Xi'an Drum Tower seen from the northwest in Xi'an, PRC.",
+  "query": "Xi'an Drum Tower",
+  "good": false,
+  "arc": [
+   0.211,
+   0.1292,
+   -0.045,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.2111147363464554,
+  "n": 23
+ },
+ {
+  "file": "File:Xi'An Drum Tower.jpg",
+  "w": 3472,
+  "h": 2604,
+  "licence": "CC BY 4.0",
+  "artist": "AkakiBalanchivadze",
+  "desc": "Xi'An Drum Tower at night",
+  "query": "Xi'an Drum Tower",
+  "good": false,
+  "arc": [
+   0.201,
+   0.7667,
+   0.0,
+   0.1406
+  ],
+  "crop": [
+   0.4854,
+   0.5625
+  ],
+  "score": 0.20079049197110263,
   "n": 24
  }
 ]

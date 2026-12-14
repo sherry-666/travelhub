@@ -1,506 +1,486 @@
 [
  {
-  "file": "File:Chongsheng Temple 崇聲寺 and Three Pagodas 三塔, Yunnan, China - 36994813644.jpg",
-  "w": 5952,
-  "h": 3348,
-  "licence": "CC BY-SA 2.0",
-  "artist": "David Petit",
-  "desc": "​崇圣寺三塔",
-  "query": "Dali Three Pagodas",
-  "arc": [
-   0.835,
-   0.15,
-   -0.0225,
-   0.0
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.8349884980684751,
-  "n": 1
- },
- {
-  "file": "File:Lijiang Yunnan China-Firefighting-Equipment-in-Old-Town-01.jpg",
-  "w": 3500,
-  "h": 2236,
+  "file": "File:Dali Yunnan China Chongsheng-Temple-11.jpg",
+  "w": 2721,
+  "h": 4081,
   "licence": "CC BY-SA 3.0",
   "artist": "CEphoto, Uwe Aranas",
-  "desc": "Lijiang, Yunnan, China: Firefighting equipment in the heritage old town of Lijiang",
-  "query": "Lijiang old town",
-  "arc": [
-   0.649,
-   1.4542,
-   0.0,
-   0.0281
-  ],
-  "crop": [
-   1.0021,
-   0.5625
-  ],
-  "score": 0.6490814142541966,
-  "n": 2
- },
- {
-  "file": "File:Three Pagodas of Chongsheng Temple front view from entrance.jpg",
-  "w": 5184,
-  "h": 2990,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Jason Zhang",
-  "desc": "A front view of the Three Pagodas of Chongsheng Temple in Dali, Yunnan. This was taken in the entrance area.",
+  "desc": "Dali, Yunnan, China: Chongsheng Temple, one of the three towers",
   "query": "Dali Three Pagodas",
+  "good": true,
   "arc": [
-   0.499,
-   0.9583,
-   0.0,
-   -0.0563
-  ],
-  "crop": [
-   0.6771,
-   0.5625
-  ],
-  "score": 0.4994032303492229,
-  "n": 3
- },
- {
-  "file": "File:Lijiang Yunnan Doors- in-old-town-01.jpg",
-  "w": 2333,
-  "h": 3500,
-  "licence": "CC BY-SA 3.0",
-  "artist": "CEphoto, Uwe Aranas",
-  "desc": "Lijiang, Yunnan, China: Ornamented doors in the old town of Lijiang. The ensemble of buildings is listed as UNESCO World Cultural Heritage",
-  "query": "Lijiang old town",
-  "arc": [
-   0.499,
-   0.0292,
+   0.383,
+   0.25,
    -0.0225,
-   0.0
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.49854067084077114,
-  "n": 4
- },
- {
-  "file": "File:Jade Dragon Snow Mountain 20260221-1.jpg",
-  "w": 4096,
-  "h": 3072,
-  "licence": "CC BY-SA 4.0",
-  "artist": "ShuQizhe",
-  "desc": "Taken on the way up Jade Dragon Snow Mountain",
-  "query": "Jade Dragon Snow Mountain",
-  "arc": [
-   0.482,
-   1.0958,
-   -0.0225,
-   0.0281
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.4815469838324047,
-  "n": 5
- },
- {
-  "file": "File:Chongsheng Temple 崇聲寺 and Three Pagodas 三塔, Yunnan, China - 37656204436.jpg",
-  "w": 5952,
-  "h": 3348,
-  "licence": "CC BY-SA 2.0",
-  "artist": "David Petit",
-  "desc": "​崇圣寺三塔",
-  "query": "Dali Three Pagodas",
-  "arc": [
-   0.472,
-   0.975,
-   0.0225,
-   -0.0281
-  ],
-  "crop": [
-   0.6983,
-   0.5625
-  ],
-  "score": 0.47243711803898675,
-  "n": 6
- },
- {
-  "file": "File:20260223 Three Pagodas of Chongsheng Temple, Dali, Yunnan 03.jpg",
-  "w": 4096,
-  "h": 3072,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ngguls",
-  "desc": "Three Pagodas of Chongsheng Temple",
-  "query": "Dali Three Pagodas",
-  "arc": [
-   0.468,
-   0.8042,
-   0.0,
-   -0.0844
-  ],
-  "crop": [
-   0.5229,
-   0.5625
-  ],
-  "score": 0.4678741697367136,
-  "n": 7
- },
- {
-  "file": "File:20251226 Interior of the Xishuangbanna General Buddhist Temple.jpg",
-  "w": 4096,
-  "h": 3072,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Yumeto",
-  "desc": "Interior of the Xishuangbanna General Buddhist Temple",
-  "query": "Xishuangbanna temple",
-  "arc": [
-   0.444,
-   1.0333,
-   0.045,
-   0.0281
-  ],
-  "crop": [
-   0.7341,
-   0.5625
-  ],
-  "score": 0.44437021081581773,
-  "n": 8
- },
- {
-  "file": "File:Old Town of Lijiang map board.JPG",
-  "w": 1536,
-  "h": 2048,
-  "licence": "CC BY-SA 3.0",
-  "artist": "BrokenSphere",
-  "desc": "A map board in the Old Town of Lijiang, Yunnan.",
-  "query": "Lijiang old town",
-  "arc": [
-   0.443,
-   0.0958,
-   0.045,
-   -0.0563
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.44252922589128674,
-  "n": 9
- },
- {
-  "file": "File:Lijiang Old Town (Dayan) - panoramio.jpg",
-  "w": 1728,
-  "h": 2304,
-  "licence": "CC BY-SA 3.0",
-  "artist": "钟启明",
-  "desc": "Lijiang Old Town (Dayan)",
-  "query": "Lijiang old town",
-  "arc": [
-   0.435,
-   0.0792,
-   0.0,
-   0.0
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.43470092253251513,
-  "n": 10
- },
- {
-  "file": "File:Three Pagodas of the Chongsheng Temple.jpg",
-  "w": 9504,
-  "h": 6336,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Jackiejackie123123",
-  "desc": "Three Pagodas of the Chongsheng Temple in Dali, Yunnan Province",
-  "query": "Dali Three Pagodas",
-  "arc": [
-   0.432,
-   0.675,
-   0.0,
    0.0844
   ],
   "crop": [
-   0.3937,
-   0.5625
-  ],
-  "score": 0.43218162781619407,
-  "n": 11
- },
- {
-  "file": "File:Jade Dragon Snow Mountain 6.jpg",
-  "w": 3648,
-  "h": 2736,
-  "licence": "CC BY-SA 4.0",
-  "artist": "钉钉",
-  "desc": "Jade Dragon Snow Mountain",
-  "query": "Jade Dragon Snow Mountain",
-  "arc": [
-   0.397,
-   0.6833,
-   -0.0225,
-   -0.0844
-  ],
-  "crop": [
-   0.4036,
-   0.5625
-  ],
-  "score": 0.39666624967153974,
-  "n": 12
- },
- {
-  "file": "File:20260226 Old Town of Lijiang 08.jpg",
-  "w": 4096,
-  "h": 3072,
-  "licence": "CC BY-SA 4.0",
-  "artist": "祝鱼贵",
-  "desc": "​丽江古城街景",
-  "query": "Lijiang old town",
-  "arc": [
-   0.382,
-   0.2042,
-   -0.0675,
-   0.0
-  ],
-  "crop": [
    0.0,
    0.5625
   ],
-  "score": 0.38214156968253,
-  "n": 13
+  "score": 0.3829309926791625,
+  "n": 1
  },
  {
-  "file": "File:Dafo Jinghong.jpg",
-  "w": 3367,
-  "h": 5050,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Chlukoe",
-  "desc": "Dafo (grosser Buddha) in Jinghong, Xishuangbanna, Yunnan, China.",
-  "query": "Xishuangbanna temple",
+  "file": "File:Dali Yunnan China Chongsheng-Temple-03a.jpg",
+  "w": 2200,
+  "h": 3300,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Dali, Yunnan, China: Tower at Chongsheng Temple",
+  "query": "Dali Three Pagodas",
+  "good": true,
   "arc": [
-   0.379,
-   0.4833,
-   -0.045,
-   -0.1125
+   0.364,
+   0.4125,
+   0.0,
+   -0.0563
   ],
   "crop": [
    0.1042,
    0.5625
   ],
-  "score": 0.3793655224628263,
+  "score": 0.3640751177614386,
+  "n": 2
+ },
+ {
+  "file": "File:Dali Yunnan China Chongsheng-Temple-03.jpg",
+  "w": 3500,
+  "h": 1931,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Dali, Yunnan, China: Chongsheng Temple, the three towers",
+  "query": "Dali Three Pagodas",
+  "good": true,
+  "arc": [
+   0.298,
+   0.9875,
+   0.0,
+   -0.0563
+  ],
+  "crop": [
+   0.7063,
+   0.5625
+  ],
+  "score": 0.29750920245141693,
+  "n": 3
+ },
+ {
+  "file": "File:Lijiang Yunnan China-Naxi-people-carrying-baskets-02.jpg",
+  "w": 3847,
+  "h": 2565,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Lijiang, Yunnan, China: Naxi woman carrying the typical baskets of the region; scene from a public perfomance in Jade Dragon Snow Mountain Open Air Theatre.",
+  "query": "Jade Dragon Snow Mountain",
+  "good": true,
+  "arc": [
+   0.284,
+   0.7083,
+   -0.0225,
+   0.0281
+  ],
+  "crop": [
+   0.4226,
+   0.5625
+  ],
+  "score": 0.28367920120557144,
+  "n": 4
+ },
+ {
+  "file": "File:Dali Yunnan China Chongsheng-Temple-10.jpg",
+  "w": 3841,
+  "h": 2744,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Dali, Yunnan, China: Chongsheng Temple, the three towers",
+  "query": "Dali Three Pagodas",
+  "good": true,
+  "arc": [
+   0.272,
+   0.5792,
+   0.0,
+   0.0281
+  ],
+  "crop": [
+   0.2979,
+   0.5625
+  ],
+  "score": 0.27178814564690446,
+  "n": 5
+ },
+ {
+  "file": "File:20260226 Lover's Beach, Lugu Lake Scenic Area, Yunnan 03.jpg",
+  "w": 4284,
+  "h": 5712,
+  "licence": "CC BY-SA 4.0",
+  "artist": "祝鱼贵",
+  "desc": "Lover's Beach, Lugu Lake Scenic Area, Yunnan",
+  "query": "Lugu Lake",
+  "good": false,
+  "arc": [
+   0.518,
+   0.2792,
+   0.0225,
+   0.0562
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.518169275558356,
+  "n": 6
+ },
+ {
+  "file": "File:20260226 Lugu Lake Lige Peninsula 10.jpg",
+  "w": 4096,
+  "h": 3072,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ngguls",
+  "desc": "Lugu_Lake_Lige_Peninsula",
+  "query": "Lugu Lake",
+  "good": false,
+  "arc": [
+   0.514,
+   0.2167,
+   0.0225,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5140002660163037,
+  "n": 7
+ },
+ {
+  "file": "File:Lijiang Yunnan China-Naxi-people-with-drums-01.jpg",
+  "w": 3619,
+  "h": 2714,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Lijiang, Yunnan, China: Naxi men in traditional fur clothing; scene from a public perfomance in Jade Dragon Snow Mountain Open Air Theatre.",
+  "query": "Jade Dragon Snow Mountain",
+  "good": true,
+  "arc": [
+   0.243,
+   0.4583,
+   0.0675,
+   -0.1688
+  ],
+  "crop": [
+   0.1838,
+   0.5625
+  ],
+  "score": 0.2429375834279246,
+  "n": 8
+ },
+ {
+  "file": "File:20260226 Lover's Beach, Lugu Lake Scenic Area, Yunnan 02.jpg",
+  "w": 5712,
+  "h": 4284,
+  "licence": "CC BY-SA 4.0",
+  "artist": "祝鱼贵",
+  "desc": "Lover's Beach, Lugu Lake Scenic Area, Yunnan",
+  "query": "Lugu Lake",
+  "good": false,
+  "arc": [
+   0.46,
+   0.4958,
+   0.0,
+   0.0844
+  ],
+  "crop": [
+   0.2146,
+   0.5625
+  ],
+  "score": 0.4603414380705202,
+  "n": 9
+ },
+ {
+  "file": "File:Lijiang Yunnan China Jade-Dragon-Snow-Mountain-01.jpg",
+  "w": 4272,
+  "h": 1923,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Lijiang, Yunnan, China: Jade Dragon Snow Mountain (Yulong Xueshan), seen from Lijiang City.",
+  "query": "Jade Dragon Snow Mountain",
+  "good": true,
+  "arc": [
+   0.199,
+   2.025,
+   0.045,
+   0.0844
+  ],
+  "crop": [
+   1.6583,
+   0.5625
+  ],
+  "score": 0.19861711542327684,
+  "n": 10
+ },
+ {
+  "file": "File:Lijiang Yunnan China-Naxi-people-carrying-baskets-01.jpg",
+  "w": 3597,
+  "h": 2698,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Lijiang, Yunnan, China: Nakhi people carrying the typical baskets of the region; scene from a public perfomance in Jade Dragon Snow Mountain Open Air Theatre.",
+  "query": "Jade Dragon Snow Mountain",
+  "good": true,
+  "arc": [
+   0.188,
+   0.1458,
+   0.0,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.18836873160167172,
+  "n": 11
+ },
+ {
+  "file": "File:Jinghong Xishuangbanna Daizu Yuan 20250809 121138.jpg",
+  "w": 4096,
+  "h": 3072,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Zhangzhugang",
+  "desc": "​景洪市·西双版纳傣族园",
+  "query": "Xishuangbanna",
+  "good": false,
+  "arc": [
+   0.415,
+   0.2792,
+   0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.0114,
+   0.5625
+  ],
+  "score": 0.41518541222268884,
+  "n": 12
+ },
+ {
+  "file": "File:20260226 Lover's Beach, Lugu Lake Scenic Area, Yunnan 06.jpg",
+  "w": 5712,
+  "h": 4284,
+  "licence": "CC BY-SA 4.0",
+  "artist": "祝鱼贵",
+  "desc": "Lover's Beach, Lugu Lake Scenic Area, Yunnan",
+  "query": "Lugu Lake",
+  "good": false,
+  "arc": [
+   0.41,
+   0.2958,
+   -0.045,
+   0.1688
+  ],
+  "crop": [
+   0.0116,
+   0.5625
+  ],
+  "score": 0.40962935693852315,
+  "n": 13
+ },
+ {
+  "file": "File:Lijiang Yunnan China-Stage-of-Jade-Dragon-Mountain-Theatre-01.jpg",
+  "w": 3500,
+  "h": 2041,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Lijiang, Yunnan, China: Jade Dragon Snow Mountain Theatre by Zhang Yimou. Located at a height of 3500m above sea level, the theatre is featuring more than 500 p",
+  "query": "Jade Dragon Snow Mountain",
+  "good": true,
+  "arc": [
+   0.151,
+   0.3417,
+   -0.0225,
+   -0.1125
+  ],
+  "crop": [
+   0.0615,
+   0.5625
+  ],
+  "score": 0.15097653817433815,
   "n": 14
  },
  {
-  "file": "File:Yulong Snow Mountain, Lijiang, China (Unsplash).jpg",
-  "w": 3047,
-  "h": 2043,
-  "licence": "CC0",
-  "artist": "te chan kakachen",
-  "desc": "Yulong Snow Mountain, Lijiang, China",
+  "file": "File:Lijiang Yunnan China-View-of-Jade-Dragon-Mountain-01.jpg",
+  "w": 2333,
+  "h": 3500,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Lijiang, Yunnan, China: Lake with the Jade Dragon Snow Mountain in the background.",
   "query": "Jade Dragon Snow Mountain",
+  "good": true,
   "arc": [
-   0.364,
-   1.0667,
-   -0.045,
-   -0.1406
+   0.151,
+   0.1583,
+   0.0225,
+   -0.0563
   ],
   "crop": [
-   0.789,
+   0.0,
    0.5625
   ],
-  "score": 0.3643355952067809,
+  "score": 0.1509255270163218,
   "n": 15
  },
  {
-  "file": "File:Xishuangbanna, March 2000 01.jpg",
+  "file": "File:Xishuangbanna, March 2000 06.jpg",
   "w": 5184,
   "h": 3360,
   "licence": "CC BY-SA 4.0",
   "artist": "Calistemon",
   "desc": "Somewhere in Xishuangbanna Prefecture",
-  "query": "Xishuangbanna temple",
+  "query": "Xishuangbanna",
+  "good": false,
   "arc": [
-   0.331,
-   1.525,
-   0.045,
-   -0.1125
+   0.355,
+   1.4542,
+   -0.0675,
+   0.0844
   ],
   "crop": [
    0.9812,
    0.5625
   ],
-  "score": 0.33097920092669403,
+  "score": 0.35457301275296643,
   "n": 16
  },
  {
-  "file": "File:Jinghongcity.jpg",
-  "w": 5616,
-  "h": 3744,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Chlukoe",
-  "desc": "View fom the templearea over the City of Jinghong, Jinghong, Xishuangbanna, Yunnan, China.",
-  "query": "Xishuangbanna temple",
-  "arc": [
-   0.325,
-   0.6875,
-   0.0225,
-   0.0844
-  ],
-  "crop": [
-   0.4047,
-   0.5625
-  ],
-  "score": 0.32522096523603833,
-  "n": 17
- },
- {
-  "file": "File:西双版纳傣族园-曼听佛寺 2025-07-06.jpg",
+  "file": "File:Xishuangbanna Nationality Museum 3219.jpg",
   "w": 3024,
   "h": 4032,
   "licence": "CC BY-SA 4.0",
-  "artist": "Harald Groven",
-  "desc": "西双版纳傣族园-曼听佛寺",
-  "query": "Xishuangbanna temple",
+  "artist": "Cangminzho",
+  "desc": "Xishuangbanna Nationality Museum 大厅",
+  "query": "Xishuangbanna",
+  "good": false,
   "arc": [
-   0.322,
-   0.6417,
+   0.347,
+   0.1875,
    0.0225,
-   -0.1688
+   -0.1125
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3473150048937117,
+  "n": 17
+ },
+ {
+  "file": "File:Xishuangbanna Nanyao Yuan 20250810 131602.jpg",
+  "w": 4096,
+  "h": 3072,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Zhangzhugang",
+  "desc": "​景洪市·西双版纳南药园",
+  "query": "Xishuangbanna",
+  "good": false,
+  "arc": [
+   0.338,
+   0.3667,
+   0.0225,
+   -0.1125
+  ],
+  "crop": [
+   0.0865,
+   0.5625
+  ],
+  "score": 0.3383816328722161,
+  "n": 18
+ },
+ {
+  "file": "File:Xishuangbanna, March 2000 02.jpg",
+  "w": 5184,
+  "h": 3360,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Calistemon",
+  "desc": "The Mekong River somewhere in Xishuangbanna Prefecture",
+  "query": "Xishuangbanna",
+  "good": false,
+  "arc": [
+   0.338,
+   1.5167,
+   -0.0675,
+   -0.0563
+  ],
+  "crop": [
+   0.9812,
+   0.5625
+  ],
+  "score": 0.33830873090209396,
+  "n": 19
+ },
+ {
+  "file": "File:Jinghong Xishuangbanna Daizu Yuan 20250809 095812.jpg",
+  "w": 3072,
+  "h": 4096,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Zhangzhugang",
+  "desc": "​景洪市·西双版纳傣族园",
+  "query": "Xishuangbanna",
+  "good": false,
+  "arc": [
+   0.334,
+   0.6,
+   -0.0225,
+   -0.1406
   ],
   "crop": [
    0.1875,
    0.5625
   ],
-  "score": 0.3218664149572323,
-  "n": 18
- },
- {
-  "file": "File:Forest in Jade Dragon Snow Mountain.jpg",
-  "w": 3648,
-  "h": 2736,
-  "licence": "CC BY-SA 4.0",
-  "artist": "钉钉",
-  "desc": "Forest in Jade Dragon Snow Mountain",
-  "query": "Jade Dragon Snow Mountain",
-  "arc": [
-   0.32,
-   0.2292,
-   0.045,
-   -0.1406
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.32003170038972584,
-  "n": 19
- },
- {
-  "file": "File:Hani Rice Terraces (53696485640).jpg",
-  "w": 1709,
-  "h": 2560,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "The Honghe Hani Rice Terraces, situated in Yuanyang County of Honghe Prefecture in Yunnan, China, represent a system of rice-growing terraces built by the Hani ",
-  "query": "Yuanyang rice terraces",
-  "arc": [
-   0.314,
-   0.1292,
-   0.0675,
-   0.0844
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.31389673712191646,
+  "score": 0.3341883561247355,
   "n": 20
  },
  {
-  "file": "File:Jade Dragon Snow Mountain 20260221-10.jpg",
-  "w": 3072,
-  "h": 2841,
+  "file": "File:20260226 Lover's Beach, Lugu Lake Scenic Area, Yunnan 01.jpg",
+  "w": 5712,
+  "h": 4284,
   "licence": "CC BY-SA 4.0",
-  "artist": "ShuQizhe",
-  "desc": "玉龙雪山牦牛坪上的雪花寺",
-  "query": "Jade Dragon Snow Mountain",
+  "artist": "祝鱼贵",
+  "desc": "Lover's Beach, Lugu Lake Scenic Area, Yunnan",
+  "query": "Lugu Lake",
+  "good": false,
   "arc": [
-   0.299,
-   0.8958,
-   0.045,
-   -0.0281
+   0.27,
+   1.275,
+   -0.0225,
+   0.0844
   ],
   "crop": [
-   0.5188,
+   0.7708,
    0.5625
   ],
-  "score": 0.2987083536786435,
+  "score": 0.2702928624756925,
   "n": 21
  },
  {
-  "file": "File:Yuanyang red rice noodles (20210320083235).jpg",
-  "w": 4032,
-  "h": 2688,
+  "file": "File:20260226 Lover's Beach, Lugu Lake Scenic Area, Yunnan 07.jpg",
+  "w": 5712,
+  "h": 4284,
   "licence": "CC BY-SA 4.0",
-  "artist": "N509FZ",
-  "desc": "In the terraces, rice noodles are made from red rice.",
-  "query": "Yuanyang rice terraces",
+  "artist": "祝鱼贵",
+  "desc": "Lover's Beach, Lugu Lake Scenic Area, Yunnan",
+  "query": "Lugu Lake",
+  "good": false,
   "arc": [
-   0.256,
-   0.2667,
-   0.0225,
+   0.26,
+   1.2208,
+   -0.0675,
    0.1688
   ],
   "crop": [
-   0.0,
+   0.7708,
    0.5625
   ],
-  "score": 0.25648540064886016,
+  "score": 0.25988515350338703,
   "n": 22
- },
- {
-  "file": "File:1 yuanyang rice terrace laohuzhui 2012-2.jpg",
-  "w": 2978,
-  "h": 1999,
-  "licence": "CC BY-SA 3.0",
-  "artist": "1_yuanyang_rice_terrace_laohuzhui_2012.jpg: chensiyuan\nderivative work: Tomer T",
-  "desc": "yuanyang rice terrace yunnan china 2012 laohuzui sunset 元阳老虎嘴",
-  "query": "Yuanyang rice terraces",
-  "arc": [
-   0.24,
-   0.9917,
-   -0.0675,
-   -0.0563
-  ],
-  "crop": [
-   0.7307,
-   0.5625
-  ],
-  "score": 0.23999515085509332,
-  "n": 23
- },
- {
-  "file": "File:1 yuanyang rice terrace laohuzhui 2012.jpg",
-  "w": 6978,
-  "h": 4685,
-  "licence": "CC BY-SA 4.0",
-  "artist": "chensiyuan",
-  "desc": "yuanyang rice terrace yunnan china 2012 laohuzui sunset 元阳老虎嘴",
-  "query": "Yuanyang rice terraces",
-  "arc": [
-   0.24,
-   0.8917,
-   -0.0225,
-   0.0281
-  ],
-  "crop": [
-   0.6059,
-   0.5625
-  ],
-  "score": 0.2396684173188168,
-  "n": 24
  }
 ]

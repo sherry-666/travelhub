@@ -7,6 +7,7 @@
   "artist": "Rincewind42 from China",
   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
   "query": "Harbin ice sculpture",
+  "good": false,
   "arc": [
    0.52,
    1.1375,
@@ -21,111 +22,6 @@
   "n": 1
  },
  {
-  "file": "File:26928-Harbin (43689564915).jpg",
-  "w": 2164,
-  "h": 3000,
-  "licence": "CC BY 2.0",
-  "artist": "xiquinhosilva",
-  "desc": "26928-Harbin",
-  "query": "Songhua River Harbin",
-  "arc": [
-   0.514,
-   0.2792,
-   0.0,
-   0.0
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.5143224456093528,
-  "n": 2
- },
- {
-  "file": "File:Snow and Ice World festival in Harbin, China (3237677647).jpg",
-  "w": 3072,
-  "h": 2304,
-  "licence": "CC BY 2.0",
-  "artist": "Rincewind42 from China",
-  "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
-  "query": "Harbin snow",
-  "arc": [
-   0.474,
-   1.0708,
-   0.045,
-   -0.0563
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.4744718898426403,
-  "n": 3
- },
- {
-  "file": "File:201907 Harbin Central Street 07.jpg",
-  "w": 6000,
-  "h": 4000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Jonashtand",
-  "desc": "Harbin Central Street",
-  "query": "Harbin Central Street",
-  "arc": [
-   0.463,
-   0.9792,
-   -0.045,
-   0.0562
-  ],
-  "crop": [
-   0.6889,
-   0.5625
-  ],
-  "score": 0.46339156988895297,
-  "n": 4
- },
- {
-  "file": "File:201907 Harbin Central Street 08.jpg",
-  "w": 6000,
-  "h": 4000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Jonashtand",
-  "desc": "Harbin Central Street",
-  "query": "Harbin Central Street",
-  "arc": [
-   0.439,
-   0.1792,
-   0.0225,
-   -0.0844
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.4394432547224033,
-  "n": 5
- },
- {
-  "file": "File:Central Street, Harbin 22.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "EditQ",
-  "desc": "Central Street, Harbin",
-  "query": "Harbin Central Street",
-  "arc": [
-   0.433,
-   0.1125,
-   0.0,
-   -0.0844
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.4328889601996967,
-  "n": 6
- },
- {
   "file": "File:Snow and Ice World festival in Harbin, China (3237674939).jpg",
   "w": 2304,
   "h": 3072,
@@ -133,6 +29,7 @@
   "artist": "Rincewind42 from China",
   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
   "query": "Harbin snow",
+  "good": false,
   "arc": [
    0.423,
    0.0833,
@@ -144,112 +41,7 @@
    0.5625
   ],
   "score": 0.42298327763746313,
-  "n": 7
- },
- {
-  "file": "File:OntheSonhuariverinHarbin.JPG",
-  "w": 3008,
-  "h": 2000,
-  "licence": "Public domain",
-  "artist": "Jeromecole",
-  "desc": "This picture was taken on the Songhua river in October of 2009 in Harbin, China.",
-  "query": "Songhua River Harbin",
-  "arc": [
-   0.416,
-   0.6208,
-   0.0,
-   0.0
-  ],
-  "crop": [
-   0.3396,
-   0.5625
-  ],
-  "score": 0.415890135238697,
-  "n": 8
- },
- {
-  "file": "File:201906 Harbin Central Street at night 05.jpg",
-  "w": 6000,
-  "h": 4000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Jonashtand",
-  "desc": "Harbin Central Street at night",
-  "query": "Harbin Central Street",
-  "arc": [
-   0.409,
-   0.5792,
-   -0.0225,
-   0.0
-  ],
-  "crop": [
-   0.2979,
-   0.5625
-  ],
-  "score": 0.40945250461627913,
-  "n": 9
- },
- {
-  "file": "File:Central Street, Harbin 8.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "EditQ",
-  "desc": "Central Street, Harbin",
-  "query": "Harbin Central Street",
-  "arc": [
-   0.409,
-   0.3333,
-   0.0675,
-   0.0844
-  ],
-  "crop": [
-   0.0386,
-   0.5625
-  ],
-  "score": 0.4088490551168269,
-  "n": 10
- },
- {
-  "file": "File:Snow and Ice World festival in Harbin, China (3238514730).jpg",
-  "w": 2640,
-  "h": 1980,
-  "licence": "CC BY 2.0",
-  "artist": "Rincewind42 from China",
-  "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
-  "query": "Harbin snow",
-  "arc": [
-   0.393,
-   1.15,
-   -0.0675,
-   -0.0844
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.39289504386387863,
-  "n": 11
- },
- {
-  "file": "File:哈尔滨大剧院 落日从乌云中出现的一瞬.jpg",
-  "w": 3904,
-  "h": 2576,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Hehua",
-  "desc": "​落日从乌云中出现的一瞬，摄于哈尔滨大剧院",
-  "query": "Harbin Opera House",
-  "arc": [
-   0.38,
-   0.8583,
-   0.0675,
-   0.0
-  ],
-  "crop": [
-   0.5771,
-   0.5625
-  ],
-  "score": 0.3795874713303207,
-  "n": 12
+  "n": 2
  },
  {
   "file": "File:Snow steam train, Harbin International Ice and Snow Sculpture Festival (3238491084).jpg",
@@ -259,6 +51,7 @@
   "artist": "Rincewind42 from China",
   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
   "query": "Harbin ice sculpture",
+  "good": false,
   "arc": [
    0.361,
    0.9542,
@@ -270,7 +63,7 @@
    0.5625
   ],
   "score": 0.36061460321599786,
-  "n": 13
+  "n": 3
  },
  {
   "file": "File:Snow and Ice World festival in Harbin, China (3237641193).jpg",
@@ -279,7 +72,8 @@
   "licence": "CC BY 2.0",
   "artist": "Rincewind42 from China",
   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
-  "query": "Harbin ice sculpture",
+  "query": "Harbin snow",
+  "good": false,
   "arc": [
    0.355,
    0.4292,
@@ -291,7 +85,7 @@
    0.5625
   ],
   "score": 0.3546380034901879,
-  "n": 14
+  "n": 4
  },
  {
   "file": "File:Snow and Ice World festival in Harbin, China (3237673693).jpg",
@@ -301,6 +95,7 @@
   "artist": "Rincewind42 from China",
   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
   "query": "Harbin snow",
+  "good": false,
   "arc": [
    0.35,
    0.5292,
@@ -312,7 +107,7 @@
    0.5625
   ],
   "score": 0.34999184220126184,
-  "n": 15
+  "n": 5
  },
  {
   "file": "File:Snow and Ice World festival in Harbin, China (3238519740).jpg",
@@ -322,6 +117,7 @@
   "artist": "Rincewind42 from China",
   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
   "query": "Harbin snow",
+  "good": false,
   "arc": [
    0.345,
    0.4583,
@@ -333,7 +129,7 @@
    0.5625
   ],
   "score": 0.3451423845314361,
-  "n": 16
+  "n": 6
  },
  {
   "file": "File:Ice Snow World Harbin Beer.JPG",
@@ -343,6 +139,7 @@
   "artist": "Bertrouf",
   "desc": "Ice Snow World Harbin Beer",
   "query": "Harbin ice sculpture",
+  "good": false,
   "arc": [
    0.344,
    0.2875,
@@ -354,7 +151,7 @@
    0.5625
   ],
   "score": 0.3440567498857325,
-  "n": 17
+  "n": 7
  },
  {
   "file": "File:Finnish folk tales, Harbin International Ice and Snow Sculpture Festival (3238527390).jpg",
@@ -364,6 +161,7 @@
   "artist": "Rincewind42 from China",
   "desc": "This freeze made of snow (pardon the pun) tells of a famous folk tale from Finland. It's part of the Snow World exhibition on Sun Island in Harbin, Heilongjiang",
   "query": "Harbin ice sculpture",
+  "good": false,
   "arc": [
    0.343,
    1.1333,
@@ -375,7 +173,29 @@
    0.5625
   ],
   "score": 0.3429383255251042,
-  "n": 18
+  "n": 8
+ },
+ {
+  "file": "File:Snow and Ice World festival in Harbin, China (3238519038).jpg",
+  "w": 3072,
+  "h": 2304,
+  "licence": "CC BY 2.0",
+  "artist": "Rincewind42 from China",
+  "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+  "query": "Harbin ice sculpture",
+  "good": false,
+  "arc": [
+   0.34,
+   0.7958,
+   0.0225,
+   -0.0563
+  ],
+  "crop": [
+   0.5168,
+   0.5625
+  ],
+  "score": 0.34021250406901044,
+  "n": 9
  },
  {
   "file": "File:Songhua River in Harbin 2.jpg",
@@ -385,6 +205,7 @@
   "artist": "EditQ",
   "desc": "Songhua River in Harbin",
   "query": "Songhua River Harbin",
+  "good": false,
   "arc": [
    0.34,
    1.1417,
@@ -396,7 +217,7 @@
    0.5625
   ],
   "score": 0.33989571044584377,
-  "n": 19
+  "n": 10
  },
  {
   "file": "File:Songhua River Railway Bridge 1.jpg",
@@ -406,6 +227,7 @@
   "artist": "EditQ",
   "desc": "Songhua River Railway Bridge",
   "query": "Songhua River Harbin",
+  "good": false,
   "arc": [
    0.336,
    1.0208,
@@ -417,7 +239,73 @@
    0.5625
   ],
   "score": 0.3363551342771167,
-  "n": 20
+  "n": 11
+ },
+ {
+  "file": "File:Finnish folk tales, Harbin International Ice and Snow Sculpture Festival (3238485614).jpg",
+  "w": 3072,
+  "h": 2304,
+  "licence": "CC BY 2.0",
+  "artist": "Rincewind42 from China",
+  "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+  "query": "Harbin ice sculpture",
+  "good": false,
+  "arc": [
+   0.332,
+   0.3917,
+   0.045,
+   0.1688
+  ],
+  "crop": [
+   0.1074,
+   0.5625
+  ],
+  "score": 0.33161210626750803,
+  "n": 12
+ },
+ {
+  "file": "File:Snow and Ice World festival in Harbin, China (3237680627).jpg",
+  "w": 2640,
+  "h": 1980,
+  "licence": "CC BY 2.0",
+  "artist": "Rincewind42 from China",
+  "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+  "query": "Harbin snow",
+  "good": false,
+  "arc": [
+   0.331,
+   1.15,
+   -0.045,
+   0.1406
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.3308987058215327,
+  "n": 13
+ },
+ {
+  "file": "File:Snow and Ice World festival in Harbin, China (3237682457).jpg",
+  "w": 2640,
+  "h": 1980,
+  "licence": "CC BY 2.0",
+  "artist": "Rincewind42 from China",
+  "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+  "query": "Harbin snow",
+  "good": false,
+  "arc": [
+   0.327,
+   0.8417,
+   0.045,
+   -0.0844
+  ],
+  "crop": [
+   0.5664,
+   0.5625
+  ],
+  "score": 0.3268170878291131,
+  "n": 14
  },
  {
   "file": "File:抚远的冰雪时光.jpg",
@@ -427,6 +315,7 @@
   "artist": "HCCB3947",
   "desc": "Ice &amp; Snow Time Shop in Fuyuan",
   "query": "Snow Town Heilongjiang",
+  "good": false,
   "arc": [
    0.321,
    0.0917,
@@ -438,28 +327,7 @@
    0.5625
   ],
   "score": 0.3205205837885539,
-  "n": 21
- },
- {
-  "file": "File:Harbin Grand Theatre 1.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "EditQ",
-  "desc": "Harbin Grand Theatre",
-  "query": "Harbin Opera House",
-  "arc": [
-   0.318,
-   0.0167,
-   0.0675,
-   0.0844
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.3184127975013349,
-  "n": 22
+  "n": 15
  },
  {
   "file": "File:Songhua River in Harbin 3.jpg",
@@ -469,6 +337,7 @@
   "artist": "EditQ",
   "desc": "Songhua River in Harbin",
   "query": "Songhua River Harbin",
+  "good": false,
   "arc": [
    0.309,
    0.8667,
@@ -480,7 +349,73 @@
    0.5625
   ],
   "score": 0.3087970246742298,
-  "n": 23
+  "n": 16
+ },
+ {
+  "file": "File:Songhua Jiang.jpg",
+  "w": 4032,
+  "h": 3016,
+  "licence": "CC BY-SA 4.0",
+  "artist": "邻家的王子",
+  "desc": "​松花江（哈尔滨段）部分景色",
+  "query": "Songhua River Harbin",
+  "good": false,
+  "arc": [
+   0.307,
+   0.025,
+   -0.0225,
+   0.0562
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3071265571045153,
+  "n": 17
+ },
+ {
+  "file": "File:Songhua River in Harbin 4.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC0",
+  "artist": "EditQ",
+  "desc": "Songhua River in Harbin",
+  "query": "Songhua River Harbin",
+  "good": false,
+  "arc": [
+   0.305,
+   0.25,
+   -0.0225,
+   0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3053124322777702,
+  "n": 18
+ },
+ {
+  "file": "File:26942-Harbin (42595966380).jpg",
+  "w": 3000,
+  "h": 2000,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "26942-Harbin",
+  "query": "Songhua River Harbin",
+  "good": false,
+  "arc": [
+   0.271,
+   1.3375,
+   -0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.9375,
+   0.5625
+  ],
+  "score": 0.27059503576972266,
+  "n": 19
  },
  {
   "file": "File:Amur River between China and Russia (MODIS 2021-06-09).jpg",
@@ -490,6 +425,7 @@
   "artist": "MODIS Land Rapid Response Team, NASA GSFC",
   "desc": "The Amur River, also known as the Heilongjiang River, rises in Russia east of Lake Baikal as the Shika River flows into the Argun River. The tenth-longest river",
   "query": "Snow Town Heilongjiang",
+  "good": false,
   "arc": [
    0.213,
    1.0083,
@@ -501,6 +437,6 @@
    0.5625
   ],
   "score": 0.21300561629332504,
-  "n": 24
+  "n": 20
  }
 ]

@@ -1,234 +1,355 @@
 [
  {
-  "file": "File:Tsing Ma Bridge 20-02-2025.jpg",
-  "w": 8064,
-  "h": 6048,
+  "file": "File:Beilstein - Billensbach - Stocksberger Str. 14 - Werkstatt - Fenster mit Hopfenranken (1).jpg",
+  "w": 6136,
+  "h": 6212,
   "licence": "CC BY-SA 4.0",
-  "artist": "LN9267",
-  "desc": "​這張照片在巴士上拍攝。",
-  "query": "Tsing Ma Bridge",
+  "artist": "Roman Eisele",
+  "desc": "Window in a former joinery workshop in Billensbach, Beilstein, Württemberg, Germany. Hop has grown through another, broken window into the workshop and has drap",
+  "query": "International Commerce Centre",
+  "good": true,
   "arc": [
-   0.63,
-   0.0375,
+   0.745,
+   0.9417,
    0.0,
    0.0
   ],
   "crop": [
-   0.0,
+   0.425,
    0.5625
   ],
-  "score": 0.6296452034603466,
+  "score": 0.7448469013362735,
   "n": 1
  },
  {
-  "file": "File:Skyline Tower, Hong Kong.jpg",
-  "w": 3936,
-  "h": 5941,
+  "file": "File:Cape Town (ZA), Waterfront, Clock Tower, Detail -- 2024 -- 2911.jpg",
+  "w": 6459,
+  "h": 4306,
   "licence": "CC BY-SA 4.0",
-  "artist": "Exploringlife",
-  "desc": "Skyline Tower in Kowloon Bay, Hong Kong.",
-  "query": "Hong Kong skyline",
+  "artist": "Dietmar Rabich",
+  "desc": "Detail of the facade of the Clock Tower, Waterfront, Cape Town, Western Cape, South AfricaThe V&amp;A Waterfront in Cape Town was built in the 19th century as a",
+  "query": "Victoria Harbour",
+  "good": true,
   "arc": [
-   0.519,
-   0.175,
-   -0.045,
+   0.699,
+   0.625,
+   0.0,
    0.0
   ],
   "crop": [
-   0.0,
+   0.3438,
    0.5625
   ],
-  "score": 0.5194999586452138,
+  "score": 0.6989014761788505,
   "n": 2
  },
  {
-  "file": "File:United Dockyards and Tsing Ma Bridge.jpg",
-  "w": 2560,
-  "h": 1920,
-  "licence": "CC BY-SA 2.5",
-  "artist": "No machine-readable author provided. HenryLi assumed (based on copyright claims).",
-  "desc": "United Dockyards and Tsing Ma Bridge in Hong Kong\n\nPhotograph by en:User:HenryLi",
-  "query": "Tsing Ma Bridge",
+  "file": "File:International Commerce Centre skyscraper, in West Kowloon, Hong Kong (Ank Kumar) 08.jpg",
+  "w": 4712,
+  "h": 3141,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ank Kumar",
+  "desc": "International Commerce Centre skyscraper, in West Kowloon, Hong Kong",
+  "query": "International Commerce Centre",
+  "good": false,
   "arc": [
-   0.502,
-   1.1375,
+   0.749,
+   0.5292,
    0.0,
    -0.0281
   ],
   "crop": [
-   0.7708,
+   0.2479,
    0.5625
   ],
-  "score": 0.5021870629353958,
+  "score": 0.748951639641415,
   "n": 3
  },
  {
-  "file": "File:Hong Kong skyline in 2105 - Viewed from near the Victoria Harbour waterfront.jpg",
-  "w": 4731,
-  "h": 3242,
-  "licence": "CC0",
-  "artist": "Wiki.cullin",
-  "desc": "Key elements of this picture are Jardine House (far right), HSBC Main Building (center-left), Cheung Kong Center (far left), Mandarin Oriental, Hong Kong (cente",
-  "query": "Hong Kong skyline",
+  "file": "File:Shennanroad Zhuzilin Junction East2021.jpg",
+  "w": 4261,
+  "h": 2841,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Charlie fong",
+  "desc": "View of Shenzhen's skyline looking east along Shennan Avenue from the Zhutongling Overpass, with Donghai Business Plaza in the foreground.",
+  "query": "Shenzhen skyline",
+  "good": true,
   "arc": [
-   0.48,
-   1.0333,
+   0.481,
+   0.5708,
    0.0,
    0.0
   ],
   "crop": [
-   0.7521,
+   0.2896,
    0.5625
   ],
-  "score": 0.4800345804784205,
+  "score": 0.4811758092471532,
   "n": 4
  },
  {
-  "file": "File:Tsing Ma Bridge night view.jpg",
-  "w": 6240,
-  "h": 3512,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Smallpei",
-  "desc": "The night view of Tsing Ma Bridge taken from Ma Wan.",
-  "query": "Tsing Ma Bridge",
+  "file": "File:Kowloon Waterfront, Hong Kong, 2013-08-09, DD 03.jpg",
+  "w": 4269,
+  "h": 2992,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Diego Delso",
+  "desc": "Entrance to Kowloon Station within the Union Square project, West Kowloon, Hong Kong.",
+  "query": "Hong Kong tram street",
+  "good": true,
   "arc": [
-   0.461,
-   0.1042,
+   0.471,
+   0.2708,
+   0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.47083657902556586,
+  "n": 5
+ },
+ {
+  "file": "File:Commercial area of futian to east2020.jpg",
+  "w": 4644,
+  "h": 3096,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Charlie fong",
+  "desc": "The Futian CBD's skyline looking east from the west. The Ping'an Finance Center which is the tallest building at the background, the SEZ Dev Grp Golf Course at ",
+  "query": "Ping An Finance Centre",
+  "good": true,
+  "arc": [
+   0.468,
+   0.7042,
+   0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.4094,
+   0.5625
+  ],
+  "score": 0.46813281480368085,
+  "n": 6
+ },
+ {
+  "file": "File:International Commerce Centre skyscraper, in West Kowloon, Hong Kong (Ank Kumar) 07.jpg",
+  "w": 4628,
+  "h": 3085,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ank Kumar",
+  "desc": "International Commerce Centre skyscraper, in West Kowloon, Hong Kong",
+  "query": "International Commerce Centre",
+  "good": false,
+  "arc": [
+   0.716,
+   0.7708,
+   0.0,
+   -0.0281
+  ],
+  "crop": [
+   0.4896,
+   0.5625
+  ],
+  "score": 0.7157535727534976,
+  "n": 7
+ },
+ {
+  "file": "File:Tübingen - Altstadt - Stiftskirche - Sakristei - Gewölbe mit Marien-Schlussstein - Detail.jpg",
+  "w": 7780,
+  "h": 5215,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Roman Eisele",
+  "desc": "St. George’s Collegiate Church (Stiftskirche), Tübingen, Germany: boss in the Gothic vault of the chapel at the southeast corner of the church, showing Saint Ma",
+  "query": "International Commerce Centre",
+  "good": true,
+  "arc": [
+   0.452,
+   0.8083,
+   -0.0675,
+   -0.0563
+  ],
+  "crop": [
+   0.5473,
+   0.5625
+  ],
+  "score": 0.45203907688458767,
+  "n": 8
+ },
+ {
+  "file": "File:Schwaigern - Massenbach - Baumgruppe am Wilhelmstaler Bach bei Sonnenuntergang (1).jpg",
+  "w": 8140,
+  "h": 6012,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Roman Eisele",
+  "desc": "Schwaigern (Baden-Württemberg, Germany), district Massenbach: a small grove of trees at the Wilhelmstaler Bach south of the Stockach forest, view from the west ",
+  "query": "International Commerce Centre",
+  "good": true,
+  "arc": [
+   0.428,
+   0.7375,
    -0.0225,
+   0.0844
+  ],
+  "crop": [
+   0.4547,
+   0.5625
+  ],
+  "score": 0.42792216059449434,
+  "n": 9
+ },
+ {
+  "file": "File:Los Angeles (California, USA), South Olive Street -- 2012 -- 4847.jpg",
+  "w": 5184,
+  "h": 3456,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Dietmar Rabich",
+  "desc": "Fountain and amphitheater at California Plaza — on Bunker Hill in Downtown Los Angeles, California, USA",
+  "query": "International Commerce Centre",
+  "good": true,
+  "arc": [
+   0.42,
+   1.3917,
+   0.045,
+   -0.1406
+  ],
+  "crop": [
+   0.9375,
+   0.5625
+  ],
+  "score": 0.4200108004854871,
+  "n": 10
+ },
+ {
+  "file": "File:Vista del Puerto de Victoria desde Kowloon, Hong Kong, 2013-08-11, DD 15.JPG",
+  "w": 5275,
+  "h": 2689,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Diego Delso",
+  "desc": "View of the Victoria Harbour from Kowloon, Hong Kong",
+  "query": "Hong Kong skyline",
+  "good": true,
+  "arc": [
+   0.414,
+   0.9667,
+   -0.045,
+   0.0844
+  ],
+  "crop": [
+   0.6794,
+   0.5625
+  ],
+  "score": 0.41402481167347405,
+  "n": 11
+ },
+ {
+  "file": "File:Vista del Puerto de Victoria desde Kowloon, Hong Kong, 2013-08-11, DD 12.JPG",
+  "w": 3374,
+  "h": 4178,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Diego Delso",
+  "desc": "View of the Victoria Harbour from Kowloon, Hong Kong",
+  "query": "Hong Kong skyline",
+  "good": true,
+  "arc": [
+   0.409,
+   0.3833,
+   0.0225,
+   0.0562
+  ],
+  "crop": [
+   0.0998,
+   0.5625
+  ],
+  "score": 0.40909981763724124,
+  "n": 12
+ },
+ {
+  "file": "File:Fisherman's Wharf Park, Victoria, British Columbia 08.jpg",
+  "w": 4460,
+  "h": 3646,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Michal Klajban",
+  "desc": "A houseboat at Fisherman's Wharf Park, Victoria, British Columbia, Canada",
+  "query": "Victoria Harbour",
+  "good": true,
+  "arc": [
+   0.388,
+   0.25,
+   0.0225,
    0.0281
   ],
   "crop": [
    0.0,
    0.5625
   ],
-  "score": 0.46097957690556846,
-  "n": 5
+  "score": 0.38785449309653536,
+  "n": 13
  },
  {
-  "file": "File:Tsing Ma Bridge 14-04-2017.jpg",
-  "w": 3264,
-  "h": 2448,
+  "file": "File:Panorama of Hong Kong Harbour from The Peak dllu.jpg",
+  "w": 26001,
+  "h": 10329,
   "licence": "CC BY-SA 4.0",
-  "artist": "LN9267",
-  "desc": "This photo is taken in the bridge.",
-  "query": "Tsing Ma Bridge",
+  "artist": "Dllu",
+  "desc": "Panorama of Victoria Harbour from Peak Tower observation deck on Victoria Peak. Behind the scenes where this photo was taken.",
+  "query": "Victoria Harbour",
+  "good": true,
   "arc": [
-   0.45,
-   0.8792,
-   -0.0225,
-   0.0
+   0.36,
+   1.4917,
+   0.0225,
+   -0.0281
   ],
   "crop": [
-   0.5979,
+   1.2149,
    0.5625
   ],
-  "score": 0.45033773973390656,
-  "n": 6
+  "score": 0.3598145953762584,
+  "n": 14
  },
  {
-  "file": "File:Hong Kong night skylines (Hong Kong Island) 20170807-6.jpg",
-  "w": 5184,
-  "h": 3456,
+  "file": "File:Greater Victoria Harbour Authority, Victoria, British Columbia, Canada 19.jpg",
+  "w": 4708,
+  "h": 3575,
   "licence": "CC BY-SA 4.0",
-  "artist": "Suicasmo",
-  "desc": "Hong Kong night skylines (Hong Kong Island)",
-  "query": "Hong Kong skyline",
+  "artist": "Michal Klajban",
+  "desc": "Greater Victoria Harbour Authority, Victoria, British Columbia, Canada",
+  "query": "Victoria Harbour",
+  "good": true,
   "arc": [
-   0.433,
-   1.0083,
+   0.359,
+   1.1333,
+   0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.7542,
+   0.5625
+  ],
+  "score": 0.35908609067464803,
+  "n": 15
+ },
+ {
+  "file": "File:Ogden Point Harbour, Victoria, Canada 04.jpg",
+  "w": 4580,
+  "h": 2956,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Michal Klajban",
+  "desc": "Ogden Point Harbour before sunrise, Victoria, Canada",
+  "query": "Victoria Harbour",
+  "good": true,
+  "arc": [
+   0.352,
+   0.675,
    0.0,
    0.0
   ],
   "crop": [
-   0.7271,
+   0.3937,
    0.5625
   ],
-  "score": 0.433224972656795,
-  "n": 7
- },
- {
-  "file": "File:Hong Kong (26379549654).jpg",
-  "w": 4717,
-  "h": 3145,
-  "licence": "CC BY 2.0",
-  "artist": "Kārlis Dambrāns from Latvia",
-  "desc": "Hong Kong",
-  "query": "Hong Kong skyline",
-  "arc": [
-   0.393,
-   0.5625,
-   -0.0675,
-   0.1406
-  ],
-  "crop": [
-   0.2732,
-   0.5625
-  ],
-  "score": 0.39338837438202523,
-  "n": 8
- },
- {
-  "file": "File:Hong Kong night skylines (Hong Kong Island) 20170807-4.jpg",
-  "w": 5184,
-  "h": 3456,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Suicasmo",
-  "desc": "Hong Kong night skylines (Hong Kong Island)",
-  "query": "Hong Kong skyline",
-  "arc": [
-   0.379,
-   0.5,
-   0.0675,
-   0.0844
-  ],
-  "crop": [
-   0.2053,
-   0.5625
-  ],
-  "score": 0.37855145606127655,
-  "n": 9
- },
- {
-  "file": "File:Tsing ma bridge.jpg",
-  "w": 12865,
-  "h": 3014,
-  "licence": "CC BY 3.0",
-  "artist": "Tango Chan",
-  "desc": "Panorama of Tsing Ma Bridge",
-  "query": "Tsing Ma Bridge",
-  "arc": [
-   0.374,
-   1.8708,
-   0.0225,
-   -0.0844
-  ],
-  "crop": [
-   1.5911,
-   0.5625
-  ],
-  "score": 0.3738397290180256,
-  "n": 10
- },
- {
-  "file": "File:Victoria Harbour from Barker Road.jpg",
-  "w": 4160,
-  "h": 2340,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Sebastiandoe5",
-  "desc": "Victoria Harbour in Hong Kong, as seen from Barker Road.",
-  "query": "Victoria Harbour",
-  "arc": [
-   0.35,
-   0.6917,
-   0.045,
-   -0.0844
-  ],
-  "crop": [
-   0.4164,
-   0.5625
-  ],
-  "score": 0.3498666629001692,
-  "n": 11
+  "score": 0.35172862627289514,
+  "n": 16
  },
  {
   "file": "File:International Commerce Centre on Victoria Harbour.jpg",
@@ -238,6 +359,7 @@
   "artist": "Wilfredo Rodríguez (Wilfredor)",
   "desc": "Hong Kong Victoria Harbour. International Commerce Centre (ICC)",
   "query": "Victoria Harbour",
+  "good": true,
   "arc": [
    0.343,
    0.3625,
@@ -249,69 +371,204 @@
    0.5625
   ],
   "score": 0.34309476704308484,
-  "n": 12
+  "n": 17
  },
  {
-  "file": "File:Aqua Luna boat at Victoria Harbour, Hong Kong (Ank Kumar) 05.jpg",
-  "w": 6000,
-  "h": 4000,
+  "file": "File:The west panorama of Shenzhen2021.jpg",
+  "w": 6117,
+  "h": 2056,
   "licence": "CC BY-SA 4.0",
-  "artist": "Ank Kumar",
-  "desc": "Aqua Luna boat at Victoria Harbour, Hong Kong",
-  "query": "Victoria Harbour",
+  "artist": "Charlie fong",
+  "desc": "The west panorama of Shenzhen, Shennan road in the middle, Shenzhen river in the left, and Kowloon–Canton railway in the right.",
+  "query": "Shenzhen skyline",
+  "good": true,
   "arc": [
-   0.326,
-   0.7917,
-   0.0675,
-   0.0844
+   0.341,
+   1.6417,
+   -0.0225,
+   0.0281
   ],
   "crop": [
-   0.4969,
+   1.3559,
    0.5625
   ],
-  "score": 0.3264702676565616,
-  "n": 13
+  "score": 0.34108621231018205,
+  "n": 18
  },
  {
-  "file": "File:Hong Kong Harbour Night 2019-06-11.jpg",
-  "w": 10439,
-  "h": 4936,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Benh LIEU SONG (Flickr)",
-  "desc": "50 mpix panorama of Hong Kong's harbour and skyline, as seen from Victoria Peak on a rainy night of June 2019.",
-  "query": "Victoria Harbour",
+  "file": "File:Vista del Puerto de Victoria desde Kowloon, Hong Kong, 2013-08-11, DD 10.JPG",
+  "w": 5422,
+  "h": 2568,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Diego Delso",
+  "desc": "View of the Victoria Harbour from Kowloon, Hong Kong",
+  "query": "Hong Kong skyline",
+  "good": true,
   "arc": [
-   0.316,
-   1.3792,
-   0.0675,
+   0.312,
+   1.2417,
+   0.0225,
+   0.1688
+  ],
+  "crop": [
+   0.9597,
+   0.5625
+  ],
+  "score": 0.31220829138508094,
+  "n": 19
+ },
+ {
+  "file": "File:Hong Kong Skyline Panorama - Dec 2008.jpg",
+  "w": 24401,
+  "h": 4032,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Diliff",
+  "desc": "A 12 segment panoramic image of the Hong Kong skyline at dusk, with Christmas lighting in December 2008.",
+  "query": "Hong Kong skyline",
+  "good": true,
+  "arc": [
+   0.298,
+   4.8583,
+   0.0,
    -0.0563
   ],
   "crop": [
-   1.1182,
+   4.5771,
    0.5625
   ],
-  "score": 0.3161514383373839,
-  "n": 14
+  "score": 0.29815629901308,
+  "n": 20
  },
  {
-  "file": "File:Aqua Luna boat at Victoria Harbour, Hong Kong (Ank Kumar) 07.jpg",
-  "w": 4684,
-  "h": 3123,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ank Kumar",
-  "desc": "Aqua Luna boat at Victoria Harbour, Hong Kong",
-  "query": "Victoria Harbour",
+  "file": "File:Vista del Puerto de Victoria desde Kowloon, Hong Kong, 2013-08-11, DD 18.JPG",
+  "w": 5505,
+  "h": 2594,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Diego Delso",
+  "desc": "View of the Victoria Harbour from Kowloon, Hong Kong",
+  "query": "Hong Kong skyline",
+  "good": true,
   "arc": [
-   0.312,
-   0.9167,
+   0.294,
+   0.4292,
    0.045,
+   -0.0844
+  ],
+  "crop": [
+   0.1539,
+   0.5625
+  ],
+  "score": 0.2937601558960878,
+  "n": 21
+ },
+ {
+  "file": "File:Hong Kong Night Skyline non-HDR.jpg",
+  "w": 4670,
+  "h": 2000,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Base64",
+  "desc": "A 46 segment non-HDR panorama of the Hong Kong night skyline. Taken from Lugard Road at Victoria Peak.",
+  "query": "Hong Kong skyline",
+  "good": true,
+  "arc": [
+   0.289,
+   1.025,
+   0.045,
+   0.1125
+  ],
+  "crop": [
+   0.7392,
+   0.5625
+  ],
+  "score": 0.2885478378890397,
+  "n": 22
+ },
+ {
+  "file": "File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (35).jpg",
+  "w": 8192,
+  "h": 5464,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Dinkun Chen",
+  "desc": "TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE",
+  "query": "Shenzhen skyline",
+  "good": false,
+  "arc": [
+   0.513,
+   0.0958,
+   0.0225,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5126931673520572,
+  "n": 23
+ },
+ {
+  "file": "File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (17).jpg",
+  "w": 5464,
+  "h": 8192,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Dinkun Chen",
+  "desc": "TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE",
+  "query": "Shenzhen skyline",
+  "good": false,
+  "arc": [
+   0.431,
+   0.4917,
+   -0.0225,
    -0.0281
   ],
   "crop": [
-   0.6534,
+   0.1042,
    0.5625
   ],
-  "score": 0.3121060736767658,
-  "n": 15
+  "score": 0.4314357173649265,
+  "n": 24
+ },
+ {
+  "file": "File:Skyline in Shenzhen (20250327).jpg",
+  "w": 4608,
+  "h": 3456,
+  "licence": "CC0",
+  "artist": "Fumikas Sagisavas",
+  "desc": "Skyline in Shenzhen",
+  "query": "Shenzhen skyline",
+  "good": false,
+  "arc": [
+   0.383,
+   0.7333,
+   -0.0225,
+   0.0281
+  ],
+  "crop": [
+   0.4476,
+   0.5625
+  ],
+  "score": 0.3825289408365885,
+  "n": 25
+ },
+ {
+  "file": "File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (22).jpg",
+  "w": 5464,
+  "h": 8192,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Dinkun Chen",
+  "desc": "TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE",
+  "query": "Shenzhen skyline",
+  "good": false,
+  "arc": [
+   0.339,
+   0.3708,
+   0.045,
+   0.0844
+  ],
+  "crop": [
+   0.0836,
+   0.5625
+  ],
+  "score": 0.3388213713641291,
+  "n": 26
  }
 ]

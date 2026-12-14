@@ -1,234 +1,157 @@
 [
  {
-  "file": "File:Huanglong Sichuan China Doppelmayr-Ropeway-01.jpg",
-  "w": 3100,
-  "h": 2067,
-  "licence": "CC BY-SA 3.0",
-  "artist": "CEphoto, Uwe Aranas",
-  "desc": "Huanglong, Sichuan, China: Valley station of the Huanglong Scenic Area Ropeway, built by Austrian company Doppelmayr in 2006",
-  "query": "Huanglong Sichuan",
+  "file": "File:2005-10-09 girls at Daocheng County.jpg",
+  "w": 2835,
+  "h": 1985,
+  "licence": "CC BY-SA 2.0",
+  "artist": "xiangjun wang",
+  "desc": "girls at Daocheng County",
+  "query": "Daocheng",
+  "good": false,
   "arc": [
-   0.604,
-   0.6708,
-   -0.0225,
-   0.0844
+   0.488,
+   0.0583,
+   0.0,
+   0.0
   ],
   "crop": [
-   0.3881,
+   0.0,
    0.5625
   ],
-  "score": 0.6043121267061728,
+  "score": 0.4878246468382997,
   "n": 1
  },
  {
-  "file": "File:A6 2012-06-05 huanglong liuzusai - panoramio (8).jpg",
-  "w": 5184,
-  "h": 3456,
-  "licence": "CC BY 3.0",
-  "artist": "liuzusai刘祖赛",
-  "desc": "A6   2012/06/05  huanglong liuzusai",
-  "query": "Huanglong Sichuan",
+  "file": "File:Yade-kara-ffm002.jpg",
+  "w": 2043,
+  "h": 1954,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Dontworry",
+  "desc": "Yadé Kara at Frankfurt am Main (2008)",
+  "query": "Yading",
+  "good": false,
   "arc": [
-   0.602,
-   0.75,
-   0.0,
-   0.0
+   0.419,
+   0.7833,
+   0.0675,
+   -0.1125
   ],
   "crop": [
-   0.4688,
+   0.4833,
    0.5625
   ],
-  "score": 0.6015099969777193,
+  "score": 0.4190608050142016,
   "n": 2
  },
  {
-  "file": "File:Mirror Lake, Jiuzhaigou Valley 2.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "EditQ",
-  "desc": "Mirror Lake, Jiuzhaigou Valley",
-  "query": "Jiuzhaigou lake",
+  "file": "File:Jiuzhaigou Sichuan China Jiuzhaigou-Valley-02.jpg",
+  "w": 4272,
+  "h": 2848,
+  "licence": "CC BY-SA 3.0",
+  "artist": "CEphoto, Uwe Aranas",
+  "desc": "Jiuzhaigou, Sichuan, China: Waterfall in Jiuzhaigou Valley",
+  "query": "Jiuzhaigou waterfall",
+  "good": false,
   "arc": [
-   0.574,
-   0.375,
-   -0.045,
+   0.386,
+   1.1792,
+   0.0,
    0.0281
   ],
   "crop": [
-   0.0758,
+   0.8979,
    0.5625
   ],
-  "score": 0.5744738091122019,
+  "score": 0.3860718725305615,
   "n": 3
  },
  {
-  "file": "File:Huanglong China People-carrying-timbers-01.jpg",
-  "w": 2340,
-  "h": 3510,
-  "licence": "CC BY-SA 4.0",
-  "artist": "CEphoto, Uwe Aranas",
-  "desc": "Huanglong, Sichuan, China: Local workers, carrying timbers for walkwaysa at UNESCO World cultural heritage site",
-  "query": "Huanglong Sichuan",
+  "file": "File:傍河 2016 刘祖赛 - panoramio.jpg",
+  "w": 4288,
+  "h": 2848,
+  "licence": "CC BY 3.0",
+  "artist": "liuzusai刘祖赛",
+  "desc": "​傍河 2016 刘祖赛",
+  "query": "Daocheng",
+  "good": false,
   "arc": [
-   0.571,
-   0.3333,
-   0.045,
-   0.0281
+   0.376,
+   0.25,
+   0.0225,
+   -0.0844
   ],
   "crop": [
-   0.0341,
+   0.0,
    0.5625
   ],
-  "score": 0.5714998597448523,
+  "score": 0.3757157728269503,
   "n": 4
  },
  {
-  "file": "File:Mirror Lake, Jiuzhaigou Valley 1.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "EditQ",
-  "desc": "​Mirror Lake, Jiuzhaigou Valley",
-  "query": "Jiuzhaigou lake",
+  "file": "File:Yade-kara-ffm001.jpg",
+  "w": 1900,
+  "h": 2028,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Dontworry",
+  "desc": "Yadé Kara at Frankfurt am Main (2008)",
+  "query": "Yading",
+  "good": false,
   "arc": [
-   0.559,
-   0.1292,
-   -0.0225,
-   0.0
+   0.374,
+   0.6375,
+   0.0675,
+   -0.0844
   ],
   "crop": [
-   0.0,
+   0.3698,
    0.5625
   ],
-  "score": 0.5590325826174253,
+  "score": 0.3737233300487717,
   "n": 5
  },
  {
-  "file": "File:Huanglong Sichuan Tourist-Cabin-02.jpg",
-  "w": 3615,
-  "h": 2524,
-  "licence": "CC BY-SA 3.0",
-  "artist": "CEphoto, Uwe Aranas",
-  "desc": "Huanglong, Sichuan, China: Information board outside of a tourist resting cabin at an altitude of 4000 m for tourists, offering free oxygen. The oxygen supply i",
-  "query": "Huanglong Sichuan",
+  "file": "File:Shuzheng Waterfall 20260511-1.jpg",
+  "w": 5184,
+  "h": 3456,
+  "licence": "CC0",
+  "artist": "Suicasmo",
+  "desc": "Shuzheng Waterfall",
+  "query": "Jiuzhaigou waterfall",
+  "good": false,
   "arc": [
-   0.533,
-   0.0167,
-   0.0,
-   0.0
+   0.373,
+   1.1667,
+   -0.045,
+   -0.0281
   ],
   "crop": [
-   0.0,
+   0.9034,
    0.5625
   ],
-  "score": 0.533019393450254,
+  "score": 0.3731948261717698,
   "n": 6
  },
  {
-  "file": "File:A6 2012-06-05 huanglong liuzusai - panoramio (9).jpg",
-  "w": 5184,
-  "h": 3456,
+  "file": "File:亚丁冲古寺 - Chonggu Temple - 2012.10 - panoramio.jpg",
+  "w": 4032,
+  "h": 3024,
   "licence": "CC BY 3.0",
-  "artist": "liuzusai刘祖赛",
-  "desc": "A6   2012/06/05  huanglong liuzusai",
-  "query": "Huanglong Sichuan",
+  "artist": "rheins",
+  "desc": "亚丁冲古寺 - Chonggu Temple - 2012.10",
+  "query": "Chonggu Temple",
+  "good": false,
   "arc": [
-   0.454,
-   0.7417,
-   0.0,
-   0.0281
-  ],
-  "crop": [
-   0.4604,
-   0.5625
-  ],
-  "score": 0.45373254524164897,
-  "n": 7
- },
- {
-  "file": "File:Mirror Lake, Jiuzhaigou Valley 3.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "EditQ",
-  "desc": "Mirror Lake, Jiuzhaigou Valley",
-  "query": "Jiuzhaigou lake",
-  "arc": [
-   0.438,
-   1.1125,
-   0.0225,
-   0.1688
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.4381808277654958,
-  "n": 8
- },
- {
-  "file": "File:Jiuzhaigou Sichuan China Panda-Lake-03.jpg",
-  "w": 4211,
-  "h": 2807,
-  "licence": "CC BY-SA 3.0",
-  "artist": "CEphoto, Uwe Aranas",
-  "desc": "Jiuzhaigou Valley, Sichuan, China: Panda Lake",
-  "query": "Jiuzhaigou lake",
-  "arc": [
-   0.432,
-   1.1542,
-   0.045,
-   -0.0563
-  ],
-  "crop": [
-   0.8819,
-   0.5625
-  ],
-  "score": 0.43220114888566913,
-  "n": 9
- },
- {
-  "file": "File:Banji Feng 2014.jpg",
-  "w": 4208,
-  "h": 2368,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Hemind",
-  "desc": "Members of Shanghai Jiao Tong University Outdoor Association summit the Banji feng (5,430 m} in the Qionglai Mountains, Sichuan Province, China. In the backgrou",
-  "query": "Mount Siguniang valley",
-  "arc": [
-   0.389,
-   0.1833,
+   0.372,
+   0.2333,
    -0.0675,
-   0.1125
+   -0.0844
   ],
   "crop": [
    0.0,
    0.5625
   ],
-  "score": 0.38897749578410934,
-  "n": 10
- },
- {
-  "file": "File:九寨溝-蘆葦海 Jiuzhaigou Reed Lake.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 2.0",
-  "artist": "Culantor Lin",
-  "desc": "Jiuzhaigou Reed Lake",
-  "query": "Jiuzhaigou lake",
-  "arc": [
-   0.378,
-   0.9333,
-   -0.045,
-   0.0844
-  ],
-  "crop": [
-   0.6461,
-   0.5625
-  ],
-  "score": 0.3777653060176156,
-  "n": 11
+  "score": 0.3723318480051957,
+  "n": 7
  },
  {
   "file": "File:Seda Banner.jpg",
@@ -237,7 +160,8 @@
   "licence": "CC BY-SA 3.0",
   "artist": "Chensiyuan",
   "desc": "seda sertar garze tibetan autonomous prefecture sichuan larung gar buddhist institute jigme phuntsok china 2013",
-  "query": "Seda Larung Gar",
+  "query": "Larung Gar",
+  "good": false,
   "arc": [
    0.361,
    5.6042,
@@ -249,7 +173,161 @@
    0.5625
   ],
   "score": 0.3614424333040849,
+  "n": 8
+ },
+ {
+  "file": "File:马护 亚丁 Yading trek guide.jpg",
+  "w": 5055,
+  "h": 5056,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Michael Woodhead",
+  "desc": "Yading trek guide",
+  "query": "Yading",
+  "good": false,
+  "arc": [
+   0.357,
+   0.5125,
+   0.045,
+   -0.1688
+  ],
+  "crop": [
+   0.2342,
+   0.5625
+  ],
+  "score": 0.35665922592599675,
+  "n": 9
+ },
+ {
+  "file": "File:Kangding Centre.jpg",
+  "w": 2560,
+  "h": 1920,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Franco Guazzi (myself)",
+  "desc": "Via principale di Kangding",
+  "query": "Kangding",
+  "good": false,
+  "arc": [
+   0.352,
+   1.2708,
+   0.045,
+   -0.0563
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.35245827635129295,
+  "n": 10
+ },
+ {
+  "file": "File:可爱的花鼠Q30023595.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Jiang Jianhua",
+  "desc": "Q30023595：The way from Chonggu Temple to Pearl Sea climbing the hillside through a pine forest, accidentally discovered a few of chipmunks jump down the tree pi",
+  "query": "Chonggu Temple",
+  "good": false,
+  "arc": [
+   0.347,
+   0.9583,
+   -0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.6906,
+   0.5625
+  ],
+  "score": 0.3472557280744825,
+  "n": 11
+ },
+ {
+  "file": "File:九寨溝-樹正瀑布 Jiuzhaigou Shuzheng Waterfall.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Culantor Lin",
+  "desc": "Jiuzhaigou Shuzheng Waterfall",
+  "query": "Jiuzhaigou waterfall",
+  "good": false,
+  "arc": [
+   0.342,
+   0.825,
+   -0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.5302,
+   0.5625
+  ],
+  "score": 0.34181084154875246,
   "n": 12
+ },
+ {
+  "file": "File:Chonggu Temple (48074094833).jpg",
+  "w": 3138,
+  "h": 3138,
+  "licence": "CC BY 2.0",
+  "artist": "marroyo12",
+  "desc": "Yading, China",
+  "query": "Chonggu Temple",
+  "good": false,
+  "arc": [
+   0.333,
+   0.4625,
+   0.045,
+   0.0562
+  ],
+  "crop": [
+   0.1723,
+   0.5625
+  ],
+  "score": 0.3334885186318195,
+  "n": 13
+ },
+ {
+  "file": "File:马护 亚丁 Yading trek guide - 28275238900.jpg",
+  "w": 4983,
+  "h": 5047,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Michael Woodhead",
+  "desc": "Yading trek guide",
+  "query": "Yading",
+  "good": false,
+  "arc": [
+   0.331,
+   0.2917,
+   0.0675,
+   -0.0563
+  ],
+  "crop": [
+   0.0307,
+   0.5625
+  ],
+  "score": 0.33125422795613607,
+  "n": 14
+ },
+ {
+  "file": "File:Panda Falls - Jiuzhaigou valley.JPG",
+  "w": 2730,
+  "h": 2694,
+  "licence": "CC BY-SA 1.0",
+  "artist": "Victor J Davies",
+  "desc": "Panda Falls. Photograph of the top falls from Panda lake in Jiuzhaigou ( Nine village valley )- Sechuan - China, Jiuzhaigou.",
+  "query": "Jiuzhaigou waterfall",
+  "good": false,
+  "arc": [
+   0.327,
+   0.5,
+   0.0,
+   0.1688
+  ],
+  "crop": [
+   0.2188,
+   0.5625
+  ],
+  "score": 0.32698720654883945,
+  "n": 15
  },
  {
   "file": "File:Monastery detail, from- 1 Seda facing south (cropped).jpg",
@@ -258,7 +336,8 @@
   "licence": "CC BY-SA 3.0",
   "artist": "Chensiyuan",
   "desc": "seda sertar garze tibetan autonomous prefecture sichuan larung gar buddhist institute jigme phuntsok china 2013",
-  "query": "Seda Larung Gar",
+  "query": "Larung Gar",
+  "good": false,
   "arc": [
    0.325,
    0.6958,
@@ -270,7 +349,139 @@
    0.5625
   ],
   "score": 0.32516945492137567,
-  "n": 13
+  "n": 16
+ },
+ {
+  "file": "File:Nuorilang-Waterfall.jpg",
+  "w": 3488,
+  "h": 2616,
+  "licence": "CC BY-SA 3.0",
+  "artist": "AlexHe34",
+  "desc": "Nuorilang Waterfall in Jiuzhaigou Valley",
+  "query": "Jiuzhaigou waterfall",
+  "good": false,
+  "arc": [
+   0.323,
+   0.6042,
+   0.0675,
+   0.1125
+  ],
+  "crop": [
+   0.3128,
+   0.5625
+  ],
+  "score": 0.3228131207552823,
+  "n": 17
+ },
+ {
+  "file": "File:亚丁景区出口 - Exit of Yading Scenic Area - 2012.10 - panoramio.jpg",
+  "w": 3200,
+  "h": 2400,
+  "licence": "CC BY 3.0",
+  "artist": "rheins",
+  "desc": "亚丁景区出口 - Exit of Yading Scenic Area - 2012.10",
+  "query": "Yading",
+  "good": false,
+  "arc": [
+   0.321,
+   0.05,
+   0.0225,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.32118965607958955,
+  "n": 18
+ },
+ {
+  "file": "File:The city of Kangding .jpeg",
+  "w": 3024,
+  "h": 4032,
+  "licence": "CC BY-SA 4.0",
+  "artist": "来斤小仓鼠吧",
+  "desc": "康定城的日与夜",
+  "query": "Kangding",
+  "good": false,
+  "arc": [
+   0.315,
+   0.1792,
+   0.0,
+   0.1125
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.31528114653252937,
+  "n": 19
+ },
+ {
+  "file": "File:Jingang Monastery 2014 01.jpg",
+  "w": 4898,
+  "h": 3265,
+  "licence": "CC0",
+  "artist": "GentlyDappledLight",
+  "desc": "Jingang Monastery, a Tibetan monastery in Kangding, Sichuan, China. Photo taken in 2014.",
+  "query": "Kangding",
+  "good": false,
+  "arc": [
+   0.314,
+   1.3417,
+   0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.9375,
+   0.5625
+  ],
+  "score": 0.31425622666811015,
+  "n": 20
+ },
+ {
+  "file": "File:Premios Goya 2026 - Kangding Ray.jpg",
+  "w": 3523,
+  "h": 5284,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Pedro J Pacheco",
+  "desc": "Kangding Ray at Red Carpet of Goya Awards 2026 in Barcelona",
+  "query": "Kangding",
+  "good": false,
+  "arc": [
+   0.312,
+   0.3208,
+   0.0225,
+   0.0844
+  ],
+  "crop": [
+   0.0381,
+   0.5625
+  ],
+  "score": 0.3120517615567554,
+  "n": 21
+ },
+ {
+  "file": "File:马护 亚丁 Yading trek guide - 28559176155.jpg",
+  "w": 4983,
+  "h": 5064,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Michael Woodhead",
+  "desc": "Yading trek guide",
+  "query": "Yading",
+  "good": false,
+  "arc": [
+   0.309,
+   0.75,
+   -0.0225,
+   -0.0844
+  ],
+  "crop": [
+   0.4208,
+   0.5625
+  ],
+  "score": 0.3091160022206121,
+  "n": 22
  },
  {
   "file": "File:Seda facing east 1293.jpg",
@@ -279,7 +490,8 @@
   "licence": "CC BY-SA 3.0",
   "artist": "Chensiyuan",
   "desc": "seda sertar garze tibetan autonomous prefecture sichuan larung gar buddhist institute jigme phuntsok china 2013",
-  "query": "Seda Larung Gar",
+  "query": "Larung Gar",
+  "good": false,
   "arc": [
    0.309,
    2.7167,
@@ -291,28 +503,117 @@
    0.5625
   ],
   "score": 0.3089917197630003,
-  "n": 14
+  "n": 23
  },
  {
-  "file": "File:四姑娘山双桥沟.jpg",
-  "w": 4608,
-  "h": 3456,
+  "file": "File:1 jiuzhaigou zhen zhu ta pu bu pearl shoal 2023.jpg",
+  "w": 10627,
+  "h": 7209,
   "licence": "CC BY-SA 4.0",
-  "artist": "Polyphys",
-  "desc": "Shuangqiao Valley in Mount Siguniang",
-  "query": "Mount Siguniang valley",
+  "artist": "Chensiyuan",
+  "desc": "Pearl Shoal Falls in Jiuzhaigou, Sichuan",
+  "query": "Jiuzhaigou waterfall",
+  "good": false,
   "arc": [
-   0.283,
-   0.3667,
-   0.0225,
-   0.0844
+   0.3,
+   0.6542,
+   0.0,
+   0.1406
   ],
   "crop": [
-   0.0839,
+   0.3729,
    0.5625
   ],
-  "score": 0.28269889950752264,
-  "n": 15
+  "score": 0.30034806008462783,
+  "n": 24
+ },
+ {
+  "file": "File:稻城雪山广场 - Snow Mountains Square - 2012.10 - panoramio.jpg",
+  "w": 2564,
+  "h": 1923,
+  "licence": "CC BY 3.0",
+  "artist": "rheins",
+  "desc": "Snow Mountains Square - 2012.10",
+  "query": "Daocheng",
+  "good": false,
+  "arc": [
+   0.298,
+   0.05,
+   -0.0225,
+   -0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.29820384988279064,
+  "n": 25
+ },
+ {
+  "file": "File:康定城 - Kangding County - 2012.10 - panoramio.jpg",
+  "w": 3002,
+  "h": 2252,
+  "licence": "CC BY 3.0",
+  "artist": "rheins",
+  "desc": "康定城 - Kangding County - 2012.10",
+  "query": "Kangding",
+  "good": false,
+  "arc": [
+   0.295,
+   0.7292,
+   -0.045,
+   0.1406
+  ],
+  "crop": [
+   0.4443,
+   0.5625
+  ],
+  "score": 0.2954840088238964,
+  "n": 26
+ },
+ {
+  "file": "File:Chonggu Temple (48074050216).jpg",
+  "w": 3314,
+  "h": 3314,
+  "licence": "CC BY 2.0",
+  "artist": "marroyo12",
+  "desc": "Yading, China",
+  "query": "Chonggu Temple",
+  "good": false,
+  "arc": [
+   0.288,
+   0.0542,
+   0.0225,
+   -0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.288490285334133,
+  "n": 27
+ },
+ {
+  "file": "File:Premios Goya 2026 - Kangding Ray-2.jpg",
+  "w": 3816,
+  "h": 5724,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Pedro J Pacheco",
+  "desc": "Kangding Ray at Red Carpet of Goya Awards 2026 in Barcelona",
+  "query": "Kangding",
+  "good": false,
+  "arc": [
+   0.266,
+   0.2667,
+   0.045,
+   0.0562
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.266371635054097,
+  "n": 28
  },
  {
   "file": "File:Seda facing west 8856.jpg",
@@ -321,7 +622,8 @@
   "licence": "CC BY-SA 3.0",
   "artist": "Chensiyuan",
   "desc": "seda sertar garze tibetan autonomous prefecture sichuan larung gar buddhist institute jigme phuntsok china 2013",
-  "query": "Seda Larung Gar",
+  "query": "Larung Gar",
+  "good": false,
   "arc": [
    0.266,
    0.0458,
@@ -333,7 +635,51 @@
    0.5625
   ],
   "score": 0.2662355207003556,
-  "n": 16
+  "n": 29
+ },
+ {
+  "file": "File:山坡上的民居 - Houses on the Slope - 2012.10 - panoramio.jpg",
+  "w": 3148,
+  "h": 2361,
+  "licence": "CC BY 3.0",
+  "artist": "rheins",
+  "desc": "山坡上的民居 - Houses on the Slope - 2012.10",
+  "query": "Daocheng",
+  "good": false,
+  "arc": [
+   0.262,
+   0.95,
+   0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.6676,
+   0.5625
+  ],
+  "score": 0.26189233149800983,
+  "n": 30
+ },
+ {
+  "file": "File:Larung Gar (Setta, Sedda), Sichuan (22106949845).jpg",
+  "w": 5472,
+  "h": 3648,
+  "licence": "CC BY 2.0",
+  "artist": "Valerian Guillot",
+  "desc": "Larung Gar, a Tibetan city dedicated to buddhist study, located at the border with Tibet, at 4000m altitude.",
+  "query": "Larung Gar",
+  "good": false,
+  "arc": [
+   0.26,
+   0.3667,
+   0.045,
+   -0.0563
+  ],
+  "crop": [
+   0.0944,
+   0.5625
+  ],
+  "score": 0.2601287294517864,
+  "n": 31
  },
  {
   "file": "File:1 Seda facing south.jpg",
@@ -342,7 +688,8 @@
   "licence": "CC BY-SA 3.0",
   "artist": "Chensiyuan",
   "desc": "seda sertar garze tibetan autonomous prefecture sichuan larung gar buddhist institute jigme phuntsok china 2013",
-  "query": "Seda Larung Gar",
+  "query": "Larung Gar",
+  "good": false,
   "arc": [
    0.255,
    2.0042,
@@ -354,27 +701,50 @@
    0.5625
   ],
   "score": 0.2549012398177928,
-  "n": 17
+  "n": 32
  },
  {
-  "file": "File:阿坝藏族羌族自治州.jpg",
-  "w": 5860,
-  "h": 2398,
-  "licence": "CC BY-SA 4.0",
-  "artist": "FrozenNeptune",
-  "desc": "​去四姑娘山路上",
-  "query": "Mount Siguniang valley",
+  "file": "File:藏拉河 - Zangla River - 2012.10 - panoramio.jpg",
+  "w": 3200,
+  "h": 2400,
+  "licence": "CC BY 3.0",
+  "artist": "rheins",
+  "desc": "藏拉河 - Zangla River - 2012.10",
+  "query": "Daocheng",
+  "good": false,
   "arc": [
-   0.207,
-   0.1458,
-   -0.0675,
+   0.25,
+   0.8458,
+   0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.5511,
+   0.5625
+  ],
+  "score": 0.25038897526728643,
+  "n": 33
+ },
+ {
+  "file": "File:傍河河谷 - Banghe River Valley - 2012.10 - panoramio.jpg",
+  "w": 3200,
+  "h": 2400,
+  "licence": "CC BY 3.0",
+  "artist": "rheins",
+  "desc": "傍河河谷 - Banghe River Valley - 2012.10",
+  "query": "Daocheng",
+  "good": false,
+  "arc": [
+   0.242,
+   0.6042,
+   -0.045,
    -0.0844
   ],
   "crop": [
-   0.0,
+   0.3289,
    0.5625
   ],
-  "score": 0.20666920403381445,
-  "n": 18
+  "score": 0.24227823529924666,
+  "n": 34
  }
 ]

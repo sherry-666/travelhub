@@ -1,129 +1,47 @@
 [
  {
-  "file": "File:Daily tourist volume and weather sign at Summer Palace, Beijing.jpg",
-  "w": 3510,
-  "h": 2940,
-  "licence": "CC BY-SA 3.0",
-  "artist": "Daniel Case",
-  "desc": "Sign at eastern entrance to the Summer Palace, Beijing, giving daily weather and tourist volume information.",
+  "file": "File:Peking Sommerpalast Longevity Hill Treppe-20071020-RM-100745.jpg",
+  "w": 2736,
+  "h": 3648,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ermell",
+  "desc": "View from the grand staircase on Longevity Hill in the new Summer Palace in Beijing",
   "query": "Summer Palace Beijing",
+  "good": true,
   "arc": [
-   0.65,
-   0.1667,
+   0.488,
+   0.7208,
    0.0,
-   0.0
+   0.0562
   ],
   "crop": [
-   0.0,
+   0.1875,
    0.5625
   ],
-  "score": 0.6497311892447534,
+  "score": 0.48831574104048986,
   "n": 1
  },
  {
-  "file": "File:Seventeen-Arch Bridge.JPG",
-  "w": 3072,
-  "h": 2304,
-  "licence": "Public domain",
-  "artist": "Herenthere",
-  "desc": "The Seventeen-Arch Bridge, located at the Summer Palace in Beijing, China.",
-  "query": "Seventeen-Arch Bridge",
+  "file": "File:Peking Sommerpalast Tempel Tür-20071020-RM-084005.jpg",
+  "w": 2103,
+  "h": 3648,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ermell",
+  "desc": "Entrance to a temple in the Summer Palace in Beijing",
+  "query": "Summer Palace Beijing",
+  "good": true,
   "arc": [
-   0.561,
-   1.3083,
+   0.481,
+   0.5292,
    0.0225,
-   0.0
+   -0.0281
   ],
   "crop": [
-   0.7708,
+   0.0146,
    0.5625
   ],
-  "score": 0.561487169389601,
+  "score": 0.4808610281128905,
   "n": 2
- },
- {
-  "file": "File:Great Wall of China at Mutianyu in November 2016 13.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Another Believer",
-  "desc": "Great Wall of China at Mutianyu in November 2016",
-  "query": "Mutianyu Great Wall",
-  "arc": [
-   0.529,
-   1.1625,
-   -0.045,
-   0.0844
-  ],
-  "crop": [
-   0.7708,
-   0.5625
-  ],
-  "score": 0.5288418469490943,
-  "n": 3
- },
- {
-  "file": "File:颐和园 - Guide to the Summer Palace (7944149804).jpg",
-  "w": 4434,
-  "h": 2956,
-  "licence": "CC BY-SA 2.0",
-  "artist": "Nikolaj Potanin from Russia",
-  "desc": "颐和园 - Guide to the Summer Palace",
-  "query": "Summer Palace Beijing",
-  "arc": [
-   0.521,
-   0.4333,
-   0.0,
-   0.0
-  ],
-  "crop": [
-   0.1521,
-   0.5625
-  ],
-  "score": 0.5207813064773362,
-  "n": 4
- },
- {
-  "file": "File:Crowd control notice at Seventeen Arch Bridge (20201221162929).jpg",
-  "w": 3827,
-  "h": 2551,
-  "licence": "CC BY-SA 4.0",
-  "artist": "N509FZ",
-  "desc": "The bridge and Nanhu Island can be overloaded around winter solstice.",
-  "query": "Seventeen-Arch Bridge",
-  "arc": [
-   0.49,
-   0.4458,
-   0.0225,
-   0.0
-  ],
-  "crop": [
-   0.1646,
-   0.5625
-  ],
-  "score": 0.4896217096935619,
-  "n": 5
- },
- {
-  "file": "File:Official inscription stone of Summer Palace in Beijing.jpg",
-  "w": 2816,
-  "h": 2112,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Dquai",
-  "desc": "​頤和園官方立碑。",
-  "query": "Summer Palace Beijing",
-  "arc": [
-   0.483,
-   0.9417,
-   0.0,
-   0.0
-  ],
-  "crop": [
-   0.6604,
-   0.5625
-  ],
-  "score": 0.4831345158737975,
-  "n": 6
  },
  {
   "file": "File:Beijing China Summer-Palace-01.jpg",
@@ -133,6 +51,7 @@
   "artist": "CEphoto, Uwe Aranas",
   "desc": "Beijing, China: A door at the Boathouses for Imperial Pleasure Barges",
   "query": "Summer Palace Beijing",
+  "good": true,
   "arc": [
    0.479,
    0.2167,
@@ -144,69 +63,160 @@
    0.5625
   ],
   "score": 0.47854605259059313,
+  "n": 3
+ },
+ {
+  "file": "File:Peking Sommerpalast Zhuanlunzang Pavillon-20071020-RM-100802.jpg",
+  "w": 3063,
+  "h": 2297,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ermell",
+  "desc": "Zhuanlunzang Pavilion in the new Summer Palace in Beijing",
+  "query": "Summer Palace Beijing",
+  "good": true,
+  "arc": [
+   0.458,
+   0.7667,
+   0.0,
+   0.0281
+  ],
+  "crop": [
+   0.4854,
+   0.5625
+  ],
+  "score": 0.45830200492561635,
+  "n": 4
+ },
+ {
+  "file": "File:Peking Sommerpalast Suzhou Street-20071020-RM-104850.jpg",
+  "w": 2736,
+  "h": 3648,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ermell",
+  "desc": "Building on Suzhou Street in the new Summer Palace in Beijing",
+  "query": "Summer Palace Beijing",
+  "good": true,
+  "arc": [
+   0.437,
+   0.6667,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.43749138101354823,
+  "n": 5
+ },
+ {
+  "file": "File:Daily tourist volume and weather sign at Summer Palace, Beijing.jpg",
+  "w": 3510,
+  "h": 2940,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Daniel Case",
+  "desc": "Sign at eastern entrance to the Summer Palace, Beijing, giving daily weather and tourist volume information.",
+  "query": "Summer Palace Beijing",
+  "good": false,
+  "arc": [
+   0.65,
+   0.1667,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.6497311892447534,
+  "n": 6
+ },
+ {
+  "file": "File:Much chiński 2010.JPG",
+  "w": 3008,
+  "h": 2000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Marcin Białek",
+  "desc": "Watch tower in Great Wall of China.",
+  "query": "Mutianyu Great Wall",
+  "good": true,
+  "arc": [
+   0.298,
+   0.65,
+   0.045,
+   -0.0563
+  ],
+  "crop": [
+   0.3777,
+   0.5625
+  ],
+  "score": 0.29798121127215305,
   "n": 7
  },
  {
-  "file": "File:Tianjin Eye 20160514.jpg",
-  "w": 4160,
-  "h": 3120,
+  "file": "File:South-eastern corner tower of the Forbidden City.jpg",
+  "w": 2671,
+  "h": 4000,
   "licence": "CC BY-SA 4.0",
-  "artist": "JULIANISME",
-  "desc": "​天津之眼，摄于2016年5月14日",
-  "query": "Tianjin Eye",
+  "artist": "EditQ",
+  "desc": "South-eastern corner tower of the Forbidden City",
+  "query": "Forbidden City corner tower",
+  "good": false,
   "arc": [
-   0.442,
-   1.0292,
-   -0.045,
-   -0.0844
+   0.492,
+   0.35,
+   0.0,
+   0.0
   ],
   "crop": [
-   0.7539,
+   0.0688,
    0.5625
   ],
-  "score": 0.44169250043568675,
+  "score": 0.4915664276519379,
   "n": 8
  },
  {
-  "file": "File:Great Wall of China at Mutianyu in November 2016 4.jpg",
-  "w": 3000,
+  "file": "File:双龙桥 - 2025-05-04 14.jpg",
+  "w": 5328,
   "h": 4000,
   "licence": "CC BY-SA 4.0",
-  "artist": "Another Believer",
-  "desc": "Great Wall of China at Mutianyu in November 2016",
-  "query": "Mutianyu Great Wall",
+  "artist": "瑞丽江的河水",
+  "desc": "Double Dragon Bridge in Jianshui County, Yunnan, China, is a masterpiece of ancient Chinese bridge architecture. It was originally built as a 3-arch bridge in t",
+  "query": "Seventeen-Arch Bridge",
+  "good": true,
   "arc": [
-   0.436,
-   0.4708,
-   -0.045,
-   0.1125
-  ],
-  "crop": [
-   0.1851,
-   0.5625
-  ],
-  "score": 0.4363841979534595,
-  "n": 9
- },
- {
-  "file": "File:A girl in traditional Chinese dress at the Summer Palace, Beijing.jpg",
-  "w": 4000,
-  "h": 6000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Lloyd Tudor",
-  "desc": "A girl in traditional Chinese dress takes a photo of the Tower of Buddhist Incense atop Longevity Hill at the Summer Palace, Beijing",
-  "query": "Summer Palace Beijing",
-  "arc": [
-   0.436,
-   0.425,
+   0.241,
+   0.6417,
    0.045,
    -0.0844
   ],
   "crop": [
-   0.1042,
+   0.3664,
    0.5625
   ],
-  "score": 0.4360266652006608,
+  "score": 0.24105292481261414,
+  "n": 9
+ },
+ {
+  "file": "File:Mur chiński 2010 5.JPG",
+  "w": 3008,
+  "h": 2000,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Marcin Białek",
+  "desc": "Great Wall of China at Mutianyu",
+  "query": "Mutianyu Great Wall",
+  "good": true,
+  "arc": [
+   0.217,
+   1.0208,
+   0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.7531,
+   0.5625
+  ],
+  "score": 0.21679351004687222,
   "n": 10
  },
  {
@@ -217,6 +227,7 @@
   "artist": "Francesco Bini",
   "desc": "Great Wall of China at Mutianyu",
   "query": "Mutianyu Great Wall",
+  "good": false,
   "arc": [
    0.431,
    1.3458,
@@ -238,6 +249,7 @@
   "artist": "შალვა მინდაძე 11",
   "desc": "Great Wall of China at Jinshanling, China.jpg",
   "query": "Jinshanling Great Wall",
+  "good": false,
   "arc": [
    0.416,
    0.0417,
@@ -252,27 +264,6 @@
   "n": 12
  },
  {
-  "file": "File:北京妙应寺天王殿2021 (2).jpg",
-  "w": 5692,
-  "h": 3611,
-  "licence": "CC BY-SA 4.0",
-  "artist": "ScareCriterion12",
-  "desc": "Miaoying Temple (White Stupa Temple), Xicheng District, Beijing",
-  "query": "Beihai White Dagoba",
-  "arc": [
-   0.412,
-   0.925,
-   0.045,
-   -0.0844
-  ],
-  "crop": [
-   0.6497,
-   0.5625
-  ],
-  "score": 0.41246718739147314,
-  "n": 13
- },
- {
   "file": "File:Jinshanling Great Wall, near Beijing, 2026 (2).jpg",
   "w": 4000,
   "h": 2252,
@@ -280,6 +271,7 @@
   "artist": "Richard Mortel",
   "desc": "Jinshanling Great Wall, near Beijing, 2026",
   "query": "Jinshanling Great Wall",
+  "good": false,
   "arc": [
    0.404,
    1.6333,
@@ -291,91 +283,7 @@
    0.5625
   ],
   "score": 0.40387483094677773,
-  "n": 14
- },
- {
-  "file": "File:Buddhas of three ages (1753).jpg",
-  "w": 4896,
-  "h": 3672,
-  "licence": "CC BY-SA 3.0",
-  "artist": "BabelStone",
-  "desc": "Statues of the Buddhas of the Three Ages, and a statue box in the shape of Mount Sumera. Found in the white pagoda of Miaoying Temple during renovations in autu",
-  "query": "Beihai White Dagoba",
-  "arc": [
-   0.396,
-   0.5042,
-   -0.0225,
-   -0.0844
-  ],
-  "crop": [
-   0.2244,
-   0.5625
-  ],
-  "score": 0.39583855944794494,
-  "n": 15
- },
- {
-  "file": "File:北京妙应寺具六神通殿2021.jpg",
-  "w": 5489,
-  "h": 3708,
-  "licence": "CC BY-SA 4.0",
-  "artist": "ScareCriterion12",
-  "desc": "Miaoying Temple (White Stupa Temple), Xicheng District, Beijing",
-  "query": "Beihai White Dagoba",
-  "arc": [
-   0.395,
-   0.1625,
-   -0.0675,
-   0.0562
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.3945802585645155,
-  "n": 16
- },
- {
-  "file": "File:Nanmu Buddhist scripture box 2 (1753).jpg",
-  "w": 4065,
-  "h": 2233,
-  "licence": "CC BY-SA 3.0",
-  "artist": "BabelStone",
-  "desc": "Buddhist scripture box made of Nanmu wood. Found in the white pagoda of Miaoying Temple during renovations in autumn 1978. Originally contained a gilt bronze re",
-  "query": "Beihai White Dagoba",
-  "arc": [
-   0.392,
-   0.2417,
-   0.0675,
-   -0.1406
-  ],
-  "crop": [
-   0.0,
-   0.5625
-  ],
-  "score": 0.3918979384682395,
-  "n": 17
- },
- {
-  "file": "File:Nanmu Buddhist scripture box (1753).jpg",
-  "w": 3929,
-  "h": 2505,
-  "licence": "CC BY-SA 3.0",
-  "artist": "BabelStone",
-  "desc": "Buddhist scripture box made of Nanmu wood. Found in the white pagoda of Miaoying Temple during renovations in autumn 1978. Originally contained a gilt bronze re",
-  "query": "Beihai White Dagoba",
-  "arc": [
-   0.372,
-   1.4583,
-   -0.0225,
-   -0.0563
-  ],
-  "crop": [
-   1.0063,
-   0.5625
-  ],
-  "score": 0.37192220064726744,
-  "n": 18
+  "n": 13
  },
  {
   "file": "File:20090529 Great Wall 8219.jpg",
@@ -385,6 +293,7 @@
   "artist": "Jakub Hałun",
   "desc": "Great Wall of China near Jinshanling",
   "query": "Jinshanling Great Wall",
+  "good": false,
   "arc": [
    0.367,
    0.2833,
@@ -396,111 +305,358 @@
    0.5625
   ],
   "score": 0.36654382944107056,
-  "n": 19
+  "n": 14
  },
  {
-  "file": "File:Mutianyu, grande muraglia cinese, veduta (autunno 2024) 09.jpg",
-  "w": 4128,
-  "h": 6336,
+  "file": "File:North-western corner tower of the Forbidden City 4.jpg",
+  "w": 4000,
+  "h": 3000,
   "licence": "CC BY-SA 4.0",
-  "artist": "Francesco Bini",
-  "desc": "Great Wall of China at Mutianyu",
-  "query": "Mutianyu Great Wall",
+  "artist": "EditQ",
+  "desc": "North-western corner tower of the Forbidden City",
+  "query": "Forbidden City corner tower",
+  "good": false,
   "arc": [
-   0.365,
-   0.4583,
+   0.364,
+   0.7167,
+   -0.045,
+   0.0844
+  ],
+  "crop": [
+   0.4294,
+   0.5625
+  ],
+  "score": 0.36359670332499916,
+  "n": 15
+ },
+ {
+  "file": "File:The northwest corner tower of the Forbidden City (May 2017).jpg",
+  "w": 4896,
+  "h": 3264,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Windmemories",
+  "desc": "The northwest corner tower of the Forbidden City",
+  "query": "Forbidden City corner tower",
+  "good": false,
+  "arc": [
+   0.353,
+   0.75,
    0.0,
    0.0
   ],
   "crop": [
-   0.0896,
+   0.4688,
    0.5625
   ],
-  "score": 0.3647751444345945,
-  "n": 20
+  "score": 0.35251647125590935,
+  "n": 16
  },
  {
-  "file": "File:三岔河口in河北区.jpg",
-  "w": 4000,
-  "h": 3000,
-  "licence": "CC BY-SA 4.0",
-  "artist": "KangTyngrwey",
-  "desc": "三岔河口河北区天津之眼",
-  "query": "Tianjin Eye",
+  "file": "File:67052-The-Great-Wall, Mutianyu.jpg",
+  "w": 3000,
+  "h": 2003,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "Mutianyu Great Wall, Beijing, China",
+  "query": "Mutianyu Great Wall",
+  "good": false,
   "arc": [
-   0.36,
-   1.1792,
-   0.0225,
-   0.0281
+   0.352,
+   0.5083,
+   0.045,
+   -0.1688
   ],
   "crop": [
-   0.7708,
+   0.2301,
    0.5625
   ],
-  "score": 0.3602810257699066,
-  "n": 21
+  "score": 0.35157009620558133,
+  "n": 17
  },
  {
-  "file": "File:Tianjin Renaissance Lakeview Hotel Hall HDR-20150522-RM-155417.jpg",
-  "w": 4280,
-  "h": 3327,
-  "licence": "CC BY-SA 4.0",
-  "artist": "Ermell",
-  "desc": "Renaissance Tianjin Lakeview Hotel",
-  "query": "Tianjin Eye",
+  "file": "File:Great Wall of China at Jinshanling in September 2026 02.jpg",
+  "w": 2304,
+  "h": 4096,
+  "licence": "CC0",
+  "artist": "Renek78",
+  "desc": "Great Wall of China at Jinshanling in September 2026",
+  "query": "Jinshanling Great Wall",
+  "good": false,
   "arc": [
-   0.36,
-   0.1667,
+   0.347,
+   0.15,
    -0.0675,
-   -0.1125
+   -0.0844
   ],
   "crop": [
    0.0,
    0.5625
   ],
-  "score": 0.36003497949281293,
-  "n": 22
+  "score": 0.34707841548052704,
+  "n": 18
  },
  {
-  "file": "File:Mutianyu, grande muraglia cinese, veduta (autunno 2024) 36.jpg",
+  "file": "File:Mutianyu, grande muraglia cinese, veduta (autunno 2024) 11.jpg",
   "w": 6720,
   "h": 4480,
   "licence": "CC BY-SA 4.0",
   "artist": "Francesco Bini",
   "desc": "Great Wall of China at Mutianyu",
   "query": "Mutianyu Great Wall",
+  "good": false,
   "arc": [
-   0.353,
-   1.1958,
+   0.346,
+   0.8042,
    0.0225,
-   0.0844
+   -0.1125
   ],
   "crop": [
-   0.9131,
+   0.524,
    0.5625
   ],
-  "score": 0.35272215713154187,
+  "score": 0.34633915532719006,
+  "n": 19
+ },
+ {
+  "file": "File:The Great Wall of China at Jinshanling-edit.jpg",
+  "w": 4288,
+  "h": 2848,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Severin.stalder",
+  "desc": "The Great Wall of China at Jinshanling",
+  "query": "Jinshanling Great Wall",
+  "good": false,
+  "arc": [
+   0.345,
+   1.1333,
+   -0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.851,
+   0.5625
+  ],
+  "score": 0.34461601610694614,
+  "n": 20
+ },
+ {
+  "file": "File:The Great Wall of China at Jinshanling.jpg",
+  "w": 4288,
+  "h": 2848,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Vincent Ndaku",
+  "desc": "The Great Wall of China at Jinshanling",
+  "query": "Jinshanling Great Wall",
+  "good": false,
+  "arc": [
+   0.339,
+   1.1333,
+   -0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.851,
+   0.5625
+  ],
+  "score": 0.3388610244184345,
+  "n": 21
+ },
+ {
+  "file": "File:Seventeen Arch Bridge IMG 0439.jpg",
+  "w": 3771,
+  "h": 2513,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Luu",
+  "desc": "Мост семнадцати арок в Летнем Дворце (Пекин)",
+  "query": "Seventeen-Arch Bridge",
+  "good": false,
+  "arc": [
+   0.311,
+   1.4333,
+   0.045,
+   -0.0563
+  ],
+  "crop": [
+   0.9396,
+   0.5625
+  ],
+  "score": 0.31110412216547767,
+  "n": 22
+ },
+ {
+  "file": "File:North-western corner tower of the Forbidden City 1.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "EditQ",
+  "desc": "North-western corner tower of the Forbidden City",
+  "query": "Forbidden City corner tower",
+  "good": false,
+  "arc": [
+   0.311,
+   0.1042,
+   -0.0225,
+   -0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.31093258642918103,
   "n": 23
  },
  {
-  "file": "File:Seventeen Arch Bridge 5.jpg",
+  "file": "File:67058-The-Great-Wall, Mutianyu.jpg",
+  "w": 3000,
+  "h": 2003,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "Mutianyu Great Wall, Beijing, China",
+  "query": "Mutianyu Great Wall",
+  "good": false,
+  "arc": [
+   0.304,
+   0.65,
+   -0.0225,
+   0.0844
+  ],
+  "crop": [
+   0.3672,
+   0.5625
+  ],
+  "score": 0.30443694287693346,
+  "n": 24
+ },
+ {
+  "file": "File:Seventeen Arch Bridge 7.jpg",
   "w": 4000,
   "h": 3000,
   "licence": "CC BY-SA 4.0",
   "artist": "钉钉",
   "desc": "Seventeen Arch Bridge",
   "query": "Seventeen-Arch Bridge",
+  "good": false,
   "arc": [
-   0.349,
-   0.2958,
-   -0.0675,
+   0.299,
+   0.0375,
+   0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.2992307861129959,
+  "n": 25
+ },
+ {
+  "file": "File:South-western corner tower of the Forbidden City.jpg",
+  "w": 3000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "EditQ",
+  "desc": "South-western corner tower of the Forbidden City",
+  "query": "Forbidden City corner tower",
+  "good": false,
+  "arc": [
+   0.298,
+   0.5792,
+   -0.045,
+   0.1406
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.2984981323991503,
+  "n": 26
+ },
+ {
+  "file": "File:Seventeen Arch Bridge 1.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "钉钉",
+  "desc": "Seventeen Arch Bridge",
+  "query": "Seventeen-Arch Bridge",
+  "good": false,
+  "arc": [
+   0.267,
+   1.2958,
+   0.0225,
+   -0.0563
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.26684381835388415,
+  "n": 27
+ },
+ {
+  "file": "File:North-western corner tower of the Forbidden City 5.jpg",
+  "w": 3086,
+  "h": 2061,
+  "licence": "CC BY-SA 4.0",
+  "artist": "EditQ",
+  "desc": "North-western corner tower of the Forbidden City",
+  "query": "Forbidden City corner tower",
+  "good": false,
+  "arc": [
+   0.266,
+   0.7875,
+   -0.045,
+   0.0844
+  ],
+  "crop": [
+   0.5002,
+   0.5625
+  ],
+  "score": 0.26571599771450094,
+  "n": 28
+ },
+ {
+  "file": "File:Peking Sommerpalast Seventeen Arch Bridge-20071020-RM-122654.jpg",
+  "w": 3648,
+  "h": 2736,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ermell",
+  "desc": "Seventeen arches bridge in the new Summer Palace in Beijing",
+  "query": "Seventeen-Arch Bridge",
+  "good": false,
+  "arc": [
+   0.263,
+   0.8458,
+   0.0675,
    -0.1125
   ],
   "crop": [
-   0.0247,
+   0.5747,
    0.5625
   ],
-  "score": 0.34942480234743717,
-  "n": 24
+  "score": 0.26323429949871907,
+  "n": 29
+ },
+ {
+  "file": "File:Seventeen Arch Bridge 3.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "钉钉",
+  "desc": "Seventeen Arch Bridge",
+  "query": "Seventeen-Arch Bridge",
+  "good": false,
+  "arc": [
+   0.239,
+   1.2,
+   -0.0225,
+   0.1406
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.23875060812993482,
+  "n": 30
  }
 ]
