@@ -153,7 +153,7 @@ export const TRIPS: Trip[] = [
     seasons: [2, 2, 3, 0],
   },
   {
-    id: 'hainan', icon: 'hainan', zh: '海南岛', cities: [],
+    id: 'hainan', icon: 'hainan', zh: '海南岛', cities: ['sanya', 'haikou'],
     name: { en: 'Hainan Island', es: 'Isla de Hainan', fr: 'Île de Hainan' },
     tagline: { en: 'Slow days, warm waves', es: 'Días tranquilos y olas cálidas', fr: 'Journées lentes, vagues chaudes' },
     intro: {
@@ -177,7 +177,7 @@ export const TRIPS: Trip[] = [
     seasons: [1, 3, 2, 0],
   },
   {
-    id: 'harbin', icon: 'heilongjiang', zh: '哈尔滨', cities: [],
+    id: 'harbin', icon: 'heilongjiang', zh: '哈尔滨', cities: ['harbin'],
     name: { en: 'Harbin', es: 'Harbin', fr: 'Harbin' },
     tagline: { en: 'Fairy-tale ice, Russian streets', es: 'Hielo de cuento y calles rusas', fr: 'Glace de conte de fées, rues russes' },
     intro: {
@@ -237,7 +237,7 @@ export const TRIPS: Trip[] = [
     seasons: [2, 3, 2, 1],
   },
   {
-    id: 'xinjiang-dunhuang', icon: 'xinjiang', zh: '新疆 · 敦煌', cities: ['urumqi'],
+    id: 'xinjiang-dunhuang', icon: 'xinjiang', zh: '新疆 · 敦煌', cities: ['urumqi', 'kashgar', 'turpan', 'ili', 'hotan', 'hami'],
     name: { en: 'Xinjiang & Dunhuang', es: 'Xinjiang y Dunhuang', fr: 'Xinjiang et Dunhuang' },
     tagline: { en: 'Deserts, the Silk Road, grasslands', es: 'Desiertos, la Ruta de la Seda y praderas', fr: 'Déserts, route de la soie, steppes' },
     intro: {

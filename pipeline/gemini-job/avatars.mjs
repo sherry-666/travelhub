@@ -15,6 +15,9 @@ const LIST = {
   "dana-lucia": { video: "Z72vkHyKXII" },
   "lost-leblanc": { video: "gBirt77qrmM" },
   "the-china-traveller": { channel: "@TravelinChina", video: "8ziQcOx8ypQ" },
+  "pppeter": { channel: "@PPPeter_Official", video: "0kfhyOKM888" },
+  "josie-lifts-things": { channel: "@josieliftsthings", video: "b5FtjD2I8es" },
+  "itchy-boots": { channel: "@ItchyBoots", video: "xQ8GKOhAFVA" },
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = async (s) => { console.log(s); await sleep(30); };
