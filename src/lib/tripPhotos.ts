@@ -58,7 +58,7 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     music: 'Mureka',
   },
   chongqing: {
-    footage: [41483093, 35452779, 35452800, 39570925, 32036078].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [41483093, 35452779, 35693786, 39570925, 32036078].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   yunnan: {
