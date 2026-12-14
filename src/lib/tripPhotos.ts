@@ -74,7 +74,7 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     music: 'Mureka',
   },
   'shenzhen-hk': {
-    footage: [35987652, 35715735, 30073057, 31946278, 5396816].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [35987652, 36837813, 30073057, 31946278, 5396816].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   hainan: {
