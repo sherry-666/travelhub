@@ -191,7 +191,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
         <div ref={pop} key={popupFor ?? ''} role={popupAuto ? undefined : 'dialog'} aria-label={popupAuto ? undefined : anchor.label}
           onPointerDown={(e) => e.stopPropagation()} onDoubleClick={(e) => e.stopPropagation()}
           className={`lx-pop absolute z-10 cursor-auto overflow-auto${popupLeaving ? ' lx-pop-out' : ''}`}
-          style={{ left, width: cw, maxHeight: Math.max(room, 96), ...(below ? { top: ay + 16 } : { bottom: size.h - ay + 16 }) }}>
+          style={{ left, width: cw, maxHeight: Math.max(room, 96), transformOrigin: `${Math.round(ax - left)}px ${below ? '-16px' : 'calc(100% + 16px)'}`, ...(below ? { top: ay + 16 } : { bottom: size.h - ay + 16 }) }}>
           {popup}
         </div>
       );
