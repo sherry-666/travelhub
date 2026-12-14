@@ -1,0 +1,1782 @@
+{
+ "shanghai": [
+  {
+   "file": "File:Shanghai World Financial Center Far.jpg",
+   "w": 2144,
+   "h": 3373,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Ferox Seneca",
+   "desc": "This is a distant picture of the Shanghai World Financial Center.",
+   "query": "Shanghai World Financial Center",
+   "good": false,
+   "arc": [
+    0.955,
+    0.2208,
+    0.0,
+    0.0
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.9551094573813599,
+   "n": 3
+  },
+  {
+   "file": "File:20191114 Lujiazui skyscrapers-2.jpg",
+   "w": 3840,
+   "h": 5760,
+   "licence": "CC0",
+   "artist": "Balon Greyjoy",
+   "desc": "The Shanghai World Financial Center, Shanghai Tower, and the Jin Mao Tower.",
+   "query": "Lujiazui skyscrapers",
+   "good": false,
+   "arc": [
+    0.544,
+    0.4,
+    0.0225,
+    0.0
+   ],
+   "crop": [
+    0.1042,
+    0.5625
+   ],
+   "score": 0.543669091571461,
+   "n": 24
+  },
+  {
+   "file": "File:20191114 Lujiazui skyscrapers-15.jpg",
+   "w": 3840,
+   "h": 5760,
+   "licence": "CC0",
+   "artist": "Balon Greyjoy",
+   "desc": "The Shanghai World Financial Center, Shanghai Tower, and the Jin Mao Tower.",
+   "query": "Lujiazui skyscrapers",
+   "good": false,
+   "arc": [
+    0.524,
+    0.4375,
+    0.045,
+    0.0562
+   ],
+   "crop": [
+    0.1042,
+    0.5625
+   ],
+   "score": 0.5239867333209876,
+   "n": 28
+  },
+  {
+   "file": "File:Shanghai World Financial Center 20140630 200917.jpg",
+   "w": 2304,
+   "h": 4096,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Qa003qa003",
+   "desc": "​上海环球金融中心",
+   "query": "Shanghai World Financial Center",
+   "good": false,
+   "arc": [
+    0.534,
+    0.3292,
+    0.045,
+    -0.0281
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.5337742152152124,
+   "n": 26
+  },
+  {
+   "file": "File:Nanpu Bridge 2.jpg",
+   "w": 4200,
+   "h": 2400,
+   "licence": "CC BY-SA 4.0",
+   "artist": "kallerna",
+   "desc": "Nanpu Bridge, sister bridge to the Yangpu Bridge, is one of the main bridges in Shanghai. This picture was taken from a rooftop of nearby residential building.",
+   "query": "Nanpu Bridge",
+   "good": true,
+   "arc": [
+    0.529,
+    1.2125,
+    -0.045,
+    -0.0563
+   ],
+   "crop": [
+    0.9403,
+    0.5625
+   ],
+   "score": 0.5290741992719247,
+   "n": 9
+  },
+  {
+   "file": "File:Pudong Shanghai November 2017 HDR panorama.jpg",
+   "w": 10200,
+   "h": 5100,
+   "licence": "CC BY-SA 4.0",
+   "artist": "King of Hearts",
+   "desc": "HDR panorama of Pudong, Shanghai, China. Stitched from 12 individual images (4 vertical segments x 3 exposures per segment at 1/2, 2, and 8 sec).",
+   "query": "Shanghai Bund night",
+   "good": true,
+   "arc": [
+    0.45,
+    0.5125,
+    0.0,
+    -0.0281
+   ],
+   "crop": [
+    0.2313,
+    0.5625
+   ],
+   "score": 0.450238441492056,
+   "n": 14
+  },
+  {
+   "file": "File:2010 Oriental Pearl Tower, Shanghai 01.jpg",
+   "w": 3168,
+   "h": 4752,
+   "licence": "CC0",
+   "artist": "Gary Todd",
+   "desc": "Oriental Pearl Tower/Museum, Shanghai. Complete indexed photo collection at www.WorldHistoryPics.com.",
+   "query": "Oriental Pearl Tower",
+   "good": false,
+   "arc": [
+    0.408,
+    0.3458,
+    -0.0225,
+    -0.0844
+   ],
+   "crop": [
+    0.0661,
+    0.5625
+   ],
+   "score": 0.4077681458809159,
+   "n": 36
+  },
+  {
+   "file": "File:Shanghai Jin Mao Tower 5166298.jpg",
+   "w": 3251,
+   "h": 4335,
+   "licence": "CC0",
+   "artist": "Ermell",
+   "desc": "View at the Jin Mao Tower in Shanghai",
+   "query": "Shanghai Tower",
+   "good": true,
+   "arc": [
+    0.628,
+    0.4583,
+    0.0225,
+    0.0
+   ],
+   "crop": [
+    0.1771,
+    0.5625
+   ],
+   "score": 0.6279419657471892,
+   "n": 5
+  }
+ ],
+ "yunnan": [
+  {
+   "file": "File:Dali Yunnan China Chongsheng-Temple-03.jpg",
+   "w": 3500,
+   "h": 1931,
+   "licence": "CC BY-SA 3.0",
+   "artist": "CEphoto, Uwe Aranas",
+   "desc": "Dali, Yunnan, China: Chongsheng Temple, the three towers",
+   "query": "Dali Three Pagodas",
+   "good": true,
+   "arc": [
+    0.298,
+    0.9875,
+    0.0,
+    -0.0563
+   ],
+   "crop": [
+    0.7063,
+    0.5625
+   ],
+   "score": 0.29750920245141693,
+   "n": 3
+  },
+  {
+   "file": "File:Dali Yunnan China Chongsheng-Temple-03a.jpg",
+   "w": 2200,
+   "h": 3300,
+   "licence": "CC BY-SA 3.0",
+   "artist": "CEphoto, Uwe Aranas",
+   "desc": "Dali, Yunnan, China: Tower at Chongsheng Temple",
+   "query": "Dali Three Pagodas",
+   "good": true,
+   "arc": [
+    0.364,
+    0.4125,
+    0.0,
+    -0.0563
+   ],
+   "crop": [
+    0.1042,
+    0.5625
+   ],
+   "score": 0.3640751177614386,
+   "n": 2
+  },
+  {
+   "file": "File:Dali Yunnan China Chongsheng-Temple-10.jpg",
+   "w": 3841,
+   "h": 2744,
+   "licence": "CC BY-SA 3.0",
+   "artist": "CEphoto, Uwe Aranas",
+   "desc": "Dali, Yunnan, China: Chongsheng Temple, the three towers",
+   "query": "Dali Three Pagodas",
+   "good": true,
+   "arc": [
+    0.272,
+    0.5792,
+    0.0,
+    0.0281
+   ],
+   "crop": [
+    0.2979,
+    0.5625
+   ],
+   "score": 0.27178814564690446,
+   "n": 5
+  },
+  {
+   "file": "File:Lijiang Yunnan China-View-of-Jade-Dragon-Mountain-01.jpg",
+   "w": 2333,
+   "h": 3500,
+   "licence": "CC BY-SA 3.0",
+   "artist": "CEphoto, Uwe Aranas",
+   "desc": "Lijiang, Yunnan, China: Lake with the Jade Dragon Snow Mountain in the background.",
+   "query": "Jade Dragon Snow Mountain",
+   "good": true,
+   "arc": [
+    0.151,
+    0.1583,
+    0.0225,
+    -0.0563
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.1509255270163218,
+   "n": 15
+  },
+  {
+   "file": "File:Lijiang Yunnan China Jade-Dragon-Snow-Mountain-01.jpg",
+   "w": 4272,
+   "h": 1923,
+   "licence": "CC BY-SA 3.0",
+   "artist": "CEphoto, Uwe Aranas",
+   "desc": "Lijiang, Yunnan, China: Jade Dragon Snow Mountain (Yulong Xueshan), seen from Lijiang City.",
+   "query": "Jade Dragon Snow Mountain",
+   "good": true,
+   "arc": [
+    0.199,
+    2.025,
+    0.045,
+    0.0844
+   ],
+   "crop": [
+    1.6583,
+    0.5625
+   ],
+   "score": 0.19861711542327684,
+   "n": 10
+  },
+  {
+   "file": "File:Lijiang Yunnan China-Naxi-people-with-drums-01.jpg",
+   "w": 3619,
+   "h": 2714,
+   "licence": "CC BY-SA 3.0",
+   "artist": "CEphoto, Uwe Aranas",
+   "desc": "Lijiang, Yunnan, China: Naxi men in traditional fur clothing; scene from a public perfomance in Jade Dragon Snow Mountain Open Air Theatre.",
+   "query": "Jade Dragon Snow Mountain",
+   "good": true,
+   "arc": [
+    0.243,
+    0.4583,
+    0.0675,
+    -0.1688
+   ],
+   "crop": [
+    0.1838,
+    0.5625
+   ],
+   "score": 0.2429375834279246,
+   "n": 8
+  },
+  {
+   "file": "File:Xishuangbanna Nanyao Yuan 20250810 131602.jpg",
+   "w": 4096,
+   "h": 3072,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Zhangzhugang",
+   "desc": "​景洪市·西双版纳南药园",
+   "query": "Xishuangbanna",
+   "good": false,
+   "arc": [
+    0.338,
+    0.3667,
+    0.0225,
+    -0.1125
+   ],
+   "crop": [
+    0.0865,
+    0.5625
+   ],
+   "score": 0.3383816328722161,
+   "n": 18
+  },
+  {
+   "file": "File:Jinghong Xishuangbanna Daizu Yuan 20250809 095812.jpg",
+   "w": 3072,
+   "h": 4096,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Zhangzhugang",
+   "desc": "​景洪市·西双版纳傣族园",
+   "query": "Xishuangbanna",
+   "good": false,
+   "arc": [
+    0.334,
+    0.6,
+    -0.0225,
+    -0.1406
+   ],
+   "crop": [
+    0.1875,
+    0.5625
+   ],
+   "score": 0.3341883561247355,
+   "n": 20
+  }
+ ],
+ "chongqing": [
+  {
+   "file": "File:Nanjimen Rail Transit Bridge Chongqing 2026 dllu.jpg",
+   "w": 11370,
+   "h": 8217,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Daniel Lu (User:dllu)",
+   "desc": "Nanjimen Rail Transit Bridge (南纪门轨道大桥), a cable-stayed metro bridge in Chongqing, China, with a Chongqing Rail Transit train crossing in fog; photographed Janua",
+   "query": "Chongqing bridge Yangtze",
+   "good": true,
+   "arc": [
+    0.445,
+    0.5708,
+    0.0,
+    0.0
+   ],
+   "crop": [
+    0.2896,
+    0.5625
+   ],
+   "score": 0.4451119760414223,
+   "n": 1
+  },
+  {
+   "file": "File:Raffles City Chongqing 2019-2a (cropped).jpg",
+   "w": 3191,
+   "h": 2327,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Junyi Lou",
+   "desc": "​重庆来福士广场 2019 年 2 月",
+   "query": "Chongqing skyline",
+   "good": false,
+   "arc": [
+    0.406,
+    0.475,
+    -0.0225,
+    0.1125
+   ],
+   "crop": [
+    0.1926,
+    0.5625
+   ],
+   "score": 0.40649606490677054,
+   "n": 6
+  },
+  {
+   "file": "File:Raffles City Chongqing from Yangtze River.jpg",
+   "w": 3824,
+   "h": 2866,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Junyi Lou",
+   "desc": "​摄于长江（由重庆交运运营的朝天门 - 江北嘴 - 弹子石游船）的即将营业的重庆来福士广场",
+   "query": "Chongqing skyline",
+   "good": false,
+   "arc": [
+    0.374,
+    0.2083,
+    -0.0675,
+    0.0844
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.3735240874932958,
+   "n": 10
+  },
+  {
+   "file": "File:Raffles City Chongqing 2019-2.jpg",
+   "w": 4756,
+   "h": 3170,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Junyi Lou",
+   "desc": "​重庆来福士广场 2019 年 2 月",
+   "query": "Chongqing skyline",
+   "good": false,
+   "arc": [
+    0.349,
+    0.5625,
+    -0.0225,
+    0.1688
+   ],
+   "crop": [
+    0.2805,
+    0.5625
+   ],
+   "score": 0.3489172139338085,
+   "n": 13
+  },
+  {
+   "file": "File:Hongya Cave 31480-Chongqing (44614730102).jpg",
+   "w": 3000,
+   "h": 2000,
+   "licence": "CC BY 2.0",
+   "artist": "xiquinhosilva",
+   "desc": "Hongyadong is a comprehensive scenic site located at the waterfront area where Yangtze River and the Jialing River meet at Chongqing.\n\nFeatured with the unique ",
+   "query": "Hongyadong",
+   "good": false,
+   "arc": [
+    0.385,
+    0.5875,
+    -0.0225,
+    0.0281
+   ],
+   "crop": [
+    0.3017,
+    0.5625
+   ],
+   "score": 0.38499911061742087,
+   "n": 9
+  },
+  {
+   "file": "File:Chongqing Skyline At Night.png",
+   "w": 5712,
+   "h": 3808,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Maple Doctor",
+   "desc": "A view of the Chongqing skyline at night from across the Jialing Jiang river, with the Qiansimen Bridge, Hongya Cave, and WFC visible",
+   "query": "Chongqing skyline",
+   "good": false,
+   "arc": [
+    0.26,
+    1.2125,
+    0.0,
+    -0.0281
+   ],
+   "crop": [
+    0.9313,
+    0.5625
+   ],
+   "score": 0.2602563321332395,
+   "n": 23
+  },
+  {
+   "file": "File:Wanzhou nighttime skyline 12.jpg",
+   "w": 4096,
+   "h": 3072,
+   "licence": "CC0",
+   "artist": "STW932",
+   "desc": "Wanzhou at night, October 2025",
+   "query": "Chongqing skyline",
+   "good": false,
+   "arc": [
+    0.25,
+    0.5583,
+    0.0,
+    0.0844
+   ],
+   "crop": [
+    0.2771,
+    0.5625
+   ],
+   "score": 0.24983557845864982,
+   "n": 24
+  },
+  {
+   "file": "File:重庆轻轨李子坝站.jpg",
+   "w": 1666,
+   "h": 2569,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Tanjintao2009",
+   "desc": "Chongqing Light Rail Liziba Station",
+   "query": "Chongqing light rail Liziba",
+   "good": false,
+   "arc": [
+    0.217,
+    0.275,
+    0.0,
+    0.1125
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.2165423779712095,
+   "n": 25
+  }
+ ],
+ "west-sichuan": [
+  {
+   "file": "File:Chonggu Temple (48074094833).jpg",
+   "w": 3138,
+   "h": 3138,
+   "licence": "CC BY 2.0",
+   "artist": "marroyo12",
+   "desc": "Yading, China",
+   "query": "Chonggu Temple",
+   "good": false,
+   "arc": [
+    0.333,
+    0.4625,
+    0.045,
+    0.0562
+   ],
+   "crop": [
+    0.1723,
+    0.5625
+   ],
+   "score": 0.3334885186318195,
+   "n": 13
+  },
+  {
+   "file": "File:Chonggu Temple (48074050216).jpg",
+   "w": 3314,
+   "h": 3314,
+   "licence": "CC BY 2.0",
+   "artist": "marroyo12",
+   "desc": "Yading, China",
+   "query": "Chonggu Temple",
+   "good": false,
+   "arc": [
+    0.288,
+    0.0542,
+    0.0225,
+    -0.0281
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.288490285334133,
+   "n": 27
+  },
+  {
+   "file": "File:Nuorilang-Waterfall.jpg",
+   "w": 3488,
+   "h": 2616,
+   "licence": "CC BY-SA 3.0",
+   "artist": "AlexHe34",
+   "desc": "Nuorilang Waterfall in Jiuzhaigou Valley",
+   "query": "Jiuzhaigou waterfall",
+   "good": false,
+   "arc": [
+    0.323,
+    0.6042,
+    0.0675,
+    0.1125
+   ],
+   "crop": [
+    0.3128,
+    0.5625
+   ],
+   "score": 0.3228131207552823,
+   "n": 17
+  },
+  {
+   "file": "File:九寨溝-樹正瀑布 Jiuzhaigou Shuzheng Waterfall.jpg",
+   "w": 4000,
+   "h": 3000,
+   "licence": "CC BY-SA 2.0",
+   "artist": "Culantor Lin",
+   "desc": "Jiuzhaigou Shuzheng Waterfall",
+   "query": "Jiuzhaigou waterfall",
+   "good": false,
+   "arc": [
+    0.342,
+    0.825,
+    -0.0675,
+    0.0844
+   ],
+   "crop": [
+    0.5302,
+    0.5625
+   ],
+   "score": 0.34181084154875246,
+   "n": 12
+  },
+  {
+   "file": "File:1 jiuzhaigou zhen zhu ta pu bu pearl shoal 2023.jpg",
+   "w": 10627,
+   "h": 7209,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Chensiyuan",
+   "desc": "Pearl Shoal Falls in Jiuzhaigou, Sichuan",
+   "query": "Jiuzhaigou waterfall",
+   "good": false,
+   "arc": [
+    0.3,
+    0.6542,
+    0.0,
+    0.1406
+   ],
+   "crop": [
+    0.3729,
+    0.5625
+   ],
+   "score": 0.30034806008462783,
+   "n": 24
+  },
+  {
+   "file": "File:Seda facing east 1293.jpg",
+   "w": 16626,
+   "h": 4620,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Chensiyuan",
+   "desc": "seda sertar garze tibetan autonomous prefecture sichuan larung gar buddhist institute jigme phuntsok china 2013",
+   "query": "Larung Gar",
+   "good": false,
+   "arc": [
+    0.309,
+    2.7167,
+    0.0225,
+    -0.0844
+   ],
+   "crop": [
+    2.4369,
+    0.5625
+   ],
+   "score": 0.3089917197630003,
+   "n": 23
+  },
+  {
+   "file": "File:Larung Gar (Setta, Sedda), Sichuan (22106949845).jpg",
+   "w": 5472,
+   "h": 3648,
+   "licence": "CC BY 2.0",
+   "artist": "Valerian Guillot",
+   "desc": "Larung Gar, a Tibetan city dedicated to buddhist study, located at the border with Tibet, at 4000m altitude.",
+   "query": "Larung Gar",
+   "good": false,
+   "arc": [
+    0.26,
+    0.3667,
+    0.045,
+    -0.0563
+   ],
+   "crop": [
+    0.0944,
+    0.5625
+   ],
+   "score": 0.2601287294517864,
+   "n": 31
+  },
+  {
+   "file": "File:Jingang Monastery 2014 01.jpg",
+   "w": 4898,
+   "h": 3265,
+   "licence": "CC0",
+   "artist": "GentlyDappledLight",
+   "desc": "Jingang Monastery, a Tibetan monastery in Kangding, Sichuan, China. Photo taken in 2014.",
+   "query": "Kangding",
+   "good": false,
+   "arc": [
+    0.314,
+    1.3417,
+    0.0675,
+    0.0844
+   ],
+   "crop": [
+    0.9375,
+    0.5625
+   ],
+   "score": 0.31425622666811015,
+   "n": 20
+  }
+ ],
+ "hainan": [
+  {
+   "file": "File:蜈支洲 - panoramio.jpg",
+   "w": 3264,
+   "h": 2448,
+   "licence": "CC BY-SA 3.0",
+   "artist": "lntlxht奚洪涛",
+   "desc": "蜈支洲",
+   "query": "Wuzhizhou Island",
+   "good": false,
+   "arc": [
+    0.208,
+    1.1708,
+    0.0,
+    0.1688
+   ],
+   "crop": [
+    0.7708,
+    0.5625
+   ],
+   "score": 0.20765307565014085,
+   "n": 17
+  },
+  {
+   "file": "File:Tianya Haijiao, Sanya.jpg",
+   "w": 3648,
+   "h": 2736,
+   "licence": "CC BY-SA 4.0",
+   "artist": "钉钉",
+   "desc": "Tianya Haijiao, Sanya",
+   "query": "Tianya Haijiao",
+   "good": false,
+   "arc": [
+    0.237,
+    0.8625,
+    0.0,
+    -0.1406
+   ],
+   "crop": [
+    0.5813,
+    0.5625
+   ],
+   "score": 0.23679207865293925,
+   "n": 15
+  },
+  {
+   "file": "File:Nantian Yizhu Rock at Tianya-Haijiao (20230325135141).jpg",
+   "w": 6420,
+   "h": 4280,
+   "licence": "CC BY-SA 4.0",
+   "artist": "N509FZ",
+   "desc": "Divine pillar rushing into the sky.",
+   "query": "Tianya Haijiao",
+   "good": false,
+   "arc": [
+    0.253,
+    0.2833,
+    0.0675,
+    0.1688
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.2529532957773704,
+   "n": 14
+  },
+  {
+   "file": "File:Yalong bay - panoramio (18).jpg",
+   "w": 4000,
+   "h": 3000,
+   "licence": "CC BY 3.0",
+   "artist": "Tanya Dedyukhina",
+   "desc": "Yalong bay",
+   "query": "Yalong Bay",
+   "good": false,
+   "arc": [
+    0.405,
+    1.0292,
+    0.0675,
+    0.0844
+   ],
+   "crop": [
+    0.7344,
+    0.5625
+   ],
+   "score": 0.40518467012163883,
+   "n": 5
+  },
+  {
+   "file": "File:Wuzhizhou Island - 01.jpg",
+   "w": 4288,
+   "h": 2848,
+   "licence": "CC0",
+   "artist": "Lovelanlan",
+   "desc": "Beach at Wuzhizhou Island, Hainan, China.",
+   "query": "Wuzhizhou Island",
+   "good": false,
+   "arc": [
+    0.159,
+    1.4375,
+    0.045,
+    -0.1125
+   ],
+   "crop": [
+    0.9437,
+    0.5625
+   ],
+   "score": 0.1593896773728457,
+   "n": 18
+  },
+  {
+   "file": "File:Beach of Tianya-Haijiao near Tianya Rock (20230325134441).jpg",
+   "w": 5749,
+   "h": 3833,
+   "licence": "CC BY-SA 4.0",
+   "artist": "N509FZ",
+   "desc": "The inscription \"Tianya\" was written by Cheng Zhe, the county magistrate of Yazhou.",
+   "query": "Tianya Haijiao",
+   "good": false,
+   "arc": [
+    0.137,
+    0.8542,
+    -0.045,
+    -0.0844
+   ],
+   "crop": [
+    0.5789,
+    0.5625
+   ],
+   "score": 0.1372792651126911,
+   "n": 19
+  },
+  {
+   "file": "File:海棠湾 - panoramio.jpg",
+   "w": 4288,
+   "h": 2848,
+   "licence": "CC BY 3.0",
+   "artist": "liuzusai刘祖赛",
+   "desc": "海棠湾",
+   "query": "Wuzhizhou Island",
+   "good": false,
+   "arc": [
+    0.137,
+    0.7375,
+    -0.0225,
+    -0.1688
+   ],
+   "crop": [
+    0.457,
+    0.5625
+   ],
+   "score": 0.1368058835240928,
+   "n": 20
+  },
+  {
+   "file": "File:Haitang, Sanya, Hainan, China - panoramio (6).jpg",
+   "w": 2592,
+   "h": 1944,
+   "licence": "CC BY 3.0",
+   "artist": "song songroov",
+   "desc": "Haitang, Sanya, Hainan, China",
+   "query": "Wuzhizhou Island",
+   "good": false,
+   "arc": [
+    0.357,
+    1.0417,
+    0.0675,
+    0.1125
+   ],
+   "crop": [
+    0.7503,
+    0.5625
+   ],
+   "score": 0.35665780305862427,
+   "n": 6
+  }
+ ],
+ "harbin": [
+  {
+   "file": "File:Snow and Ice World festival in Harbin, China (3238519740).jpg",
+   "w": 3072,
+   "h": 2304,
+   "licence": "CC BY 2.0",
+   "artist": "Rincewind42 from China",
+   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+   "query": "Harbin snow",
+   "good": false,
+   "arc": [
+    0.345,
+    0.4583,
+    -0.045,
+    -0.1688
+   ],
+   "crop": [
+    0.1801,
+    0.5625
+   ],
+   "score": 0.3451423845314361,
+   "n": 6
+  },
+  {
+   "file": "File:Snow and Ice World festival in Harbin, China (3237674939).jpg",
+   "w": 2304,
+   "h": 3072,
+   "licence": "CC BY 2.0",
+   "artist": "Rincewind42 from China",
+   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+   "query": "Harbin snow",
+   "good": false,
+   "arc": [
+    0.423,
+    0.0833,
+    -0.0675,
+    0.1125
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.42298327763746313,
+   "n": 2
+  },
+  {
+   "file": "File:Snow and Ice World festival in Harbin, China (3237641193).jpg",
+   "w": 2622,
+   "h": 1966,
+   "licence": "CC BY 2.0",
+   "artist": "Rincewind42 from China",
+   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+   "query": "Harbin snow",
+   "good": false,
+   "arc": [
+    0.355,
+    0.4292,
+    0.0225,
+    0.1125
+   ],
+   "crop": [
+    0.1468,
+    0.5625
+   ],
+   "score": 0.3546380034901879,
+   "n": 4
+  },
+  {
+   "file": "File:Ice Snow World Harbin Beer.JPG",
+   "w": 3216,
+   "h": 4288,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Bertrouf",
+   "desc": "Ice Snow World Harbin Beer",
+   "query": "Harbin ice sculpture",
+   "good": false,
+   "arc": [
+    0.344,
+    0.2875,
+    -0.0225,
+    0.1125
+   ],
+   "crop": [
+    0.0051,
+    0.5625
+   ],
+   "score": 0.3440567498857325,
+   "n": 7
+  },
+  {
+   "file": "File:Snow and Ice World festival in Harbin, China (3238519038).jpg",
+   "w": 3072,
+   "h": 2304,
+   "licence": "CC BY 2.0",
+   "artist": "Rincewind42 from China",
+   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+   "query": "Harbin ice sculpture",
+   "good": false,
+   "arc": [
+    0.34,
+    0.7958,
+    0.0225,
+    -0.0563
+   ],
+   "crop": [
+    0.5168,
+    0.5625
+   ],
+   "score": 0.34021250406901044,
+   "n": 9
+  },
+  {
+   "file": "File:Snow and Ice World festival in Harbin, China (3237682457).jpg",
+   "w": 2640,
+   "h": 1980,
+   "licence": "CC BY 2.0",
+   "artist": "Rincewind42 from China",
+   "desc": "The annual Snow and Ice World festival in Harbin, in the north east of China attracts tens of thousands of visitors every year.\nHarbin (哈尔滨), is the capital of ",
+   "query": "Harbin snow",
+   "good": false,
+   "arc": [
+    0.327,
+    0.8417,
+    0.045,
+    -0.0844
+   ],
+   "crop": [
+    0.5664,
+    0.5625
+   ],
+   "score": 0.3268170878291131,
+   "n": 14
+  },
+  {
+   "file": "File:Songhua River in Harbin 3.jpg",
+   "w": 4000,
+   "h": 3000,
+   "licence": "CC0",
+   "artist": "EditQ",
+   "desc": "Songhua River in Harbin",
+   "query": "Songhua River Harbin",
+   "good": false,
+   "arc": [
+    0.309,
+    0.8667,
+    0.0,
+    0.1688
+   ],
+   "crop": [
+    0.5854,
+    0.5625
+   ],
+   "score": 0.3087970246742298,
+   "n": 16
+  },
+  {
+   "file": "File:Songhua River in Harbin 4.jpg",
+   "w": 4000,
+   "h": 3000,
+   "licence": "CC0",
+   "artist": "EditQ",
+   "desc": "Songhua River in Harbin",
+   "query": "Songhua River Harbin",
+   "good": false,
+   "arc": [
+    0.305,
+    0.25,
+    -0.0225,
+    0.0281
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.3053124322777702,
+   "n": 18
+  }
+ ],
+ "shenzhen-hk": [
+  {
+   "file": "File:International Commerce Centre skyscraper, in West Kowloon, Hong Kong (Ank Kumar) 08.jpg",
+   "w": 4712,
+   "h": 3141,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Ank Kumar",
+   "desc": "International Commerce Centre skyscraper, in West Kowloon, Hong Kong",
+   "query": "International Commerce Centre",
+   "good": false,
+   "arc": [
+    0.749,
+    0.5292,
+    0.0,
+    -0.0281
+   ],
+   "crop": [
+    0.2479,
+    0.5625
+   ],
+   "score": 0.748951639641415,
+   "n": 3
+  },
+  {
+   "file": "File:Commercial area of futian to east2020.jpg",
+   "w": 4644,
+   "h": 3096,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Charlie fong",
+   "desc": "The Futian CBD's skyline looking east from the west. The Ping'an Finance Center which is the tallest building at the background, the SEZ Dev Grp Golf Course at ",
+   "query": "Ping An Finance Centre",
+   "good": true,
+   "arc": [
+    0.468,
+    0.7042,
+    0.0675,
+    0.0844
+   ],
+   "crop": [
+    0.4094,
+    0.5625
+   ],
+   "score": 0.46813281480368085,
+   "n": 6
+  },
+  {
+   "file": "File:The west panorama of Shenzhen2021.jpg",
+   "w": 6117,
+   "h": 2056,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Charlie fong",
+   "desc": "The west panorama of Shenzhen, Shennan road in the middle, Shenzhen river in the left, and Kowloon–Canton railway in the right.",
+   "query": "Shenzhen skyline",
+   "good": true,
+   "arc": [
+    0.341,
+    1.6417,
+    -0.0225,
+    0.0281
+   ],
+   "crop": [
+    1.3559,
+    0.5625
+   ],
+   "score": 0.34108621231018205,
+   "n": 18
+  },
+  {
+   "file": "File:Shennanroad Zhuzilin Junction East2021.jpg",
+   "w": 4261,
+   "h": 2841,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Charlie fong",
+   "desc": "View of Shenzhen's skyline looking east along Shennan Avenue from the Zhutongling Overpass, with Donghai Business Plaza in the foreground.",
+   "query": "Shenzhen skyline",
+   "good": true,
+   "arc": [
+    0.481,
+    0.5708,
+    0.0,
+    0.0
+   ],
+   "crop": [
+    0.2896,
+    0.5625
+   ],
+   "score": 0.4811758092471532,
+   "n": 4
+  },
+  {
+   "file": "File:Hong Kong Skyline Panorama - Dec 2008.jpg",
+   "w": 24401,
+   "h": 4032,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Diliff",
+   "desc": "A 12 segment panoramic image of the Hong Kong skyline at dusk, with Christmas lighting in December 2008.",
+   "query": "Hong Kong skyline",
+   "good": true,
+   "arc": [
+    0.298,
+    4.8583,
+    0.0,
+    -0.0563
+   ],
+   "crop": [
+    4.5771,
+    0.5625
+   ],
+   "score": 0.29815629901308,
+   "n": 20
+  },
+  {
+   "file": "File:Vista del Puerto de Victoria desde Kowloon, Hong Kong, 2013-08-11, DD 18.JPG",
+   "w": 5505,
+   "h": 2594,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Diego Delso",
+   "desc": "View of the Victoria Harbour from Kowloon, Hong Kong",
+   "query": "Hong Kong skyline",
+   "good": true,
+   "arc": [
+    0.294,
+    0.4292,
+    0.045,
+    -0.0844
+   ],
+   "crop": [
+    0.1539,
+    0.5625
+   ],
+   "score": 0.2937601558960878,
+   "n": 21
+  },
+  {
+   "file": "File:Vista del Puerto de Victoria desde Kowloon, Hong Kong, 2013-08-11, DD 15.JPG",
+   "w": 5275,
+   "h": 2689,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Diego Delso",
+   "desc": "View of the Victoria Harbour from Kowloon, Hong Kong",
+   "query": "Hong Kong skyline",
+   "good": true,
+   "arc": [
+    0.414,
+    0.9667,
+    -0.045,
+    0.0844
+   ],
+   "crop": [
+    0.6794,
+    0.5625
+   ],
+   "score": 0.41402481167347405,
+   "n": 11
+  },
+  {
+   "file": "File:International Commerce Centre on Victoria Harbour.jpg",
+   "w": 3500,
+   "h": 2045,
+   "licence": "CC0",
+   "artist": "Wilfredo Rodríguez (Wilfredor)",
+   "desc": "Hong Kong Victoria Harbour. International Commerce Centre (ICC)",
+   "query": "Victoria Harbour",
+   "good": true,
+   "arc": [
+    0.343,
+    0.3625,
+    0.0225,
+    -0.0563
+   ],
+   "crop": [
+    0.0835,
+    0.5625
+   ],
+   "score": 0.34309476704308484,
+   "n": 17
+  }
+ ],
+ "xian": [
+  {
+   "file": "File:Giant Wild Goose Pagoda 20240806 15.jpg",
+   "w": 2928,
+   "h": 3904,
+   "licence": "CC0",
+   "artist": "沈澄心",
+   "desc": "Giant Wild Goose Pagoda",
+   "query": "Giant Wild Goose Pagoda",
+   "good": false,
+   "arc": [
+    0.418,
+    0.6083,
+    0.0,
+    0.0
+   ],
+   "crop": [
+    0.1875,
+    0.5625
+   ],
+   "score": 0.4182972259335704,
+   "n": 4
+  },
+  {
+   "file": "File:Giant Wild Goose Pagoda.jpg",
+   "w": 2560,
+   "h": 1920,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Alex Kwok",
+   "desc": "Giant Wild Goose Pagoda at Xi'an",
+   "query": "Giant Wild Goose Pagoda",
+   "good": false,
+   "arc": [
+    0.331,
+    0.4792,
+    -0.0675,
+    0.0281
+   ],
+   "crop": [
+    0.1979,
+    0.5625
+   ],
+   "score": 0.3308567758246418,
+   "n": 15
+  },
+  {
+   "file": "File:Xiaoyan \"Little Wild Goose\" Pagoda (9911778296).jpg",
+   "w": 3168,
+   "h": 4752,
+   "licence": "CC0",
+   "artist": "Gary Todd from Xinzheng, China",
+   "desc": "Xi'an, 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
+   "query": "Small Wild Goose Pagoda",
+   "good": false,
+   "arc": [
+    0.357,
+    0.1292,
+    -0.045,
+    0.1688
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.3565748809994041,
+   "n": 13
+  },
+  {
+   "file": "File:Terracotta Army, View of Pit 1.jpg",
+   "w": 5472,
+   "h": 3648,
+   "licence": "CC BY 3.0",
+   "artist": "Jmhullot",
+   "desc": "Pit one, which is 230 metres (750 ft) long and 62 metres (203 ft) wide,[30] contains the main army of more than 6,000 figures.[31] Pit one has 11 corridors, mos",
+   "query": "Terracotta Army",
+   "good": false,
+   "arc": [
+    0.449,
+    0.6792,
+    0.045,
+    0.1125
+   ],
+   "crop": [
+    0.3934,
+    0.5625
+   ],
+   "score": 0.44949140670624654,
+   "n": 2
+  },
+  {
+   "file": "File:Terracotta warriors.jpg",
+   "w": 3024,
+   "h": 4032,
+   "licence": "CC BY-SA 4.0",
+   "artist": "TarnishedPath",
+   "desc": "Photo of terracotta warriors taken at Emperor Qinshihuang's Mausoleum Site Museum in Xi'an.",
+   "query": "Terracotta Army",
+   "good": false,
+   "arc": [
+    0.351,
+    0.3458,
+    -0.045,
+    -0.0281
+   ],
+   "crop": [
+    0.0826,
+    0.5625
+   ],
+   "score": 0.35082082194941394,
+   "n": 14
+  },
+  {
+   "file": "File:Xi'an Drum Tower northwest view.JPG",
+   "w": 1704,
+   "h": 2272,
+   "licence": "CC BY-SA 3.0",
+   "artist": "BrokenSphere",
+   "desc": "The Xi'an Drum Tower seen from the northwest in Xi'an, PRC.",
+   "query": "Xi'an Drum Tower",
+   "good": false,
+   "arc": [
+    0.211,
+    0.1292,
+    -0.045,
+    0.0844
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.2111147363464554,
+   "n": 23
+  },
+  {
+   "file": "File:Xi'An Drum Tower.jpg",
+   "w": 3472,
+   "h": 2604,
+   "licence": "CC BY 4.0",
+   "artist": "AkakiBalanchivadze",
+   "desc": "Xi'An Drum Tower at night",
+   "query": "Xi'an Drum Tower",
+   "good": false,
+   "arc": [
+    0.201,
+    0.7667,
+    0.0,
+    0.1406
+   ],
+   "crop": [
+    0.4854,
+    0.5625
+   ],
+   "score": 0.20079049197110263,
+   "n": 24
+  },
+  {
+   "file": "File:Giant Wild Goose Pagoda 20240806 14.jpg",
+   "w": 3904,
+   "h": 2928,
+   "licence": "CC0",
+   "artist": "沈澄心",
+   "desc": "Giant Wild Goose Pagoda",
+   "query": "Giant Wild Goose Pagoda",
+   "good": false,
+   "arc": [
+    0.245,
+    0.5708,
+    -0.0675,
+    0.1688
+   ],
+   "crop": [
+    0.2828,
+    0.5625
+   ],
+   "score": 0.24547269669446078,
+   "n": 19
+  }
+ ],
+ "beijing-tianjin": [
+  {
+   "file": "File:The northwest corner tower of the Forbidden City (May 2017).jpg",
+   "w": 4896,
+   "h": 3264,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Windmemories",
+   "desc": "The northwest corner tower of the Forbidden City",
+   "query": "Forbidden City corner tower",
+   "good": false,
+   "arc": [
+    0.353,
+    0.75,
+    0.0,
+    0.0
+   ],
+   "crop": [
+    0.4688,
+    0.5625
+   ],
+   "score": 0.35251647125590935,
+   "n": 16
+  },
+  {
+   "file": "File:The Great Wall of China at Jinshanling-edit.jpg",
+   "w": 4288,
+   "h": 2848,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Severin.stalder",
+   "desc": "The Great Wall of China at Jinshanling",
+   "query": "Jinshanling Great Wall",
+   "good": false,
+   "arc": [
+    0.345,
+    1.1333,
+    -0.0225,
+    0.1125
+   ],
+   "crop": [
+    0.851,
+    0.5625
+   ],
+   "score": 0.34461601610694614,
+   "n": 20
+  },
+  {
+   "file": "File:Mutianyu, grande muraglia cinese, veduta (autunno 2024) 39.jpg",
+   "w": 6720,
+   "h": 4480,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Francesco Bini",
+   "desc": "Great Wall of China at Mutianyu",
+   "query": "Mutianyu Great Wall",
+   "good": false,
+   "arc": [
+    0.431,
+    1.3458,
+    0.0225,
+    0.1125
+   ],
+   "crop": [
+    0.9375,
+    0.5625
+   ],
+   "score": 0.43148292601108557,
+   "n": 11
+  },
+  {
+   "file": "File:20090529 Great Wall 8219.jpg",
+   "w": 3008,
+   "h": 2000,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Jakub Hałun",
+   "desc": "Great Wall of China near Jinshanling",
+   "query": "Jinshanling Great Wall",
+   "good": false,
+   "arc": [
+    0.367,
+    0.2833,
+    -0.045,
+    -0.1688
+   ],
+   "crop": [
+    0.0051,
+    0.5625
+   ],
+   "score": 0.36654382944107056,
+   "n": 14
+  },
+  {
+   "file": "File:Mutianyu, grande muraglia cinese, veduta (autunno 2024) 11.jpg",
+   "w": 6720,
+   "h": 4480,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Francesco Bini",
+   "desc": "Great Wall of China at Mutianyu",
+   "query": "Mutianyu Great Wall",
+   "good": false,
+   "arc": [
+    0.346,
+    0.8042,
+    0.0225,
+    -0.1125
+   ],
+   "crop": [
+    0.524,
+    0.5625
+   ],
+   "score": 0.34633915532719006,
+   "n": 19
+  },
+  {
+   "file": "File:Peking Sommerpalast Seventeen Arch Bridge-20071020-RM-122654.jpg",
+   "w": 3648,
+   "h": 2736,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Ermell",
+   "desc": "Seventeen arches bridge in the new Summer Palace in Beijing",
+   "query": "Seventeen-Arch Bridge",
+   "good": false,
+   "arc": [
+    0.263,
+    0.8458,
+    0.0675,
+    -0.1125
+   ],
+   "crop": [
+    0.5747,
+    0.5625
+   ],
+   "score": 0.26323429949871907,
+   "n": 29
+  },
+  {
+   "file": "File:South-eastern corner tower of the Forbidden City.jpg",
+   "w": 2671,
+   "h": 4000,
+   "licence": "CC BY-SA 4.0",
+   "artist": "EditQ",
+   "desc": "South-eastern corner tower of the Forbidden City",
+   "query": "Forbidden City corner tower",
+   "good": false,
+   "arc": [
+    0.492,
+    0.35,
+    0.0,
+    0.0
+   ],
+   "crop": [
+    0.0688,
+    0.5625
+   ],
+   "score": 0.4915664276519379,
+   "n": 8
+  },
+  {
+   "file": "File:South-western corner tower of the Forbidden City.jpg",
+   "w": 3000,
+   "h": 4000,
+   "licence": "CC BY-SA 4.0",
+   "artist": "EditQ",
+   "desc": "South-western corner tower of the Forbidden City",
+   "query": "Forbidden City corner tower",
+   "good": false,
+   "arc": [
+    0.298,
+    0.5792,
+    -0.045,
+    0.1406
+   ],
+   "crop": [
+    0.1875,
+    0.5625
+   ],
+   "score": 0.2984981323991503,
+   "n": 26
+  }
+ ],
+ "suzhou-hangzhou": [
+  {
+   "file": "File:Pagoda Yunyan Ta.jpg",
+   "w": 1357,
+   "h": 2101,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Mr. Tickle",
+   "desc": "Yunyan Ta (Cloud Rock Pagoda), also known as leaning pagoda, at the top of Hu Qiu Shan (Tiger Hill) in Suzhou, China",
+   "query": "Tiger Hill Pagoda Suzhou",
+   "good": false,
+   "arc": [
+    0.344,
+    0.4042,
+    -0.0225,
+    -0.0844
+   ],
+   "crop": [
+    0.0833,
+    0.5625
+   ],
+   "score": 0.34391179245400744,
+   "n": 27
+  },
+  {
+   "file": "File:Yunyansi Pagoda 1.jpg",
+   "w": 1536,
+   "h": 2048,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Chinatravelsavvy",
+   "desc": "Yunyansi Pagoda at Tiger Hill in Suzhou, China.",
+   "query": "Tiger Hill Pagoda Suzhou",
+   "good": false,
+   "arc": [
+    0.425,
+    0.2375,
+    -0.0675,
+    0.0562
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.4245027708284782,
+   "n": 16
+  },
+  {
+   "file": "File:Humble Administrator's Garden Suzhou November 2017 006.jpg",
+   "w": 5000,
+   "h": 4000,
+   "licence": "CC BY-SA 4.0",
+   "artist": "King of Hearts",
+   "desc": "View of Beisi Pagoda from Humble Administrator's Garden, Suzhou, China.",
+   "query": "Humble Administrator's Garden",
+   "good": true,
+   "arc": [
+    0.385,
+    1.1083,
+    0.045,
+    -0.0563
+   ],
+   "crop": [
+    0.6875,
+    0.5625
+   ],
+   "score": 0.38495532382618297,
+   "n": 2
+  },
+  {
+   "file": "File:Humble Administrator's Garden Suzhou November 2017 001.jpg",
+   "w": 5580,
+   "h": 3720,
+   "licence": "CC BY-SA 4.0",
+   "artist": "King of Hearts",
+   "desc": "Humble Administrator's Garden, Suzhou, China.",
+   "query": "Humble Administrator's Garden",
+   "good": true,
+   "arc": [
+    0.357,
+    0.2375,
+    0.0,
+    -0.1125
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.35726812752810394,
+   "n": 6
+  },
+  {
+   "file": "File:20090524 Hangzhou West Lake 7531.jpg",
+   "w": 2892,
+   "h": 1922,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Jakub Hałun",
+   "desc": "Boats on the West Lake in Hangzhou before sunset",
+   "query": "West Lake Hangzhou",
+   "good": true,
+   "arc": [
+    0.25,
+    1.2875,
+    -0.0225,
+    0.0844
+   ],
+   "crop": [
+    0.9417,
+    0.5625
+   ],
+   "score": 0.2501453468938927,
+   "n": 11
+  },
+  {
+   "file": "File:West Lake Pavilion and Water Lilies, Hangzhou 120529 1.jpg",
+   "w": 4713,
+   "h": 3122,
+   "licence": "CC BY-SA 3.0",
+   "artist": "DXR",
+   "desc": "The West Lake near Hangzhou. A water lily field is visible as well as a pavilion.",
+   "query": "West Lake Hangzhou",
+   "good": true,
+   "arc": [
+    0.18,
+    0.0458,
+    0.0,
+    0.0562
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.17958866249431263,
+   "n": 15
+  },
+  {
+   "file": "File:Humble Administrator's Garden in Suzhou, China (2015) - 33.JPG",
+   "w": 3000,
+   "h": 4000,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Another Believer",
+   "desc": "Humble Administrator's Garden in Suzhou, China (2015)",
+   "query": "Suzhou garden moon gate",
+   "good": false,
+   "arc": [
+    0.328,
+    0.1417,
+    -0.0675,
+    0.0844
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.3277785940603777,
+   "n": 33
+  },
+  {
+   "file": "File:Suzhou 2006 10-14.jpg",
+   "w": 2592,
+   "h": 1944,
+   "licence": "CC BY-SA 4.0",
+   "artist": "G41rn8",
+   "desc": "Covered Bridge. Grand Canal, Suzhou\nPeople go about their everyday lives, hanging laundry and washing pots and pans, on the borders of the canal.",
+   "query": "Suzhou canal bridge",
+   "good": false,
+   "arc": [
+    0.328,
+    0.275,
+    0.0225,
+    0.0281
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.3281553668248189,
+   "n": 32
+  }
+ ]
+}

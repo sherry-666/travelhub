@@ -51,14 +51,15 @@
   "Sanya Phoenix Island"
  ],
  "qingdao": [
-  "Zhanqiao Pier",
-  "Qingdao coast",
-  "Laoshan Qingdao",
-  "Qingdao church",
-  "Jiaozhou Bay Bridge",
-  "Qingdao Badaguan",
-  "Qingdao May Fourth Square",
-  "Qingdao lighthouse"
+  "Qingdao",
+  "Tsingtao",
+  "Zhanqiao",
+  "Qingdao cathedral",
+  "Laoshan",
+  "Qingdao beach",
+  "Qingdao skyline",
+  "Qingdao Protestant Church",
+  "Xiaoqingdao"
  ],
  "harbin": [
   "Saint Sophia Cathedral Harbin",
@@ -101,24 +102,32 @@
   "Beihai White Dagoba"
  ],
  "guiyang": [
+  "Huangguoshu",
+  "Guiyang",
   "Jiaxiu Pavilion",
-  "Xijiang Miao village",
-  "Huangguoshu Waterfall",
-  "Xiaoqikong Libo",
-  "Zhaoxing Dong village drum tower",
-  "Guizhou karst",
-  "Qingyan ancient town",
-  "Fanjingshan"
+  "Xijiang Miao",
+  "Guizhou",
+  "Miao people Guizhou",
+  "Zhaoxing",
+  "Libo Guizhou",
+  "Qianling Park",
+  "Fanjingshan",
+  "Zhenyuan Guizhou",
+  "Dong people drum tower"
  ],
  "xinjiang-dunhuang": [
-  "Crescent Lake Dunhuang",
-  "Mingsha Shan dunes",
-  "Mogao Caves",
-  "Sayram Lake",
-  "Kanas Lake",
-  "Taklamakan desert dune",
-  "Karakul Lake",
-  "Id Kah Mosque"
+  "Dunhuang",
+  "Mingsha",
+  "Crescent Moon Spring",
+  "Mogao",
+  "Sayram",
+  "Kanas",
+  "Xinjiang",
+  "Kashgar",
+  "Tianshan",
+  "Taklamakan",
+  "Turpan",
+  "Urumqi"
  ],
  "suzhou-hangzhou": [
   "West Lake Hangzhou",

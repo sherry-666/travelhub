@@ -133,6 +133,8 @@ def sheet(trip, cands):
 def main():
     os.makedirs(OUT, exist_ok=True)
     only = set(sys.argv[1:])
+    if not only and os.path.exists(os.path.join(HERE, 'cand_only.txt')):
+        only = set(open(os.path.join(HERE, 'cand_only.txt')).read().split())
     for trip, qs in QUERIES.items():
         if only and trip not in only:
             continue
@@ -141,7 +143,7 @@ def main():
             res = []
             for cat in ('Quality images', 'Featured pictures on Wikimedia Commons', None):
                 try:
-                    res += search(q, 30 if cat else 25, cat)
+                    res += search(q, 30 if cat else 60, cat)
                 except Exception as e:  # noqa: BLE001
                     print('search failed', q, cat, e)
             for c in res:
