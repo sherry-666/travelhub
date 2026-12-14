@@ -423,26 +423,26 @@
    "n": 10
   },
   {
-   "file": "File:Raffles City Chongqing 2019-2.jpg",
-   "w": 4756,
-   "h": 3170,
-   "licence": "CC BY-SA 4.0",
-   "artist": "Junyi Lou",
-   "desc": "​重庆来福士广场 2019 年 2 月",
-   "query": "Chongqing skyline",
+   "file": "File:Dazu rock carvings - Baodingshan, 大足石刻-宝顶山摩崖造像, Chongqing, 2023 (53562722947).jpg",
+   "w": 3983,
+   "h": 5975,
+   "licence": "CC BY-SA 2.0",
+   "artist": "JL Cogburn",
+   "desc": "Dazu rock carvings - Baodingshan, 大足石刻-宝顶山摩崖造像, Chongqing, 2023",
+   "query": "Dazu Rock Carvings",
    "good": false,
    "arc": [
-    0.349,
-    0.5625,
-    -0.0225,
+    0.261,
+    0.3625,
+    0.0225,
     0.1688
    ],
    "crop": [
-    0.2805,
+    0.0805,
     0.5625
    ],
-   "score": 0.3489172139338085,
-   "n": 13
+   "score": 0.2606732622756586,
+   "n": 22
   },
   {
    "file": "File:Hongya Cave 31480-Chongqing (44614730102).jpg",
@@ -1777,6 +1777,540 @@
    ],
    "score": 0.3281553668248189,
    "n": 32
+  }
+ ],
+ "qingdao": [
+  {
+   "file": "File:山东 青岛 胶洲湾大桥 - panoramio.jpg",
+   "w": 3663,
+   "h": 2061,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Nyx Ning",
+   "desc": "山东 青岛 胶洲湾大桥",
+   "query": "Jiaozhou Bay Bridge",
+   "good": false,
+   "arc": [
+    0.214,
+    0.4208,
+    -0.0225,
+    0.1125
+   ],
+   "crop": [
+    0.1385,
+    0.5625
+   ],
+   "score": 0.2137314808833135,
+   "n": 22
+  },
+  {
+   "file": "File:从信号山旋转观景楼看栈桥.jpg",
+   "w": 4160,
+   "h": 3120,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Sprt98",
+   "desc": "​从青岛信号山旋转观景楼看栈桥",
+   "query": "Zhanqiao",
+   "good": false,
+   "arc": [
+    0.308,
+    1.2667,
+    0.0225,
+    0.0281
+   ],
+   "crop": [
+    0.7708,
+    0.5625
+   ],
+   "score": 0.3083882418223274,
+   "n": 23
+  },
+  {
+   "file": "File:Lighthouse at QISC.jpg",
+   "w": 2250,
+   "h": 4000,
+   "licence": "CC BY-SA 4.0",
+   "artist": "K.Y.K.Z.K.",
+   "desc": "​青岛奥帆中心灯塔",
+   "query": "Qingdao lighthouse",
+   "good": false,
+   "arc": [
+    0.414,
+    0.3958,
+    0.045,
+    0.0281
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.41374434277866823,
+   "n": 7
+  },
+  {
+   "file": "File:小青岛灯塔 Leuchtturm Insel Xiaoqingdao，Qingdao.jpg",
+   "w": 3872,
+   "h": 2592,
+   "licence": "CC BY-SA 4.0",
+   "artist": "StefanTsingtauer",
+   "desc": "​小青岛灯塔",
+   "query": "Qingdao lighthouse",
+   "good": false,
+   "arc": [
+    0.176,
+    0.7458,
+    0.045,
+    -0.0844
+   ],
+   "crop": [
+    0.4706,
+    0.5625
+   ],
+   "score": 0.17636870196113336,
+   "n": 26
+  },
+  {
+   "file": "File:Zhanqiao pier with Little Qingdao Isle.jpg",
+   "w": 4000,
+   "h": 3000,
+   "licence": "CC BY-SA 4.0",
+   "artist": "K.Y.K.Z.K.",
+   "desc": "​青岛栈桥与小青岛",
+   "query": "Zhanqiao",
+   "good": false,
+   "arc": [
+    0.389,
+    1.1875,
+    -0.045,
+    0.0844
+   ],
+   "crop": [
+    0.7708,
+    0.5625
+   ],
+   "score": 0.3885094663733012,
+   "n": 13
+  },
+  {
+   "file": "File:A view of the Zhanqiao pier.jpg",
+   "w": 4000,
+   "h": 3000,
+   "licence": "CC BY-SA 4.0",
+   "artist": "K.Y.K.Z.K.",
+   "desc": "​栈桥的远景",
+   "query": "Zhanqiao",
+   "good": false,
+   "arc": [
+    0.289,
+    0.1083,
+    0.0,
+    -0.0844
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.2888651869513772,
+   "n": 25
+  },
+  {
+   "file": "File:小青岛防波堤.jpg",
+   "w": 3872,
+   "h": 2592,
+   "licence": "CC BY-SA 4.0",
+   "artist": "StefanTsingtauer",
+   "desc": "​小青岛防波堤",
+   "query": "Xiaoqingdao",
+   "good": false,
+   "arc": [
+    0.34,
+    0.8667,
+    0.0225,
+    -0.0563
+   ],
+   "crop": [
+    0.5877,
+    0.5625
+   ],
+   "score": 0.33993810487516,
+   "n": 18
+  },
+  {
+   "file": "File:青岛栈桥 2009-04-21.jpg",
+   "w": 3628,
+   "h": 2300,
+   "licence": "CC0",
+   "artist": "╬ಠ益ಠ)",
+   "desc": "​青岛栈桥上的游客",
+   "query": "Zhanqiao",
+   "good": false,
+   "arc": [
+    0.323,
+    0.3917,
+    0.0225,
+    -0.0844
+   ],
+   "crop": [
+    0.1119,
+    0.5625
+   ],
+   "score": 0.3229215204135165,
+   "n": 21
+  }
+ ],
+ "xinjiang-dunhuang": [
+  {
+   "file": "File:DSC - Sailboats on the Sayram Lake.jpg",
+   "w": 3936,
+   "h": 2624,
+   "licence": "CC BY 4.0",
+   "artist": "User:CatOnMars",
+   "desc": "​赛里木湖上的帆船",
+   "query": "Sayram",
+   "good": false,
+   "arc": [
+    0.537,
+    0.9833,
+    0.0,
+    -0.0281
+   ],
+   "crop": [
+    0.7021,
+    0.5625
+   ],
+   "score": 0.5369233252940241,
+   "n": 33
+  },
+  {
+   "file": "File:喀纳斯景区月亮湾.jpg",
+   "w": 5408,
+   "h": 3680,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Yanxutong1215",
+   "desc": "​喀纳斯景区月亮湾",
+   "query": "Kanas Lake",
+   "good": false,
+   "arc": [
+    0.249,
+    0.4542,
+    -0.0675,
+    0.1125
+   ],
+   "crop": [
+    0.1628,
+    0.5625
+   ],
+   "score": 0.24865297024900268,
+   "n": 31
+  },
+  {
+   "file": "File:LakeKanas.jpg",
+   "w": 2560,
+   "h": 1920,
+   "licence": "CC BY-SA 3.0",
+   "artist": "Fanghong",
+   "desc": "Lake Kanas in the Altai Mountains.\n\nLocated in the Xinjiang Uygur Autonomous Region of western China, Central Asia.",
+   "query": "Kanas Lake",
+   "good": false,
+   "arc": [
+    0.232,
+    0.4125,
+    0.045,
+    -0.1406
+   ],
+   "crop": [
+    0.1349,
+    0.5625
+   ],
+   "score": 0.23190639380897798,
+   "n": 35
+  },
+  {
+   "file": "File:Dunhuang Mogao Ku 2013.12.31 12-30-18.jpg",
+   "w": 5472,
+   "h": 3648,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Zhangzhugang",
+   "desc": "Dunhuang Mogao Grottoes",
+   "query": "Mogao Caves",
+   "good": false,
+   "arc": [
+    0.329,
+    0.5208,
+    -0.0675,
+    0.0562
+   ],
+   "crop": [
+    0.2193,
+    0.5625
+   ],
+   "score": 0.32884692351023354,
+   "n": 26
+  },
+  {
+   "file": "File:Caves 16-17 of Mogao Grottoes (20230918142815).jpg",
+   "w": 7046,
+   "h": 4697,
+   "licence": "CC BY-SA 4.0",
+   "artist": "N509FZ",
+   "desc": "Cave 17 is actually embedded inside Cave 16.",
+   "query": "Mogao Caves",
+   "good": false,
+   "arc": [
+    0.389,
+    1.2042,
+    -0.0225,
+    0.0844
+   ],
+   "crop": [
+    0.9214,
+    0.5625
+   ],
+   "score": 0.38935427541856643,
+   "n": 18
+  },
+  {
+   "file": "File:In Lake Sayram Scenic Spot, Xinjiang, China 50.jpg",
+   "w": 3672,
+   "h": 4896,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Tomskyhaha",
+   "desc": "Scenery in Lake Sayram Scenic Spot, Xinjiang, China.",
+   "query": "Sayram Lake",
+   "good": false,
+   "arc": [
+    0.238,
+    0.1375,
+    0.0,
+    -0.1406
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.2375091701358944,
+   "n": 34
+  },
+  {
+   "file": "File:In Lake Sayram Scenic Spot, Xinjiang, China 28.jpg",
+   "w": 4896,
+   "h": 3672,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Tomskyhaha",
+   "desc": "Scenery in Lake Sayram Scenic Spot, Xinjiang, China.",
+   "query": "Sayram Lake",
+   "good": false,
+   "arc": [
+    0.428,
+    0.3583,
+    0.0,
+    0.0844
+   ],
+   "crop": [
+    0.0771,
+    0.5625
+   ],
+   "score": 0.4283552475563892,
+   "n": 13
+  },
+  {
+   "file": "File:Dunhuang (54532845195).jpg",
+   "w": 1707,
+   "h": 2560,
+   "licence": "CC BY 2.0",
+   "artist": "xiquinhosilva",
+   "desc": "Dunhuang, a city steeped in history, is located in the northwestern province of Gansu, China. It is renowned for its proximity to the Mogao Caves, a treasure tr",
+   "query": "Mingsha Shan dunes",
+   "good": false,
+   "arc": [
+    0.41,
+    0.625,
+    -0.0675,
+    -0.0844
+   ],
+   "crop": [
+    0.1042,
+    0.5625
+   ],
+   "score": 0.41017892279408197,
+   "n": 14
+  }
+ ],
+ "guiyang": [
+  {
+   "file": "File:坝陵河大桥， 贵州 202403 2.jpg",
+   "w": 2720,
+   "h": 2080,
+   "licence": "CC BY-SA 4.0",
+   "artist": "FN-082",
+   "desc": "坝陵河大桥 ，贵州 202403",
+   "query": "Guizhou",
+   "good": false,
+   "arc": [
+    0.565,
+    0.6,
+    0.0,
+    0.0
+   ],
+   "crop": [
+    0.3187,
+    0.5625
+   ],
+   "score": 0.5649646618149498,
+   "n": 9
+  },
+  {
+   "file": "File:Huangguoshu Waterfall in October 2020, Picture063.jpg",
+   "w": 4000,
+   "h": 3000,
+   "licence": "CC BY 3.0",
+   "artist": "Huangdan2060",
+   "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+   "query": "Huangguoshu",
+   "good": false,
+   "arc": [
+    0.663,
+    1.0375,
+    -0.045,
+    0.0
+   ],
+   "crop": [
+    0.7562,
+    0.5625
+   ],
+   "score": 0.6634692000104235,
+   "n": 4
+  },
+  {
+   "file": "File:Huangguoshu Waterfall in October 2020, Picture032.jpg",
+   "w": 4000,
+   "h": 3000,
+   "licence": "CC BY 3.0",
+   "artist": "Huangdan2060",
+   "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+   "query": "Huangguoshu",
+   "good": false,
+   "arc": [
+    0.5,
+    0.9792,
+    -0.045,
+    0.0281
+   ],
+   "crop": [
+    0.6799,
+    0.5625
+   ],
+   "score": 0.4997995778853759,
+   "n": 21
+  },
+  {
+   "file": "File:坝陵河大桥， 贵州 202403.jpg",
+   "w": 3872,
+   "h": 2904,
+   "licence": "CC BY-SA 4.0",
+   "artist": "FN-082",
+   "desc": "​坝陵河大桥 ，贵州 202403",
+   "query": "Guizhou",
+   "good": false,
+   "arc": [
+    0.547,
+    0.6875,
+    0.0225,
+    0.0
+   ],
+   "crop": [
+    0.4062,
+    0.5625
+   ],
+   "score": 0.5470123879321209,
+   "n": 16
+  },
+  {
+   "file": "File:Stone steps, Mount Fanjing, Picture14.jpg",
+   "w": 2976,
+   "h": 3968,
+   "licence": "CC BY 3.0",
+   "artist": "Huangdan2060",
+   "desc": "Stone steps on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+   "query": "Fanjingshan",
+   "good": false,
+   "arc": [
+    0.512,
+    0.3458,
+    0.045,
+    -0.0844
+   ],
+   "crop": [
+    0.0706,
+    0.5625
+   ],
+   "score": 0.512158565223217,
+   "n": 19
+  },
+  {
+   "file": "File:Stone steps, Mount Fanjing, 31 March 2020.jpg",
+   "w": 2976,
+   "h": 3968,
+   "licence": "CC BY 3.0",
+   "artist": "Huangdan2060",
+   "desc": "Stone steps on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+   "query": "Fanjingshan",
+   "good": false,
+   "arc": [
+    0.464,
+    0.4583,
+    0.0225,
+    0.1406
+   ],
+   "crop": [
+    0.1762,
+    0.5625
+   ],
+   "score": 0.46437162973664026,
+   "n": 24
+  },
+  {
+   "file": "File:Duyun Maosha Well 20250119-2.jpg",
+   "w": 2268,
+   "h": 4032,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Gmbsfd",
+   "desc": "​都匀市剑江河畔冒沙井",
+   "query": "Miao people Guizhou",
+   "good": false,
+   "arc": [
+    0.393,
+    0.225,
+    0.0675,
+    -0.1688
+   ],
+   "crop": [
+    0.0,
+    0.5625
+   ],
+   "score": 0.39252186905254016,
+   "n": 36
+  },
+  {
+   "file": "File:甲秀楼06161.jpg",
+   "w": 5015,
+   "h": 3345,
+   "licence": "CC BY-SA 4.0",
+   "artist": "Augustohai",
+   "desc": "​甲秀楼 题字",
+   "query": "Jiaxiu Pavilion",
+   "good": false,
+   "arc": [
+    0.465,
+    0.2833,
+    0.0225,
+    -0.0844
+   ],
+   "crop": [
+    0.0036,
+    0.5625
+   ],
+   "score": 0.4647284306876071,
+   "n": 23
   }
  ]
 }
