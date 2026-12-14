@@ -65,6 +65,14 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     footage: [36117621, 39894903, 41656528, 41120103, 39288259, 36591534].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
+  qingdao: {
+    footage: [30806444, 30806364, 10432047, 17138421, 30806366, 26459397].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
+  'west-sichuan': {
+    footage: [39727541, 38012665, 38994126, 32045863, 13978901, 13978310].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
 };
 
 /** Quiz trip id → its video clip, for trips that have one. */
