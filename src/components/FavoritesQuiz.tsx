@@ -2,22 +2,20 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { ProvinceIcon } from './ProvinceIcon';
-import type { ProvinceCities } from './ProvinceMap';
-import NAMES from '@/lib/provinceNames.json';
-import { CHOICES, matchProvinces, PAIRS, SEASONS, type Season, type Topic } from '@/lib/favoritesQuiz';
+import { CHOICES, matchTrips, PAIRS, SEASONS, type Season, type Topic } from '@/lib/favoritesQuiz';
 import { fmt, type Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
 
-type Name = { zh: string; en: string; es?: string; fr?: string; name: string; intro?: Record<Locale, string> };
-const N = NAMES as Record<string, Name>;
+/** Site city id → its page link and name in the current language. */
+export type CityLinks = Record<string, { href: string; name: string }>;
 const MID = 3; // each slider starts in the middle: both equally
 
 const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 flex flex-col gap-6 max-w-[680px]';
 const primary = 'h-11 px-6 rounded-full bg-cobalt text-white font-semibold hover:bg-cobalt-dark';
 const quiet = 'h-11 px-5 rounded-full border border-line bg-white font-semibold hover:border-mist';
 
-/** Explore → Find my favorites: pick a season, slide between pairs of trip styles, see the best-fitting provinces. */
-export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; cities: ProvinceCities }) {
+/** Explore → Find my favorites: pick a season, slide between pairs of trip styles, see the trips that fit best. */
+export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; cities: CityLinks }) {
   const t = d.explore;
   const total = PAIRS.length + 1; // the season, then each pair
   // -1 intro, 0 season, 1..PAIRS.length pairs, total = results
@@ -104,7 +102,7 @@ export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; citi
     );
   }
 
-  const top = matchProvinces(answers, season, (id) => cities[id]?.length ?? 0).slice(0, 3);
+  const top = matchTrips(answers, season).slice(0, 3);
   const list = (xs: Topic[]) => {
     const w = xs.map((x) => CHOICES[x].short[lang]);
     return w.length > 1 ? `${w.slice(0, -1).join(', ')} ${t.and} ${w[w.length - 1]}` : w[0] ?? '';
@@ -116,19 +114,20 @@ export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; citi
       <h2 className="font-serif text-3xl">{t.resultsTitle}</h2>
       <ol className="grid gap-4 grid-cols-1 md:grid-cols-3">
         {top.map((m, i) => {
-          const n = N[m.id];
-          const cs = cities[m.id] ?? [];
+          const { trip } = m;
+          const cs = trip.cities.map((id) => cities[id]).filter(Boolean);
           return (
-            <li key={m.id} className="bg-white border border-line rounded-[22px] p-5 flex flex-col gap-3">
+            <li key={trip.id} className="bg-white border border-line rounded-[22px] p-5 flex flex-col gap-3">
               <div className="flex items-center gap-3">
-                <ProvinceIcon id={m.id} size={52} />
+                <ProvinceIcon id={trip.icon} size={52} />
                 <div className="flex flex-col gap-0.5 min-w-0">
                   <p className="text-[12px] font-semibold text-cobalt">#{i + 1}</p>
-                  <p className="font-serif text-[21px] leading-tight">{n.name.replace('\n', ' ')}</p>
-                  <p className="text-[12.5px] text-muted"><span lang="zh" className="font-hanzi">{n.zh}</span> · {n[lang] ?? n.en}</p>
+                  <p className="font-serif text-[21px] leading-tight">{trip.name[lang]}</p>
+                  <p className="text-[12.5px] text-muted"><span lang="zh" className="font-hanzi">{trip.zh}</span></p>
                 </div>
               </div>
-              {n.intro && <p className="text-[14px] leading-snug">{n.intro[lang] ?? n.intro.en}</p>}
+              <p className="text-[15px] font-semibold text-cobalt leading-snug">{trip.tagline[lang]}</p>
+              <p className="text-[14px] leading-snug">{trip.intro[lang]}</p>
               <div className="flex flex-col gap-0.5 text-[13px] text-muted">
                 {m.because.length > 0 && <p>{fmt(t.because, { list: list(m.because) })}</p>}
                 {m.bestSeason && season && <p>{fmt(t.bestIn, { season: seasonName(season) })}</p>}

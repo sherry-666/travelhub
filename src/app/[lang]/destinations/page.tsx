@@ -4,7 +4,7 @@ import { CityTile } from '@/components/CityTile';
 import { TopDestinations } from '@/components/TopDestinations';
 import { ProvinceMap, type ProvinceCities } from '@/components/ProvinceMap';
 import { ExploreTabs } from '@/components/ExploreTabs';
-import { FavoritesQuiz } from '@/components/FavoritesQuiz';
+import { FavoritesQuiz, type CityLinks } from '@/components/FavoritesQuiz';
 import { getCities, getVideosByCity, loadData } from '@/lib/data';
 import Link from 'next/link';
 import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
@@ -29,6 +29,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
     .map((c) => ({ c, n: getVideosByCity(c.id).length }))
     .sort((a, b) => b.n - a.n)
     .forEach(({ c }) => (byProvince[c.provinceId] ??= []).push({ href: href(lang, `/city/${c.id}`), name: tr(c.name, lang) }));
+  const cityLinks: CityLinks = Object.fromEntries(getCities().map((c) => [c.id, { href: href(lang, `/city/${c.id}`), name: tr(c.name, lang) }]));
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
       <h1 className="font-serif text-[44px]">{d.lists.destinationsTitle}</h1>
@@ -51,7 +52,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
             </>
           ),
         },
-        { id: 'favorites', label: d.explore.tabFind, panel: <FavoritesQuiz d={d} lang={lang} cities={byProvince} /> },
+        { id: 'favorites', label: d.explore.tabFind, panel: <FavoritesQuiz d={d} lang={lang} cities={cityLinks} /> },
       ]} />
     </main>
   );

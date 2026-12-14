@@ -3,11 +3,11 @@ import type { Locale } from './types';
 /**
  * "Find my favorites" on the Explore page. The traveller first picks the season they're going,
  * then slides between two kinds of trip for each pair (left end, right end, or both in the middle).
- * The provinces whose strengths fit those answers best, and that are good in that season, come first.
+ * The trips whose strengths fit those answers best, and that are good in that season, come first.
  */
 export const TOPICS = [
-  'history', 'city', 'mild', 'spicy', 'mountains', 'beach', 'oldtown', 'wild',
-  'spiritual', 'street', 'craft', 'ethnic', 'easy', 'remote',
+  'history', 'future', 'mild', 'spicy', 'snow', 'sea', 'garden', 'desert',
+  'ethnic', 'european', 'lively', 'slow', 'easy', 'adventure',
 ] as const;
 export type Topic = (typeof TOPICS)[number];
 
@@ -15,24 +15,24 @@ type T = Record<Locale, string>;
 
 /** Each this-or-that question: the left choice and the right choice. */
 export const PAIRS: { a: Topic; b: Topic }[] = [
-  { a: 'history', b: 'city' },
+  { a: 'history', b: 'future' },
   { a: 'mild', b: 'spicy' },
-  { a: 'mountains', b: 'beach' },
-  { a: 'oldtown', b: 'wild' },
-  { a: 'spiritual', b: 'street' },
-  { a: 'craft', b: 'ethnic' },
-  { a: 'easy', b: 'remote' },
+  { a: 'snow', b: 'sea' },
+  { a: 'garden', b: 'desert' },
+  { a: 'ethnic', b: 'european' },
+  { a: 'lively', b: 'slow' },
+  { a: 'easy', b: 'adventure' },
 ];
 
 /** The words on each side of a pair, and a short name for "Because you like …". */
 export const CHOICES: Record<Topic, { label: T; short: T }> = {
   history: {
-    label: { en: 'Thousand-year imperial cities', es: 'Ciudades imperiales milenarias', fr: 'Cités impériales millénaires' },
-    short: { en: 'imperial history', es: 'la historia imperial', fr: 'l’histoire impériale' },
+    label: { en: 'Thousand-year capitals', es: 'Capitales milenarias', fr: 'Capitales millénaires' },
+    short: { en: 'ancient capitals', es: 'las capitales antiguas', fr: 'les capitales anciennes' },
   },
-  city: {
-    label: { en: 'Ultra-modern skylines', es: 'Rascacielos ultramodernos', fr: 'Gratte-ciel ultramodernes' },
-    short: { en: 'modern cities', es: 'las ciudades modernas', fr: 'les villes modernes' },
+  future: {
+    label: { en: 'Cities of the future', es: 'Ciudades del futuro', fr: 'Villes du futur' },
+    short: { en: 'futuristic cities', es: 'las ciudades futuristas', fr: 'les villes futuristes' },
   },
   mild: {
     label: { en: 'Pure, original flavours', es: 'Sabores puros y originales', fr: 'Saveurs pures et authentiques' },
@@ -42,43 +42,43 @@ export const CHOICES: Record<Topic, { label: T; short: T }> = {
     label: { en: 'The spicier the better', es: 'Cuanto más picante, mejor', fr: 'Plus c’est épicé, mieux c’est' },
     short: { en: 'spicy food', es: 'la comida picante', fr: 'la cuisine épicée' },
   },
-  mountains: {
-    label: { en: 'Snowy peaks and mountain trails', es: 'Picos nevados y senderos de montaña', fr: 'Sommets enneigés et sentiers de montagne' },
-    short: { en: 'mountains', es: 'las montañas', fr: 'la montagne' },
+  snow: {
+    label: { en: 'Snow, ice and high peaks', es: 'Nieve, hielo y altas cumbres', fr: 'Neige, glace et hauts sommets' },
+    short: { en: 'snow and peaks', es: 'la nieve y las cumbres', fr: 'la neige et les sommets' },
   },
-  beach: {
-    label: { en: 'Beaches and islands', es: 'Playas e islas', fr: 'Plages et îles' },
-    short: { en: 'beaches', es: 'las playas', fr: 'les plages' },
+  sea: {
+    label: { en: 'Waves, beaches and seafood', es: 'Olas, playas y marisco', fr: 'Vagues, plages et fruits de mer' },
+    short: { en: 'the sea', es: 'el mar', fr: 'la mer' },
   },
-  oldtown: {
+  garden: {
     label: { en: 'Water towns and classical gardens', es: 'Pueblos de canales y jardines clásicos', fr: 'Villes d’eau et jardins classiques' },
-    short: { en: 'old towns', es: 'los pueblos antiguos', fr: 'les vieilles villes' },
+    short: { en: 'water towns', es: 'los pueblos de canales', fr: 'les villes d’eau' },
   },
-  wild: {
-    label: { en: 'Grasslands and deserts', es: 'Praderas y desiertos', fr: 'Steppes et déserts' },
-    short: { en: 'wide open spaces', es: 'los grandes espacios', fr: 'les grands espaces' },
-  },
-  spiritual: {
-    label: { en: 'Quiet temples and sacred mountains', es: 'Templos tranquilos y montañas sagradas', fr: 'Temples paisibles et montagnes sacrées' },
-    short: { en: 'temples', es: 'los templos', fr: 'les temples' },
-  },
-  street: {
-    label: { en: 'Night markets and street food', es: 'Mercados nocturnos y comida callejera', fr: 'Marchés de nuit et cuisine de rue' },
-    short: { en: 'street food', es: 'la comida callejera', fr: 'la cuisine de rue' },
-  },
-  craft: {
-    label: { en: 'Tea fields and porcelain kilns', es: 'Campos de té y hornos de porcelana', fr: 'Plantations de thé et fours à porcelaine' },
-    short: { en: 'tea and crafts', es: 'el té y la artesanía', fr: 'le thé et l’artisanat' },
+  desert: {
+    label: { en: 'Deserts and the Silk Road', es: 'Desiertos y la Ruta de la Seda', fr: 'Déserts et route de la soie' },
+    short: { en: 'the Silk Road', es: 'la Ruta de la Seda', fr: 'la route de la soie' },
   },
   ethnic: {
-    label: { en: 'Minority villages and festivals', es: 'Pueblos de minorías y sus fiestas', fr: 'Villages minoritaires et leurs fêtes' },
+    label: { en: 'Minority cultures and exotic flavours', es: 'Culturas de minorías y sabores exóticos', fr: 'Cultures minoritaires et saveurs exotiques' },
     short: { en: 'minority cultures', es: 'las culturas de minorías', fr: 'les cultures minoritaires' },
+  },
+  european: {
+    label: { en: 'European-style old streets', es: 'Calles antiguas de estilo europeo', fr: 'Vieilles rues de style européen' },
+    short: { en: 'European-style streets', es: 'las calles de estilo europeo', fr: 'les rues de style européen' },
+  },
+  lively: {
+    label: { en: 'Bright lights and nightlife', es: 'Luces y vida nocturna', fr: 'Lumières et vie nocturne' },
+    short: { en: 'nightlife', es: 'la vida nocturna', fr: 'la vie nocturne' },
+  },
+  slow: {
+    label: { en: 'Slow days and fresh air', es: 'Días tranquilos y aire puro', fr: 'Journées lentes et grand air' },
+    short: { en: 'slow days', es: 'los días tranquilos', fr: 'les journées lentes' },
   },
   easy: {
     label: { en: 'Easy and comfortable', es: 'Fácil y cómodo', fr: 'Facile et confortable' },
     short: { en: 'easy travel', es: 'viajar con comodidad', fr: 'voyager facilement' },
   },
-  remote: {
+  adventure: {
     label: { en: 'Off the beaten path', es: 'Lejos de las rutas habituales', fr: 'Hors des sentiers battus' },
     short: { en: 'adventure', es: 'la aventura', fr: 'l’aventure' },
   },
@@ -87,90 +87,213 @@ export const CHOICES: Record<Topic, { label: T; short: T }> = {
 export const SEASONS = ['spring', 'summer', 'autumn', 'winter'] as const;
 export type Season = (typeof SEASONS)[number];
 
-/** How strong each province or city-province is in each topic, 1 to 3 (missing means not known for it). */
-export const STRENGTHS: Record<string, Partial<Record<Topic, number>>> = {
-  beijing: { history: 3, city: 3, street: 1, spiritual: 1, mountains: 1, mild: 1, easy: 3 },
-  tianjin: { city: 2, history: 1, street: 2, mild: 1, easy: 2 },
-  shanghai: { city: 3, street: 2, oldtown: 2, history: 1, mild: 3, easy: 3 },
-  chongqing: { spicy: 3, city: 3, street: 3, mountains: 1, easy: 2 },
-  hebei: { history: 2, mountains: 2, beach: 1, spiritual: 1 },
-  shanxi: { history: 3, oldtown: 3, spiritual: 2, street: 1 },
-  'inner-mongolia': { wild: 3, ethnic: 2, remote: 2 },
-  liaoning: { history: 1, beach: 2, city: 1, easy: 1 },
-  jilin: { mountains: 2, ethnic: 1, wild: 1 },
-  heilongjiang: { wild: 2, city: 1, oldtown: 1, remote: 1 },
-  jiangsu: { oldtown: 3, history: 2, craft: 2, city: 1, mild: 3, easy: 3 },
-  zhejiang: { oldtown: 3, craft: 2, city: 2, mountains: 1, beach: 1, mild: 3, easy: 3 },
-  anhui: { mountains: 3, oldtown: 3, craft: 1, mild: 1, easy: 1 },
-  fujian: { oldtown: 2, craft: 3, beach: 2, ethnic: 1, street: 2, mild: 2, easy: 2 },
-  jiangxi: { craft: 3, mountains: 2, oldtown: 1 },
-  shandong: { history: 2, spiritual: 2, beach: 2, mountains: 1, mild: 2, easy: 2 },
-  henan: { history: 3, spiritual: 3, street: 2, easy: 1 },
-  hubei: { mountains: 2, spiritual: 2, city: 2, street: 2, history: 1, easy: 2 },
-  hunan: { spicy: 3, mountains: 3, ethnic: 2, oldtown: 2, easy: 1 },
-  guangdong: { street: 3, city: 3, history: 1, mild: 3, easy: 3 },
-  guangxi: { mountains: 3, ethnic: 2, beach: 1, wild: 1, easy: 1, remote: 1 },
-  hainan: { beach: 3, street: 1, wild: 1, mild: 2, easy: 2 },
-  sichuan: { spicy: 3, mountains: 3, wild: 2, street: 3, spiritual: 1, ethnic: 1, easy: 2, remote: 1 },
-  guizhou: { ethnic: 3, mountains: 2, wild: 2, spicy: 2, remote: 2 },
-  yunnan: { ethnic: 3, mountains: 3, oldtown: 3, craft: 2, wild: 2, easy: 1, remote: 2 },
-  tibet: { spiritual: 3, mountains: 3, wild: 3, ethnic: 2, remote: 3 },
-  shaanxi: { history: 3, street: 3, spiritual: 1, oldtown: 1, easy: 2 },
-  gansu: { wild: 3, history: 2, spiritual: 2, mountains: 2, remote: 2 },
-  qinghai: { wild: 3, spiritual: 2, ethnic: 2, mountains: 2, remote: 3 },
-  ningxia: { wild: 2, history: 2, remote: 2 },
-  xinjiang: { wild: 3, ethnic: 3, street: 3, mountains: 3, remote: 3 },
-  taiwan: { street: 3, city: 2, mountains: 2, beach: 1, spiritual: 1, mild: 2, easy: 3 },
-  'hong-kong': { city: 3, street: 3, beach: 1, mountains: 1, mild: 3, easy: 3 },
-  macau: { city: 2, oldtown: 2, history: 2, street: 2, mild: 2, easy: 3 },
+export type Trip = {
+  id: string;
+  /** A province icon that stands for the trip. */
+  icon: string;
+  zh: string;
+  name: T;
+  tagline: T;
+  intro: T;
+  /** Site city ids to link, if those cities have pages. */
+  cities: string[];
+  /** 1..3 per topic; missing means not known for it. */
+  strengths: Partial<Record<Topic, number>>;
+  /** How good it is in spring, summer, autumn, winter: 0 (avoid) to 3 (its best time). */
+  seasons: [number, number, number, number];
 };
 
-/** How good each place is in each season, 0 (avoid) to 3 (its best time): spring, summer, autumn, winter. */
-const SEASON_FIT: Record<string, [number, number, number, number]> = {
-  beijing: [2, 1, 3, 1], tianjin: [2, 1, 2, 1], shanghai: [3, 1, 3, 1], chongqing: [2, 0, 2, 1],
-  hebei: [2, 2, 3, 2], shanxi: [2, 2, 3, 1], 'inner-mongolia': [1, 3, 2, 1], liaoning: [2, 2, 3, 2],
-  jilin: [1, 3, 3, 3], heilongjiang: [1, 3, 2, 3], jiangsu: [3, 1, 3, 1], zhejiang: [3, 1, 3, 1],
-  anhui: [3, 2, 3, 2], fujian: [2, 1, 3, 2], jiangxi: [3, 1, 2, 1], shandong: [2, 2, 3, 1],
-  henan: [3, 1, 3, 1], hubei: [2, 1, 3, 1], hunan: [2, 1, 3, 1], guangdong: [2, 1, 3, 2],
-  guangxi: [2, 1, 3, 2], hainan: [2, 1, 2, 3], sichuan: [2, 2, 3, 2], guizhou: [2, 3, 2, 1],
-  yunnan: [3, 2, 3, 3], tibet: [1, 3, 2, 1], shaanxi: [2, 1, 3, 1], gansu: [1, 3, 3, 1],
-  qinghai: [1, 3, 2, 0], ningxia: [1, 2, 3, 0], xinjiang: [2, 3, 3, 2], taiwan: [2, 1, 3, 2],
-  'hong-kong': [2, 1, 3, 2], macau: [2, 1, 3, 2],
-};
-export const seasonFit = (id: string, s: Season) => SEASON_FIT[id]?.[SEASONS.indexOf(s)] ?? 1;
+export const TRIPS: Trip[] = [
+  {
+    id: 'shanghai', icon: 'shanghai', zh: '上海', cities: ['shanghai'],
+    name: { en: 'Shanghai', es: 'Shanghái', fr: 'Shanghai' },
+    tagline: { en: 'Modern megacity, European-style streets', es: 'Megaciudad moderna y calles de estilo europeo', fr: 'Mégapole moderne, rues à l’européenne' },
+    intro: {
+      en: 'Skyscrapers across the river from the Bund’s old banks, leafy lanes of the former French Concession, and some of the best food in China.',
+      es: 'Rascacielos frente a los viejos bancos del Bund, calles arboladas de la antigua Concesión Francesa y parte de la mejor comida de China.',
+      fr: 'Des gratte-ciel face aux vieilles banques du Bund, les rues ombragées de l’ancienne Concession française et parmi les meilleures tables de Chine.',
+    },
+    strengths: { future: 3, european: 3, lively: 3, mild: 2, easy: 3, history: 1 },
+    seasons: [3, 1, 3, 1],
+  },
+  {
+    id: 'yunnan', icon: 'yunnan', zh: '云南 · 西双版纳', cities: ['kunming', 'dali', 'lijiang', 'shangri-la', 'mengzi', 'mangshi', 'baoshan'],
+    name: { en: 'Yunnan & Xishuangbanna', es: 'Yunnan y Xishuangbanna', fr: 'Yunnan et Xishuangbanna' },
+    tagline: { en: 'Exotic cultures, Southeast Asian flavours', es: 'Culturas exóticas y sabores del Sudeste Asiático', fr: 'Cultures exotiques, saveurs d’Asie du Sud-Est' },
+    intro: {
+      en: 'Dai temples and rainforest in the south, the old towns of Dali and Lijiang, and sour, herby food that tastes closer to Thailand than to Beijing.',
+      es: 'Templos dai y selva en el sur, los cascos antiguos de Dali y Lijiang, y una cocina ácida y llena de hierbas más cercana a Tailandia que a Pekín.',
+      fr: 'Temples dai et forêt tropicale au sud, vieilles villes de Dali et Lijiang, et une cuisine acidulée aux herbes plus proche de la Thaïlande que de Pékin.',
+    },
+    strengths: { ethnic: 3, slow: 3, spicy: 1, adventure: 1, easy: 1, snow: 1 },
+    seasons: [3, 1, 3, 3],
+  },
+  {
+    id: 'chongqing', icon: 'chongqing', zh: '重庆', cities: ['chongqing'],
+    name: { en: 'Chongqing', es: 'Chongqing', fr: 'Chongqing' },
+    tagline: { en: 'Cyberpunk city, the spicier the better', es: 'Ciudad ciberpunk, cuanto más picante mejor', fr: 'Ville cyberpunk, le plus épicé possible' },
+    intro: {
+      en: 'Neon towers stacked on cliffs, trains that run through buildings, and the hotpot that made Chinese chilli famous.',
+      es: 'Torres de neón apiladas sobre acantilados, trenes que atraviesan edificios y el hotpot que hizo famoso el chile chino.',
+      fr: 'Des tours de néon empilées sur les falaises, des trains qui traversent les immeubles et la fondue qui a rendu le piment chinois célèbre.',
+    },
+    strengths: { future: 3, spicy: 3, lively: 3, easy: 2 },
+    seasons: [2, 0, 2, 1],
+  },
+  {
+    id: 'west-sichuan', icon: 'sichuan', zh: '川西', cities: ['chengdu'],
+    name: { en: 'Western Sichuan', es: 'Oeste de Sichuan', fr: 'Ouest du Sichuan' },
+    tagline: { en: 'Snow peaks, Tibetan villages, road trips', es: 'Picos nevados, aldeas tibetanas y viajes por carretera', fr: 'Sommets enneigés, villages tibétains, road trips' },
+    intro: {
+      en: 'From Chengdu, drive into high Tibetan country: Siguniang Mountain, the Danba villages, Daocheng Yading and Jiuzhaigou. Best in September and October.',
+      es: 'Desde Chengdu, carretera hacia las tierras altas tibetanas: el monte Siguniang, las aldeas de Danba, Daocheng Yading y Jiuzhaigou. Mejor en septiembre y octubre.',
+      fr: 'Depuis Chengdu, la route vers les hautes terres tibétaines : le mont Siguniang, les villages de Danba, Daocheng Yading et Jiuzhaigou. Idéal en septembre et octobre.',
+    },
+    strengths: { snow: 3, adventure: 3, ethnic: 2, spicy: 2, slow: 1 },
+    seasons: [2, 2, 3, 0],
+  },
+  {
+    id: 'hainan', icon: 'hainan', zh: '海南岛', cities: [],
+    name: { en: 'Hainan Island', es: 'Isla de Hainan', fr: 'Île de Hainan' },
+    tagline: { en: 'Slow days, warm waves', es: 'Días tranquilos y olas cálidas', fr: 'Journées lentes, vagues chaudes' },
+    intro: {
+      en: 'China’s tropical island: palm beaches around Sanya, surf at Riyue Bay, coconut chicken and fresh seafood, warm even in winter.',
+      es: 'La isla tropical de China: playas con palmeras en Sanya, surf en la bahía de Riyue, pollo al coco y marisco fresco, cálida incluso en invierno.',
+      fr: 'L’île tropicale de la Chine : plages de palmiers autour de Sanya, surf à la baie de Riyue, poulet au coco et fruits de mer, douce même en hiver.',
+    },
+    strengths: { sea: 3, slow: 3, easy: 2, mild: 1 },
+    seasons: [2, 1, 2, 3],
+  },
+  {
+    id: 'qingdao', icon: 'shandong', zh: '青岛', cities: [],
+    name: { en: 'Qingdao', es: 'Qingdao', fr: 'Qingdao' },
+    tagline: { en: 'Summer sea, seafood and beer', es: 'Mar de verano, marisco y cerveza', fr: 'Mer d’été, fruits de mer et bière' },
+    intro: {
+      en: 'Beaches, a German-built old town and Tsingtao beer, poured fresh in bags on the street and celebrated at the August beer festival. Dalian is a similar seaside pick.',
+      es: 'Playas, un casco antiguo de origen alemán y cerveza Tsingtao, servida fresca en bolsas en la calle y celebrada en el festival de agosto. Dalian es una opción costera parecida.',
+      fr: 'Des plages, une vieille ville bâtie par les Allemands et la bière Tsingtao, servie fraîche en sachet dans la rue et fêtée au festival d’août. Dalian est un choix balnéaire proche.',
+    },
+    strengths: { sea: 3, european: 2, lively: 2, mild: 2, easy: 2 },
+    seasons: [1, 3, 2, 0],
+  },
+  {
+    id: 'harbin', icon: 'heilongjiang', zh: '哈尔滨', cities: [],
+    name: { en: 'Harbin', es: 'Harbin', fr: 'Harbin' },
+    tagline: { en: 'Fairy-tale ice, Russian streets', es: 'Hielo de cuento y calles rusas', fr: 'Glace de conte de fées, rues russes' },
+    intro: {
+      en: 'Onion domes on Central Street and a winter Ice and Snow World of glowing ice palaces, at minus twenty.',
+      es: 'Cúpulas de cebolla en la calle Central y, en invierno, el Mundo de Hielo y Nieve con palacios de hielo iluminados, a veinte bajo cero.',
+      fr: 'Des bulbes orthodoxes sur la rue Centrale et, en hiver, le Monde de glace et de neige et ses palais illuminés, par moins vingt.',
+    },
+    strengths: { snow: 3, european: 3, lively: 1, easy: 1, adventure: 1 },
+    seasons: [0, 2, 1, 3],
+  },
+  {
+    id: 'shenzhen-hk', icon: 'hong-kong', zh: '深圳 · 香港', cities: ['shenzhen', 'hong-kong'],
+    name: { en: 'Shenzhen & Hong Kong', es: 'Shenzhen y Hong Kong', fr: 'Shenzhen et Hong Kong' },
+    tagline: { en: 'High tech, robots, Cantonese seafood', es: 'Alta tecnología, robots y marisco cantonés', fr: 'High-tech, robots, fruits de mer cantonais' },
+    intro: {
+      en: 'Robot shops and drone shows in Shenzhen, a harbour skyline next door in Hong Kong, and dim sum and seafood on both sides of the border.',
+      es: 'Tiendas de robots y espectáculos de drones en Shenzhen, el horizonte del puerto de Hong Kong al lado, y dim sum y marisco a ambos lados de la frontera.',
+      fr: 'Boutiques de robots et spectacles de drones à Shenzhen, la baie de Hong Kong juste à côté, et dim sum et fruits de mer des deux côtés de la frontière.',
+    },
+    strengths: { future: 3, mild: 3, easy: 3, lively: 2, sea: 1 },
+    seasons: [2, 1, 3, 2],
+  },
+  {
+    id: 'xian', icon: 'shaanxi', zh: '西安', cities: ['xian'],
+    name: { en: 'Xi’an', es: 'Xi’an', fr: 'Xi’an' },
+    tagline: { en: 'Thousand-year capital, Terracotta Army', es: 'Capital milenaria y Guerreros de Terracota', fr: 'Capitale millénaire, armée de terre cuite' },
+    intro: {
+      en: 'Capital of thirteen dynasties: the Terracotta Army, a full city wall to cycle on, and the noodles and lamb of the Muslim Quarter.',
+      es: 'Capital de trece dinastías: los Guerreros de Terracota, una muralla completa para recorrer en bici y los fideos y el cordero del Barrio Musulmán.',
+      fr: 'Capitale de treize dynasties : l’armée de terre cuite, une muraille entière à parcourir à vélo, et les nouilles et l’agneau du quartier musulman.',
+    },
+    strengths: { history: 3, lively: 2, easy: 2, spicy: 1 },
+    seasons: [3, 1, 3, 1],
+  },
+  {
+    id: 'beijing-tianjin', icon: 'beijing', zh: '北京 · 天津', cities: ['beijing'],
+    name: { en: 'Beijing & Tianjin', es: 'Pekín y Tianjin', fr: 'Pékin et Tianjin' },
+    tagline: { en: 'Imperial palaces, the Great Wall', es: 'Palacios imperiales y la Gran Muralla', fr: 'Palais impériaux, Grande Muraille' },
+    intro: {
+      en: 'The Forbidden City, the Great Wall and hutong alleys, with Tianjin’s European-style old streets thirty minutes away by fast train.',
+      es: 'La Ciudad Prohibida, la Gran Muralla y los hutongs, con las calles antiguas de estilo europeo de Tianjin a media hora en tren rápido.',
+      fr: 'La Cité interdite, la Grande Muraille et les hutongs, avec les vieilles rues européennes de Tianjin à trente minutes en train rapide.',
+    },
+    strengths: { history: 3, easy: 3, european: 1, future: 1, lively: 1 },
+    seasons: [2, 1, 3, 1],
+  },
+  {
+    id: 'guiyang', icon: 'guizhou', zh: '贵阳', cities: ['guiyang'],
+    name: { en: 'Guiyang & Guizhou', es: 'Guiyang y Guizhou', fr: 'Guiyang et Guizhou' },
+    tagline: { en: 'Miao villages, sour-spicy food, cool summers', es: 'Aldeas miao, comida ácida y picante, veranos frescos', fr: 'Villages miao, cuisine aigre-piquante, étés frais' },
+    intro: {
+      en: 'Night markets in Guiyang, sour fish soup, wooden Miao and Dong villages in the hills, and Huangguoshu Waterfall. Cooler than most of China in summer.',
+      es: 'Mercados nocturnos en Guiyang, sopa ácida de pescado, aldeas de madera miao y dong en las colinas y la cascada de Huangguoshu. Más fresco que casi toda China en verano.',
+      fr: 'Marchés de nuit à Guiyang, soupe de poisson acidulée, villages de bois miao et dong dans les collines et la cascade de Huangguoshu. Plus frais que le reste de la Chine en été.',
+    },
+    strengths: { ethnic: 3, spicy: 3, adventure: 2, slow: 1, lively: 1 },
+    seasons: [2, 3, 2, 1],
+  },
+  {
+    id: 'xinjiang-dunhuang', icon: 'xinjiang', zh: '新疆 · 敦煌', cities: ['urumqi'],
+    name: { en: 'Xinjiang & Dunhuang', es: 'Xinjiang y Dunhuang', fr: 'Xinjiang et Dunhuang' },
+    tagline: { en: 'Deserts, the Silk Road, grasslands', es: 'Desiertos, la Ruta de la Seda y praderas', fr: 'Déserts, route de la soie, steppes' },
+    intro: {
+      en: 'Singing sand dunes and the Mogao Caves at Dunhuang, then Uyghur bazaars, lamb skewers and alpine meadows across Xinjiang.',
+      es: 'Dunas que cantan y las cuevas de Mogao en Dunhuang, y luego bazares uigures, brochetas de cordero y prados alpinos por todo Xinjiang.',
+      fr: 'Dunes chantantes et grottes de Mogao à Dunhuang, puis bazars ouïghours, brochettes d’agneau et prairies alpines à travers le Xinjiang.',
+    },
+    strengths: { desert: 3, ethnic: 3, adventure: 3, history: 2 },
+    seasons: [1, 3, 3, 0],
+  },
+  {
+    id: 'suzhou-hangzhou', icon: 'jiangsu', zh: '苏州 · 杭州', cities: ['hangzhou'],
+    name: { en: 'Suzhou & Hangzhou', es: 'Suzhou y Hangzhou', fr: 'Suzhou et Hangzhou' },
+    tagline: { en: 'Water towns, gardens, Longjing tea', es: 'Pueblos de canales, jardines y té Longjing', fr: 'Villes d’eau, jardins, thé Longjing' },
+    intro: {
+      en: 'Classical gardens and canals in Suzhou, West Lake and the Longjing tea hills in Hangzhou, with old water towns in between.',
+      es: 'Jardines clásicos y canales en Suzhou, el Lago del Oeste y las colinas de té Longjing en Hangzhou, con antiguos pueblos de canales entre ambas.',
+      fr: 'Jardins classiques et canaux à Suzhou, le lac de l’Ouest et les collines de thé Longjing à Hangzhou, avec de vieilles villes d’eau entre les deux.',
+    },
+    strengths: { garden: 3, mild: 3, slow: 3, easy: 3, history: 2 },
+    seasons: [3, 1, 3, 1],
+  },
+];
 
 /** Slider 1..5 between a pair → how much each side counts: the ends pick one side, the middle counts both a little. */
 export const sideWeights = (v: number): [number, number] => [(5 - v) / 4, (v - 1) / 4];
 
-export type Match = { id: string; score: number; because: Topic[]; bestSeason: boolean };
+export type Match = { trip: Trip; score: number; because: Topic[]; bestSeason: boolean };
 
 /**
- * A province scores the overlap of the traveller's preferences with its strengths, divided by the size
+ * A trip scores the overlap of the traveller's preferences with its strengths, divided by the size
  * of its strengths (so being strong in things they don't want counts against it), then scaled by how
  * good it is in the season they picked.
  */
-export function matchProvinces(answers: number[], season: Season | null, tieBreak: (id: string) => number = () => 0): Match[] {
+export function matchTrips(answers: number[], season: Season | null): Match[] {
   const pref: Partial<Record<Topic, number>> = {};
   PAIRS.forEach((p, i) => {
     const [wa, wb] = sideWeights(answers[i] ?? 3);
     pref[p.a] = wa;
     pref[p.b] = wb;
   });
-  return Object.entries(STRENGTHS)
-    .map(([id, w]) => {
+  return TRIPS
+    .map((trip) => {
       let dot = 0, norm = 0;
       const parts: { t: Topic; v: number }[] = [];
       for (const t of TOPICS) {
-        const wt = w[t] ?? 0;
+        const wt = trip.strengths[t] ?? 0;
         if (!wt) continue;
         const p = pref[t] ?? 0;
         dot += p * wt;
         norm += wt * wt;
-        if (p > 0) parts.push({ t, v: p * wt });
+        if (p > 0.3) parts.push({ t, v: p * wt });
       }
-      const fit = season ? seasonFit(id, season) : 2;
+      const fit = season ? trip.seasons[SEASONS.indexOf(season)] : 2;
       const because = parts.sort((a, b) => b.v - a.v).slice(0, 3).map((x) => x.t);
-      return { id, score: (norm ? dot / Math.sqrt(norm) : 0) * (0.55 + 0.15 * fit), because, bestSeason: !!season && fit === 3 };
+      return { trip, score: (norm ? dot / Math.sqrt(norm) : 0) * (0.55 + 0.15 * fit), because, bestSeason: !!season && fit === 3 };
     })
-    .sort((a, b) => b.score - a.score || tieBreak(b.id) - tieBreak(a.id));
+    .sort((a, b) => b.score - a.score);
 }
