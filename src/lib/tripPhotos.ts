@@ -11,6 +11,7 @@ import type { TripMusic, TripPhoto } from './types';
 
 import type { TripClips, TripMusicMap } from '@/components/TripClip';
 
+const hasVideo = (trip: string) => fs.existsSync(path.join(process.cwd(), 'public', 'clips', `${trip}.mp4`));
 const downloaded = (p: TripPhoto) => fs.existsSync(path.join(process.cwd(), 'public', 'trips', `${p.id}.jpg`));
 
 export function getTripClips(): TripClips {
@@ -23,7 +24,7 @@ export function getTripClips(): TripClips {
 }
 
 /** Every trip photo that is on the site, with its Commons page, for the credits page. */
-export const allTripPhotos = () => getTripPhotoInfos().filter(downloaded).map((p) => ({ ...p, page: commonsPage(p) }));
+export const allTripPhotos = () => getTripPhotoInfos().filter((p) => downloaded(p) && !hasVideo(p.trip)).map((p) => ({ ...p, page: commonsPage(p) }));
 
 // One piece of local music per trip (collection trip_music), downloaded to public/music/: either a
 // 12-second excerpt cut at build time (<trip>.clip.mp3, starts at 0) or the whole recording
@@ -47,4 +48,22 @@ export function getTripMusic(): TripMusicMap {
 }
 
 /** Every trip's music that is on the site, with its Commons page, for the credits page. */
-export const allTripMusic = () => getTripMusicInfos().filter((m) => musicFile(m)).map((m) => ({ ...m, page: commonsPage(m) }));
+export const allTripMusic = () => getTripMusicInfos().filter((m) => musicFile(m) && !hasVideo(m.trip)).map((m) => ({ ...m, page: commonsPage(m) }));
+
+// Trips whose Reveal plays a real video clip instead of the photo slideshow: public/clips/<trip>.mp4
+// (portrait 720x1280, sound included). The footage and music behind each one, for the credits page.
+export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: string }> = {
+  shanghai: {
+    footage: [16032126, 15911231, 15911226, 18803234, 15911233, 15911227].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
+};
+
+/** Quiz trip id → its video clip, for trips that have one. */
+export function getTripVideos(): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const trip of Object.keys(TRIP_VIDEO_SOURCES)) if (hasVideo(trip)) out[trip] = `/clips/${trip}.mp4`;
+  return out;
+}
+/** Trips with a video clip on the site, with where its footage and music came from. */
+export const allTripVideos = () => Object.entries(TRIP_VIDEO_SOURCES).filter(([trip]) => hasVideo(trip)).map(([trip, v]) => ({ trip, ...v }));

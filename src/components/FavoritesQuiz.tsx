@@ -3,6 +3,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ProvinceIcon } from './ProvinceIcon';
 import { TripClip, type TripClips, type TripMusicMap } from './TripClip';
+import { TripVideo } from './TripVideo';
 import { CHOICES, matchTrips, PAIRS, SEASONS, type Season, type Topic } from '@/lib/favoritesQuiz';
 import { fmt, type Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
@@ -20,8 +21,8 @@ const quiet = 'h-11 px-5 rounded-full border border-line bg-white font-semibold 
  * best. The result cards start face down; Reveal plays a 10-second clip of real photos of that trip,
  * with a piece of local music under it, then turns the card over.
  */
-export function FavoritesQuiz({ d, lang, cities, clips, music }: {
-  d: Dict; lang: Locale; cities: CityLinks; clips: TripClips; music: TripMusicMap;
+export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
+  d: Dict; lang: Locale; cities: CityLinks; clips: TripClips; music: TripMusicMap; videos: Record<string, string>;
 }) {
   const t = d.explore;
   const total = PAIRS.length + 1; // the season, then each pair
@@ -34,6 +35,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music }: {
   const player = useRef<HTMLDivElement>(null);
   const cardEls = useRef(new Map<string, HTMLLIElement>());
   const audio = useRef<HTMLAudioElement>(null);
+  const video = useRef<HTMLVideoElement>(null);
   const fader = useRef<ReturnType<typeof setInterval> | null>(null);
   const [muted, setMuted] = useState(false);
   const atResults = step === PAIRS.length + 1;
@@ -47,8 +49,8 @@ export function FavoritesQuiz({ d, lang, cities, clips, music }: {
   useEffect(() => { if (playing) player.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [playing]);
   // Closing the quiz stops the music.
   useEffect(() => {
-    const a = audio.current;
-    return () => { if (fader.current) clearInterval(fader.current); a?.pause(); };
+    const a = audio.current, v = video.current;
+    return () => { if (fader.current) clearInterval(fader.current); a?.pause(); v?.pause(); };
   }, []);
 
   // Volume fades in and out in steps (phones that don't let a page set the volume just play it).
@@ -77,7 +79,11 @@ export function FavoritesQuiz({ d, lang, cities, clips, music }: {
     if (a && !a.paused) fade(a, 0, 600, () => a.pause());
   }, []);
   const toggleMute = () => {
-    setMuted((m) => { if (audio.current) audio.current.muted = !m; return !m; });
+    setMuted((m) => {
+      if (audio.current) audio.current.muted = !m;
+      if (video.current) video.current.muted = !m;
+      return !m;
+    });
   };
 
   const turnOver = useCallback((id: string) => {
@@ -85,12 +91,26 @@ export function FavoritesQuiz({ d, lang, cities, clips, music }: {
     setShown((xs) => (xs.includes(id) ? xs : [...xs, id]));
     requestAnimationFrame(() => cardEls.current.get(id)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }));
   }, []);
+  // A trip with a video clip plays it, sound and all, started from the Reveal tap itself.
+  const startVideo = (id: string) => {
+    const v = video.current;
+    if (!v) return;
+    v.src = videos[id];
+    v.muted = muted;
+    v.currentTime = 0;
+    v.play().catch(() => { v.muted = true; setMuted(true); v.play().catch(() => turnOver(id)); });
+  };
   const reveal = (id: string) => {
+    if (videos[id]) { startVideo(id); setPlaying(id); return; }
     if ((clips[id]?.length ?? 0) === 0) return turnOver(id);
     startMusic(id);
     setPlaying(id);
   };
-  const clipDone = useCallback(() => { stopMusic(); if (playing) turnOver(playing); }, [playing, turnOver, stopMusic]);
+  const clipDone = useCallback(() => {
+    stopMusic();
+    video.current?.pause();
+    if (playing) turnOver(playing);
+  }, [playing, turnOver, stopMusic]);
 
   const seasonName = (s: Season) => t[s];
   const months = { spring: t.springMonths, summer: t.summerMonths, autumn: t.autumnMonths, winter: t.winterMonths };
@@ -183,7 +203,11 @@ export function FavoritesQuiz({ d, lang, cities, clips, music }: {
   return (
     <div className="flex flex-col gap-4">
       <h2 className="font-serif text-3xl">{t.resultsTitle}</h2>
-      {now && (
+      <div ref={videos[playing ?? ''] ? player : undefined} className="scroll-mt-4" hidden={!now || !videos[now.id]}>
+        <TripVideo video={video} src={now && videos[now.id]} label={fmt(t.videoLabel, { name: now?.name[lang] ?? '' })} skip={t.skip}
+          onDone={clipDone} muted={muted} toggleMute={toggleMute} muteLabel={muted ? t.unmute : t.mute} />
+      </div>
+      {now && !videos[now.id] && (
         <div ref={player} className="scroll-mt-4">
           <TripClip key={now.id} photos={clips[now.id]} name={now.name[lang]} zh={now.zh}
             label={fmt(t.clipLabel, { name: now.name[lang] })} skip={t.skip} onDone={clipDone}

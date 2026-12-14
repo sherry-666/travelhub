@@ -9,7 +9,9 @@ import type { Locale } from '@/lib/types';
  * Explore page: a floating "Find my trip" button in the bottom-right corner that opens the
  * favourites quiz in a modal.
  */
-export function TripFinder({ d, lang, cities, clips, music }: { d: Dict; lang: Locale; cities: CityLinks; clips: TripClips; music: TripMusicMap }) {
+export function TripFinder({ d, lang, cities, clips, music, videos }: {
+  d: Dict; lang: Locale; cities: CityLinks; clips: TripClips; music: TripMusicMap; videos: Record<string, string>;
+}) {
   const dlg = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const [run, setRun] = useState(0); // a new key each time it opens, so the quiz starts fresh
@@ -36,7 +38,7 @@ export function TripFinder({ d, lang, cities, clips, music }: { d: Dict; lang: L
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
           </button>
           {open && <div className="flex justify-center pt-8 sm:pt-2"><div className="w-full flex flex-col items-center [&>*]:w-full">
-            <FavoritesQuiz key={run} d={d} lang={lang} cities={cities} clips={clips} music={music} />
+            <FavoritesQuiz key={run} d={d} lang={lang} cities={cities} clips={clips} music={music} videos={videos} />
           </div></div>}
         </div>
       </dialog>

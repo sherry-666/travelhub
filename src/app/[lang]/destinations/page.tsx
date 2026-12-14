@@ -6,7 +6,7 @@ import { ProvinceMap, type ProvinceCities } from '@/components/ProvinceMap';
 import { TripFinder } from '@/components/TripFinder';
 import type { CityLinks } from '@/components/FavoritesQuiz';
 import { getCities, getVideosByCity, loadData } from '@/lib/data';
-import { getTripClips, getTripMusic } from '@/lib/tripPhotos';
+import { getTripClips, getTripMusic, getTripVideos } from '@/lib/tripPhotos';
 import Link from 'next/link';
 import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
@@ -51,7 +51,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
         </section>
         <p className="text-[13px] text-muted pb-16">{d.photos.tilesNote} <Link href={href(lang, '/credits')}>{d.photos.seeCredits}</Link></p>
       </div>
-      <TripFinder d={d} lang={lang} cities={cityLinks} clips={getTripClips()} music={getTripMusic()} />
+      <TripFinder d={d} lang={lang} cities={cityLinks} clips={getTripClips()} music={getTripMusic()} videos={getTripVideos()} />
     </main>
   );
 }

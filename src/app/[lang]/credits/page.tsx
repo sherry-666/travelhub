@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { PhotoCredit } from '@/components/PhotoCredit';
 import { allCityImages, commonsPage, licenceUrl } from '@/lib/cityImages';
 import { getCities, loadData } from '@/lib/data';
-import { allTripMusic, allTripPhotos } from '@/lib/tripPhotos';
+import { allTripMusic, allTripPhotos, allTripVideos } from '@/lib/tripPhotos';
 import { TRIPS } from '@/lib/favoritesQuiz';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
@@ -25,6 +25,7 @@ export default async function CreditsPage({ params }: PageProps<'/[lang]/credits
   const imgs = new Map(allCityImages());
   const tripPhotos = allTripPhotos();
   const tripMusic = allTripMusic();
+  const tripVideos = allTripVideos();
   return (
     <main className="max-w-[900px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
       <h1 className="font-serif text-[44px]">{d.photos.creditsTitle}</h1>
@@ -78,6 +79,28 @@ export default async function CreditsPage({ params }: PageProps<'/[lang]/credits
                     {m.shows && <span className="text-ink">{m.shows} · </span>}
                     {d.photos.composer} {m.artist}, {lic ? <a href={lic} target="_blank" rel="noopener noreferrer license">{m.licence}</a> : m.licence},{' '}
                     <a href={m.page} target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+      {tripVideos.length > 0 && (
+        <section className="flex flex-col gap-3 pt-4" aria-labelledby="trip-videos">
+          <h2 id="trip-videos" className="font-serif text-3xl">{d.photos.videosTitle}</h2>
+          <p className="text-muted max-w-[68ch]">{d.photos.videosIntro}</p>
+          <ul className="flex flex-col divide-y divide-line bg-white border border-line rounded-[22px]">
+            {TRIPS.map((trip) => {
+              const v = tripVideos.find((x) => x.trip === trip.id);
+              if (!v) return null;
+              return (
+                <li key={trip.id} className="p-4 flex flex-col sm:flex-row gap-1 sm:gap-4">
+                  <span className="font-semibold sm:w-44 shrink-0">{trip.name[lang]}</span>
+                  <span className="text-[14px] text-muted">
+                    {d.photos.footage}: Pexels{' '}
+                    {v.footage.map((u, k) => <span key={u}>{k > 0 && ' '}<a href={u} target="_blank" rel="noopener noreferrer">{k + 1}</a></span>)}
+                    {' · '}{d.photos.musicMadeWith} {v.music}
                   </span>
                 </li>
               );
