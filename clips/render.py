@@ -16,6 +16,7 @@ OUT = os.path.join(HERE, 'out')
 UA = 'GoChinaClipRender/1.0 (renders preview videos; https://commons.wikimedia.org)'
 W, H, FPS, LENGTH = 1920, 1080, 24, 10.0
 LINE = 0.505  # where every horizon sits, as a share of the frame height
+TITLE_AT = {'shanghai': 'low', 'chongqing': 'low'}  # where the name goes when the calmest band is still busy
 HERO = {'guiyang': 1, 'shanghai': 1, 'xian': 2, 'chongqing': 1, 'yunnan': 3, 'hainan': 1}  # which photo holds the name at the end, when it isn't the first
 FONT_EN = ['/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf',
            '/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf']
@@ -235,7 +236,7 @@ def spaced(draw, xy, text, fnt, track, fill):
         x += w + track
 
 
-def title_place(frame):
+def title_place(frame, force=None):
     """Pick where the name goes on the last frame: on the line, high in the sky or low, whichever band is
     calmest; and whether it should be light text on a dark ground or dark text on a light ground."""
     a = luma(np.asarray(frame.resize((480, 270)), np.float32) / 255)
@@ -246,7 +247,7 @@ def title_place(frame):
     for name, base, weight in (('line', LINE - 0.035, 0.8), ('high', 0.2, 1.0), ('low', 0.8, 1.0)):
         y0, y1 = int((base - 0.08) * 270), int((base + 0.08) * 270)
         band_e = e[y0:y1, 120:360].mean() * weight
-        if best is None or band_e < best[0]:
+        if force == name or (force is None and (best is None or band_e < best[0])):
             best = (band_e, name, base, a[y0:y1, 120:360].mean())
     busy, name, base, light = best
     baseline = H * LINE - 22 if name == 'line' else H * base + 28
@@ -336,7 +337,7 @@ def render(clip, src):
     t_title = bounds[-2]
     n_title = round(LENGTH * FPS) - round(t_title * FPS)
     last = list(shot_frames(seq[-1]['img'], seq[-1]['box'], n_title, 0.05, 0.0))[-1]
-    baseline, dark, busy = title_place(last)
+    baseline, dark, busy = title_place(last, TITLE_AT.get(trip))
     print('  title at', round(baseline), 'dark text' if dark else 'light text', 'with shade' if busy else '')
     title = title_layer(clip['name'], clip.get('zh', ''), baseline, dark, busy)
     out = os.path.join(OUT, f'{trip}.mp4')
@@ -373,6 +374,8 @@ def render(clip, src):
 def main():
     clips = json.load(open(os.path.join(HERE, 'clips.json'), encoding='utf-8'))
     only = set(sys.argv[1:])
+    if not only and os.path.exists(os.path.join(HERE, 'only.txt')):
+        only = set(open(os.path.join(HERE, 'only.txt')).read().split())
     os.makedirs(OUT, exist_ok=True)
     credits, failed = [], []
     for clip in clips:
