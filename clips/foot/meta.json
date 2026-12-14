@@ -318,5 +318,29 @@
   "h": 1920,
   "fps": "30000/1001",
   "dur": 17.62
+ },
+ "35693786": {
+  "group": "chongqing_hotpot",
+  "url": "https://videos.pexels.com/video-files/35693786/15127626_1920_1080_24fps.mp4",
+  "w": 1920,
+  "h": 1080,
+  "fps": "24/1",
+  "dur": 10.0
+ },
+ "7988406": {
+  "group": "chongqing_hotpot",
+  "url": "https://videos.pexels.com/video-files/7988406/7988406-uhd_3840_2160_30fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "30000/1001",
+  "dur": 7.62
+ },
+ "35636021": {
+  "group": "chongqing_hotpot",
+  "url": "https://videos.pexels.com/video-files/35636021/15102336_3840_2160_24fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "24/1",
+  "dur": 20.46
  }
 }
