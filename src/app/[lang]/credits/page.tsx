@@ -2,8 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { PhotoCredit } from '@/components/PhotoCredit';
-import { allCityImages, commonsPage } from '@/lib/cityImages';
+import { allCityImages, commonsPage, licenceUrl } from '@/lib/cityImages';
 import { getCities, loadData } from '@/lib/data';
+import { allTripMusic, allTripPhotos } from '@/lib/tripPhotos';
+import { TRIPS } from '@/lib/favoritesQuiz';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
@@ -21,6 +23,8 @@ export default async function CreditsPage({ params }: PageProps<'/[lang]/credits
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
   const imgs = new Map(allCityImages());
+  const tripPhotos = allTripPhotos();
+  const tripMusic = allTripMusic();
   return (
     <main className="max-w-[900px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
       <h1 className="font-serif text-[44px]">{d.photos.creditsTitle}</h1>
@@ -38,6 +42,49 @@ export default async function CreditsPage({ params }: PageProps<'/[lang]/credits
           );
         })}
       </ul>
+      {tripPhotos.length > 0 && (
+        <section className="flex flex-col gap-3 pt-4" aria-labelledby="trip-photos">
+          <h2 id="trip-photos" className="font-serif text-3xl">{d.photos.tripsTitle}</h2>
+          <p className="text-muted max-w-[68ch]">{d.photos.tripsIntro}</p>
+          <ul className="flex flex-col divide-y divide-line bg-white border border-line rounded-[22px]">
+            {TRIPS.map((trip) => {
+              const ps = tripPhotos.filter((p) => p.trip === trip.id);
+              if (!ps.length) return null;
+              return (
+                <li key={trip.id} className="p-4 flex flex-col sm:flex-row gap-1 sm:gap-4">
+                  <span className="font-semibold sm:w-44 shrink-0">{trip.name[lang]}</span>
+                  <ul className="flex flex-col gap-1 text-[14px] text-muted">
+                    {ps.map((p) => <li key={p.id}>{p.shows && <span className="text-ink">{p.shows} · </span>}<PhotoCredit img={p} d={d} /></li>)}
+                  </ul>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+      {tripMusic.length > 0 && (
+        <section className="flex flex-col gap-3 pt-4" aria-labelledby="trip-music">
+          <h2 id="trip-music" className="font-serif text-3xl">{d.photos.musicTitle}</h2>
+          <p className="text-muted max-w-[68ch]">{d.photos.musicIntro}</p>
+          <ul className="flex flex-col divide-y divide-line bg-white border border-line rounded-[22px]">
+            {TRIPS.map((trip) => {
+              const m = tripMusic.find((x) => x.trip === trip.id);
+              if (!m) return null;
+              const lic = licenceUrl(m.licence);
+              return (
+                <li key={trip.id} className="p-4 flex flex-col sm:flex-row gap-1 sm:gap-4">
+                  <span className="font-semibold sm:w-44 shrink-0">{trip.name[lang]}</span>
+                  <span className="text-[14px] text-muted">
+                    {m.shows && <span className="text-ink">{m.shows} · </span>}
+                    {d.photos.composer} {m.artist}, {lic ? <a href={lic} target="_blank" rel="noopener noreferrer license">{m.licence}</a> : m.licence},{' '}
+                    <a href={m.page} target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
     </main>
   );
 }

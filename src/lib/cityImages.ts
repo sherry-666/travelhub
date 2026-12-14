@@ -7,7 +7,7 @@ import type { CityImage } from './types';
 // One free-licence photo per city, from Wikimedia Commons (MongoDB collection city_images).
 // scripts/fetch-city-images.mjs downloads them to public/cities/ before the build.
 export type { CityImage };
-export const commonsPage = (img: CityImage) =>
+export const commonsPage = (img: { file: string }) =>
   `https://commons.wikimedia.org/wiki/${encodeURIComponent(img.file.replace(/ /g, '_')).replace(/%3A/g, ':')}`;
 
 export function licenceUrl(licence: string): string | undefined {

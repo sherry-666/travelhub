@@ -65,4 +65,18 @@
 .lx-pop { background: #fff; border: 1px solid var(--color-line); border-radius: 14px; box-shadow: 0 8px 24px rgba(16,34,63,.2); padding: 8px 10px; animation: lx-pop-in .16s ease-out; }
 @keyframes lx-pop-in { from { opacity: 0; transform: translateY(4px); } }
 @media (prefers-reduced-motion: reduce) { .lx-pop { animation: none; } }
+
+/* Find my trip: the 10-second photo clip on Reveal. Each photo drifts slowly (a Ken Burns move),
+   each in its own direction; the bar over a photo fills while it shows. */
+.lx-kb { animation: var(--kb-dur, 3.2s) ease-out forwards; }
+.lx-kb-0 { animation-name: lxkb0; } .lx-kb-1 { animation-name: lxkb1; } .lx-kb-2 { animation-name: lxkb2; } .lx-kb-3 { animation-name: lxkb3; }
+@keyframes lxkb0 { from { transform: scale(1.04) translate(1.5%, 1%) } to { transform: scale(1.16) translate(-1.5%, -1%) } }
+@keyframes lxkb1 { from { transform: scale(1.16) translate(-2%, 0) } to { transform: scale(1.04) translate(1.5%, 0) } }
+@keyframes lxkb2 { from { transform: scale(1.05) translate(0, -1.5%) } to { transform: scale(1.17) translate(1%, 1.5%) } }
+@keyframes lxkb3 { from { transform: scale(1.18) translate(1.5%, 1.5%) } to { transform: scale(1.05) translate(-1%, -1%) } }
+.lx-bar { transform-origin: left; animation: lxbar linear forwards; }
+@keyframes lxbar { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+.lx-rise { animation: lxrise .7s ease-out both; }
+@keyframes lxrise { from { opacity: 0; transform: translateY(10px) } }
+@media (prefers-reduced-motion: reduce) { .lx-kb, .lx-rise { animation: none; } }
 .lx-marker .label { position: absolute; left: 50%; top: 34px; transform: translateX(-50%); font: 600 12px var(--font-sans); color: var(--color-ink); white-space: nowrap; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; pointer-events: none; }

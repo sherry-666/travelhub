@@ -1,0 +1,539 @@
+{
+ "trip_photos": [
+  {
+   "id": "shanghai-1",
+   "trip": "shanghai",
+   "file": "File:Lujiazui skyline across the Huangpu River at night Shanghai dllu.jpg",
+   "artist": "Daniel Lu (dllu)",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Lujiazui skyline at night"
+  },
+  {
+   "id": "shanghai-2",
+   "trip": "shanghai",
+   "file": "File:Shanghai Bund-20150516-RM-173803.jpg",
+   "artist": "Ermell",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Bund"
+  },
+  {
+   "id": "shanghai-3",
+   "trip": "shanghai",
+   "file": "File:390 Wukang Rd (20191114162236).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Old villa on Wukang Road"
+  },
+  {
+   "id": "shanghai-4",
+   "trip": "shanghai",
+   "file": "File:Blue hour view of the Bund from the Shanghai World Financial Center dllu.jpg",
+   "artist": "Dllu",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Bund at blue hour"
+  },
+  {
+   "id": "yunnan-1",
+   "trip": "yunnan",
+   "file": "File:WatChienglarn.jpg",
+   "artist": "Chlukoe",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Golden temple, Xishuangbanna"
+  },
+  {
+   "id": "yunnan-2",
+   "trip": "yunnan",
+   "file": "File:Lijiang Yunnan Black-Dragon-Pool-01.jpg",
+   "artist": "CEphoto, Uwe Aranas",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Black Dragon Pool, Lijiang"
+  },
+  {
+   "id": "yunnan-3",
+   "trip": "yunnan",
+   "file": "File:Lijiang Yunnan China-Naxi-people-carrying-baskets-02.jpg",
+   "artist": "CEphoto, Uwe Aranas",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Naxi villagers, Lijiang"
+  },
+  {
+   "id": "yunnan-4",
+   "trip": "yunnan",
+   "file": "File:Lijiang Yunnan China Jade-Dragon-Snow-Mountain-01.jpg",
+   "artist": "CEphoto, Uwe Aranas",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Jade Dragon Snow Mountain"
+  },
+  {
+   "id": "chongqing-1",
+   "trip": "chongqing",
+   "file": "File:202308 Hongya Cave at night from Qiansimen Bridge.jpg",
+   "artist": "Jonashtand",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Hongyadong at night"
+  },
+  {
+   "id": "chongqing-2",
+   "trip": "chongqing",
+   "file": "File:Chongqing Skyline At Night.png",
+   "artist": "Maple Doctor",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Chongqing skyline at night"
+  },
+  {
+   "id": "chongqing-3",
+   "trip": "chongqing",
+   "file": "File:Nanjimen Rail Transit Bridge Chongqing 2026 dllu.jpg",
+   "artist": "Daniel Lu (dllu)",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Nanjimen rail bridge"
+  },
+  {
+   "id": "chongqing-4",
+   "trip": "chongqing",
+   "file": "File:Concentric hot pot in Chongqing (20180217165607).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Chongqing hot pot"
+  },
+  {
+   "id": "west-sichuan-1",
+   "trip": "west-sichuan",
+   "file": "File:Yading Sacred Mountain 2017-11-08.jpg",
+   "artist": "Toni Wöhrl",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Sacred mountain, Yading"
+  },
+  {
+   "id": "west-sichuan-2",
+   "trip": "west-sichuan",
+   "file": "File:Valley near sacred mountain Xiannairi Yading Biosphere Reserve.jpg",
+   "artist": "Toni Wöhrl",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Valley below Xiannairi, Yading"
+  },
+  {
+   "id": "west-sichuan-3",
+   "trip": "west-sichuan",
+   "file": "File:Yading National Park Leshitso Snake Lake Risheng Lake.jpg",
+   "artist": "Izeberg007",
+   "licence": "CC0",
+   "shows": "Lake in Yading"
+  },
+  {
+   "id": "west-sichuan-4",
+   "trip": "west-sichuan",
+   "file": "File:Jiuzhaigou Sichuan China Panda-Lake-01.jpg",
+   "artist": "CEphoto, Uwe Aranas",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Panda Lake, Jiuzhaigou"
+  },
+  {
+   "id": "hainan-1",
+   "trip": "hainan",
+   "file": "File:Yalong bay - panoramio (18).jpg",
+   "artist": "Tanya Dedyukhina",
+   "licence": "CC BY 3.0",
+   "shows": "Palms at Yalong Bay"
+  },
+  {
+   "id": "hainan-2",
+   "trip": "hainan",
+   "file": "File:Yalong bay - panoramio (3).jpg",
+   "artist": "Tanya Dedyukhina",
+   "licence": "CC BY 3.0",
+   "shows": "Yalong Bay beach"
+  },
+  {
+   "id": "hainan-3",
+   "trip": "hainan",
+   "file": "File:Yalong bay - panoramio (2).jpg",
+   "artist": "Tanya Dedyukhina",
+   "licence": "CC BY 3.0",
+   "shows": "Yalong Bay shore"
+  },
+  {
+   "id": "hainan-4",
+   "trip": "hainan",
+   "file": "File:Yalong Bay Park 15.jpg",
+   "artist": "STW932",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Rainforest walkway, Yalong Bay"
+  },
+  {
+   "id": "qingdao-1",
+   "trip": "qingdao",
+   "file": "File:Zhanqiao pier with Little Qingdao Isle.jpg",
+   "artist": "K.Y.K.Z.K.",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Zhanqiao Pier"
+  },
+  {
+   "id": "qingdao-2",
+   "trip": "qingdao",
+   "file": "File:Shinan, Qingdao, Shandong, China - panoramio (2).jpg",
+   "artist": "gdczjkk",
+   "licence": "CC BY 3.0",
+   "shows": "Qingdao seafront"
+  },
+  {
+   "id": "qingdao-3",
+   "trip": "qingdao",
+   "file": "File:青岛浮山湾日景春.jpg",
+   "artist": "KangTyngrwey",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Fushan Bay"
+  },
+  {
+   "id": "qingdao-4",
+   "trip": "qingdao",
+   "file": "File:青岛江苏路基督堂外立面2024.3 (1).jpg",
+   "artist": "ScareCriterion12",
+   "licence": "CC0",
+   "shows": "Jiangsu Road Christian Church"
+  },
+  {
+   "id": "harbin-1",
+   "trip": "harbin",
+   "file": "File:Snow and Ice World festival in Harbin, China (3238519038).jpg",
+   "artist": "Rincewind42",
+   "licence": "CC BY 2.0",
+   "shows": "Ice and Snow World"
+  },
+  {
+   "id": "harbin-2",
+   "trip": "harbin",
+   "file": "File:Snow and Ice World festival in Harbin, China (3238524586).jpg",
+   "artist": "Rincewind42",
+   "licence": "CC BY 2.0",
+   "shows": "Ice sculptures at night"
+  },
+  {
+   "id": "harbin-3",
+   "trip": "harbin",
+   "file": "File:West facade of St. Sophia Cathedral, Harbin (20230721150450).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "St. Sophia Cathedral"
+  },
+  {
+   "id": "harbin-4",
+   "trip": "harbin",
+   "file": "File:Zhongyang Street, Daoli, Harbin, Heilongjiang, China, 150000 - panoramio (4).jpg",
+   "artist": "quanyit",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Central Street"
+  },
+  {
+   "id": "shenzhen-hk-1",
+   "trip": "shenzhen-hk",
+   "file": "File:Commercial area of futian to east2020.jpg",
+   "artist": "Charlie fong",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Futian, Shenzhen"
+  },
+  {
+   "id": "shenzhen-hk-2",
+   "trip": "shenzhen-hk",
+   "file": "File:Shennanroad Zhuzilin Junction East2021.jpg",
+   "artist": "Charlie fong",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Shennan Road, Shenzhen"
+  },
+  {
+   "id": "shenzhen-hk-3",
+   "trip": "shenzhen-hk",
+   "file": "File:Hong Kong Night Skyline.jpg",
+   "artist": "Base64, retouched by CarolSpears",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Hong Kong skyline at night"
+  },
+  {
+   "id": "shenzhen-hk-4",
+   "trip": "shenzhen-hk",
+   "file": "File:Vista del Puerto de Victoria desde Sky100, Hong Kong, 2013-08-09, DD 10.JPG",
+   "artist": "Diego Delso",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Victoria Harbour"
+  },
+  {
+   "id": "xian-1",
+   "trip": "xian",
+   "file": "File:And this is only one of the pits! (34846848734).jpg",
+   "artist": "shankar s.",
+   "licence": "CC BY 2.0",
+   "shows": "Terracotta Army, Pit 1"
+  },
+  {
+   "id": "xian-2",
+   "trip": "xian",
+   "file": "File:City wall of Xi'an 51550-Xian (27959363326).jpg",
+   "artist": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "shows": "Xi'an city wall"
+  },
+  {
+   "id": "xian-3",
+   "trip": "xian",
+   "file": "File:Giant Wild Goose Pagoda, Xi'an, China - 005.jpg",
+   "artist": "Maros Mraz",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Giant Wild Goose Pagoda"
+  },
+  {
+   "id": "xian-4",
+   "trip": "xian",
+   "file": "File:Xi'an bell tower.jpg",
+   "artist": "David Castor",
+   "licence": "Public domain",
+   "shows": "Bell Tower"
+  },
+  {
+   "id": "beijing-tianjin-1",
+   "trip": "beijing-tianjin",
+   "file": "File:Great Wall of China July 2006.JPG",
+   "artist": "Velatrix",
+   "licence": "CC0",
+   "shows": "The Great Wall"
+  },
+  {
+   "id": "beijing-tianjin-2",
+   "trip": "beijing-tianjin",
+   "file": "File:Beijing forbidden city Belvedere of Embodying Benevolence-20071018-RM-142403.jpg",
+   "artist": "Ermell",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Forbidden City"
+  },
+  {
+   "id": "beijing-tianjin-3",
+   "trip": "beijing-tianjin",
+   "file": "File:Hall of Prayer for Good Harvest.JPG",
+   "artist": "Fong Chen",
+   "licence": "Public domain",
+   "shows": "Temple of Heaven"
+  },
+  {
+   "id": "beijing-tianjin-4",
+   "trip": "beijing-tianjin",
+   "file": "File:Tianjin Gulou East Street-20150522-RM-111834.jpg",
+   "artist": "Ermell",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Gulou, Tianjin"
+  },
+  {
+   "id": "guiyang-1",
+   "trip": "guiyang",
+   "file": "File:Jiaxiu Pavilion and Nanming River, Guiyang (53586829443) - 2018.jpg",
+   "artist": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "shows": "Jiaxiu Pavilion, Guiyang"
+  },
+  {
+   "id": "guiyang-2",
+   "trip": "guiyang",
+   "file": "File:Xijiang Qianhu Miaozhai.Skyline.jpg",
+   "artist": "Popolon",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Xijiang Miao village"
+  },
+  {
+   "id": "guiyang-3",
+   "trip": "guiyang",
+   "file": "File:Huangguoshu Waterfall Guizhou Province.jpg",
+   "artist": "Whoisgalt",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Huangguoshu Waterfall"
+  },
+  {
+   "id": "guiyang-4",
+   "trip": "guiyang",
+   "file": "File:Xi jiang Qianhu Miao Village night view.jpg",
+   "artist": "Hhhh2",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Xijiang at night"
+  },
+  {
+   "id": "xinjiang-dunhuang-1",
+   "trip": "xinjiang-dunhuang",
+   "file": "File:Mogao Caves Exterior And Chambers.jpeg",
+   "artist": "eviltomthai",
+   "licence": "CC BY 2.0",
+   "shows": "Mogao Caves, Dunhuang"
+  },
+  {
+   "id": "xinjiang-dunhuang-2",
+   "trip": "xinjiang-dunhuang",
+   "file": "File:Crescent Lake from the Singing Sand Dunes (20230918101214).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Crescent Lake and the dunes"
+  },
+  {
+   "id": "xinjiang-dunhuang-3",
+   "trip": "xinjiang-dunhuang",
+   "file": "File:Kashgar Old Town (23756211090).jpg",
+   "artist": "Laika ac",
+   "licence": "CC BY-SA 2.0",
+   "shows": "Kashgar old town"
+  },
+  {
+   "id": "xinjiang-dunhuang-4",
+   "trip": "xinjiang-dunhuang",
+   "file": "File:The shore of Sayram Lake.jpg",
+   "artist": "Fumikas Sagisavas",
+   "licence": "CC0",
+   "shows": "Sayram Lake"
+  },
+  {
+   "id": "suzhou-hangzhou-1",
+   "trip": "suzhou-hangzhou",
+   "file": "File:West Lake Pavilion and Water Lilies, Hangzhou 120529 1.jpg",
+   "artist": "DXR",
+   "licence": "CC BY-SA 3.0",
+   "shows": "West Lake, Hangzhou"
+  },
+  {
+   "id": "suzhou-hangzhou-2",
+   "trip": "suzhou-hangzhou",
+   "file": "File:Humble Administrator's Garden Suzhou November 2017 005.jpg",
+   "artist": "King of Hearts",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Humble Administrator's Garden"
+  },
+  {
+   "id": "suzhou-hangzhou-3",
+   "trip": "suzhou-hangzhou",
+   "file": "File:Suzhou canals November 2017 001.jpg",
+   "artist": "King of Hearts",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Suzhou canal"
+  },
+  {
+   "id": "suzhou-hangzhou-4",
+   "trip": "suzhou-hangzhou",
+   "file": "File:20090524 Hangzhou West Lake 7531.jpg",
+   "artist": "Jakub Hałun",
+   "licence": "CC BY-SA 3.0",
+   "shows": "West Lake shore"
+  }
+ ],
+ "trip_music": [
+  {
+   "id": "shanghai",
+   "trip": "shanghai",
+   "file": "File:Gong Xi Gong Xi (恭喜恭喜), written and composed by Chen Gexin (陳歌辛), sung by Yao Lee (姚莉), 1940s recording.opus",
+   "artist": "Chen Gexin, sung by Yao Lee",
+   "licence": "Public domain",
+   "shows": "1940s Shanghai pop song, “Gong Xi Gong Xi”",
+   "start": 6
+  },
+  {
+   "id": "yunnan",
+   "trip": "yunnan",
+   "file": "File:Chinese flute Hulusi.wav",
+   "artist": "iluppai",
+   "licence": "CC0",
+   "shows": "Hulusi gourd flute, played by the Dai and other peoples of Yunnan",
+   "start": 0
+  },
+  {
+   "id": "chongqing",
+   "trip": "chongqing",
+   "file": "File:Shenyang (ISRC USUAN1600066).mp3",
+   "artist": "Kevin MacLeod",
+   "licence": "CC BY 3.0",
+   "shows": "“Shenyang”, Chinese folk melody over a modern beat",
+   "start": 10
+  },
+  {
+   "id": "west-sichuan",
+   "trip": "west-sichuan",
+   "file": "File:Himalayan Atmosphere (ISRC USUAN1100204).mp3",
+   "artist": "Kevin MacLeod",
+   "licence": "CC BY 3.0",
+   "shows": "“Himalayan Atmosphere”, Tibetan-style ambient music",
+   "start": 30
+  },
+  {
+   "id": "hainan",
+   "trip": "hainan",
+   "file": "File:Tea Roots (ISRC USUAN1100472).mp3",
+   "artist": "Kevin MacLeod",
+   "licence": "CC BY 3.0",
+   "shows": "“Tea Roots”, island reggae with an erhu",
+   "start": 20
+  },
+  {
+   "id": "qingdao",
+   "trip": "qingdao",
+   "file": "File:Suona.ogg",
+   "artist": "Francesc Fort",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Suona horn, the sound of Shandong folk bands",
+   "start": 0
+  },
+  {
+   "id": "harbin",
+   "trip": "harbin",
+   "file": "File:Padanaya Blokov (ISRC USUAN1100606).mp3",
+   "artist": "Kevin MacLeod",
+   "licence": "CC BY 3.0",
+   "shows": "“Padanaya Blokov”, Russian-style folk tune",
+   "start": 8
+  },
+  {
+   "id": "shenzhen-hk",
+   "trip": "shenzhen-hk",
+   "file": "File:雨打芭蕉.ogg",
+   "artist": "Zhang Peijian (recorded by David290)",
+   "licence": "CC BY-SA 4.0",
+   "shows": "“Rain on the Banana Leaves” (雨打芭蕉), Cantonese music on the gaohu",
+   "start": 5
+  },
+  {
+   "id": "xian",
+   "trip": "xian",
+   "file": "File:Recording of Xun.ogg",
+   "artist": "David290",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Xun, the ancient clay flute first found near Xi'an",
+   "start": 2
+  },
+  {
+   "id": "beijing-tianjin",
+   "trip": "beijing-tianjin",
+   "file": "File:Hsi-pi Tso fang Tsao (1931).ogg",
+   "artist": "Unknown performers, 1931 recording",
+   "licence": "Public domain",
+   "shows": "Peking opera, 1931 recording",
+   "start": 15
+  },
+  {
+   "id": "guiyang",
+   "trip": "guiyang",
+   "file": "File:Cattails (ISRC USUAN1100743).mp3",
+   "artist": "Kevin MacLeod",
+   "licence": "CC BY 3.0",
+   "shows": "“Cattails”, Chinese folk-style tune with an erhu",
+   "start": 15
+  },
+  {
+   "id": "xinjiang-dunhuang",
+   "trip": "xinjiang-dunhuang",
+   "file": "File:Chirayliq.ogg",
+   "artist": "Kaxgar Kizi",
+   "licence": "CC BY-SA 3.0",
+   "shows": "“Chirayliq”, Uyghur song from Kashgar",
+   "start": 20
+  },
+  {
+   "id": "suzhou-hangzhou",
+   "trip": "suzhou-hangzhou",
+   "file": "File:Pingtan Music at the Lingering Garden.ogg",
+   "artist": "Lamassu Design",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Suzhou pingtan, recorded in the Lingering Garden",
+   "start": 3
+  }
+ ]
+}

@@ -62,3 +62,24 @@ export interface CityImage {
   licence: string;  // e.g. "CC BY-SA 4.0", "CC0"
   shows?: string;   // what the photo shows, in English
 }
+
+/** One of the four real photos in a quiz trip's 10-second reveal clip (Wikimedia Commons). */
+export interface TripPhoto {
+  id: string;       // "<quiz trip id>-<1..4>", e.g. "shanghai-1"; also the file name in public/trips/
+  trip: string;     // quiz trip id (src/lib/favoritesQuiz.ts TRIPS)
+  file: string;     // Commons file name
+  artist: string;
+  licence: string;
+  shows?: string;   // what the photo shows, in English
+}
+
+/** The music under a quiz trip's reveal clip: one free-licence recording from Wikimedia Commons. */
+export interface TripMusic {
+  id: string;       // = trip; also the file name in public/music/
+  trip: string;     // quiz trip id (src/lib/favoritesQuiz.ts TRIPS)
+  file: string;     // Commons file name
+  artist: string;
+  licence: string;
+  shows?: string;   // what the music is, in English
+  start?: number;   // seconds into the recording where the clip's music starts
+}

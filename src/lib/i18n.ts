@@ -81,12 +81,13 @@ const en = {
     springMonths: 'Mar–May', summerMonths: 'Jun–Aug', autumnMonths: 'Sep–Nov', winterMonths: 'Dec–Feb',
     strong: 'Much prefer', lean: 'Lean toward', both: 'Both equally',
     resultsTitle: 'Your best matches', because: 'Because you like {list}', and: 'and', bestIn: '{season} is one of its best times', bestTime: 'Best time to go', seasonPoor: '{season} isn’t its best time', citiesHere: 'Cities with videos',
+    reveal: 'Reveal', revealHint: 'Tap Reveal to see where', skip: 'Skip', hidden: 'Match #{i}, still hidden', clipLabel: 'Short photo clip of {name}', mute: 'Mute music', unmute: 'Turn music on',
   },
   photos: {
     photo: 'Photo:', credits: 'Photo credits', creditsTitle: 'Photo credits',
     creditsIntro: 'The city photos come from Wikimedia Commons and are used under the free licences shown. Thank you to every photographer.',
     tilesNote: 'City photos from Wikimedia Commons.', seeCredits: 'See photo credits',
-    noPhoto: 'No free photo yet', city: 'City', author: 'Photographer', licence: 'Licence',
+    noPhoto: 'No free photo yet', city: 'City', author: 'Photographer', licence: 'Licence', tripsTitle: 'Photos in the trip finder clips', tripsIntro: 'Real photos shown in the short clips of the Find my trip results.', musicTitle: 'Music in the trip finder clips', musicIntro: 'Recordings played under the clips, one per trip, all free to use.', composer: 'Music by',
   },
 };
 export type Dict = typeof en;
@@ -160,12 +161,13 @@ const es: Dict = {
     springMonths: 'mar–may', summerMonths: 'jun–ago', autumnMonths: 'sep–nov', winterMonths: 'dic–feb',
     strong: 'Prefiero mucho', lean: 'Me inclino por', both: 'Los dos por igual',
     resultsTitle: 'Tus mejores opciones', because: 'Porque te gustan {list}', and: 'y', bestIn: '{season} es una de sus mejores épocas', bestTime: 'Mejor época para ir', seasonPoor: '{season} no es su mejor época', citiesHere: 'Ciudades con vídeos',
+    reveal: 'Descubrir', revealHint: 'Toca Descubrir para ver cuál es', skip: 'Saltar', hidden: 'Opción n.º {i}, aún oculta', clipLabel: 'Clip corto de fotos de {name}', mute: 'Silenciar música', unmute: 'Activar música',
   },
   photos: {
     photo: 'Foto:', credits: 'Créditos de las fotos', creditsTitle: 'Créditos de las fotos',
     creditsIntro: 'Las fotos de las ciudades vienen de Wikimedia Commons y se usan con las licencias libres indicadas. Gracias a cada fotógrafo.',
     tilesNote: 'Fotos de ciudades de Wikimedia Commons.', seeCredits: 'Ver créditos de las fotos',
-    noPhoto: 'Aún sin foto libre', city: 'Ciudad', author: 'Fotógrafo', licence: 'Licencia',
+    noPhoto: 'Aún sin foto libre', city: 'Ciudad', author: 'Fotógrafo', licence: 'Licencia', tripsTitle: 'Fotos de los clips del buscador de viajes', tripsIntro: 'Fotos reales que aparecen en los clips cortos de los resultados de Encontrar mi viaje.', musicTitle: 'Música de los clips del buscador de viajes', musicIntro: 'Grabaciones que suenan bajo los clips, una por viaje, todas de uso libre.', composer: 'Música de',
   },
 };
 
@@ -238,12 +240,13 @@ const fr: Dict = {
     springMonths: 'mars–mai', summerMonths: 'juin–août', autumnMonths: 'sept.–nov.', winterMonths: 'déc.–févr.',
     strong: 'Je préfère nettement', lean: 'Je penche pour', both: 'Les deux autant',
     resultsTitle: 'Vos meilleurs choix', because: 'Parce que vous aimez {list}', and: 'et', bestIn: '{season} est l’une de ses meilleures saisons', bestTime: 'Meilleure saison pour y aller', seasonPoor: '{season} n’est pas sa meilleure saison', citiesHere: 'Villes avec des vidéos',
+    reveal: 'Découvrir', revealHint: 'Touchez Découvrir pour voir laquelle', skip: 'Passer', hidden: 'Choix n° {i}, encore caché', clipLabel: 'Court clip photo de {name}', mute: 'Couper la musique', unmute: 'Remettre la musique',
   },
   photos: {
     photo: 'Photo :', credits: 'Crédits photo', creditsTitle: 'Crédits photo',
     creditsIntro: 'Les photos des villes viennent de Wikimedia Commons et sont utilisées sous les licences libres indiquées. Merci à chaque photographe.',
     tilesNote: 'Photos des villes : Wikimedia Commons.', seeCredits: 'Voir les crédits photo',
-    noPhoto: 'Pas encore de photo libre', city: 'Ville', author: 'Photographe', licence: 'Licence',
+    noPhoto: 'Pas encore de photo libre', city: 'Ville', author: 'Photographe', licence: 'Licence', tripsTitle: 'Photos des clips du chercheur de voyage', tripsIntro: 'Photos réelles montrées dans les courts clips des résultats de Trouver mon voyage.', musicTitle: 'Musique des clips du chercheur de voyage', musicIntro: 'Enregistrements joués sous les clips, un par voyage, tous libres d’utilisation.', composer: 'Musique de',
   },
 };
 

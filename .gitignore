@@ -45,3 +45,5 @@ data/pipeline/
 
 # city photos, downloaded at build time (scripts/fetch-city-images.mjs)
 /public/cities/
+/public/trips/
+/public/music/

@@ -1,23 +1,29 @@
-// Downloads one free-licence photo per city from Wikimedia Commons before `next build`.
-// The list (file name, author, licence) is the MongoDB collection city_images (MONGODB_URI) and the credits
-// are shown on each city page and on /[lang]/credits.
-// Photos are saved to public/cities/<city>.jpg (960px wide) and served from this site.
-// A failed download is skipped: the city tile then shows its coloured placeholder.
+// Downloads free-licence photos from Wikimedia Commons before `next build`:
+// - one per city (MongoDB collection city_images) to public/cities/<city>.jpg, for city tiles and pages;
+// - four per quiz trip (collection trip_photos) to public/trips/<id>.jpg, for the 10-second reveal clip;
+// - one music recording per quiz trip (collection trip_music) to public/music/, played under that clip.
+// Each record holds the Commons file name, author and licence; credits are on /[lang]/credits.
+// Photos are 960px wide and served from this site. A failed download is skipped: a city tile then
+// shows its coloured placeholder, and a trip clip plays without that photo.
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import crypto from 'node:crypto';
+import { spawnSync } from 'node:child_process';
 import { MongoClient } from 'mongodb';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 if (!process.env.MONGODB_URI) throw new Error('MONGODB_URI is not set: the city photo list is in MongoDB (see .env.example).');
 const mongo = await new MongoClient(process.env.MONGODB_URI).connect();
-const list = Object.fromEntries(
-  (await mongo.db('travelhub').collection('city_images').find({}, { projection: { _id: 0 } }).toArray()).map((img) => [img.id, img]),
-);
+const db = mongo.db('travelhub');
+const read = async (name) => (await db.collection(name).find({}, { projection: { _id: 0 } }).toArray()).map((img) => [img.id, img]);
+const jobs = [
+  { label: 'city-images', dir: 'public/cities', list: await read('city_images') },
+  { label: 'trip-photos', dir: 'public/trips', list: await read('trip_photos') },
+];
+const music = (await read('trip_music')).map(([, m]) => m);
 await mongo.close();
-const outDir = path.join(root, 'public/cities');
-await fs.mkdir(outDir, { recursive: true });
 
-const UA = 'GoChinaSiteBuild/1.0 (city photo download at build time; https://commons.wikimedia.org)';
+const UA = 'GoChinaSiteBuild/1.0 (photo download at build time; https://commons.wikimedia.org)';
 const WIDTH = 960;
 let sharp = null;
 try { sharp = (await import('sharp')).default; } catch { /* optional: keep Commons' JPEG as is */ }
@@ -39,22 +45,70 @@ async function get(url) {
   throw new Error('failed');
 }
 
-let ok = 0, failed = 0, kept = 0;
-for (const [city, img] of Object.entries(list)) {
-  const out = path.join(outDir, `${city}.jpg`);
-  try { await fs.access(out); kept++; continue; } catch { /* not yet downloaded */ }
-  const name = img.file.replace(/^File:/, '');
-  const url = `https://commons.wikimedia.org/w/index.php?title=Special:FilePath/${encodeURIComponent(name)}&width=${WIDTH}`;
+for (const { label, dir, list } of jobs) {
+  const outDir = path.join(root, dir);
+  await fs.mkdir(outDir, { recursive: true });
+  let ok = 0, failed = 0, kept = 0;
+  for (const [id, img] of list) {
+    const out = path.join(outDir, `${id}.jpg`);
+    try { await fs.access(out); kept++; continue; } catch { /* not yet downloaded */ }
+    const name = img.file.replace(/^File:/, '');
+    const url = `https://commons.wikimedia.org/w/index.php?title=Special:FilePath/${encodeURIComponent(name)}&width=${WIDTH}`;
+    try {
+      let buf = await get(url);
+      if (sharp) buf = await sharp(buf).resize({ width: WIDTH, withoutEnlargement: true }).jpeg({ quality: 74, mozjpeg: true }).toBuffer();
+      await fs.writeFile(out, buf);
+      ok++;
+      console.log(`${label}: ${id} ok (${Math.round(buf.length / 1024)} KB)`);
+    } catch (e) {
+      failed++;
+      console.log(`${label}: ${id} skipped (${e.message})`);
+    }
+    await sleep(400);
+  }
+  console.log(`${label}: ${ok} downloaded, ${kept} already there, ${failed} skipped`);
+}
+
+// Music: a 12-second excerpt per trip. With ffmpeg on the build machine the excerpt is cut here, with
+// fades, to public/music/<trip>.clip.mp3. Without it the whole recording is kept as <trip>.<ext>
+// (Commons' MP3 copy when there is one, so it plays in every browser) and the page starts it at
+// the record's `start` second. A failed download is skipped: that trip's clip plays silently.
+const musicDir = path.join(root, 'public/music');
+await fs.mkdir(musicDir, { recursive: true });
+const hasFfmpeg = spawnSync('ffmpeg', ['-version'], { stdio: 'ignore' }).status === 0;
+const have = await fs.readdir(musicDir);
+let mOk = 0, mKept = 0, mFailed = 0;
+for (const m of music) {
+  if (have.some((f) => f.startsWith(`${m.id}.`))) { mKept++; continue; }
+  const name = m.file.replace(/^File:/, '').replace(/ /g, '_');
+  const ext = path.extname(name).slice(1).toLowerCase();
+  const original = `https://commons.wikimedia.org/w/index.php?title=Special:FilePath/${encodeURIComponent(name)}`;
+  const md5 = crypto.createHash('md5').update(name).digest('hex');
+  const mp3Copy = `https://upload.wikimedia.org/wikipedia/commons/transcoded/${md5[0]}/${md5.slice(0, 2)}/${encodeURIComponent(name)}/${encodeURIComponent(name)}.mp3`;
   try {
-    let buf = await get(url);
-    if (sharp) buf = await sharp(buf).resize({ width: WIDTH, withoutEnlargement: true }).jpeg({ quality: 74, mozjpeg: true }).toBuffer();
-    await fs.writeFile(out, buf);
-    ok++;
-    console.log(`city-images: ${city} ok (${Math.round(buf.length / 1024)} KB)`);
+    if (hasFfmpeg) {
+      const tmp = path.join(musicDir, `.${m.id}.src.${ext}`);
+      await fs.writeFile(tmp, await get(original));
+      const out = path.join(musicDir, `${m.id}.clip.mp3`);
+      const start = String(m.start ?? 0);
+      const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', start, '-t', '12', '-i', tmp, '-vn', '-af', 'afade=t=in:d=1,afade=t=out:st=10.5:d=1.5', '-ac', '2', '-b:a', '128k', out]);
+      await fs.rm(tmp, { force: true });
+      if (r.status !== 0) throw new Error(`ffmpeg: ${String(r.stderr).slice(0, 200)}`);
+      console.log(`trip-music: ${m.id} ok (cut with ffmpeg)`);
+    } else {
+      let buf, outExt = 'mp3';
+      if (ext === 'mp3') buf = await get(original);
+      else {
+        try { buf = await get(mp3Copy); } catch { buf = await get(original); outExt = ext; }
+      }
+      await fs.writeFile(path.join(musicDir, `${m.id}.${outExt}`), buf);
+      console.log(`trip-music: ${m.id} ok (${outExt}, ${Math.round(buf.length / 1024)} KB)`);
+    }
+    mOk++;
   } catch (e) {
-    failed++;
-    console.log(`city-images: ${city} skipped (${e.message})`);
+    mFailed++;
+    console.log(`trip-music: ${m.id} skipped (${e.message})`);
   }
   await sleep(400);
 }
-console.log(`city-images: ${ok} downloaded, ${kept} already there, ${failed} skipped`);
+console.log(`trip-music: ${mOk} downloaded, ${mKept} already there, ${mFailed} skipped${hasFfmpeg ? '' : ' (no ffmpeg: whole recordings kept)'}`);

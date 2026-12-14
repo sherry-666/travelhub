@@ -1,7 +1,8 @@
 'use client';
-import { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ProvinceIcon } from './ProvinceIcon';
+import { TripClip, type TripClips, type TripMusicMap } from './TripClip';
 import { CHOICES, matchTrips, PAIRS, SEASONS, type Season, type Topic } from '@/lib/favoritesQuiz';
 import { fmt, type Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
@@ -14,14 +15,83 @@ const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 flex flex-co
 const primary = 'h-11 px-6 rounded-full bg-cobalt text-white font-semibold hover:bg-cobalt-dark';
 const quiet = 'h-11 px-5 rounded-full border border-line bg-white font-semibold hover:border-mist';
 
-/** Explore → Find my favorites: pick a season, slide between pairs of trip styles, see the trips that fit best. */
-export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; cities: CityLinks }) {
+/**
+ * Explore → Find my trip: pick a season, slide between pairs of trip styles, see the trips that fit
+ * best. The result cards start face down; Reveal plays a 10-second clip of real photos of that trip,
+ * with a piece of local music under it, then turns the card over.
+ */
+export function FavoritesQuiz({ d, lang, cities, clips, music }: {
+  d: Dict; lang: Locale; cities: CityLinks; clips: TripClips; music: TripMusicMap;
+}) {
   const t = d.explore;
   const total = PAIRS.length + 1; // the season, then each pair
   // -1 intro, 0 season, 1..PAIRS.length pairs, total = results
   const [step, setStep] = useState(-1);
   const [season, setSeason] = useState<Season | null>(null);
   const [answers, setAnswers] = useState<number[]>(() => PAIRS.map(() => MID));
+  const [shown, setShown] = useState<string[]>([]); // trip ids whose card is face up
+  const [playing, setPlaying] = useState<string | null>(null); // trip id whose clip is playing
+  const player = useRef<HTMLDivElement>(null);
+  const cardEls = useRef(new Map<string, HTMLLIElement>());
+  const audio = useRef<HTMLAudioElement>(null);
+  const fader = useRef<ReturnType<typeof setInterval> | null>(null);
+  const [muted, setMuted] = useState(false);
+  const atResults = step === PAIRS.length + 1;
+  const top = atResults ? matchTrips(answers, season).slice(0, 3) : [];
+  const topIds = top.map((m) => m.trip.id).join(' ');
+
+  // On the results, start loading the matched trips' photos so the clips play without waiting.
+  useEffect(() => {
+    for (const id of topIds.split(' ').filter(Boolean)) for (const p of clips[id] ?? []) new Image().src = p.src;
+  }, [topIds, clips]);
+  useEffect(() => { if (playing) player.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [playing]);
+  // Closing the quiz stops the music.
+  useEffect(() => {
+    const a = audio.current;
+    return () => { if (fader.current) clearInterval(fader.current); a?.pause(); };
+  }, []);
+
+  // Volume fades in and out in steps (phones that don't let a page set the volume just play it).
+  const fade = (a: HTMLAudioElement, to: number, ms: number, then?: () => void) => {
+    if (fader.current) clearInterval(fader.current);
+    const from = a.volume, steps = Math.max(1, Math.round(ms / 50));
+    let k = 0;
+    fader.current = setInterval(() => {
+      k++;
+      a.volume = Math.min(1, Math.max(0, from + ((to - from) * k) / steps));
+      if (k >= steps) { if (fader.current) clearInterval(fader.current); fader.current = null; then?.(); }
+    }, 50);
+  };
+  // Started from the Reveal tap itself, since browsers only play sound after a tap.
+  const startMusic = (id: string) => {
+    const m = music[id], a = audio.current;
+    if (!m || !a) return;
+    a.pause();
+    a.src = m.start ? `${m.src}#t=${m.start}` : m.src;
+    a.muted = muted;
+    a.volume = 0;
+    a.play().then(() => fade(a, 0.8, 1000)).catch(() => { /* no sound: the clip plays on silently */ });
+  };
+  const stopMusic = useCallback(() => {
+    const a = audio.current;
+    if (a && !a.paused) fade(a, 0, 600, () => a.pause());
+  }, []);
+  const toggleMute = () => {
+    setMuted((m) => { if (audio.current) audio.current.muted = !m; return !m; });
+  };
+
+  const turnOver = useCallback((id: string) => {
+    setPlaying(null);
+    setShown((xs) => (xs.includes(id) ? xs : [...xs, id]));
+    requestAnimationFrame(() => cardEls.current.get(id)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }));
+  }, []);
+  const reveal = (id: string) => {
+    if ((clips[id]?.length ?? 0) === 0) return turnOver(id);
+    startMusic(id);
+    setPlaying(id);
+  };
+  const clipDone = useCallback(() => { stopMusic(); if (playing) turnOver(playing); }, [playing, turnOver, stopMusic]);
+
   const seasonName = (s: Season) => t[s];
   const months = { spring: t.springMonths, summer: t.summerMonths, autumn: t.autumnMonths, winter: t.winterMonths };
 
@@ -103,22 +173,34 @@ export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; citi
     );
   }
 
-  const top = matchTrips(answers, season).slice(0, 3);
   const list = (xs: Topic[]) => {
     const w = xs.map((x) => CHOICES[x].short[lang]);
     return w.length > 1 ? `${w.slice(0, -1).join(', ')} ${t.and} ${w[w.length - 1]}` : w[0] ?? '';
   };
-  const restart = () => { setAnswers(PAIRS.map(() => MID)); setSeason(null); setStep(-1); };
+  const restart = () => { stopMusic(); setAnswers(PAIRS.map(() => MID)); setSeason(null); setShown([]); setPlaying(null); setStep(-1); };
+  const now = playing ? top.find((m) => m.trip.id === playing)?.trip : undefined;
 
   return (
     <div className="flex flex-col gap-4">
       <h2 className="font-serif text-3xl">{t.resultsTitle}</h2>
+      {now && (
+        <div ref={player} className="scroll-mt-4">
+          <TripClip key={now.id} photos={clips[now.id]} name={now.name[lang]} zh={now.zh}
+            label={fmt(t.clipLabel, { name: now.name[lang] })} skip={t.skip} onDone={clipDone}
+            sound={music[now.id] ? { muted, toggle: toggleMute, label: muted ? t.unmute : t.mute, shows: music[now.id].shows } : undefined} />
+        </div>
+      )}
+      <audio ref={audio} preload="none" className="hidden" />
       <ol className="grid gap-4 grid-cols-1 md:grid-cols-3">
         {top.map((m, i) => {
           const { trip } = m;
           const cs = trip.cities.map((id) => cities[id]).filter(Boolean);
+          const up = shown.includes(trip.id);
           return (
-            <li key={trip.id} className="bg-white border border-line rounded-[22px] p-5 flex flex-col gap-3">
+            <li key={trip.id} ref={(el) => { if (el) cardEls.current.set(trip.id, el); else cardEls.current.delete(trip.id); }}
+              className="[perspective:1600px] scroll-mt-4">
+            <div className={`grid h-full transition-transform duration-700 ease-out [transform-style:preserve-3d] motion-reduce:transition-none ${up ? '' : '[transform:rotateY(180deg)]'}`}>
+            <div inert={!up} aria-hidden={!up} className="[grid-area:1/1] [backface-visibility:hidden] bg-white border border-line rounded-[22px] p-5 flex flex-col gap-3">
               <div className="flex items-center gap-3">
                 <ProvinceIcon id={trip.icon} size={52} />
                 <div className="flex flex-col gap-0.5 min-w-0">
@@ -155,6 +237,17 @@ export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; citi
                   </ul>
                 </div>
               )}
+            </div>
+            <div inert={up} aria-hidden={up} className="[grid-area:1/1] [backface-visibility:hidden] [transform:rotateY(180deg)] min-h-[300px] rounded-[22px] bg-cobalt text-white p-5 flex flex-col items-center justify-center gap-4 text-center overflow-hidden relative">
+              <svg className="absolute inset-x-0 bottom-0 w-full h-24 text-white/15" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true">
+                {[0, 1, 2, 3].map((r) => <path key={r} d={`M0 ${20 + r * 16} q 18.75 -12 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0`} fill="none" stroke="currentColor" strokeWidth="2" />)}
+              </svg>
+              <p className="font-serif text-[56px] leading-none">#{i + 1}</p>
+              <p className="text-[14px] text-white/80 max-w-[22ch]">{t.revealHint}</p>
+              <button type="button" onClick={() => reveal(trip.id)} disabled={playing !== null} aria-label={fmt(t.hidden, { i: i + 1 }) + ': ' + t.reveal}
+                className="relative h-11 px-7 rounded-full bg-white text-cobalt font-semibold hover:bg-ground disabled:opacity-60">{t.reveal}</button>
+            </div>
+            </div>
             </li>
           );
         })}
