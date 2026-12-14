@@ -19,6 +19,16 @@ def find(i):
         for fps in (30, 25, 24, 60, 50, 29, 23):
             u = f'https://videos.pexels.com/video-files/{i}/{i}-{size}_{fps}fps.mp4'
             if ok(u): return u
+    # Newer clips: follow the public download link and keep it only if it lands on a video file.
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(f'https://www.pexels.com/download/video/{i}/', headers=UA), timeout=30)
+        ct = r.headers.get('Content-Type', '')
+        print('  download link ->', r.status, r.geturl()[:120], ct, flush=True)
+        if r.status == 200 and ct.startswith('video/') and r.geturl().startswith('https://videos.pexels.com/'):
+            r.close(); return r.geturl()
+        r.close()
+    except Exception as e:
+        print('  download link failed:', e, flush=True)
     return None
 
 def probe(p):
@@ -33,7 +43,8 @@ def frame(p, t):
     import io
     return Image.open(io.BytesIO(raw)).convert('RGB')
 
-meta = {}
+MP = os.path.join(OUT, 'meta.json')
+meta = json.load(open(MP)) if os.path.exists(MP) else {}
 tiles = []
 for group, ids in IDS.items():
     for i in ids:
@@ -61,7 +72,8 @@ for s in range(0, len(tiles), 12):
     rows = (len(part) + cols - 1) // cols
     sheet = Image.new('RGB', (cols * 460, rows * (H + 10)), (230, 230, 230))
     for k, t in enumerate(part): sheet.paste(t, ((k % cols) * 460, (k // cols) * (H + 10)))
-    sheet.save(os.path.join(OUT, f'sheet-{s // 12 + 1}.jpg'), quality=82)
+    sheet.save(os.path.join(OUT, f'sheet-{"-".join(IDS)}-{s // 12 + 1}.jpg'), quality=82)
+raise SystemExit(0)
 
 # Music: find each Pixabay track's mp3 on its page and save it.
 import re
