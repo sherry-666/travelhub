@@ -1,0 +1,15 @@
+{
+ "shanghai": ["Shanghai Tower", "Oriental Pearl Tower", "Lujiazui skyscrapers", "Nanpu Bridge", "Lupu Bridge", "Yu Garden Shanghai", "Shanghai Bund night", "Shanghai World Financial Center"],
+ "yunnan": ["Jade Dragon Snow Mountain", "Yuanyang rice terraces", "Xishuangbanna temple", "Erhai Lake", "Dali Three Pagodas", "Tiger Leaping Gorge", "Lijiang old town", "Shilin Stone Forest"],
+ "chongqing": ["Hongyadong", "Chongqing skyline", "Chaotianmen Raffles", "Wulong Karst", "Chongqing bridge Yangtze", "Chongqing light rail Liziba", "Qutang Gorge", "Dazu Rock Carvings"],
+ "west-sichuan": ["Yading", "Siguniang Mountain", "Jiuzhaigou waterfall", "Jiuzhaigou lake", "Gongga Shan", "Huanglong Sichuan", "Seda Larung Gar", "Mount Siguniang valley"],
+ "hainan": ["Yalong Bay", "Sanya beach palm", "Wuzhizhou Island", "Nanshan Temple Sanya Guanyin", "Haikou", "Tianya Haijiao", "Hainan coconut palm", "Sanya Phoenix Island"],
+ "qingdao": ["Zhanqiao Pier", "Qingdao coast", "Laoshan Qingdao", "Qingdao church", "Jiaozhou Bay Bridge", "Qingdao Badaguan", "Qingdao May Fourth Square", "Qingdao lighthouse"],
+ "harbin": ["Saint Sophia Cathedral Harbin", "Harbin Ice and Snow World", "Harbin ice sculpture", "Songhua River Harbin", "Harbin Central Street", "Harbin snow", "Harbin Opera House", "Snow Town Heilongjiang"],
+ "shenzhen-hk": ["Ping An Finance Centre", "Shenzhen skyline", "Victoria Harbour", "Hong Kong skyline", "Tsing Ma Bridge", "Hong Kong tram street", "International Commerce Centre", "Bank of China Tower Hong Kong"],
+ "xian": ["Giant Wild Goose Pagoda", "Small Wild Goose Pagoda", "Xi'an City Wall", "Terracotta Army", "Mount Hua", "Xi'an Bell Tower", "Xi'an Drum Tower", "Huashan plank road"],
+ "beijing-tianjin": ["Temple of Heaven", "Mutianyu Great Wall", "Jinshanling Great Wall", "Forbidden City corner tower", "Summer Palace Beijing", "Seventeen-Arch Bridge", "Tianjin Eye", "Beihai White Dagoba"],
+ "guiyang": ["Jiaxiu Pavilion", "Xijiang Miao village", "Huangguoshu Waterfall", "Xiaoqikong Libo", "Zhaoxing Dong village drum tower", "Guizhou karst", "Qingyan ancient town", "Fanjingshan"],
+ "xinjiang-dunhuang": ["Crescent Lake Dunhuang", "Mingsha Shan dunes", "Mogao Caves", "Sayram Lake", "Kanas Lake", "Taklamakan desert dune", "Karakul Lake", "Id Kah Mosque"],
+ "suzhou-hangzhou": ["West Lake Hangzhou", "Leifeng Pagoda", "Six Harmonies Pagoda", "Suzhou garden moon gate", "Humble Administrator's Garden", "Suzhou canal bridge", "Tiger Hill Pagoda Suzhou", "Zhouzhuang"]
+}

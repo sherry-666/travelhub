@@ -2,7 +2,7 @@ name: Render trip clips
 on:
   push:
     branches: [clip-videos]
-    paths: ['clips/clips.json', 'clips/render.py', '.github/workflows/render-clips.yml']
+    paths: ['clips/job.txt', 'clips/clips.json', 'clips/render.py', 'clips/candidates.py', 'clips/queries.json', '.github/workflows/render-clips.yml']
 permissions:
   contents: write
 jobs:
@@ -12,13 +12,13 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation fonts-noto-cjk
       - run: pip install numpy pillow
-      - run: python3 clips/render.py
+      - run: python3 clips/$(cat clips/job.txt 2>/dev/null || echo render).py
       - name: Commit videos
         if: always()
         run: |
           ls -la clips/out || true
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add clips/out
+          git add clips/out clips/cand 2>/dev/null || git add clips/out || git add clips/cand
           git commit -m "Rendered trip clips" || exit 0
           git push origin HEAD:clip-videos
