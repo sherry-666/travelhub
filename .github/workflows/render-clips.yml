@@ -2,7 +2,7 @@ name: Render trip clips
 on:
   push:
     branches: [clip-videos]
-    paths: ['clips/job.txt', 'clips/clips.json', 'clips/render.py', 'clips/candidates.py', 'clips/queries.json','clips/render_v.py','clips/picks.json','clips/footage.py','clips/footage_ids.json','clips/footage_render.py','clips/music_f.json', '.github/workflows/render-clips.yml']
+    paths: ['clips/job.txt', 'clips/clips.json', 'clips/render.py', 'clips/candidates.py', 'clips/queries.json','clips/render_v.py','clips/picks.json','clips/footage.py','clips/footage_ids.json','clips/footage_render.py','clips/music_f.json','clips/footage_cut.json', '.github/workflows/render-clips.yml']
 permissions:
   contents: write
 jobs:
