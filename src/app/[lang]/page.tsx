@@ -1,9 +1,10 @@
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { HomeExplorer, type RecentPin } from '@/components/HomeExplorer';
 import { TopDestinations } from '@/components/TopDestinations';
 import { videoCard } from '@/lib/cards';
 import { getRoute, getVideos, loadData } from '@/lib/data';
-import { getDict, isLocale, tr } from '@/lib/i18n';
+import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // "Ago" labels and the 7-day highlight depend on the current time, so refresh hourly.
 export const revalidate = 3600;
@@ -31,6 +32,12 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
       <HomeExplorer d={d} lang={lang} recent={recent} />
 
       <TopDestinations lang={lang} d={d} />
+
+      <div className="-mt-4 flex justify-center">
+        <Link href={href(lang, '/destinations')} className="h-12 px-7 rounded-full bg-cobalt text-white font-semibold text-[15px] inline-flex items-center gap-2 no-underline hover:bg-cobalt-dark hover:text-white">
+          {d.home.exploreChina} <span aria-hidden="true">→</span>
+        </Link>
+      </div>
     </main>
   );
 }
