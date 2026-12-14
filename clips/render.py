@@ -16,7 +16,7 @@ OUT = os.path.join(HERE, 'out')
 UA = 'GoChinaClipRender/1.0 (renders preview videos; https://commons.wikimedia.org)'
 W, H, FPS, LENGTH = 1920, 1080, 24, 10.0
 LINE = 0.505  # where every horizon sits, as a share of the frame height
-HERO = {'guiyang': 1}  # which photo holds the name at the end, when it isn't the first
+HERO = {'guiyang': 1, 'shanghai': 1, 'xian': 2, 'chongqing': 1, 'yunnan': 3, 'hainan': 1}  # which photo holds the name at the end, when it isn't the first
 FONT_EN = ['/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf',
            '/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf']
 FONT_ZH = ['/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc',
@@ -248,19 +248,19 @@ def title_place(frame):
         band_e = e[y0:y1, 120:360].mean() * weight
         if best is None or band_e < best[0]:
             best = (band_e, name, base, a[y0:y1, 120:360].mean())
-    _, name, base, light = best
+    busy, name, base, light = best
     baseline = H * LINE - 22 if name == 'line' else H * base + 28
-    return baseline, light > 0.6
+    return baseline, light > 0.6, busy > 0.035
 
 
-def title_layer(name, zh, baseline, dark):
+def title_layer(name, zh, baseline, dark, busy):
     """RGBA layer with the trip's name, the Chinese name under it, and a soft glow instead of a box."""
     ink = (24, 28, 36, 255) if dark else (255, 255, 255, 255)
     halo = (255, 255, 255) if dark else (0, 0, 0)
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     spaced(d, (W / 2, baseline), name, font(FONT_EN, 84), 3, ink)
-    zf = font(FONT_ZH, 34)
+    zf = font(FONT_ZH, 40)
     if zf is not None and zh:
         spaced(d, (W / 2, baseline + 66), zh.replace(' · ', '  ·  '), zf, 10, ink[:3] + (225,))
     alpha = layer.split()[3].filter(ImageFilter.GaussianBlur(16))
@@ -336,9 +336,9 @@ def render(clip, src):
     t_title = bounds[-2]
     n_title = round(LENGTH * FPS) - round(t_title * FPS)
     last = list(shot_frames(seq[-1]['img'], seq[-1]['box'], n_title, 0.05, 0.0))[-1]
-    baseline, dark = title_place(last)
-    print('  title at', round(baseline), 'dark text' if dark else 'light text')
-    title = title_layer(clip['name'], clip.get('zh', ''), baseline, dark)
+    baseline, dark, busy = title_place(last)
+    print('  title at', round(baseline), 'dark text' if dark else 'light text', 'with shade' if busy else '')
+    title = title_layer(clip['name'], clip.get('zh', ''), baseline, dark, busy)
     out = os.path.join(OUT, f'{trip}.mp4')
     enc = subprocess.Popen(
         ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
