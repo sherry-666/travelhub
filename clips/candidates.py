@@ -14,7 +14,7 @@ OUT = os.path.join(HERE, 'cand')
 UA = 'GoChinaClipRender/1.0 (picks photos for preview videos; https://commons.wikimedia.org)'
 API = 'https://commons.wikimedia.org/w/api.php'
 TH = 480          # analysis height
-KEEP = 24         # candidates on each sheet
+KEEP = 36         # candidates on each sheet
 
 QUERIES = json.load(open(os.path.join(HERE, 'queries.json'), encoding='utf-8'))
 
@@ -32,9 +32,10 @@ def get(url, tries=4):
             print('  retry', e)
 
 
-def search(q, limit=40):
+def search(q, limit=40, cat=None):
+    extra = f' incategory:"{cat}"' if cat else ''
     params = dict(action='query', format='json', generator='search', gsrnamespace=6,
-                  gsrsearch=f'{q} filetype:bitmap', gsrlimit=limit, prop='imageinfo',
+                  gsrsearch=f'{q} filetype:bitmap{extra}', gsrlimit=limit, prop='imageinfo',
                   iiprop='url|size|mime|extmetadata', iiurlheight=TH * 2)
     data = json.loads(get(API + '?' + urllib.parse.urlencode(params)))
     pages = (data.get('query') or {}).get('pages', {}).values()
@@ -52,7 +53,7 @@ def search(q, limit=40):
         if not lic or 'fair use' in lic.lower():
             continue
         out.append(dict(file=p['title'], w=w, h=h, thumb=ii.get('thumburl'), licence=lic,
-                        artist=val('Artist')[:120], desc=val('ImageDescription')[:160], query=q))
+                        artist=val('Artist')[:120], desc=val('ImageDescription')[:160], query=q, good=bool(cat)))
     return out
 
 
@@ -137,11 +138,12 @@ def main():
             continue
         seen, found = set(), []
         for q in qs:
-            try:
-                res = search(q)
-            except Exception as e:  # noqa: BLE001
-                print('search failed', q, e)
-                continue
+            res = []
+            for cat in ('Quality images', 'Featured pictures on Wikimedia Commons', None):
+                try:
+                    res += search(q, 30 if cat else 25, cat)
+                except Exception as e:  # noqa: BLE001
+                    print('search failed', q, cat, e)
             for c in res:
                 if c['file'] in seen:
                     continue
@@ -164,10 +166,11 @@ def main():
             c['_img'] = img
             scored.append(c)
             time.sleep(0.1)
-        scored.sort(key=lambda c: -c['score'])
+        # photos Commons reviewers rated as quality or featured come first
+        scored.sort(key=lambda c: -(c['score'] + (0.25 if c['good'] else 0)))
         per_q, keep = {}, []
         for c in scored:  # keep variety: at most 5 from any one query
-            if per_q.get(c['query'], 0) >= 5:
+            if per_q.get(c['query'], 0) >= 6:
                 continue
             per_q[c['query']] = per_q.get(c['query'], 0) + 1
             keep.append(c)
