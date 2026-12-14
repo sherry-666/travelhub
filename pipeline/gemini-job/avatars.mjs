@@ -18,6 +18,7 @@ const LIST = {
   "pppeter": { channel: "@PPPeter_Official", video: "0kfhyOKM888" },
   "josie-lifts-things": { channel: "@josieliftsthings", video: "b5FtjD2I8es" },
   "itchy-boots": { channel: "@ItchyBoots", video: "xQ8GKOhAFVA" },
+  "seek-more-life": { channel: "@seekmorelife", video: "ECWK52G3xdY" },
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = async (s) => { console.log(s); await sleep(30); };
