@@ -6,8 +6,9 @@
     "node": "22.x"
   },
   "scripts": {
+    "predev": "node scripts/copy-maplibre-worker.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/fetch-city-images.mjs",
+    "prebuild": "node scripts/copy-maplibre-worker.mjs && node scripts/fetch-city-images.mjs",
     "build": "next build",
     "start": "next start -H 0.0.0.0",
     "lint": "eslint"

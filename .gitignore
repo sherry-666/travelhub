@@ -47,3 +47,4 @@ data/pipeline/
 /public/cities/
 /public/trips/
 /public/music/
+/public/maplibre-gl-worker.js

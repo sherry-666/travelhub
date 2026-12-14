@@ -74,9 +74,11 @@ function vectorLayers(lang: Locale): LayerSpecification[] {
       filter: ['all', ['==', ['get', 'admin_level'], 4], ['!=', ['get', 'maritime'], 1]] as never,
       paint: { 'line-color': '#B9CBE6', 'line-width': 0.8, 'line-dasharray': [3, 2] } },
     { id: 'boundary-country', type: 'line', source: s, 'source-layer': 'boundary',
-      filter: ['all', ['==', ['get', 'admin_level'], 2], ['!=', ['get', 'maritime'], 1]] as never,
-      paint: { 'line-color': '#9FB8DE', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.8, 10, 1.6] as never,
-        'line-dasharray': ['case', ['==', ['get', 'disputed'], 1], ['literal', [2, 2]], ['literal', [1, 0]]] as never } },
+      filter: ['all', ['==', ['get', 'admin_level'], 2], ['!=', ['get', 'maritime'], 1], ['!=', ['get', 'disputed'], 1]] as never,
+      paint: { 'line-color': '#9FB8DE', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.8, 10, 1.6] as never } },
+    { id: 'boundary-disputed', type: 'line', source: s, 'source-layer': 'boundary',
+      filter: ['all', ['==', ['get', 'admin_level'], 2], ['!=', ['get', 'maritime'], 1], ['==', ['get', 'disputed'], 1]] as never,
+      paint: { 'line-color': '#9FB8DE', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.8, 10, 1.6] as never, 'line-dasharray': [2, 2] } },
     { id: 'water-name', type: 'symbol', source: s, 'source-layer': 'water_name',
       layout: { 'text-field': name, 'text-font': ['Noto Sans Italic'], 'text-size': 12, 'text-max-width': 6 },
       paint: textPaint('#5C7DB0') },
@@ -126,6 +128,10 @@ function baseStyle(lang: Locale): StyleSpecification {
   style.layers.push(...vectorLayers(lang));
   return style;
 }
+
+// MapLibre's tile worker is copied into public/ at build time (scripts/copy-maplibre-worker.mjs);
+// without this, vector tiles and GeoJSON layers (land, routes) never draw.
+if (typeof window !== 'undefined') maplibregl.setWorkerUrl(`/maplibre-gl-worker.js?v=${maplibregl.getVersion()}`);
 
 function lineFeatures(lines: MapLine[]) {
   return {
