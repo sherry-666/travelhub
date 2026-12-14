@@ -61,7 +61,8 @@ export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; citi
             </button>
           ))}
           <button type="button" onClick={() => pick(null)} className={`col-span-2 ${opt(false)}`}>
-            <span className="font-semibold">{t.notSure}</span>
+            <span className="font-serif text-[20px]">{t.notSure}</span>
+            <span className="text-[13px] text-muted">{t.notSureSub}</span>
           </button>
         </div>
         <button type="button" onClick={() => setStep(-1)} className={`self-start ${quiet}`}>{t.back}</button>
@@ -130,7 +131,21 @@ export function FavoritesQuiz({ d, lang, cities }: { d: Dict; lang: Locale; citi
               <p className="text-[14px] leading-snug">{trip.intro[lang]}</p>
               <div className="flex flex-col gap-0.5 text-[13px] text-muted">
                 {m.because.length > 0 && <p>{fmt(t.because, { list: list(m.because) })}</p>}
-                {m.bestSeason && season && <p>{fmt(t.bestIn, { season: seasonName(season) })}</p>}
+              </div>
+              <div className="flex flex-col gap-1.5">
+                <p className="text-[12px] font-semibold text-muted">{t.bestTime}</p>
+                <ul className="flex flex-wrap gap-1.5">
+                  {SEASONS.map((x, k) => {
+                    const fit = trip.seasons[k];
+                    return (
+                      <li key={x} className={`rounded-full px-2.5 py-1 text-[12.5px] font-semibold border ${fit === 3 ? 'bg-cobalt text-white border-cobalt' : fit === 2 ? 'bg-white text-ink border-line' : 'bg-white text-muted border-line-soft line-through decoration-muted/50'} ${season === x ? 'ring-2 ring-mist ring-offset-1' : ''}`}>
+                        {seasonName(x)} <span className={`font-normal ${fit === 3 ? 'text-white/80' : 'text-muted'}`}>{months[x]}</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+                {season && m.bestSeason && <p className="text-[13px] text-cobalt font-semibold">{fmt(t.bestIn, { season: seasonName(season) })}</p>}
+                {season && trip.seasons[SEASONS.indexOf(season)] <= 1 && <p className="text-[13px] text-muted">{fmt(t.seasonPoor, { season: seasonName(season) })}</p>}
               </div>
               {cs.length > 0 && (
                 <div className="flex flex-col gap-1 mt-auto">
