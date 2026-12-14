@@ -1,0 +1,23 @@
+name: Render trip clips
+on:
+  push:
+    branches: [clip-videos]
+    paths: ['clips/clips.json', 'clips/render.py', '.github/workflows/render-clips.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: python3 clips/render.py
+      - name: Commit videos
+        if: always()
+        run: |
+          ls -la clips/out || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add clips/out
+          git commit -m "Rendered trip clips" || exit 0
+          git push origin HEAD:clip-videos
