@@ -16,6 +16,7 @@ OUT = os.path.join(HERE, 'out')
 UA = 'GoChinaClipRender/1.0 (renders preview videos; https://commons.wikimedia.org)'
 W, H, FPS, LENGTH = 1920, 1080, 24, 10.0
 LINE = 0.505  # where every horizon sits, as a share of the frame height
+HERO = {'guiyang': 1}  # which photo holds the name at the end, when it isn't the first
 FONT_EN = ['/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf',
            '/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf']
 FONT_ZH = ['/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc',
@@ -234,19 +235,37 @@ def spaced(draw, xy, text, fnt, track, fill):
         x += w + track
 
 
-def title_layer(name, zh):
-    """RGBA layer with the trip's name sitting just above the line and the Chinese name under it."""
+def title_place(frame):
+    """Pick where the name goes on the last frame: on the line, high in the sky or low, whichever band is
+    calmest; and whether it should be light text on a dark ground or dark text on a light ground."""
+    a = luma(np.asarray(frame.resize((480, 270)), np.float32) / 255)
+    gx = np.abs(np.diff(a, axis=1))[:-1]
+    gy = np.abs(np.diff(a, axis=0))[:, :-1]
+    e = gx + gy
+    best = None
+    for name, base, weight in (('line', LINE - 0.035, 0.8), ('high', 0.2, 1.0), ('low', 0.8, 1.0)):
+        y0, y1 = int((base - 0.08) * 270), int((base + 0.08) * 270)
+        band_e = e[y0:y1, 120:360].mean() * weight
+        if best is None or band_e < best[0]:
+            best = (band_e, name, base, a[y0:y1, 120:360].mean())
+    _, name, base, light = best
+    baseline = H * LINE - 22 if name == 'line' else H * base + 28
+    return baseline, light > 0.6
+
+
+def title_layer(name, zh, baseline, dark):
+    """RGBA layer with the trip's name, the Chinese name under it, and a soft glow instead of a box."""
+    ink = (24, 28, 36, 255) if dark else (255, 255, 255, 255)
+    halo = (255, 255, 255) if dark else (0, 0, 0)
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    en = font(FONT_EN, 84)
-    spaced(d, (W / 2, H * LINE - 22), name, en, 3, (255, 255, 255, 255))
+    spaced(d, (W / 2, baseline), name, font(FONT_EN, 84), 3, ink)
     zf = font(FONT_ZH, 34)
     if zf is not None and zh:
-        spaced(d, (W / 2, H * LINE + 62), zh.replace(' · ', '  ·  '), zf, 10, (255, 255, 255, 215))
-    # a soft dark glow so the words read on any sky, without a box
-    alpha = layer.split()[3].filter(ImageFilter.GaussianBlur(14))
-    glow = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    glow.putalpha(alpha.point(lambda v: int(v * 0.6)))
+        spaced(d, (W / 2, baseline + 66), zh.replace(' · ', '  ·  '), zf, 10, ink[:3] + (225,))
+    alpha = layer.split()[3].filter(ImageFilter.GaussianBlur(16))
+    glow = Image.new('RGBA', (W, H), halo + (0,))
+    glow.putalpha(alpha.point(lambda v: min(255, int(v * 0.85))))
     return Image.alpha_composite(glow, layer)
 
 
@@ -292,7 +311,7 @@ def render(clip, src):
         hy = horizon(img)
         ix = interest_x(img, hy)
         for kind in ('wide', 'detail'):
-            if k == 0 and kind == 'wide':
+            if k == HERO.get(trip, 0) and kind == 'wide':
                 continue  # the first photo's wide view is kept for the title
             box = frame_box(img, hy, 1.0 if kind == 'wide' else 1.7, 0.5 if kind == 'wide' else ix)
             x0, y0, cw, ch = box
@@ -301,9 +320,10 @@ def render(clip, src):
             shots.append(dict(photo=k, kind=kind, img=img, box=box, top=top, hy=hy))
         print(f'  photo {k}: horizon {"%.2f" % hy if hy is not None else "none"}, detail x {ix:.2f}')
     seq = order_shots(shots)
-    hero = photos[0]
+    hk = HERO.get(trip, 0)
+    hero = photos[hk]
     hhy = horizon(hero)
-    seq.append(dict(photo=0, kind='title', img=hero, box=frame_box(hero, hhy, 1.0, 0.5), hy=hhy))
+    seq.append(dict(photo=hk, kind='title', img=hero, box=frame_box(hero, hhy, 1.0, 0.5), hy=hhy))
 
     m = clip['music']
     beats = onsets(music, m.get('start', 0))
@@ -313,8 +333,12 @@ def render(clip, src):
     print('  cuts', cuts, f'({len(beats)} onsets)')
 
     vig, grain = vignette(), grains()
-    title = title_layer(clip['name'], clip.get('zh', ''))
     t_title = bounds[-2]
+    n_title = round(LENGTH * FPS) - round(t_title * FPS)
+    last = list(shot_frames(seq[-1]['img'], seq[-1]['box'], n_title, 0.05, 0.0))[-1]
+    baseline, dark = title_place(last)
+    print('  title at', round(baseline), 'dark text' if dark else 'light text')
+    title = title_layer(clip['name'], clip.get('zh', ''), baseline, dark)
     out = os.path.join(OUT, f'{trip}.mp4')
     enc = subprocess.Popen(
         ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
