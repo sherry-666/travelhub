@@ -93,11 +93,7 @@ export function ProvinceMap({ d, lang, cities }: { d: Dict; lang: Locale; cities
   );
 
   return (
-    <section className="flex flex-col gap-4" aria-labelledby="prov-map-title">
-      <div className="flex flex-col gap-1">
-        <h2 id="prov-map-title" className="font-serif text-3xl">{d.lists.provTitle}</h2>
-        <p className="text-[15px] text-muted">{d.lists.provSub}</p>
-      </div>
+    <section className="flex flex-col gap-4" aria-label={d.explore.tabProvinces}>
       <InkMap points={[]} lang={lang} label={d.lists.provAria} plain overlay={overlay}
         t={{ zoomIn: d.home.zoomIn, zoomOut: d.home.zoomOut, zoomReset: d.home.zoomReset }}
         popup={popup} popupFor={sel} onPopupClose={close}

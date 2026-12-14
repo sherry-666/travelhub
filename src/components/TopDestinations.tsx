@@ -50,7 +50,7 @@ export function TopDestinations({ lang, d, allHref }: { lang: Locale; d: Dict; a
           <h2 id="top-dest-title" className="font-serif text-3xl">{d.home.topDest}</h2>
           <p className="text-[15px] text-muted">{d.home.topDestSub}</p>
         </div>
-        <Link href={allHref ?? href(lang, '/destinations')} className="font-semibold">{d.home.allDestinations} →</Link>
+        <Link href={allHref ?? `${href(lang, '/destinations')}#top`} className="font-semibold">{d.home.allDestinations} →</Link>
       </div>
       <ol className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
         {dests.map((x, i) => <DestCard key={x.city.id} x={x} rank={i + 1} lang={lang} d={d} />)}

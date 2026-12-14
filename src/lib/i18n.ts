@@ -67,10 +67,19 @@ const en = {
   },
   lists: {
     destinationsTitle: 'Explore', allTitle: 'All destinations', kindCity: 'Destination', destinationsSub: '{n} cities so far. More are added as new videos are mapped.',
-    provTitle: 'China by its names', provSub: 'Each province carries the meaning of its Chinese name. Tap one to see its cities.', provNone: 'No mapped videos here yet.', provAria: 'Map of China’s provinces, each labelled with the meaning of its Chinese name',
+    provNone: 'No mapped videos here yet.', provAria: 'Map of China’s provinces, each labelled with the meaning of its Chinese name',
     creatorsTitle: 'Creators', creatorsSub: 'The travelers whose videos are mapped here.',
     searchTitle: 'Search', searchNone: 'Nothing found for “{q}”.', searchHint: 'Try a city, a sight or a creator name.',
     filterLang: 'Video language', filterCity: 'City',
+  },
+  explore: {
+    tabsLabel: 'Ways to explore', tabProvinces: 'Explore provinces', tabTop: 'Top destinations', tabFind: 'Find my favorites',
+    findTitle: 'Find my favorites', findSub: 'Rate {n} things from 1 to 5. Slide left if you don’t care, right if it’s a favourite. We’ll match you with the places in China that fit you best.',
+    start: 'Start', back: 'Back', next: 'Next', seeMatches: 'See my matches', again: 'Start over',
+    qOf: 'Question {i} of {n}', howMuch: 'How much do you care about this?',
+    scale1: 'Don’t care', scale2: 'Not really', scale3: 'Nice to have', scale4: 'Really like', scale5: 'Favourite',
+    resultsTitle: 'Your best matches', because: 'Because you like {list}', and: 'and',
+    noneLiked: 'Slide at least one question to the right and we can match you.', citiesHere: 'Cities with videos',
   },
   photos: {
     photo: 'Photo:', credits: 'Photo credits', creditsTitle: 'Photo credits',
@@ -136,10 +145,19 @@ const es: Dict = {
   },
   lists: {
     destinationsTitle: 'Explorar', allTitle: 'Todos los destinos', kindCity: 'Destino', destinationsSub: '{n} ciudades por ahora. Se añaden más a medida que se mapean nuevos vídeos.',
-    provTitle: 'China por sus nombres', provSub: 'Cada provincia lleva el significado de su nombre en chino. Toca una para ver sus ciudades.', provNone: 'Aún no hay vídeos mapeados aquí.', provAria: 'Mapa de las provincias de China, cada una con el significado de su nombre chino',
+    provNone: 'Aún no hay vídeos mapeados aquí.', provAria: 'Mapa de las provincias de China, cada una con el significado de su nombre chino',
     creatorsTitle: 'Creadores', creatorsSub: 'Los viajeros cuyos vídeos están mapeados aquí.',
     searchTitle: 'Buscar', searchNone: 'No hay resultados para «{q}».', searchHint: 'Prueba con una ciudad, un lugar o un creador.',
     filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
+  },
+  explore: {
+    tabsLabel: 'Formas de explorar', tabProvinces: 'Explorar provincias', tabTop: 'Destinos más populares', tabFind: 'Encontrar mis favoritos',
+    findTitle: 'Encontrar mis favoritos', findSub: 'Puntúa {n} cosas del 1 al 5. Desliza a la izquierda si te da igual y a la derecha si es tu favorita. Te diremos qué lugares de China encajan mejor contigo.',
+    start: 'Empezar', back: 'Atrás', next: 'Siguiente', seeMatches: 'Ver mis resultados', again: 'Empezar de nuevo',
+    qOf: 'Pregunta {i} de {n}', howMuch: '¿Cuánto te importa?',
+    scale1: 'Me da igual', scale2: 'No mucho', scale3: 'Estaría bien', scale4: 'Me gusta mucho', scale5: 'Mi favorito',
+    resultsTitle: 'Tus mejores opciones', because: 'Porque te gustan {list}', and: 'y',
+    noneLiked: 'Desliza al menos una pregunta hacia la derecha para que podamos recomendarte algo.', citiesHere: 'Ciudades con vídeos',
   },
   photos: {
     photo: 'Foto:', credits: 'Créditos de las fotos', creditsTitle: 'Créditos de las fotos',
@@ -204,10 +222,19 @@ const fr: Dict = {
   },
   lists: {
     destinationsTitle: 'Explorer', allTitle: 'Toutes les destinations', kindCity: 'Destination', destinationsSub: '{n} villes pour l’instant. D’autres s’ajoutent au fil des nouvelles vidéos.',
-    provTitle: 'La Chine par ses noms', provSub: 'Chaque province porte le sens de son nom chinois. Touchez-en une pour voir ses villes.', provNone: 'Pas encore de vidéos cartographiées ici.', provAria: 'Carte des provinces de Chine, chacune avec le sens de son nom chinois',
+    provNone: 'Pas encore de vidéos cartographiées ici.', provAria: 'Carte des provinces de Chine, chacune avec le sens de son nom chinois',
     creatorsTitle: 'Créateurs', creatorsSub: 'Les voyageurs dont les vidéos sont cartographiées ici.',
     searchTitle: 'Recherche', searchNone: 'Aucun résultat pour « {q} ».', searchHint: 'Essayez une ville, un site ou un créateur.',
     filterLang: 'Langue de la vidéo', filterCity: 'Ville',
+  },
+  explore: {
+    tabsLabel: 'Façons d’explorer', tabProvinces: 'Explorer les provinces', tabTop: 'Destinations phares', tabFind: 'Trouver mes coups de cœur',
+    findTitle: 'Trouver mes coups de cœur', findSub: 'Notez {n} choses de 1 à 5. Glissez à gauche si cela vous est égal, à droite si c’est votre préféré. Nous vous dirons quels endroits de Chine vous correspondent le mieux.',
+    start: 'Commencer', back: 'Retour', next: 'Suivant', seeMatches: 'Voir mes résultats', again: 'Recommencer',
+    qOf: 'Question {i} sur {n}', howMuch: 'À quel point cela compte pour vous ?',
+    scale1: 'Peu importe', scale2: 'Pas vraiment', scale3: 'Pourquoi pas', scale4: 'J’aime beaucoup', scale5: 'Mon préféré',
+    resultsTitle: 'Vos meilleurs choix', because: 'Parce que vous aimez {list}', and: 'et',
+    noneLiked: 'Glissez au moins une question vers la droite pour que nous puissions vous proposer un choix.', citiesHere: 'Villes avec des vidéos',
   },
   photos: {
     photo: 'Photo :', credits: 'Crédits photo', creditsTitle: 'Crédits photo',
