@@ -50,3 +50,6 @@ _sp=_re.search(r'<path d="M17 37[^>]*/>', _d).group(0)
 _d=_d.replace(_sp,'')
 _i=_d.index('<path d="M10 47C')
 I['heilongjiang']=_d[:_i]+_sp+_d[_i:]
+# Four Rivers: a panda over four rivers. The four ribbons read as Medusa's hair (Jing, Dec 14)
+I['sichuan']=('<g transform="translate(9.6 -2.6) scale(.7)" stroke-width="3">'+O.I['sichuan']+'</g>'
+  +'<path d="'+wv(39.5,14,6,6,1.9)+wv(44.5,14,6,6,1.9)+wv(49.5,14,6,6,1.9)+wv(54.5,14,6,6,1.9)+'" stroke-width="1.9"/>')
