@@ -44,7 +44,7 @@ const clamp = (v: View): View => {
 export const INK_FRAME = { W, H } as const;
 
 /** Home page big map: a hand-made ink-wash picture of China with zoom, pan and clickable pins. */
-export function InkMap({ points, onPointClick, label, lang, t, className = '', popup, popupFor, onPopupClose, children, plain, overlay, popupAnchor }: {
+export function InkMap({ points, onPointClick, label, lang, t, className = '', popup, popupFor, onPopupClose, children, plain, overlay, popupAnchor, popupAuto, popupLeaving }: {
   points: MapPoint[]; onPointClick?: (id: string) => void; label: string; lang: Locale;
   t: { zoomIn: string; zoomOut: string; zoomReset: string }; className?: string;
   /** Content of a small card anchored at the point whose id is popupFor. */
@@ -56,6 +56,8 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
   overlay?: (z: number) => React.ReactNode;
   /** Where to anchor the card when popupFor isn't one of the points, in the 600 x 430 frame. */
   popupAnchor?: { x: number; y: number; label: string } | null;
+  /** The card came up by itself (a teaser), not from a click: no dialog role; popupLeaving fades it out. */
+  popupAuto?: boolean; popupLeaving?: boolean;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const pop = useRef<HTMLDivElement>(null);
@@ -186,9 +188,9 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
       const below = ay < size.h * 0.45;
       const room = below ? size.h - ay - 16 - m : ay - 16 - m;
       card = (
-        <div ref={pop} role="dialog" aria-label={anchor.label}
+        <div ref={pop} key={popupFor ?? ''} role={popupAuto ? undefined : 'dialog'} aria-label={popupAuto ? undefined : anchor.label}
           onPointerDown={(e) => e.stopPropagation()} onDoubleClick={(e) => e.stopPropagation()}
-          className="lx-pop absolute z-10 cursor-auto overflow-auto"
+          className={`lx-pop absolute z-10 cursor-auto overflow-auto${popupLeaving ? ' lx-pop-out' : ''}`}
           style={{ left, width: cw, maxHeight: Math.max(room, 96), ...(below ? { top: ay + 16 } : { bottom: size.h - ay + 16 }) }}>
           {popup}
         </div>
