@@ -1,0 +1,338 @@
+[
+ {
+  "file": "File:Dīpankara Buddha, Mount Fanjing, 31 March 2020.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Statue of Dīpankara Buddha on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "arc": [
+   0.731,
+   0.5292,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.7312665581703186,
+  "n": 1
+ },
+ {
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture063.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu Waterfall",
+  "arc": [
+   0.663,
+   1.0375,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.7562,
+   0.5625
+  ],
+  "score": 0.6634692000104235,
+  "n": 2
+ },
+ {
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture093.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu Waterfall",
+  "arc": [
+   0.625,
+   1.05,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.7508,
+   0.5625
+  ],
+  "score": 0.6245276798933614,
+  "n": 3
+ },
+ {
+  "file": "File:甲秀楼柱06160.jpg",
+  "w": 3345,
+  "h": 5015,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Augustohai",
+  "desc": "​甲秀楼 一楼柱子",
+  "query": "Jiaxiu Pavilion",
+  "arc": [
+   0.614,
+   0.1458,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.6139943187887018,
+  "n": 4
+ },
+ {
+  "file": "File:Stele of Chinese character Golden Summit Foot Bridge, Mount Fanjing, 21 October 2020B.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Stele of Chinese character \"Golden Summit Foot Bridge\" on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "arc": [
+   0.582,
+   0.5833,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.5820364605296742,
+  "n": 5
+ },
+ {
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture085.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu Waterfall",
+  "arc": [
+   0.557,
+   0.9958,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.6966,
+   0.5625
+  ],
+  "score": 0.5565559151626769,
+  "n": 6
+ },
+ {
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture038.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu Waterfall",
+  "arc": [
+   0.55,
+   1.0458,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.7466,
+   0.5625
+  ],
+  "score": 0.5504990586470732,
+  "n": 7
+ },
+ {
+  "file": "File:Stone steps on Mount Fanjing, 31 March 2020.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Stone steps on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "arc": [
+   0.541,
+   0.3208,
+   0.0,
+   -0.1125
+  ],
+  "crop": [
+   0.0396,
+   0.5625
+  ],
+  "score": 0.5408408483127496,
+  "n": 8
+ },
+ {
+  "file": "File:Stone steps, Mount Fanjing, Picture14.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Stone steps on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "arc": [
+   0.512,
+   0.3458,
+   0.045,
+   -0.0844
+  ],
+  "crop": [
+   0.0706,
+   0.5625
+  ],
+  "score": 0.512158565223217,
+  "n": 9
+ },
+ {
+  "file": "File:Huangguoshu Waterfall in October 2020, Picture032.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Huangguoshu Waterfall in the town of Huangguoshu, Zhenning Buyei and Miao Autonomous County, Guizhou, China.",
+  "query": "Huangguoshu Waterfall",
+  "arc": [
+   0.5,
+   0.9792,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.6799,
+   0.5625
+  ],
+  "score": 0.4997995778853759,
+  "n": 10
+ },
+ {
+  "file": "File:Stone steps, Mount Fanjing, Picture2.jpg",
+  "w": 2976,
+  "h": 3968,
+  "licence": "CC BY 3.0",
+  "artist": "Huangdan2060",
+  "desc": "Stone steps on Mount Fanjing, in Jiangkou County, Guizhou, China.",
+  "query": "Fanjingshan",
+  "arc": [
+   0.487,
+   0.4958,
+   -0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.4870021739950428,
+  "n": 11
+ },
+ {
+  "file": "File:Jiaxiu Pavilion 85323-Guiyang (43854743615).jpg",
+  "w": 2000,
+  "h": 3000,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "85323-Guiyang",
+  "query": "Jiaxiu Pavilion",
+  "arc": [
+   0.389,
+   0.5542,
+   0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.1042,
+   0.5625
+  ],
+  "score": 0.3887831564847525,
+  "n": 12
+ },
+ {
+  "file": "File:Jiaxiu Pavilion 85240-Guiyang (48696943456).jpg",
+  "w": 3000,
+  "h": 2663,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "Jiaxiu Pavilion is a building on a giant stone on the Nanming River, south of Guiyang city.\n\nIt was first built in Ming Dynasty, and was reconstructed many time",
+  "query": "Jiaxiu Pavilion",
+  "arc": [
+   0.385,
+   0.9458,
+   -0.045,
+   -0.0844
+  ],
+  "crop": [
+   0.5646,
+   0.5625
+  ],
+  "score": 0.38540123074085686,
+  "n": 13
+ },
+ {
+  "file": "File:Jiaxiu Pavilion 85348-Guiyang (29827321327).jpg",
+  "w": 3000,
+  "h": 2000,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "85348-Guiyang",
+  "query": "Jiaxiu Pavilion",
+  "arc": [
+   0.376,
+   0.1125,
+   0.0225,
+   0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3758101935510511,
+  "n": 14
+ },
+ {
+  "file": "File:Zhaoxing, Dong lady.jpg",
+  "w": 3456,
+  "h": 5184,
+  "licence": "CC BY 2.0",
+  "artist": "Arian Zwegers",
+  "desc": "Zhaoxing, Dong lady at the village gate\nZhaoxing is a town in Liping County, Guizhou, China. It comprises eleven villages. Since the beginning of the 21st centu",
+  "query": "Zhaoxing Dong village drum tower",
+  "arc": [
+   0.362,
+   0.4125,
+   0.0,
+   -0.1125
+  ],
+  "crop": [
+   0.1042,
+   0.5625
+  ],
+  "score": 0.3624145574383922,
+  "n": 15
+ },
+ {
+  "file": "File:Jiaxiu Pavilion 85337-Guiyang (43854751895).jpg",
+  "w": 2000,
+  "h": 3000,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "85337-Guiyang",
+  "query": "Jiaxiu Pavilion",
+  "arc": [
+   0.356,
+   0.0625,
+   -0.0675,
+   0.1406
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.355762277814475,
+  "n": 16
+ }
+]

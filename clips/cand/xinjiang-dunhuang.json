@@ -1,0 +1,317 @@
+[
+ {
+  "file": "File:2015-09-10-135433 - Kashgar, Id Kah Moschee.JPG",
+  "w": 5472,
+  "h": 3648,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Zossolino",
+  "desc": "Kashgar, Id Kah Mosque",
+  "query": "Id Kah Mosque",
+  "arc": [
+   0.59,
+   1.3542,
+   0.0675,
+   -0.0563
+  ],
+  "crop": [
+   0.9375,
+   0.5625
+  ],
+  "score": 0.5895538718411417,
+  "n": 1
+ },
+ {
+  "file": "File:Id Kah Mosque (24052287545).jpg",
+  "w": 4608,
+  "h": 3456,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Laika ac from UK",
+  "desc": "Id Kah Mosque",
+  "query": "Id Kah Mosque",
+  "arc": [
+   0.552,
+   0.9333,
+   0.0225,
+   0.0
+  ],
+  "crop": [
+   0.6521,
+   0.5625
+  ],
+  "score": 0.5519093724040242,
+  "n": 2
+ },
+ {
+  "file": "File:Гедін Свен. Крізь пустинї Азиї. II. В країнї гробової тишини. 1907 - p25 - page 25 plate.png",
+  "w": 4043,
+  "h": 2575,
+  "licence": "Public domain",
+  "artist": "David Ljungdahl (1870–1940)",
+  "desc": "Three men digging a pit in the sand among the dunes of the Taklamakan Desert, with a caravan of loaded Bactrian camels resting at some distance. Halftone plate ",
+  "query": "Taklamakan desert dune",
+  "arc": [
+   0.532,
+   1.55,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   1.0083,
+   0.5625
+  ],
+  "score": 0.5317956936823858,
+  "n": 3
+ },
+ {
+  "file": "File:Kashgar May 2007 467.jpg",
+  "w": 2592,
+  "h": 1944,
+  "licence": "CC BY-SA 4.0",
+  "artist": "G41rn8",
+  "desc": "Id Kah Mosque. Kashgar, Xinjiang Province\nThe spartan prayer hall, in its present and heavily restored form, consists of slender green columns supporting a whit",
+  "query": "Id Kah Mosque",
+  "arc": [
+   0.529,
+   0.2083,
+   0.0,
+   -0.1125
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5287273828085367,
+  "n": 4
+ },
+ {
+  "file": "File:Kashgar May 2007 471.jpg",
+  "w": 1852,
+  "h": 1902,
+  "licence": "CC BY-SA 4.0",
+  "artist": "G41rn8",
+  "desc": "Id Kah Mosque. Kashgar, Xinjiang Province\nThe ceiling coffers of the mosque are elaborately decorated, with domino-like tilings. Their date is uncertain, due to",
+  "query": "Id Kah Mosque",
+  "arc": [
+   0.518,
+   0.9542,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.4104,
+   0.5625
+  ],
+  "score": 0.5175629485737193,
+  "n": 5
+ },
+ {
+  "file": "File:20160513 China 6369 Kashgar sRGB (29911261481).jpg",
+  "w": 3648,
+  "h": 2736,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Dan Lundberg",
+  "desc": "Elderly Muslim men hang out in front of the yellow-tiled portal to the Id Kah Mosque.\nOn Google Earth:\n\nId Kah Mosque  39°28'19.95\"N, 75°59'5.32\"E",
+  "query": "Id Kah Mosque",
+  "arc": [
+   0.419,
+   0.1208,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.4188856719376205,
+  "n": 6
+ },
+ {
+  "file": "File:Taklamakan Shrouded in Dust (MODIS 2022-04-20).jpg",
+  "w": 6770,
+  "h": 5050,
+  "licence": "Public domain",
+  "artist": "MODIS Land Rapid Response Team, NASA GSFC",
+  "desc": "Sitting in western China and cradled on three sides by tall mountain ranges, the Taklamakan Desert is one of the most barren and driest areas on Earth. Created ",
+  "query": "Taklamakan desert dune",
+  "arc": [
+   0.357,
+   0.0167,
+   0.0,
+   0.1406
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.35658680386357494,
+  "n": 7
+ },
+ {
+  "file": "File:Dust Storm in the Taklimakan Desert (MODIS 2021-05-04).jpg",
+  "w": 6514,
+  "h": 5191,
+  "licence": "Public domain",
+  "artist": "MODIS Land Rapid Response Team, NASA GSFC",
+  "desc": "The Taklimakan Desert was surrounded by snow and shrouded by dust in early May 2021. The Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA’s A",
+  "query": "Taklamakan desert dune",
+  "arc": [
+   0.341,
+   0.025,
+   0.0225,
+   0.1688
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.34096297892657196,
+  "n": 8
+ },
+ {
+  "file": "File:Dust in the Taklimakan Desert (MODIS 2018-07-18).jpg",
+  "w": 6911,
+  "h": 5354,
+  "licence": "Public domain",
+  "artist": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+  "desc": "The Taklimakan Desert in northwest China is one of the largest sand-filled deserts in the world. The tan-colored, rolling sand dunes cover an area of about 123,",
+  "query": "Taklamakan desert dune",
+  "arc": [
+   0.34,
+   0.0417,
+   -0.0225,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3395227720211079,
+  "n": 9
+ },
+ {
+  "file": "File:Dust storm in Taklimakan Desert, western China - November 17, 2013.jpg",
+  "w": 5800,
+  "h": 4400,
+  "licence": "Public domain",
+  "artist": "Jeff Schmaltz\nMODIS Land Rapid Response Team,\n\nNASA GSFC",
+  "desc": "NASA’s Aqua satellite flew over western China on November 17, 2013, allowing the Moderate Resolution Imaging Spectroradiometer (MODIS) aboard to capture a strik",
+  "query": "Taklamakan desert dune",
+  "arc": [
+   0.332,
+   0.0792,
+   -0.0675,
+   0.1688
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3321336074308916,
+  "n": 10
+ },
+ {
+  "file": "File:CrescentLake.jpg",
+  "w": 2560,
+  "h": 1920,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Fanghong",
+  "desc": "Crescent Lake in Dunhuang,China",
+  "query": "Crescent Lake Dunhuang",
+  "arc": [
+   0.306,
+   0.4458,
+   0.045,
+   0.1125
+  ],
+  "crop": [
+   0.1601,
+   0.5625
+  ],
+  "score": 0.3056563835639458,
+  "n": 11
+ },
+ {
+  "file": "File:Mondsichelsee-04.JPG",
+  "w": 2000,
+  "h": 3008,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Sigismund von Dobschütz",
+  "desc": "Surroundings of the Crescent Lake in Gobi Desert near Dunhuang, Gansu Province, China",
+  "query": "Crescent Lake Dunhuang",
+  "arc": [
+   0.261,
+   0.2292,
+   0.0,
+   -0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.2613228636902648,
+  "n": 12
+ },
+ {
+  "file": "File:Dunhuang Gisela Brantl 11.JPG",
+  "w": 3264,
+  "h": 2448,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Immanuel Giel",
+  "desc": "Dūnhuáng (敦煌;炖煌; in ancient times meaning 'Blazing Beacon') is a county-level city in northwestern Gansu province, Western China. It was a major stop on the anc",
+  "query": "Crescent Lake Dunhuang",
+  "arc": [
+   0.258,
+   1.2792,
+   0.0,
+   -0.0844
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.25839830277028025,
+  "n": 13
+ },
+ {
+  "file": "File:2015-09-20-133650 - Pagode beim Mondsichelsee.jpg",
+  "w": 5472,
+  "h": 3648,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Zossolino",
+  "desc": "Pagoda at Crescent Lake",
+  "query": "Crescent Lake Dunhuang",
+  "arc": [
+   0.252,
+   1.3708,
+   0.045,
+   -0.0281
+  ],
+  "crop": [
+   0.9375,
+   0.5625
+  ],
+  "score": 0.25199683971735315,
+  "n": 14
+ },
+ {
+  "file": "File:Mondsichelsee-03.JPG",
+  "w": 3008,
+  "h": 2000,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Sigismund von Dobschütz",
+  "desc": "Surroundings of the Crescent Lake in Gobi Desert near Dunhuang, Gansu Province, China",
+  "query": "Crescent Lake Dunhuang",
+  "arc": [
+   0.242,
+   0.0833,
+   0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.24167357085200103,
+  "n": 15
+ }
+]

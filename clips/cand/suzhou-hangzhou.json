@@ -1,0 +1,506 @@
+[
+ {
+  "file": "File:Six Harmonies Pagoda. On the shore of Chien dong River.jpg",
+  "w": 3339,
+  "h": 2544,
+  "licence": "CC BY 4.0",
+  "artist": "Photographs of YMCA buildings, people, and activities held in the collections of the Kautz Family YMCA Archives.",
+  "desc": "Title:\nSix Harmonies Pagoda: On the shore of Chien dong River.\nDescription:\nAn aerial shot of a river and its bank. A pagoda looms up on a hill and smaller buil",
+  "query": "Six Harmonies Pagoda",
+  "arc": [
+   0.998,
+   1.2917,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.75,
+   0.5625
+  ],
+  "score": 0.9983606934547424,
+  "n": 1
+ },
+ {
+  "file": "File:Liuhe Pagoda 1.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "钉钉",
+  "desc": "Liuhe Pagoda",
+  "query": "Six Harmonies Pagoda",
+  "arc": [
+   0.538,
+   1.1125,
+   0.0675,
+   0.0
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.5380640847342355,
+  "n": 2
+ },
+ {
+  "file": "File:Zhouzhuang Town 11.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "EditQ",
+  "desc": "Zhouzhuang Town",
+  "query": "Zhouzhuang",
+  "arc": [
+   0.525,
+   0.8708,
+   -0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.5885,
+   0.5625
+  ],
+  "score": 0.5246173704599406,
+  "n": 3
+ },
+ {
+  "file": "File:Zhouzhuang Town 6.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "EditQ",
+  "desc": "Zhouzhuang Town",
+  "query": "Zhouzhuang",
+  "arc": [
+   0.476,
+   1.1208,
+   0.0225,
+   0.0
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.4758545383230432,
+  "n": 4
+ },
+ {
+  "file": "File:Plan of the city and environs of Hang-chow 1716-27.jpg",
+  "w": 11592,
+  "h": 6277,
+  "licence": "Public domain",
+  "artist": "AnonymousUnknown author",
+  "desc": "Hangcheng Xihu Jianggan Hushu Tu, a map of early 18th-century Hangzhou and West Lake, along with the nearby canal network and suggested locations for viewing th",
+  "query": "Suzhou garden moon gate",
+  "arc": [
+   0.469,
+   0.0417,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.46878002177585254,
+  "n": 5
+ },
+ {
+  "file": "File:Leifeng Pagoda in Hangzhou, 1918.jpg",
+  "w": 1987,
+  "h": 2719,
+  "licence": "Public domain",
+  "artist": "Sekino Tadashi",
+  "desc": "雷峰塔 (浙江 杭州)",
+  "query": "Leifeng Pagoda",
+  "arc": [
+   0.446,
+   0.175,
+   -0.0675,
+   0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.4463342353379055,
+  "n": 6
+ },
+ {
+  "file": "File:Zhouzhuang Town 20.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "EditQ",
+  "desc": "Zhouzhuang Town",
+  "query": "Zhouzhuang",
+  "arc": [
+   0.432,
+   0.1667,
+   0.0225,
+   -0.1125
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.4318108070980419,
+  "n": 7
+ },
+ {
+  "file": "File:Zhouzhuang Town 16.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "EditQ",
+  "desc": "Zhouzhuang Town",
+  "query": "Zhouzhuang",
+  "arc": [
+   0.432,
+   1.2625,
+   0.0225,
+   0.0
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.43155246539549397,
+  "n": 8
+ },
+ {
+  "file": "File:Apple West Lake, Hangzhou, October 2017 by TheTokl - 13.jpg",
+  "w": 4208,
+  "h": 2368,
+  "licence": "CC BY-SA 3.0",
+  "artist": "TheTokl",
+  "desc": "Apple West Lake, Hangzhou, October 2017 by TheTokl - 13",
+  "query": "West Lake Hangzhou",
+  "arc": [
+   0.431,
+   1.0292,
+   0.0225,
+   0.0281
+  ],
+  "crop": [
+   0.7434,
+   0.5625
+  ],
+  "score": 0.43146820682467835,
+  "n": 9
+ },
+ {
+  "file": "File:Leifeng Pagoda 雷峰塔 (44181959845).jpg",
+  "w": 4608,
+  "h": 3456,
+  "licence": "CC BY 2.0",
+  "artist": "marroyo12",
+  "desc": "Hangzhou, China",
+  "query": "Leifeng Pagoda",
+  "arc": [
+   0.431,
+   0.925,
+   -0.0225,
+   0.0562
+  ],
+  "crop": [
+   0.6415,
+   0.5625
+  ],
+  "score": 0.43112276467409993,
+  "n": 10
+ },
+ {
+  "file": "File:Boat in Zhouzhuang 周庄 (\"Venice of China\").jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY 2.0",
+  "artist": "Kristoffer Trolle",
+  "desc": "This small chinese town is called Zhouzhuang, a small old town with water channels, small old houses (the Venice of China?), very lovely place, and not too many",
+  "query": "Zhouzhuang",
+  "arc": [
+   0.409,
+   0.7375,
+   -0.0675,
+   -0.1406
+  ],
+  "crop": [
+   0.4643,
+   0.5625
+  ],
+  "score": 0.40941298907840407,
+  "n": 11
+ },
+ {
+  "file": "File:Luzhi Canal Town 9.jpg",
+  "w": 3648,
+  "h": 2048,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Chinatravelsavvy",
+  "desc": "Luzhi Canal Town near Suzhou in Jiangsu Province.",
+  "query": "Suzhou canal bridge",
+  "arc": [
+   0.402,
+   0.5125,
+   0.0225,
+   0.0562
+  ],
+  "crop": [
+   0.229,
+   0.5625
+  ],
+  "score": 0.401558908549222,
+  "n": 12
+ },
+ {
+  "file": "File:Leifeng Pagoda and Willow Tree across West Lake.jpg",
+  "w": 5472,
+  "h": 3078,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Yinweichen",
+  "desc": "​杭州西湖：雷峰塔、垂柳",
+  "query": "Leifeng Pagoda",
+  "arc": [
+   0.394,
+   0.0833,
+   -0.0225,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3935885768045079,
+  "n": 13
+ },
+ {
+  "file": "File:Suzhou Garden Museum 1.JPG",
+  "w": 2816,
+  "h": 2112,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Pvt pauline",
+  "desc": "Moon gate in classical Chinese garden\nSuzhou Garden Museum, Doorkijkje.",
+  "query": "Suzhou garden moon gate",
+  "arc": [
+   0.392,
+   0.9583,
+   0.0,
+   -0.1406
+  ],
+  "crop": [
+   0.6771,
+   0.5625
+  ],
+  "score": 0.3922145446012547,
+  "n": 14
+ },
+ {
+  "file": "File:China - Suzhou - Garden of Cultivation - Ravine.jpg",
+  "w": 4592,
+  "h": 3448,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Herr Klugbeisser",
+  "desc": "Ravine and moon gate in the Southwestern part of Suzhou's Garden of Cultivation",
+  "query": "Suzhou garden moon gate",
+  "arc": [
+   0.386,
+   1.0417,
+   0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.7688,
+   0.5625
+  ],
+  "score": 0.3864446526223963,
+  "n": 15
+ },
+ {
+  "file": "File:Humble Administrator's Garden Suzhou November 2017 006.jpg",
+  "w": 5000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "King of Hearts",
+  "desc": "View of Beisi Pagoda from Humble Administrator's Garden, Suzhou, China.",
+  "query": "Humble Administrator's Garden",
+  "arc": [
+   0.385,
+   1.1083,
+   0.045,
+   -0.0563
+  ],
+  "crop": [
+   0.6875,
+   0.5625
+  ],
+  "score": 0.38495532382618297,
+  "n": 16
+ },
+ {
+  "file": "File:Small pagoda in the Liuhe Pagoda Park 3.jpg",
+  "w": 3000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "钉钉",
+  "desc": "Small pagoda in the Liuhe Pagoda Park",
+  "query": "Six Harmonies Pagoda",
+  "arc": [
+   0.378,
+   0.4292,
+   -0.0675,
+   -0.1125
+  ],
+  "crop": [
+   0.158,
+   0.5625
+  ],
+  "score": 0.37784732200882654,
+  "n": 17
+ },
+ {
+  "file": "File:Humble Administrator's Garden Suzhou November 2017 005.jpg",
+  "w": 6016,
+  "h": 4016,
+  "licence": "CC BY-SA 4.0",
+  "artist": "King of Hearts",
+  "desc": "View of Beisi Pagoda from Humble Administrator's Garden, Suzhou, China.",
+  "query": "Humble Administrator's Garden",
+  "arc": [
+   0.376,
+   0.2583,
+   0.0675,
+   0.1688
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3761129985962596,
+  "n": 18
+ },
+ {
+  "file": "File:Leifeng Pagoda, West Lake.jpg",
+  "w": 4000,
+  "h": 2612,
+  "licence": "CC BY-SA 4.0",
+  "artist": "钉钉",
+  "desc": "Leifeng Pagoda‎, West Lake",
+  "query": "Leifeng Pagoda",
+  "arc": [
+   0.375,
+   0.325,
+   -0.045,
+   -0.1406
+  ],
+  "crop": [
+   0.0474,
+   0.5625
+  ],
+  "score": 0.37478130446238955,
+  "n": 19
+ },
+ {
+  "file": "File:Humble Administrator's Garden Suzhou November 2017 004.jpg",
+  "w": 6016,
+  "h": 4016,
+  "licence": "CC BY-SA 4.0",
+  "artist": "King of Hearts",
+  "desc": "Hall of Elegance, Humble Administrator's Garden, Suzhou, China.",
+  "query": "Humble Administrator's Garden",
+  "arc": [
+   0.372,
+   1.3458,
+   0.0225,
+   0.0281
+  ],
+  "crop": [
+   0.9354,
+   0.5625
+  ],
+  "score": 0.37212381733831384,
+  "n": 20
+ },
+ {
+  "file": "File:Grand Canal, tour boats, Suzhou, China.jpg",
+  "w": 5472,
+  "h": 2443,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Peter K Burian",
+  "desc": "The city was called Venice of the East by Marco Polo because of its canals and stone bridges. Boat tours are offered to tourists.",
+  "query": "Suzhou canal bridge",
+  "arc": [
+   0.371,
+   2.0292,
+   -0.045,
+   -0.0844
+  ],
+  "crop": [
+   1.6771,
+   0.5625
+  ],
+  "score": 0.37108415152345386,
+  "n": 21
+ },
+ {
+  "file": "File:Hangzhou West Lake Apple Store Opening.jpg",
+  "w": 2448,
+  "h": 3264,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Simon Wade",
+  "desc": "Hangzhou West Lake Apple Store Opening",
+  "query": "West Lake Hangzhou",
+  "arc": [
+   0.369,
+   0.5792,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.36854308355938303,
+  "n": 22
+ },
+ {
+  "file": "File:Lingering garden pavilion of oneness.jpg",
+  "w": 1536,
+  "h": 2048,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Lamassu Design Gurdjieff (talk)",
+  "desc": "Pavilion of Oneness",
+  "query": "Suzhou garden moon gate",
+  "arc": [
+   0.368,
+   0.2,
+   0.0675,
+   -0.1406
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.36820950252669193,
+  "n": 23
+ },
+ {
+  "file": "File:View of Yuyinqiao Bridge from Yizhiyuan Garden.JPG",
+  "w": 3264,
+  "h": 2448,
+  "licence": "CC BY-SA 4.0",
+  "artist": "そらみみ (Soramimi)",
+  "desc": "楓橋・一枝園より望む漁隠橋",
+  "query": "Suzhou canal bridge",
+  "arc": [
+   0.365,
+   0.3083,
+   0.0,
+   -0.1125
+  ],
+  "crop": [
+   0.0271,
+   0.5625
+  ],
+  "score": 0.3648352334638695,
+  "n": 24
+ }
+]

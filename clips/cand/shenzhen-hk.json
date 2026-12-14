@@ -1,0 +1,317 @@
+[
+ {
+  "file": "File:Tsing Ma Bridge 20-02-2025.jpg",
+  "w": 8064,
+  "h": 6048,
+  "licence": "CC BY-SA 4.0",
+  "artist": "LN9267",
+  "desc": "​這張照片在巴士上拍攝。",
+  "query": "Tsing Ma Bridge",
+  "arc": [
+   0.63,
+   0.0375,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.6296452034603466,
+  "n": 1
+ },
+ {
+  "file": "File:Skyline Tower, Hong Kong.jpg",
+  "w": 3936,
+  "h": 5941,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Exploringlife",
+  "desc": "Skyline Tower in Kowloon Bay, Hong Kong.",
+  "query": "Hong Kong skyline",
+  "arc": [
+   0.519,
+   0.175,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5194999586452138,
+  "n": 2
+ },
+ {
+  "file": "File:United Dockyards and Tsing Ma Bridge.jpg",
+  "w": 2560,
+  "h": 1920,
+  "licence": "CC BY-SA 2.5",
+  "artist": "No machine-readable author provided. HenryLi assumed (based on copyright claims).",
+  "desc": "United Dockyards and Tsing Ma Bridge in Hong Kong\n\nPhotograph by en:User:HenryLi",
+  "query": "Tsing Ma Bridge",
+  "arc": [
+   0.502,
+   1.1375,
+   0.0,
+   -0.0281
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.5021870629353958,
+  "n": 3
+ },
+ {
+  "file": "File:Hong Kong skyline in 2105 - Viewed from near the Victoria Harbour waterfront.jpg",
+  "w": 4731,
+  "h": 3242,
+  "licence": "CC0",
+  "artist": "Wiki.cullin",
+  "desc": "Key elements of this picture are Jardine House (far right), HSBC Main Building (center-left), Cheung Kong Center (far left), Mandarin Oriental, Hong Kong (cente",
+  "query": "Hong Kong skyline",
+  "arc": [
+   0.48,
+   1.0333,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.7521,
+   0.5625
+  ],
+  "score": 0.4800345804784205,
+  "n": 4
+ },
+ {
+  "file": "File:Tsing Ma Bridge night view.jpg",
+  "w": 6240,
+  "h": 3512,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Smallpei",
+  "desc": "The night view of Tsing Ma Bridge taken from Ma Wan.",
+  "query": "Tsing Ma Bridge",
+  "arc": [
+   0.461,
+   0.1042,
+   -0.0225,
+   0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.46097957690556846,
+  "n": 5
+ },
+ {
+  "file": "File:Tsing Ma Bridge 14-04-2017.jpg",
+  "w": 3264,
+  "h": 2448,
+  "licence": "CC BY-SA 4.0",
+  "artist": "LN9267",
+  "desc": "This photo is taken in the bridge.",
+  "query": "Tsing Ma Bridge",
+  "arc": [
+   0.45,
+   0.8792,
+   -0.0225,
+   0.0
+  ],
+  "crop": [
+   0.5979,
+   0.5625
+  ],
+  "score": 0.45033773973390656,
+  "n": 6
+ },
+ {
+  "file": "File:Hong Kong night skylines (Hong Kong Island) 20170807-6.jpg",
+  "w": 5184,
+  "h": 3456,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Suicasmo",
+  "desc": "Hong Kong night skylines (Hong Kong Island)",
+  "query": "Hong Kong skyline",
+  "arc": [
+   0.433,
+   1.0083,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.7271,
+   0.5625
+  ],
+  "score": 0.433224972656795,
+  "n": 7
+ },
+ {
+  "file": "File:Hong Kong (26379549654).jpg",
+  "w": 4717,
+  "h": 3145,
+  "licence": "CC BY 2.0",
+  "artist": "Kārlis Dambrāns from Latvia",
+  "desc": "Hong Kong",
+  "query": "Hong Kong skyline",
+  "arc": [
+   0.393,
+   0.5625,
+   -0.0675,
+   0.1406
+  ],
+  "crop": [
+   0.2732,
+   0.5625
+  ],
+  "score": 0.39338837438202523,
+  "n": 8
+ },
+ {
+  "file": "File:Hong Kong night skylines (Hong Kong Island) 20170807-4.jpg",
+  "w": 5184,
+  "h": 3456,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Suicasmo",
+  "desc": "Hong Kong night skylines (Hong Kong Island)",
+  "query": "Hong Kong skyline",
+  "arc": [
+   0.379,
+   0.5,
+   0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.2053,
+   0.5625
+  ],
+  "score": 0.37855145606127655,
+  "n": 9
+ },
+ {
+  "file": "File:Tsing ma bridge.jpg",
+  "w": 12865,
+  "h": 3014,
+  "licence": "CC BY 3.0",
+  "artist": "Tango Chan",
+  "desc": "Panorama of Tsing Ma Bridge",
+  "query": "Tsing Ma Bridge",
+  "arc": [
+   0.374,
+   1.8708,
+   0.0225,
+   -0.0844
+  ],
+  "crop": [
+   1.5911,
+   0.5625
+  ],
+  "score": 0.3738397290180256,
+  "n": 10
+ },
+ {
+  "file": "File:Victoria Harbour from Barker Road.jpg",
+  "w": 4160,
+  "h": 2340,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Sebastiandoe5",
+  "desc": "Victoria Harbour in Hong Kong, as seen from Barker Road.",
+  "query": "Victoria Harbour",
+  "arc": [
+   0.35,
+   0.6917,
+   0.045,
+   -0.0844
+  ],
+  "crop": [
+   0.4164,
+   0.5625
+  ],
+  "score": 0.3498666629001692,
+  "n": 11
+ },
+ {
+  "file": "File:International Commerce Centre on Victoria Harbour.jpg",
+  "w": 3500,
+  "h": 2045,
+  "licence": "CC0",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "desc": "Hong Kong Victoria Harbour. International Commerce Centre (ICC)",
+  "query": "Victoria Harbour",
+  "arc": [
+   0.343,
+   0.3625,
+   0.0225,
+   -0.0563
+  ],
+  "crop": [
+   0.0835,
+   0.5625
+  ],
+  "score": 0.34309476704308484,
+  "n": 12
+ },
+ {
+  "file": "File:Aqua Luna boat at Victoria Harbour, Hong Kong (Ank Kumar) 05.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ank Kumar",
+  "desc": "Aqua Luna boat at Victoria Harbour, Hong Kong",
+  "query": "Victoria Harbour",
+  "arc": [
+   0.326,
+   0.7917,
+   0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.4969,
+   0.5625
+  ],
+  "score": 0.3264702676565616,
+  "n": 13
+ },
+ {
+  "file": "File:Hong Kong Harbour Night 2019-06-11.jpg",
+  "w": 10439,
+  "h": 4936,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Benh LIEU SONG (Flickr)",
+  "desc": "50 mpix panorama of Hong Kong's harbour and skyline, as seen from Victoria Peak on a rainy night of June 2019.",
+  "query": "Victoria Harbour",
+  "arc": [
+   0.316,
+   1.3792,
+   0.0675,
+   -0.0563
+  ],
+  "crop": [
+   1.1182,
+   0.5625
+  ],
+  "score": 0.3161514383373839,
+  "n": 14
+ },
+ {
+  "file": "File:Aqua Luna boat at Victoria Harbour, Hong Kong (Ank Kumar) 07.jpg",
+  "w": 4684,
+  "h": 3123,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ank Kumar",
+  "desc": "Aqua Luna boat at Victoria Harbour, Hong Kong",
+  "query": "Victoria Harbour",
+  "arc": [
+   0.312,
+   0.9167,
+   0.045,
+   -0.0281
+  ],
+  "crop": [
+   0.6534,
+   0.5625
+  ],
+  "score": 0.3121060736767658,
+  "n": 15
+ }
+]

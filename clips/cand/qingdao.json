@@ -1,0 +1,422 @@
+[
+ {
+  "file": "File:QD 青岛市 Qingdao 崂山区 Laoshan Lion Mall Kiehl's Store (20230603163628).jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Qdjuncheng",
+  "desc": "​科颜氏门店于青岛金狮广场。",
+  "query": "Laoshan Qingdao",
+  "arc": [
+   0.642,
+   1.2583,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.6420719691685267,
+  "n": 1
+ },
+ {
+  "file": "File:李村信义会堂 Evangelische Kapelle Licun（Litsun），Qingdao（Tsingtau）.jpg",
+  "w": 3872,
+  "h": 2592,
+  "licence": "CC BY-SA 4.0",
+  "artist": "StefanTsingtauer",
+  "desc": "​李村基督教堂",
+  "query": "Qingdao church",
+  "arc": [
+   0.529,
+   0.9875,
+   0.0225,
+   -0.0281
+  ],
+  "crop": [
+   0.7108,
+   0.5625
+  ],
+  "score": 0.5288035960553529,
+  "n": 2
+ },
+ {
+  "file": "File:Laoshan, Qingdao, Shandong, China - panoramio (42).jpg",
+  "w": 3264,
+  "h": 2448,
+  "licence": "CC BY 3.0",
+  "artist": "Kobe Bryn",
+  "desc": "Laoshan, Qingdao, Shandong, China",
+  "query": "Laoshan Qingdao",
+  "arc": [
+   0.524,
+   1.125,
+   -0.0675,
+   0.0281
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.5235997563316708,
+  "n": 3
+ },
+ {
+  "file": "File:Laoshan, Qingdao, Shandong, China - panoramio (30).jpg",
+  "w": 3648,
+  "h": 2736,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Your friend",
+  "desc": "Laoshan, Qingdao, Shandong, China",
+  "query": "Laoshan Qingdao",
+  "arc": [
+   0.475,
+   0.3583,
+   0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.0906,
+   0.5625
+  ],
+  "score": 0.4751434145229204,
+  "n": 4
+ },
+ {
+  "file": "File:Laoshan, Qingdao, Shandong, China - panoramio (40).jpg",
+  "w": 3264,
+  "h": 2448,
+  "licence": "CC BY 3.0",
+  "artist": "Kobe Bryn",
+  "desc": "Laoshan, Qingdao, Shandong, China",
+  "query": "Laoshan Qingdao",
+  "arc": [
+   0.456,
+   0.1583,
+   -0.045,
+   -0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.45570763953320403,
+  "n": 5
+ },
+ {
+  "file": "File:Laoshan, Qingdao, Shandong, China - panoramio (44).jpg",
+  "w": 2448,
+  "h": 3264,
+  "licence": "CC BY 3.0",
+  "artist": "Kobe Bryn",
+  "desc": "Laoshan, Qingdao, Shandong, China",
+  "query": "Laoshan Qingdao",
+  "arc": [
+   0.451,
+   0.1833,
+   -0.0675,
+   -0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.4513300891175415,
+  "n": 6
+ },
+ {
+  "file": "File:Shinan, Qingdao, Shandong, China - panoramio (34).jpg",
+  "w": 3200,
+  "h": 2400,
+  "licence": "CC BY 3.0",
+  "artist": "Kobe Bryn",
+  "desc": "Shinan, Qingdao, Shandong, China",
+  "query": "Qingdao church",
+  "arc": [
+   0.404,
+   0.9792,
+   0.0675,
+   -0.0281
+  ],
+  "crop": [
+   0.6979,
+   0.5625
+  ],
+  "score": 0.4035970171744174,
+  "n": 7
+ },
+ {
+  "file": "File:Shinan, Qingdao, Shandong, China - panoramio (51).jpg",
+  "w": 3200,
+  "h": 2400,
+  "licence": "CC BY 3.0",
+  "artist": "Kobe Bryn",
+  "desc": "Shinan, Qingdao, Shandong, China",
+  "query": "Qingdao church",
+  "arc": [
+   0.398,
+   1.1958,
+   0.045,
+   -0.0281
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.3975581054692661,
+  "n": 8
+ },
+ {
+  "file": "File:Zhanqiao pier with Little Qingdao Isle.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "K.Y.K.Z.K.",
+  "desc": "​青岛栈桥与小青岛",
+  "query": "Zhanqiao Pier",
+  "arc": [
+   0.389,
+   1.1875,
+   -0.045,
+   0.0844
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.3885094663733012,
+  "n": 9
+ },
+ {
+  "file": "File:Qingdao church.JPG",
+  "w": 2268,
+  "h": 3138,
+  "licence": "CC BY 3.0",
+  "artist": "Дмитрий Фиронов",
+  "desc": "Собор св. Михаила в Циндао",
+  "query": "Qingdao church",
+  "arc": [
+   0.374,
+   0.5792,
+   0.0225,
+   -0.1406
+  ],
+  "crop": [
+   0.1604,
+   0.5625
+  ],
+  "score": 0.3742344536177524,
+  "n": 10
+ },
+ {
+  "file": "File:李村基督教堂 Evangelische Kapelle Licun（Litsun），Qingdao（Tsingtau）.jpg",
+  "w": 3872,
+  "h": 2592,
+  "licence": "CC BY-SA 4.0",
+  "artist": "StefanTsingtauer",
+  "desc": "​李村基督教堂",
+  "query": "Qingdao church",
+  "arc": [
+   0.361,
+   0.975,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.6937,
+   0.5625
+  ],
+  "score": 0.36057875713744725,
+  "n": 11
+ },
+ {
+  "file": "File:Evening lightshow at Zhanqiao Pier.jpg",
+  "w": 6048,
+  "h": 4024,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Benlisquare",
+  "desc": "A lightshow at the Zhanqiao Pier in Qingdao at night.",
+  "query": "Zhanqiao Pier",
+  "arc": [
+   0.341,
+   0.025,
+   -0.0225,
+   0.0562
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3405627074566754,
+  "n": 12
+ },
+ {
+  "file": "File:華北交通アーカイブ 3601-001048-0.jpg",
+  "w": 2801,
+  "h": 2281,
+  "licence": "CC BY 4.0",
+  "artist": "Unknown authorUnknown author",
+  "desc": "​華北交通アーカイブ",
+  "query": "Zhanqiao Pier",
+  "arc": [
+   0.333,
+   0.8542,
+   0.0,
+   -0.0281
+  ],
+  "crop": [
+   0.5729,
+   0.5625
+  ],
+  "score": 0.3330784607114215,
+  "n": 13
+ },
+ {
+  "file": "File:青岛栈桥 2009-04-21.jpg",
+  "w": 3628,
+  "h": 2300,
+  "licence": "CC0",
+  "artist": "╬ಠ益ಠ)",
+  "desc": "​青岛栈桥上的游客",
+  "query": "Zhanqiao Pier",
+  "arc": [
+   0.323,
+   0.3917,
+   0.0225,
+   -0.0844
+  ],
+  "crop": [
+   0.1119,
+   0.5625
+  ],
+  "score": 0.3229215204135165,
+  "n": 14
+ },
+ {
+  "file": "File:青岛栈桥小青岛视角.jpg",
+  "w": 3872,
+  "h": 2592,
+  "licence": "CC BY-SA 4.0",
+  "artist": "StefanTsingtauer",
+  "desc": "​青岛栈桥南侧小青岛视角",
+  "query": "Zhanqiao Pier",
+  "arc": [
+   0.29,
+   0.925,
+   0.045,
+   0.0281
+  ],
+  "crop": [
+   0.6258,
+   0.5625
+  ],
+  "score": 0.28971706785551915,
+  "n": 15
+ },
+ {
+  "file": "File:Kiau-ho-Brücke.png",
+  "w": 3427,
+  "h": 2375,
+  "licence": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "desc": "Kiau-ho-Brücke",
+  "query": "Jiaozhou Bay Bridge",
+  "arc": [
+   0.227,
+   1.0375,
+   0.0675,
+   0.1688
+  ],
+  "crop": [
+   0.7495,
+   0.5625
+  ],
+  "score": 0.22698138151075933,
+  "n": 16
+ },
+ {
+  "file": "File:山东 青岛 胶洲湾大桥 - panoramio.jpg",
+  "w": 3663,
+  "h": 2061,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Nyx Ning",
+  "desc": "山东 青岛 胶洲湾大桥",
+  "query": "Jiaozhou Bay Bridge",
+  "arc": [
+   0.214,
+   0.4208,
+   -0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.1385,
+   0.5625
+  ],
+  "score": 0.2137314808833135,
+  "n": 17
+ },
+ {
+  "file": "File:青岛地铁安顺路车辆基地与胶州湾大桥.jpg",
+  "w": 4056,
+  "h": 3040,
+  "licence": "CC BY-SA 4.0",
+  "artist": "又黑蜗壳",
+  "desc": "Anshun Rd Vehicle Base of Qingdao Metro and Jiaozhou Bay Bridge",
+  "query": "Jiaozhou Bay Bridge",
+  "arc": [
+   0.198,
+   0.7208,
+   -0.0675,
+   -0.1125
+  ],
+  "crop": [
+   0.4497,
+   0.5625
+  ],
+  "score": 0.1981443344772636,
+  "n": 18
+ },
+ {
+  "file": "File:胶州湾大桥桥面.jpg",
+  "w": 3968,
+  "h": 2976,
+  "licence": "CC BY-SA 4.0",
+  "artist": "又黑蜗壳",
+  "desc": "​胶州湾大桥桥面",
+  "query": "Jiaozhou Bay Bridge",
+  "arc": [
+   0.196,
+   1.2083,
+   0.0225,
+   0.0844
+  ],
+  "crop": [
+   0.7708,
+   0.5625
+  ],
+  "score": 0.19597394212886887,
+  "n": 19
+ },
+ {
+  "file": "File:Jiaozhou Bay Bridge.png",
+  "w": 2932,
+  "h": 2719,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Pechristener",
+  "desc": "General map of the Jiaozhou Bay Bridge",
+  "query": "Jiaozhou Bay Bridge",
+  "arc": [
+   0.187,
+   0.0167,
+   -0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.18716813014312228,
+  "n": 20
+ }
+]

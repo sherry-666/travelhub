@@ -1,0 +1,506 @@
+[
+ {
+  "file": "File:Shanghai World Financial Center Far.jpg",
+  "w": 2144,
+  "h": 3373,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Ferox Seneca",
+  "desc": "This is a distant picture of the Shanghai World Financial Center.",
+  "query": "Shanghai World Financial Center",
+  "arc": [
+   0.955,
+   0.2208,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.9551094573813599,
+  "n": 1
+ },
+ {
+  "file": "File:Shanghai World Financial Center Far (4to3).jpg",
+  "w": 2144,
+  "h": 2861,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Ferox Seneca",
+  "desc": "This is a distant picture of the Shanghai World Financial Center.",
+  "query": "Shanghai World Financial Center",
+  "arc": [
+   0.918,
+   0.2625,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.917862572608056,
+  "n": 2
+ },
+ {
+  "file": "File:Shanghai Jin Mao tower.jpg",
+  "w": 3107,
+  "h": 4142,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Ermell",
+  "desc": "Jin Mao tower in Pudong Shanghai",
+  "query": "Shanghai Tower",
+  "arc": [
+   0.878,
+   0.3,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0187,
+   0.5625
+  ],
+  "score": 0.87831711769104,
+  "n": 3
+ },
+ {
+  "file": "File:Shanghai Tower 20170805 141104 500.jpg",
+  "w": 3024,
+  "h": 3780,
+  "licence": "CC BY-SA 4.0",
+  "artist": "SecretName101",
+  "desc": "Shanghai Tower",
+  "query": "Shanghai Tower",
+  "arc": [
+   0.86,
+   0.5458,
+   -0.0675,
+   0.0
+  ],
+  "crop": [
+   0.2375,
+   0.5625
+  ],
+  "score": 0.8595199089545708,
+  "n": 4
+ },
+ {
+  "file": "File:上海国际金融中心.jpg",
+  "w": 4000,
+  "h": 6000,
+  "licence": "CC0",
+  "artist": "GG001213",
+  "desc": "The Shanghai World Financial Center, taken from the 118th floor of the Shanghai Center. Architecture firm: Kohn Pedersen Fox.",
+  "query": "Shanghai World Financial Center",
+  "arc": [
+   0.797,
+   0.4208,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.1042,
+   0.5625
+  ],
+  "score": 0.7974107627744799,
+  "n": 5
+ },
+ {
+  "file": "File:Shanghai World Financial Center during the night.JPG",
+  "w": 2448,
+  "h": 3264,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Yhz1221",
+  "desc": "Shanghai World Financial Center during the night",
+  "query": "Shanghai World Financial Center",
+  "arc": [
+   0.788,
+   0.4208,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.1396,
+   0.5625
+  ],
+  "score": 0.7878536106704117,
+  "n": 6
+ },
+ {
+  "file": "File:20090426 5223 Shanghai SWFC.jpg",
+  "w": 1572,
+  "h": 2792,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Jakub Hałun",
+  "desc": "Shanghai World Financial Center, the tower stand at 492 metres tall, is the 2nd tallest in Shanghai currently.",
+  "query": "Shanghai World Financial Center",
+  "arc": [
+   0.692,
+   0.2125,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.6916911702651481,
+  "n": 7
+ },
+ {
+  "file": "File:Traffic near Nanpu Bridge Shanghai.jpg",
+  "w": 4200,
+  "h": 2810,
+  "licence": "CC BY-SA 4.0",
+  "artist": "kallerna",
+  "desc": "Transport arrangements near Nanpu Bridge, Shanghai.",
+  "query": "Nanpu Bridge",
+  "arc": [
+   0.663,
+   0.0375,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.662703110800161,
+  "n": 8
+ },
+ {
+  "file": "File:Nanpu Bridge Panorama.jpg",
+  "w": 11530,
+  "h": 2925,
+  "licence": "CC BY 2.0",
+  "artist": "Jakob Montrasio from Shanghai, China",
+  "desc": "The Nanpu Bridge connects the 'old Shanghai side, Puxi, with the 'new' Shanghai side, Pudong. It is the most used bridge in Shanghai, connecting urban living ar",
+  "query": "Nanpu Bridge",
+  "arc": [
+   0.616,
+   0.7833,
+   -0.045,
+   -0.0281
+  ],
+  "crop": [
+   0.5201,
+   0.5625
+  ],
+  "score": 0.6164970166626432,
+  "n": 9
+ },
+ {
+  "file": "File:Black and white film of Nanpu Bridge.jpg",
+  "w": 3089,
+  "h": 2048,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Qian2007",
+  "desc": "A black and white film of Nanpu Bridge,Shanghai,shoot by Seagull 206-A.Scan by NORITSU KOKI QSS-32_33",
+  "query": "Nanpu Bridge",
+  "arc": [
+   0.616,
+   0.1083,
+   -0.045,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.6162384810385766,
+  "n": 10
+ },
+ {
+  "file": "File:Nanpu Bridge-5.jpg",
+  "w": 5329,
+  "h": 3314,
+  "licence": "CC BY 2.0",
+  "artist": "Gord Weisflock from Vancouver, Canada",
+  "desc": "The Nanpu Bridge connects the 'old Shanghai side, Puxi, with the 'new' Shanghai side, Pudong. It is the most used bridge in Shanghai, connecting urban living ar",
+  "query": "Nanpu Bridge",
+  "arc": [
+   0.59,
+   0.7458,
+   -0.0675,
+   -0.0281
+  ],
+  "crop": [
+   0.4646,
+   0.5625
+  ],
+  "score": 0.5904745039227722,
+  "n": 11
+ },
+ {
+  "file": "File:Shanghai - Shanghai Tower - 0002.jpg",
+  "w": 4589,
+  "h": 3059,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Stefan Fussan",
+  "desc": "Shanghai Tower",
+  "query": "Shanghai Tower",
+  "arc": [
+   0.567,
+   0.7833,
+   0.045,
+   -0.0281
+  ],
+  "crop": [
+   0.5201,
+   0.5625
+  ],
+  "score": 0.5672117243597518,
+  "n": 12
+ },
+ {
+  "file": "File:Nanpu Bridge bus stop.jpg",
+  "w": 4096,
+  "h": 2304,
+  "licence": "CC0",
+  "artist": "Leiem",
+  "desc": "Nanpu Bridge (Nanpudaqiao) bus stop",
+  "query": "Nanpu Bridge",
+  "arc": [
+   0.564,
+   1.6833,
+   -0.0225,
+   0.0
+  ],
+  "crop": [
+   1.2146,
+   0.5625
+  ],
+  "score": 0.5638745821915664,
+  "n": 13
+ },
+ {
+  "file": "File:20090426 5223 Shanghai JinMao SWFC.jpg",
+  "w": 1960,
+  "h": 2948,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Architect (Jin Mao Tower): Adrian SmithArchitect(SWFC): Kohn Pedersen FoxPhotographer:Jakub Hałun",
+  "desc": "Shanghai World Financial Center and Jin Mao Tower, photo taken from Oriental Pearl Tower",
+  "query": "Shanghai Tower",
+  "arc": [
+   0.553,
+   0.2625,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.552579285262467,
+  "n": 14
+ },
+ {
+  "file": "File:Shanghai Tower, August 2023.jpg",
+  "w": 3024,
+  "h": 4032,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Francisco Javier PB",
+  "desc": "Shanghai Tower, August 2023.",
+  "query": "Shanghai Tower",
+  "arc": [
+   0.535,
+   0.1958,
+   0.0,
+   -0.0563
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5347716100288161,
+  "n": 15
+ },
+ {
+  "file": "File:2010 View of Pudong from Oriental Pearl Tower 06.jpg",
+  "w": 3168,
+  "h": 4752,
+  "licence": "CC0",
+  "artist": "Gary Lee Todd, Ph.D.",
+  "desc": "Oriental Pearl Tower/Museum, Shanghai. Complete indexed photo collection at www.WorldHistoryPics.com.",
+  "query": "Oriental Pearl Tower",
+  "arc": [
+   0.529,
+   0.2708,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.5293727688975148,
+  "n": 16
+ },
+ {
+  "file": "File:Oriental Pearl Tower in Shanghai.jpg",
+  "w": 2000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Dmitry A. Mottl",
+  "desc": "Oriental Pearl Tower in Shanghai, China",
+  "query": "Oriental Pearl Tower",
+  "arc": [
+   0.487,
+   0.3042,
+   0.0,
+   0.0562
+  ],
+  "crop": [
+   0.0229,
+   0.5625
+  ],
+  "score": 0.4867594856204408,
+  "n": 17
+ },
+ {
+  "file": "File:2010 Shanghai, Viewed from Oriental Pearl Tower 08.jpg",
+  "w": 4752,
+  "h": 3168,
+  "licence": "CC0",
+  "artist": "Gary Lee Todd, Ph.D.",
+  "desc": "Oriental Pearl Tower/Museum, Shanghai. Complete indexed photo collection at www.WorldHistoryPics.com.",
+  "query": "Oriental Pearl Tower",
+  "arc": [
+   0.48,
+   1.2083,
+   -0.0225,
+   0.0
+  ],
+  "crop": [
+   0.9271,
+   0.5625
+  ],
+  "score": 0.48020230268503167,
+  "n": 18
+ },
+ {
+  "file": "File:Oriental Pearl Tower from Jin Mao Tower.jpg",
+  "w": 2083,
+  "h": 3703,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Zossolino",
+  "desc": "Oriental Pearl Tower viewing from Jin Mao Tower",
+  "query": "Oriental Pearl Tower",
+  "arc": [
+   0.457,
+   0.2792,
+   -0.045,
+   -0.0563
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.45715369166749903,
+  "n": 19
+ },
+ {
+  "file": "File:The Oriental Pearl Radio & Television Tower at night.jpg",
+  "w": 1935,
+  "h": 2250,
+  "licence": "CC BY 4.0",
+  "artist": "Peter K Burian",
+  "desc": "The Oriental Pearl Radio &amp; Television Tower in Shanghai",
+  "query": "Oriental Pearl Tower",
+  "arc": [
+   0.43,
+   0.6583,
+   -0.0225,
+   -0.0563
+  ],
+  "crop": [
+   0.2979,
+   0.5625
+  ],
+  "score": 0.43037238473241984,
+  "n": 20
+ },
+ {
+  "file": "File:Shanghai Rollercoaster. (3986658544).jpg",
+  "w": 5604,
+  "h": 3733,
+  "licence": "CC BY 2.0",
+  "artist": "Jakob Montrasio from Heidelberg, Germany",
+  "desc": "View towards Puxi from the Lupu bridge in Shanghai, China. Treated in Photomatix and Photoshop. Shot with a Canon 5D Mark II and a 85mm f/1.2 lens.\nBest &lt;a h",
+  "query": "Lupu Bridge",
+  "arc": [
+   0.396,
+   0.2292,
+   -0.0225,
+   -0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.39610600000594093,
+  "n": 21
+ },
+ {
+  "file": "File:Scared of Shanghai? (4041621755).jpg",
+  "w": 5585,
+  "h": 3688,
+  "licence": "CC BY 2.0",
+  "artist": "Jakob Montrasio from Heidelberg, Germany",
+  "desc": "HDR'd &amp; bleached. Love the look.\nMore cool stuff on my blog:\n&lt;a href=\"http://jakob.montrasio.net/\" rel=\"noreferrer nofollow\"&gt;jakob.montrasio.net/&lt;/",
+  "query": "Lupu Bridge",
+  "arc": [
+   0.395,
+   0.35,
+   -0.0675,
+   0.1125
+  ],
+  "crop": [
+   0.0586,
+   0.5625
+  ],
+  "score": 0.39537147780904525,
+  "n": 22
+ },
+ {
+  "file": "File:Lupu Bridge 1803.jpg",
+  "w": 2848,
+  "h": 4288,
+  "licence": "CC BY-SA 2.0",
+  "artist": "chloester",
+  "desc": "Lupu Bridge",
+  "query": "Lupu Bridge",
+  "arc": [
+   0.39,
+   0.5292,
+   0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.1021,
+   0.5625
+  ],
+  "score": 0.39016254149474106,
+  "n": 23
+ },
+ {
+  "file": "File:The Lupu Bridge Arcs..jpg",
+  "w": 5634,
+  "h": 3753,
+  "licence": "CC BY 2.0",
+  "artist": "Jakob Montrasio",
+  "desc": "Lupu Bridge",
+  "query": "Lupu Bridge",
+  "arc": [
+   0.375,
+   0.475,
+   0.0225,
+   -0.0563
+  ],
+  "crop": [
+   0.196,
+   0.5625
+  ],
+  "score": 0.37490887208418416,
+  "n": 24
+ }
+]

@@ -1,0 +1,506 @@
+[
+ {
+  "file": "File:Chongqing bridge, Dafosi Yangtze River Bridge.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Jim Wiggins",
+  "desc": "The Dafosi Yangtze River Bridge in Chongqing city, China",
+  "query": "Chongqing bridge Yangtze",
+  "arc": [
+   0.688,
+   0.3125,
+   -0.0225,
+   -0.0281
+  ],
+  "crop": [
+   0.0357,
+   0.5625
+  ],
+  "score": 0.6883674345491253,
+  "n": 1
+ },
+ {
+  "file": "File:The Changshou Economic Development Area Yangtze River Bridge.jpg",
+  "w": 2649,
+  "h": 2493,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Glabb",
+  "desc": "The Changshou Economic Development Area Yangtze River Bridge",
+  "query": "Chongqing bridge Yangtze",
+  "arc": [
+   0.686,
+   0.4833,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.2021,
+   0.5625
+  ],
+  "score": 0.6862774096526109,
+  "n": 2
+ },
+ {
+  "file": "File:Chongqing bridge, Dafosi Yangtze River Bridge2.jpg",
+  "w": 2156,
+  "h": 2772,
+  "licence": "CC BY-SA 2.0",
+  "artist": "Jim Wiggins",
+  "desc": "The Dafosi Yangtze River Bridge in Chongqing city, China",
+  "query": "Chongqing bridge Yangtze",
+  "arc": [
+   0.616,
+   0.3417,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0604,
+   0.5625
+  ],
+  "score": 0.6163881970690442,
+  "n": 3
+ },
+ {
+  "file": "File:Qingcaobei Yangtze River Bridge.jpg",
+  "w": 1394,
+  "h": 2000,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Glabb",
+  "desc": "Qincaobei Yangtze River Bridge, Chongqing municipality, China",
+  "query": "Chongqing bridge Yangtze",
+  "arc": [
+   0.57,
+   0.4083,
+   -0.0225,
+   0.0
+  ],
+  "crop": [
+   0.1271,
+   0.5625
+  ],
+  "score": 0.570258190260305,
+  "n": 4
+ },
+ {
+  "file": "File:The Fuling Shituo Yangtze River Rail-Road Bridge.jpg",
+  "w": 3057,
+  "h": 2923,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Glabb",
+  "desc": "The Fuling Shituo Yangtze River Rail-Road Bridge",
+  "query": "Chongqing bridge Yangtze",
+  "arc": [
+   0.567,
+   0.45,
+   -0.045,
+   0.0281
+  ],
+  "crop": [
+   0.1508,
+   0.5625
+  ],
+  "score": 0.5671097406577238,
+  "n": 5
+ },
+ {
+  "file": "File:Dazu rock carvings - Baodingshan, 大足石刻-宝顶山摩崖造像, Chongqing, 2023 (53563580561).jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 2.0",
+  "artist": "JL Cogburn",
+  "desc": "Dazu rock carvings - Baodingshan, 大足石刻-宝顶山摩崖造像, Chongqing, 2023",
+  "query": "Dazu Rock Carvings",
+  "arc": [
+   0.466,
+   0.2583,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.4657739713594511,
+  "n": 6
+ },
+ {
+  "file": "File:Display for Wulong Karst bus shuttle at Wulong South Railway station.jpg",
+  "w": 3000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Hugo LUC",
+  "desc": "Display for Wulong Karst bus shuttle at Wulong South Railway station",
+  "query": "Wulong Karst",
+  "arc": [
+   0.435,
+   0.525,
+   -0.0675,
+   -0.0281
+  ],
+  "crop": [
+   0.1875,
+   0.5625
+  ],
+  "score": 0.43486857930303147,
+  "n": 7
+ },
+ {
+  "file": "File:20190526 150923 A.jpg",
+  "w": 3648,
+  "h": 5472,
+  "licence": "CC BY-SA 4.0",
+  "artist": "David290",
+  "desc": "​朝天门建筑",
+  "query": "Chaotianmen Raffles",
+  "arc": [
+   0.422,
+   0.3417,
+   0.0,
+   0.0
+  ],
+  "crop": [
+   0.0604,
+   0.5625
+  ],
+  "score": 0.4223040240151542,
+  "n": 8
+ },
+ {
+  "file": "File:Raffles City Chongqing 2019-2a (cropped).jpg",
+  "w": 3191,
+  "h": 2327,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Junyi Lou",
+  "desc": "​重庆来福士广场 2019 年 2 月",
+  "query": "Chongqing skyline",
+  "arc": [
+   0.406,
+   0.475,
+   -0.0225,
+   0.1125
+  ],
+  "crop": [
+   0.1926,
+   0.5625
+  ],
+  "score": 0.40649606490677054,
+  "n": 9
+ },
+ {
+  "file": "File:朝天门远眺夜景.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY 4.0",
+  "artist": "Xiumuzidiao",
+  "desc": "​朝天门远眺夜景",
+  "query": "Chaotianmen Raffles",
+  "arc": [
+   0.404,
+   0.5375,
+   -0.045,
+   -0.0563
+  ],
+  "crop": [
+   0.2652,
+   0.5625
+  ],
+  "score": 0.40408155665253154,
+  "n": 10
+ },
+ {
+  "file": "File:Tourrist Center of Wulong Karst.jpg",
+  "w": 4000,
+  "h": 3000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Hugo LUC",
+  "desc": "Tourrist Center of Wulong Karst",
+  "query": "Wulong Karst",
+  "arc": [
+   0.39,
+   0.2583,
+   -0.0225,
+   -0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.39011413096349484,
+  "n": 11
+ },
+ {
+  "file": "File:Dazu Rock Carvings (54068530934).jpg",
+  "w": 1707,
+  "h": 2560,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "The Dazu Rock Carvings in Baodingshan, located in Chongqing, China, are a magnificent display of religious art dating back to the 7th century AD. These carvings",
+  "query": "Dazu Rock Carvings",
+  "arc": [
+   0.375,
+   0.2375,
+   -0.0675,
+   0.0281
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.37508052916495827,
+  "n": 12
+ },
+ {
+  "file": "File:Raffles City Chongqing from Yangtze River.jpg",
+  "w": 3824,
+  "h": 2866,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Junyi Lou",
+  "desc": "​摄于长江（由重庆交运运营的朝天门 - 江北嘴 - 弹子石游船）的即将营业的重庆来福士广场",
+  "query": "Chongqing skyline",
+  "arc": [
+   0.374,
+   0.2083,
+   -0.0675,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3735240874932958,
+  "n": 13
+ },
+ {
+  "file": "File:Raffles City Chongqing 2019-2.jpg",
+  "w": 4756,
+  "h": 3170,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Junyi Lou",
+  "desc": "​重庆来福士广场 2019 年 2 月",
+  "query": "Chongqing skyline",
+  "arc": [
+   0.349,
+   0.5625,
+   -0.0225,
+   0.1688
+  ],
+  "crop": [
+   0.2805,
+   0.5625
+  ],
+  "score": 0.3489172139338085,
+  "n": 14
+ },
+ {
+  "file": "File:Guide Map of Wulong Karst Toursim Region (Natural Three Bridges).jpg",
+  "w": 4580,
+  "h": 3053,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Hugo LUC",
+  "desc": "Guide Map of Wulong Karst Toursim Region (Natural Three Bridges)",
+  "query": "Wulong Karst",
+  "arc": [
+   0.347,
+   0.0708,
+   -0.0225,
+   0.0
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3469387404330365,
+  "n": 15
+ },
+ {
+  "file": "File:Dazu rock carvings beishan pagoda and buddhas.JPG",
+  "w": 1354,
+  "h": 2032,
+  "licence": "CC BY-SA 3.0",
+  "artist": "Truthven",
+  "desc": "Dazu rock carvings, beishan pagoda with buddhas carved into mountain below",
+  "query": "Dazu Rock Carvings",
+  "arc": [
+   0.343,
+   0.5375,
+   0.0225,
+   -0.1688
+  ],
+  "crop": [
+   0.1042,
+   0.5625
+  ],
+  "score": 0.3425207012272501,
+  "n": 16
+ },
+ {
+  "file": "File:Niubizidong Tiankeng in the snow.jpg",
+  "w": 3264,
+  "h": 2448,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Speleologist",
+  "desc": "Niubizidong  Tiankeng during the winter. Located in the Qingkou Tiankeng cluster of the Wulong Karst.",
+  "query": "Wulong Karst",
+  "arc": [
+   0.339,
+   0.125,
+   0.0,
+   -0.1406
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.3389998128661862,
+  "n": 17
+ },
+ {
+  "file": "File:Dazu rock carvings - Baodingshan, 大足石刻-宝顶山摩崖造像, Chongqing, 2023 (53563778808).jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 2.0",
+  "artist": "JL Cogburn",
+  "desc": "Dazu rock carvings - Baodingshan, 大足石刻-宝顶山摩崖造像, Chongqing, 2023",
+  "query": "Dazu Rock Carvings",
+  "arc": [
+   0.327,
+   1.1,
+   0.0675,
+   0.1125
+  ],
+  "crop": [
+   0.8086,
+   0.5625
+  ],
+  "score": 0.32720689988368523,
+  "n": 18
+ },
+ {
+  "file": "File:Wulong, Chongqing.jpg",
+  "w": 4032,
+  "h": 3024,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Mattximus",
+  "desc": "Skyline of Wulong, Chongqing",
+  "query": "Chongqing skyline",
+  "arc": [
+   0.317,
+   0.05,
+   0.045,
+   0.0844
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.31684501449783126,
+  "n": 19
+ },
+ {
+  "file": "File:Dazu Rock Carvings (54068201006).jpg",
+  "w": 1707,
+  "h": 2560,
+  "licence": "CC BY 2.0",
+  "artist": "xiquinhosilva",
+  "desc": "The Dazu Rock Carvings in Baodingshan, located in Chongqing, China, are a magnificent display of religious art dating back to the 7th century AD. These carvings",
+  "query": "Dazu Rock Carvings",
+  "arc": [
+   0.312,
+   0.4917,
+   -0.045,
+   -0.1688
+  ],
+  "crop": [
+   0.1042,
+   0.5625
+  ],
+  "score": 0.3117373386373768,
+  "n": 20
+ },
+ {
+  "file": "File:2023-06-23 重慶朝天門 01.jpg",
+  "w": 4032,
+  "h": 3024,
+  "licence": "CC BY 4.0",
+  "artist": "源義信",
+  "desc": "​重慶朝天門",
+  "query": "Chaotianmen Raffles",
+  "arc": [
+   0.304,
+   0.5833,
+   -0.0675,
+   -0.0844
+  ],
+  "crop": [
+   0.3156,
+   0.5625
+  ],
+  "score": 0.3043451105038841,
+  "n": 21
+ },
+ {
+  "file": "File:Bus Area at the end of Wulong Karst visit.jpg",
+  "w": 6000,
+  "h": 4000,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Hugo LUC",
+  "desc": "Bus Area at the end of Wulong Karst visit",
+  "query": "Wulong Karst",
+  "arc": [
+   0.304,
+   1.4125,
+   -0.0675,
+   -0.1125
+  ],
+  "crop": [
+   0.9375,
+   0.5625
+  ],
+  "score": 0.30419714535985676,
+  "n": 22
+ },
+ {
+  "file": "File:Chongqing Skyline At Night.png",
+  "w": 5712,
+  "h": 3808,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Maple Doctor",
+  "desc": "A view of the Chongqing skyline at night from across the Jialing Jiang river, with the Qiansimen Bridge, Hongya Cave, and WFC visible",
+  "query": "Chongqing skyline",
+  "arc": [
+   0.26,
+   1.2125,
+   0.0,
+   -0.0281
+  ],
+  "crop": [
+   0.9313,
+   0.5625
+  ],
+  "score": 0.2602563321332395,
+  "n": 23
+ },
+ {
+  "file": "File:重庆轻轨李子坝站.jpg",
+  "w": 1666,
+  "h": 2569,
+  "licence": "CC BY-SA 4.0",
+  "artist": "Tanjintao2009",
+  "desc": "Chongqing Light Rail Liziba Station",
+  "query": "Chongqing light rail Liziba",
+  "arc": [
+   0.217,
+   0.275,
+   0.0,
+   0.1125
+  ],
+  "crop": [
+   0.0,
+   0.5625
+  ],
+  "score": 0.2165423779712095,
+  "n": 24
+ }
+]
