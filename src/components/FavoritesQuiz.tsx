@@ -16,7 +16,8 @@ const pic = (x: Topic) => `/quiz/${x}.webp`;
 /** How wide the left picture grows at each slider step (1..5); the right one mirrors it. The side you lean to grows. */
 const GROW = [0, 7, 6, 5, 4, 3];
 
-const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 lg:p-12 flex flex-col gap-6 lg:gap-8 max-w-[680px] lg:max-w-none';
+/** One layer: the quiz sits straight on the white window, with no card of its own around it. */
+const card = 'flex flex-col gap-6 lg:gap-8 max-w-[680px] lg:max-w-none pt-2 sm:pt-0';
 const primary = 'h-11 px-6 lg:h-14 lg:px-9 lg:text-[18px] rounded-full bg-cobalt text-white font-semibold hover:bg-cobalt-dark';
 const quiet = 'h-11 px-5 lg:h-14 lg:px-8 lg:text-[18px] rounded-full border border-line bg-white font-semibold hover:border-mist';
 
