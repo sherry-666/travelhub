@@ -39,63 +39,11 @@
     ],
     [
      "cm_bazaar",
-     66.5
+     69
     ],
     [
      37984549,
      6
-    ]
-   ]
-  },
-  {
-   "name": "xj-alt-silent",
-   "silent": true,
-   "length": 16.0,
-   "title": [
-    "XINJIANG",
-    "新疆"
-   ],
-   "cuts": [
-    2,
-    4,
-    6,
-    8,
-    10,
-    12,
-    14
-   ],
-   "shots": [
-    [
-     "cm_kashgarhotel",
-     4.2
-    ],
-    [
-     "cm_kashgarhotel",
-     14.5
-    ],
-    [
-     "cm_kashgarhotel",
-     17
-    ],
-    [
-     "cm_bazaar",
-     35.5
-    ],
-    [
-     "cm_bazaar",
-     69
-    ],
-    [
-     "cm_bazaar",
-     108
-    ],
-    [
-     "cm_bazaar",
-     164
-    ],
-    [
-     "cm_bazaar",
-     132
     ]
    ]
   }
