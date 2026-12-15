@@ -70,7 +70,11 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     music: 'Mureka',
   },
   'west-sichuan': {
-    footage: [39727541, 38012665, 38994126, 32045863, 13978901, 13978310].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [
+      ...[39727541, 38012665, 38994126].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://pixabay.com/videos/potala-palace-palace-landmark-tibet-217684/',
+      ...[13978901, 13978310].map((n) => `https://www.pexels.com/video/${n}/`),
+    ],
     music: 'Mureka',
   },
   'shenzhen-hk': {
@@ -82,15 +86,15 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     music: 'Mureka',
   },
   harbin: {
-    footage: [35822864, 4091546, 35922032, 40302999, 35674698, 36326784, 35922031].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [35483782, 4091546, 35922032, 40302999, 35674698, 36326784, 35922031].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   xian: {
-    footage: [39142340, 35226080, 35228648, 36926085, 35018210, 36926090].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [39142340, 33524757, 35228648, 36926085, 35018210, 36926090].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   'beijing-tianjin': {
-    footage: [34811286, 34811281, 34722889, 32904874, 17138430, 17138425, 35834780].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [40155867, 40156140, 40205496, 32904874, 35548691, 17138425, 35834780].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   guiyang: {

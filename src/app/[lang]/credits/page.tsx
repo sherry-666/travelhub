@@ -98,7 +98,7 @@ export default async function CreditsPage({ params }: PageProps<'/[lang]/credits
                 <li key={trip.id} className="p-4 flex flex-col sm:flex-row gap-1 sm:gap-4">
                   <span className="font-semibold sm:w-44 shrink-0">{trip.name[lang]}</span>
                   <span className="text-[14px] text-muted">
-                    {d.photos.footage}: Pexels{' '}
+                    {d.photos.footage}: {v.footage.some((u) => u.includes('pixabay.com')) ? 'Pexels, Pixabay' : 'Pexels'}{' '}
                     {v.footage.map((u, k) => <span key={u}>{k > 0 && ' '}<a href={u} target="_blank" rel="noopener noreferrer">{k + 1}</a></span>)}
                     {' · '}{d.photos.musicMadeWith} {v.music}
                   </span>
