@@ -48,7 +48,10 @@ meta = json.load(open(MP)) if os.path.exists(MP) else {}
 tiles = []
 for group, ids in IDS.items():
     for i in ids:
-        u = find(i)
+        if isinstance(i, dict):  # a direct file from another free library, e.g. Pixabay
+            u = i['url']; i = i['key']
+        else:
+            u = find(i)
         print(i, u, flush=True)
         if not u:
             meta[str(i)] = {'group': group, 'url': None}; continue
