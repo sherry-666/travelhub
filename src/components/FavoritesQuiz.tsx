@@ -36,10 +36,9 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
   const [answers, setAnswers] = useState<number[]>(() => PAIRS.map(() => MID));
   const [shown, setShown] = useState<string[]>([]); // trip ids whose card is face up
   const [playing, setPlaying] = useState<string | null>(null); // trip id whose clip is playing
-  const player = useRef<HTMLDivElement>(null);
   const cardEls = useRef(new Map<string, HTMLLIElement>());
   const audio = useRef<HTMLAudioElement>(null);
-  const video = useRef<HTMLVideoElement>(null);
+  const videoEls = useRef(new Map<string, HTMLVideoElement>()); // each result card's own clip
   const fader = useRef<ReturnType<typeof setInterval> | null>(null);
   const [muted, setMuted] = useState(false);
   const atResults = step === PAIRS.length + 1;
@@ -54,11 +53,11 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
   useEffect(() => {
     for (const id of topIds.split(' ').filter(Boolean)) for (const p of clips[id] ?? []) new Image().src = p.src;
   }, [topIds, clips]);
-  useEffect(() => { if (playing) player.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [playing]);
+  useEffect(() => { if (playing) cardEls.current.get(playing)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, [playing]);
   // Closing the quiz stops the music.
   useEffect(() => {
-    const a = audio.current, v = video.current;
-    return () => { if (fader.current) clearInterval(fader.current); a?.pause(); v?.pause(); };
+    const a = audio.current, vs = videoEls.current;
+    return () => { if (fader.current) clearInterval(fader.current); a?.pause(); vs.forEach((v) => v.pause()); };
   }, []);
 
   // Volume fades in and out in steps (phones that don't let a page set the volume just play it).
@@ -89,7 +88,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
   const toggleMute = () => {
     setMuted((m) => {
       if (audio.current) audio.current.muted = !m;
-      if (video.current) video.current.muted = !m;
+      videoEls.current.forEach((v) => { v.muted = !m; });
       return !m;
     });
   };
@@ -101,9 +100,8 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
   }, []);
   // A trip with a video clip plays it, sound and all, started from the Reveal tap itself.
   const startVideo = (id: string) => {
-    const v = video.current;
-    if (!v) return;
-    v.src = videos[id];
+    const v = videoEls.current.get(id);
+    if (!v) return turnOver(id);
     v.muted = muted;
     v.currentTime = 0;
     v.play().catch(() => { v.muted = true; setMuted(true); v.play().catch(() => turnOver(id)); });
@@ -116,8 +114,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
   };
   const clipDone = useCallback(() => {
     stopMusic();
-    video.current?.pause();
-    if (playing) turnOver(playing);
+    if (playing) { videoEls.current.get(playing)?.pause(); turnOver(playing); }
   }, [playing, turnOver, stopMusic]);
 
   const seasonName = (s: Season) => t[s];
@@ -213,33 +210,37 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
     return w.length > 1 ? `${w.slice(0, -1).join(', ')} ${t.and} ${w[w.length - 1]}` : w[0] ?? '';
   };
   const restart = () => { stopMusic(); setAnswers(PAIRS.map(() => MID)); setSeason(null); setShown([]); setPlaying(null); setStep(-1); };
-  const now = playing ? top.find((m) => m.trip.id === playing)?.trip : undefined;
 
   return (
     <div className="flex flex-col gap-4">
       <h2 className="font-serif text-3xl">{t.resultsTitle}</h2>
-      <div ref={videos[playing ?? ''] ? player : undefined} className="scroll-mt-4" hidden={!now || !videos[now.id]}>
-        <TripVideo video={video} src={now && videos[now.id]} label={fmt(t.videoLabel, { name: now?.name[lang] ?? '' })} skip={t.skip}
-          onDone={clipDone} muted={muted} toggleMute={toggleMute} muteLabel={muted ? t.unmute : t.mute} />
-      </div>
-      {now && !videos[now.id] && (
-        <div ref={player} className="scroll-mt-4">
-          <TripClip key={now.id} photos={clips[now.id]} name={now.name[lang]} zh={now.zh}
-            label={fmt(t.clipLabel, { name: now.name[lang] })} skip={t.skip} onDone={clipDone}
-            sound={music[now.id] ? { muted, toggle: toggleMute, label: muted ? t.unmute : t.mute, shows: music[now.id].shows } : undefined} />
-        </div>
-      )}
       <audio ref={audio} preload="none" className="hidden" />
       <ol className="grid gap-4 grid-cols-1 md:grid-cols-3">
         {top.map((m, i) => {
           const { trip } = m;
           const cs = trip.cities.map((id) => cities[id]).filter(Boolean);
           const up = shown.includes(trip.id);
+          const on = playing === trip.id;
+          // Face down 180°, Reveal turns it to 360° (the clip), the end of the clip on to 540° (the trip).
+          const turn = up ? 540 : on ? 360 : 180;
           return (
             <li key={trip.id} ref={(el) => { if (el) cardEls.current.set(trip.id, el); else cardEls.current.delete(trip.id); }}
               className="[perspective:1600px] scroll-mt-4">
-            <div className={`grid h-full transition-transform duration-700 ease-out [transform-style:preserve-3d] motion-reduce:transition-none ${up ? '' : '[transform:rotateY(180deg)]'}`}>
-            <div inert={!up} aria-hidden={!up} className="[grid-area:1/1] [backface-visibility:hidden] bg-white border border-line rounded-[22px] p-5 flex flex-col gap-3">
+            <div className="relative grid h-full transition-transform duration-700 ease-out [transform-style:preserve-3d] motion-reduce:transition-none" style={{ transform: `rotateY(${turn}deg)` }}>
+            <div inert={!on} aria-hidden={!on} className="absolute inset-0 [backface-visibility:hidden]">
+              {videos[trip.id] ? (
+                <TripVideo video={(el) => { if (el) videoEls.current.set(trip.id, el); else videoEls.current.delete(trip.id); }}
+                  src={videos[trip.id]} label={fmt(t.videoLabel, { name: trip.name[lang] })} skip={t.skip}
+                  onDone={clipDone} muted={muted} toggleMute={toggleMute} muteLabel={muted ? t.unmute : t.mute} />
+              ) : on && (clips[trip.id]?.length ?? 0) > 0 && (
+                <div className="w-full h-full grid place-items-center rounded-[22px] overflow-hidden bg-ink">
+                  <TripClip photos={clips[trip.id]} name={trip.name[lang]} zh={trip.zh}
+                    label={fmt(t.clipLabel, { name: trip.name[lang] })} skip={t.skip} onDone={clipDone}
+                    sound={music[trip.id] ? { muted, toggle: toggleMute, label: muted ? t.unmute : t.mute, shows: music[trip.id].shows } : undefined} />
+                </div>
+              )}
+            </div>
+            <div inert={!up} aria-hidden={!up} className="[grid-area:1/1] [backface-visibility:hidden] [transform:rotateY(180deg)] bg-white border border-line rounded-[22px] p-5 flex flex-col gap-3">
               <div className="flex items-center gap-3">
                 <ProvinceIcon id={trip.icon} size={52} />
                 <div className="flex flex-col gap-0.5 min-w-0">
@@ -277,7 +278,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
                 </div>
               )}
             </div>
-            <div inert={up} aria-hidden={up} className="[grid-area:1/1] [backface-visibility:hidden] [transform:rotateY(180deg)] min-h-[300px] rounded-[22px] bg-cobalt text-white p-5 flex flex-col items-center justify-center gap-4 text-center overflow-hidden relative">
+            <div inert={up || on} aria-hidden={up || on} className={`[grid-area:1/1] [backface-visibility:hidden] [transform:rotateY(180deg)] min-h-[300px] rounded-[22px] bg-cobalt transition-opacity duration-300 ${up || on ? 'opacity-0 pointer-events-none' : ''} text-white p-5 flex flex-col items-center justify-center gap-4 text-center overflow-hidden relative`}>
               <svg className="absolute inset-x-0 bottom-0 w-full h-24 text-white/15" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true">
                 {[0, 1, 2, 3].map((r) => <path key={r} d={`M0 ${20 + r * 16} q 18.75 -12 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0 t 37.5 0`} fill="none" stroke="currentColor" strokeWidth="2" />)}
               </svg>
