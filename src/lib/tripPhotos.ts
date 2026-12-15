@@ -52,7 +52,7 @@ export const allTripMusic = () => getTripMusicInfos().filter((m) => musicFile(m)
 
 // Trips whose Reveal plays a real video clip instead of the photo slideshow: public/clips/<trip>.mp4
 // (portrait 720x1280, sound included). The footage and music behind each one, for the credits page.
-export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: string }> = {
+export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: string; attribution?: string }> = {
   shanghai: {
     footage: [16032126, 15911231, 15911226, 18803234, 15911233, 15911227].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
@@ -66,7 +66,7 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     music: 'Mureka',
   },
   qingdao: {
-    footage: [30806444, 30806364, 10432047, 17138421, 30806366, 26459397].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [30806444, 30806364, 30806365, 17138421, 30806366, 26459397].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   'west-sichuan': {
@@ -97,13 +97,28 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     footage: [40155867, 40156140, 40205496, 32904874, 35548691, 17138425, 35834780].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
-  guiyang: {
-    footage: [33354461, 30352122, 18500631, 33354440, 12009026, 30352270].map((n) => `https://www.pexels.com/video/${n}/`),
+  guilin: {
+    footage: [
+      'https://www.pexels.com/video/38517105/',
+      'https://pixabay.com/videos/mountain-fog-xianggong-mountain-207396/',
+      'https://pixabay.com/videos/longji-rice-terraces-jinkeng-terraces-205739/',
+      'https://www.pexels.com/video/38368345/',
+      'https://pixabay.com/videos/mountains-river-village-guilin-206371/',
+      'https://pixabay.com/videos/terraces-golden-fields-205742/',
+      'https://www.pexels.com/video/38368342/',
+    ],
     music: 'Mureka',
   },
   'xinjiang-dunhuang': {
-    footage: [37984605, 28840692, 31103846, 16283928, 35979137, 30707998, 37984549].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [
+      ...[37984605, 28840692, 31103846].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://commons.wikimedia.org/wiki/File:Kashgar_hotel.webm',
+      'https://www.pexels.com/video/35979137/',
+      'https://commons.wikimedia.org/wiki/File:%E2%80%9C%E4%BA%94%E4%B8%80%E2%80%9D%E9%BB%84%E9%87%91%E5%91%A8_%E6%8E%A2%E8%AE%BF%E6%96%B0%E7%96%86%E5%9B%BD%E9%99%85%E5%A4%A7%E5%B7%B4%E6%89%8E.webm',
+      'https://www.pexels.com/video/37984549/',
+    ],
     music: 'Mureka',
+    attribution: '4, 6: China News Service, CC BY 3.0',
   },
   'suzhou-hangzhou': {
     footage: [26727896, 30931843, 32790353, 34318622, 40033232, 40034067, 35214755].map((n) => `https://www.pexels.com/video/${n}/`),
