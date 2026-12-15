@@ -11,6 +11,8 @@ import type { Locale } from '@/lib/types';
 /** Site city id → its page link and name in the current language. */
 export type CityLinks = Record<string, { href: string; name: string }>;
 const MID = 3; // each slider starts in the middle: both equally
+/** Every end of a slider has a watercolour picture at public/quiz/<topic>.webp. */
+const pic = (x: Topic) => `/quiz/${x}.webp`;
 
 const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 flex flex-col gap-6 max-w-[680px]';
 const primary = 'h-11 px-6 rounded-full bg-cobalt text-white font-semibold hover:bg-cobalt-dark';
@@ -42,6 +44,10 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
   const top = atResults ? matchTrips(answers, season).slice(0, 3) : [];
   const topIds = top.map((m) => m.trip.id).join(' ');
 
+  // Once the quiz starts, load the slider pictures so each question shows at once.
+  useEffect(() => {
+    if (step === 0) for (const p of PAIRS) { new Image().src = pic(p.a); new Image().src = pic(p.b); }
+  }, [step]);
   // On the results, start loading the matched trips' photos so the clips play without waiting.
   useEffect(() => {
     for (const id of topIds.split(' ').filter(Boolean)) for (const p of clips[id] ?? []) new Image().src = p.src;
@@ -168,14 +174,21 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
     const la = CHOICES[a].label[lang], lb = CHOICES[b].label[lang];
     const said = v === MID ? t.both : `${Math.abs(v - MID) === 2 ? t.strong : t.lean}: ${v < MID ? la : lb}`;
     const side = (on: boolean, faded: boolean) =>
-      `flex items-center justify-center text-center rounded-[16px] border px-3 py-4 min-h-[88px] font-serif text-[18px] leading-snug transition ${on ? 'border-cobalt bg-[#E8EEF7] text-cobalt' : 'border-line bg-white'} ${faded ? 'opacity-50' : ''}`;
+      `flex flex-col overflow-hidden text-center rounded-[16px] border transition ${on ? 'border-cobalt bg-[#E8EEF7] text-cobalt ring-2 ring-cobalt' : 'border-line bg-white'} ${faded ? 'opacity-50' : ''}`;
+    const face = (x: Topic, label: string) => (
+      <>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={pic(x)} alt="" width={640} height={640} className="w-full aspect-square object-cover bg-line-soft" />
+        <span className="flex flex-1 items-center justify-center px-2 py-2.5 font-serif text-[17px] leading-snug">{label}</span>
+      </>
+    );
     return (
       <div className={card}>
         {progress}
         <h2 id="quiz-q" className="font-serif text-[28px] leading-tight">{t.pairQ}</h2>
-        <div className="grid grid-cols-2 gap-3">
-          <button type="button" tabIndex={-1} onClick={() => set(1)} className={side(v < MID, v > MID)}>{la}</button>
-          <button type="button" tabIndex={-1} onClick={() => set(5)} className={side(v > MID, v < MID)}>{lb}</button>
+        <div className="grid grid-cols-2 gap-3 w-full max-w-[460px] mx-auto">
+          <button type="button" tabIndex={-1} onClick={() => set(1)} className={side(v < MID, v > MID)}>{face(a, la)}</button>
+          <button type="button" tabIndex={-1} onClick={() => set(5)} className={side(v > MID, v < MID)}>{face(b, lb)}</button>
         </div>
         <div className="flex flex-col gap-2">
           <input type="range" min={1} max={5} step={1} value={v} onChange={(e) => set(Number(e.target.value))}
