@@ -159,11 +159,11 @@ export const TRIPS: Trip[] = [
     name: { en: 'Hainan Island', es: 'Isla de Hainan', fr: 'Île de Hainan' },
     tagline: { en: 'Slow days, warm waves', es: 'Días tranquilos y olas cálidas', fr: 'Journées lentes, vagues chaudes' },
     intro: {
-      en: 'China’s tropical island: palm beaches around Sanya, surf at Riyue Bay, coconut chicken and fresh seafood, warm even in winter.',
-      es: 'La isla tropical de China: playas con palmeras en Sanya, surf en la bahía de Riyue, pollo al coco y marisco fresco, cálida incluso en invierno.',
-      fr: 'L’île tropicale de la Chine : plages de palmiers autour de Sanya, surf à la baie de Riyue, poulet au coco et fruits de mer, douce même en hiver.',
+      en: 'China’s tropical island: palm beaches around Sanya, surf at Riyue Bay, Li and Miao villages in the green hills inland, and coconut chicken, warm even in winter.',
+      es: 'La isla tropical de China: playas con palmeras en Sanya, surf en la bahía de Riyue, pueblos li y miao en las colinas verdes del interior y pollo al coco, cálida incluso en invierno.',
+      fr: 'L’île tropicale de la Chine : plages de palmiers autour de Sanya, surf à la baie de Riyue, villages li et miao dans les collines vertes de l’intérieur, et poulet au coco, douce même en hiver.',
     },
-    strengths: { sea: 3, slow: 3, easy: 2, mild: 1 },
+    strengths: { sea: 3, slow: 3, easy: 2, ethnic: 2, mild: 1 },
     seasons: [2, 1, 2, 3],
   },
   {
@@ -277,8 +277,12 @@ export const TRIPS: Trip[] = [
   },
 ];
 
-/** Slider 1..5 between a pair → how much each side counts: the ends pick one side, the middle counts both a little. */
-export const sideWeights = (v: number): [number, number] => [(5 - v) / 4, (v - 1) / 4];
+/**
+ * Slider 1..5 between a pair → how much each side counts: the ends pick one side, the middle counts both a little.
+ * The middle counts a bit under half, so one slider pushed to its end outweighs a row of middle answers
+ * (otherwise Beijing, which wins on a middle first slider, beat people with a single strong wish).
+ */
+export const sideWeights = (v: number): [number, number] => (v === 3 ? [0.45, 0.45] : [(5 - v) / 4, (v - 1) / 4]);
 
 export type Match = { trip: Trip; score: number; because: Topic[]; bestSeason: boolean };
 
