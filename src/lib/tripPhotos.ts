@@ -129,6 +129,19 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     music: 'Mureka',
     attribution: '4: China News Service, CC BY 3.0; 6: Mogao Cave 285 mural, public domain',
   },
+  xiamen: {
+    footage: [27393870, 35777365, 32247891, 35527431, 30346512, 35514415].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
+  'inner-mongolia': {
+    footage: [
+      'https://www.pexels.com/video/33341536/',
+      'https://commons.wikimedia.org/wiki/File:%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3_%E5%AE%A4%E9%9F%A6%E9%95%87%E7%95%8C%E6%B2%B3%E6%97%81%E8%8D%89%E5%9D%AA%E4%B8%8A%E5%A5%94%E9%A9%B0%E7%9A%84%E9%A9%AC.webm',
+      ...[4360050, 9466932, 20413444, 18127092].map((n) => `https://www.pexels.com/video/${n}/`),
+    ],
+    music: 'Mureka',
+    attribution: '2: Liuxingy, CC BY-SA 4.0',
+  },
   'suzhou-hangzhou': {
     footage: [26727896, 30931843, 32790353, 34318622, 40033232, 40034067, 35214755].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
