@@ -16,9 +16,9 @@ const pic = (x: Topic) => `/quiz/${x}.webp`;
 /** How wide the left picture grows at each slider step (1..5); the right one mirrors it. The side you lean to grows. */
 const GROW = [0, 7, 6, 5, 4, 3];
 
-const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 lg:p-10 flex flex-col gap-6 max-w-[680px] lg:max-w-[960px]';
-const primary = 'h-11 px-6 rounded-full bg-cobalt text-white font-semibold hover:bg-cobalt-dark';
-const quiet = 'h-11 px-5 rounded-full border border-line bg-white font-semibold hover:border-mist';
+const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 lg:p-12 flex flex-col gap-6 lg:gap-8 max-w-[680px] lg:max-w-none';
+const primary = 'h-11 px-6 lg:h-14 lg:px-9 lg:text-[18px] rounded-full bg-cobalt text-white font-semibold hover:bg-cobalt-dark';
+const quiet = 'h-11 px-5 lg:h-14 lg:px-8 lg:text-[18px] rounded-full border border-line bg-white font-semibold hover:border-mist';
 
 /**
  * Explore → Find my trip: pick a season, slide between pairs of trip styles, see the trips that fit
@@ -122,8 +122,8 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
 
   const progress = (
     <div className="flex flex-col gap-2">
-      <p className="text-[13px] font-semibold text-muted">{fmt(t.qOf, { i: step + 1, n: total })}</p>
-      <div className="h-1.5 rounded-full bg-line-soft overflow-hidden" aria-hidden="true">
+      <p className="text-[13px] lg:text-[16px] font-semibold text-muted">{fmt(t.qOf, { i: step + 1, n: total })}</p>
+      <div className="h-1.5 lg:h-2 rounded-full bg-line-soft overflow-hidden" aria-hidden="true">
         <div className="h-full bg-cobalt rounded-full transition-[width] duration-300" style={{ width: `${((step + 1) / total) * 100}%` }} />
       </div>
     </div>
@@ -133,8 +133,8 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
     return (
       <div className={card}>
         <div className="flex flex-col gap-3">
-          <h2 className="font-serif text-3xl">{t.findTitle}</h2>
-          <p className="text-[15px] text-muted">{fmt(t.findSub, { n: PAIRS.length })}</p>
+          <h2 className="font-serif text-3xl lg:text-5xl">{t.findTitle}</h2>
+          <p className="text-[15px] lg:text-[19px] text-muted">{fmt(t.findSub, { n: PAIRS.length })}</p>
         </div>
         <button type="button" onClick={() => setStep(0)} className={`self-start ${primary}`}>{t.start}</button>
       </div>
@@ -143,21 +143,21 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
 
   if (step === 0) {
     const pick = (s: Season | null) => { setSeason(s); setStep(1); };
-    const opt = (on: boolean) => `flex flex-col items-start gap-0.5 rounded-[16px] border px-4 py-3 text-left ${on ? 'border-cobalt bg-[#E8EEF7]' : 'border-line bg-white hover:border-mist'}`;
+    const opt = (on: boolean) => `flex flex-col items-start gap-0.5 rounded-[16px] border px-4 py-3 lg:px-7 lg:py-6 text-left ${on ? 'border-cobalt bg-[#E8EEF7]' : 'border-line bg-white hover:border-mist'}`;
     return (
       <div className={card}>
         {progress}
-        <h2 className="font-serif text-[28px] leading-tight">{t.seasonQ}</h2>
-        <div className="grid grid-cols-2 gap-3">
+        <h2 className="font-serif text-[28px] lg:text-[40px] leading-tight">{t.seasonQ}</h2>
+        <div className="grid grid-cols-2 gap-3 lg:gap-5">
           {SEASONS.map((s) => (
             <button key={s} type="button" onClick={() => pick(s)} aria-pressed={season === s} className={opt(season === s)}>
-              <span className="font-serif text-[20px]">{seasonName(s)}</span>
-              <span className="text-[13px] text-muted">{months[s]}</span>
+              <span className="font-serif text-[20px] lg:text-[28px]">{seasonName(s)}</span>
+              <span className="text-[13px] lg:text-[16px] text-muted">{months[s]}</span>
             </button>
           ))}
           <button type="button" onClick={() => pick(null)} className={`col-span-2 ${opt(false)}`}>
-            <span className="font-serif text-[20px]">{t.notSure}</span>
-            <span className="text-[13px] text-muted">{t.notSureSub}</span>
+            <span className="font-serif text-[20px] lg:text-[28px]">{t.notSure}</span>
+            <span className="text-[13px] lg:text-[16px] text-muted">{t.notSureSub}</span>
           </button>
         </div>
         <button type="button" onClick={() => setStep(-1)} className={`self-start ${quiet}`}>{t.back}</button>
@@ -178,24 +178,24 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
       <>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={pic(x)} alt="" width={640} height={640} className="w-full aspect-square object-cover bg-line-soft" />
-        <span className="flex flex-1 items-center justify-center px-2 py-2 font-serif text-[14px] lg:text-[16px] leading-snug">{label}</span>
+        <span className="flex flex-1 items-center justify-center px-2 py-2 lg:py-3.5 font-serif text-[14px] lg:text-[21px] leading-snug">{label}</span>
       </>
     );
     return (
       <div className={card}>
         {progress}
-        <h2 id="quiz-q" className="font-serif text-[28px] lg:text-[34px] leading-tight">{t.pairQ}</h2>
-        <div className="flex items-end gap-3 lg:gap-5 w-full max-w-[460px] lg:max-w-[720px] mx-auto">
+        <h2 id="quiz-q" className="font-serif text-[28px] lg:text-[40px] leading-tight">{t.pairQ}</h2>
+        <div className="flex items-end gap-3 lg:gap-5 w-full max-w-[460px] lg:max-w-[min(100%,max(480px,calc((82dvh_-_560px)*1.45)))] mx-auto">
           <button type="button" tabIndex={-1} onClick={() => set(1)} style={{ flexGrow: GROW[v] }} className={side(v < MID, v > MID)}>{face(a, la)}</button>
           <button type="button" tabIndex={-1} onClick={() => set(5)} style={{ flexGrow: GROW[6 - v] }} className={side(v > MID, v < MID)}>{face(b, lb)}</button>
         </div>
         <div className="flex flex-col gap-2">
           <input type="range" min={1} max={5} step={1} value={v} onChange={(e) => set(Number(e.target.value))}
-            aria-label={`${la} / ${lb}`} aria-valuetext={said} className="w-full h-2 accent-cobalt cursor-pointer" />
-          <div className="flex justify-between text-[11px] text-muted px-0.5" aria-hidden="true">
+            aria-label={`${la} / ${lb}`} aria-valuetext={said} className="w-full h-2 lg:h-3 accent-cobalt cursor-pointer" />
+          <div className="flex justify-between text-[11px] lg:text-[14px] text-muted px-0.5" aria-hidden="true">
             {[1, 2, 3, 4, 5].map((n) => <span key={n} className={n === v ? 'text-cobalt font-semibold' : ''}>●</span>)}
           </div>
-          <p className="text-center text-[13px] font-semibold text-cobalt min-h-[1.5em]" aria-live="polite">{said}</p>
+          <p className="text-center text-[13px] lg:text-[18px] font-semibold text-cobalt min-h-[1.5em]" aria-live="polite">{said}</p>
         </div>
         <div className="flex justify-between gap-3">
           <button type="button" onClick={() => setStep(step - 1)} className={quiet}>{t.back}</button>
