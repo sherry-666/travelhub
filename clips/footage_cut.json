@@ -1,53 +1,6 @@
 {
  "versions": [
   {
-   "name": "xinjiang-dunhuang-silent",
-   "silent": true,
-   "length": 16.75,
-   "title": [
-    "XINJIANG \u00b7 DUNHUANG",
-    "\u65b0\u7586\u00b7\u6566\u714c"
-   ],
-   "cuts": [
-    2.42,
-    4.42,
-    6.42,
-    8.42,
-    10.42,
-    12.42
-   ],
-   "shots": [
-    [
-     37984605,
-     3
-    ],
-    [
-     28840692,
-     4
-    ],
-    [
-     31103846,
-     6
-    ],
-    [
-     "cm_kashgarhotel",
-     9.6
-    ],
-    [
-     35979137,
-     4
-    ],
-    [
-     "cm_feitian",
-     0
-    ],
-    [
-     37984549,
-     6
-    ]
-   ]
-  },
-  {
    "name": "zhangjiajie-silent",
    "silent": true,
    "length": 17.088,
@@ -65,16 +18,16 @@
    ],
    "shots": [
     [
-     5996221,
-     1
+     "cm_zjjsnow",
+     12
     ],
     [
-     5996220,
-     3
+     "cm_zjjsnow",
+     0.3
     ],
     [
-     5923306,
-     0
+     "cm_zjjsnow",
+     24.5
     ],
     [
      36742529,
@@ -85,8 +38,8 @@
      5.5
     ],
     [
-     18028963,
-     4
+     "cm_zjjsnow",
+     33
     ],
     [
      "pxb267749",
