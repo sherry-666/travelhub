@@ -16,7 +16,7 @@ const pic = (x: Topic) => `/quiz/${x}.webp`;
 /** How wide the left picture grows at each slider step (1..5); the right one mirrors it. The side you lean to grows. */
 const GROW = [0, 7, 6, 5, 4, 3];
 
-const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 flex flex-col gap-6 max-w-[680px]';
+const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 lg:p-10 flex flex-col gap-6 max-w-[680px] lg:max-w-[960px]';
 const primary = 'h-11 px-6 rounded-full bg-cobalt text-white font-semibold hover:bg-cobalt-dark';
 const quiet = 'h-11 px-5 rounded-full border border-line bg-white font-semibold hover:border-mist';
 
@@ -178,14 +178,14 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
       <>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={pic(x)} alt="" width={640} height={640} className="w-full aspect-square object-cover bg-line-soft" />
-        <span className="flex flex-1 items-center justify-center px-2 py-2 font-serif text-[14px] leading-snug">{label}</span>
+        <span className="flex flex-1 items-center justify-center px-2 py-2 font-serif text-[14px] lg:text-[16px] leading-snug">{label}</span>
       </>
     );
     return (
       <div className={card}>
         {progress}
-        <h2 id="quiz-q" className="font-serif text-[28px] leading-tight">{t.pairQ}</h2>
-        <div className="flex items-end gap-3 w-full max-w-[460px] mx-auto">
+        <h2 id="quiz-q" className="font-serif text-[28px] lg:text-[34px] leading-tight">{t.pairQ}</h2>
+        <div className="flex items-end gap-3 lg:gap-5 w-full max-w-[460px] lg:max-w-[720px] mx-auto">
           <button type="button" tabIndex={-1} onClick={() => set(1)} style={{ flexGrow: GROW[v] }} className={side(v < MID, v > MID)}>{face(a, la)}</button>
           <button type="button" tabIndex={-1} onClick={() => set(5)} style={{ flexGrow: GROW[6 - v] }} className={side(v > MID, v < MID)}>{face(b, lb)}</button>
         </div>
