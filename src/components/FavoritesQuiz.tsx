@@ -179,7 +179,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
       <>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={pic(x)} alt="" width={640} height={640} className="w-full aspect-square object-cover bg-line-soft" />
-        <span className="flex flex-1 items-center justify-center px-2 py-2.5 font-serif text-[17px] leading-snug">{label}</span>
+        <span className="flex flex-1 items-center justify-center px-2 py-2 font-serif text-[14px] leading-snug">{label}</span>
       </>
     );
     return (
@@ -196,7 +196,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
           <div className="flex justify-between text-[11px] text-muted px-0.5" aria-hidden="true">
             {[1, 2, 3, 4, 5].map((n) => <span key={n} className={n === v ? 'text-cobalt font-semibold' : ''}>●</span>)}
           </div>
-          <p className="text-center text-[15px] font-semibold text-cobalt min-h-[1.5em]" aria-live="polite">{said}</p>
+          <p className="text-center text-[13px] font-semibold text-cobalt min-h-[1.5em]" aria-live="polite">{said}</p>
         </div>
         <div className="flex justify-between gap-3">
           <button type="button" onClick={() => setStep(step - 1)} className={quiet}>{t.back}</button>
