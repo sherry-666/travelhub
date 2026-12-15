@@ -1,1 +1,41 @@
-{"hyd":[39731752,36323522,39731546]}
+{
+ "xiamen": [
+  35777365,
+  30346512,
+  35514415,
+  35527431,
+  32247891,
+  27393870,
+  34043259,
+  {
+   "key": "cm_xiamen_vlog",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Me_VOLVI%C3%93_LOCO_esta_CIUDAD_CHINA_-_Xiamen.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+ ],
+ "mongolia": [
+  37984596,
+  33341536,
+  33341537,
+  4360050,
+  4360140,
+  9466932,
+  9480073,
+  20413444,
+  11657668,
+  28713590,
+  18127092,
+  37984598,
+  {
+   "key": "cm_shiwei_horses",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3_%E5%AE%A4%E9%9F%A6%E9%95%87%E7%95%8C%E6%B2%B3%E6%97%81%E8%8D%89%E5%9D%AA%E4%B8%8A%E5%A5%94%E9%A9%B0%E7%9A%84%E9%A9%AC.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "cm_kubuqi",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/2018%E5%B9%B412%E6%9C%883%E6%97%A5_%E2%80%9C%E8%B6%85%E7%BA%A7%E5%B7%A5%E7%A8%8B%E2%80%9D%EF%BC%81%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%83%E5%A4%A7%E6%B2%99%E6%BC%A0%E5%BA%93%E5%B8%83%E5%85%B6%E6%B2%99%E6%B5%B7%E5%8F%98%E7%BB%BF%E6%B4%B2_China%27s_Seventh_Desert_Kubuqi_Sand_Sea_turned_into_Oasis.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+   "key": "cm_chagan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/2020%E5%B9%B48%E6%9C%8828%E6%97%A5_%E5%AF%9F%E5%B9%B2%E4%BC%8A%E5%BE%B7%EF%BC%9A%E8%92%99%E5%8F%A4%E6%97%8F%E7%94%9F%E6%B4%BB%E4%B8%AD%E4%BC%A0%E6%89%BF%E7%9A%84%E8%88%8C%E5%B0%96%E6%96%87%E5%8C%96.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+ ]
+}
