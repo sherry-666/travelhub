@@ -1806,7 +1806,8 @@
   "w": 3840,
   "h": 2160,
   "fps": "60/1",
-  "dur": 31.38
+  "dur": 31.38,
+  "eq": "contrast=1.22:saturation=1.45:gamma=0.93"
  },
  "pxb205739": {
   "group": "guilin",
@@ -1814,7 +1815,8 @@
   "w": 3840,
   "h": 2160,
   "fps": "60000/1001",
-  "dur": 14.78
+  "dur": 14.78,
+  "eq": "contrast=1.22:saturation=1.45:gamma=0.93"
  },
  "pxb205740": {
   "group": "guilin",
@@ -1838,7 +1840,8 @@
   "w": 3840,
   "h": 2160,
   "fps": "60000/1001",
-  "dur": 27.38
+  "dur": 27.38,
+  "eq": "contrast=1.22:saturation=1.45:gamma=0.93"
  },
  "pxb205743": {
   "group": "guilin",
@@ -1862,7 +1865,8 @@
   "w": 3840,
   "h": 2160,
   "fps": "60000/1001",
-  "dur": 59.49
+  "dur": 59.49,
+  "eq": "contrast=1.22:saturation=1.45:gamma=0.93"
  },
  "pxb207396": {
   "group": "guilin",
@@ -1870,7 +1874,8 @@
   "w": 3840,
   "h": 2160,
   "fps": "60000/1001",
-  "dur": 26.76
+  "dur": 26.76,
+  "eq": "contrast=1.22:saturation=1.45:gamma=0.93"
  },
  "pxb207397": {
   "group": "guilin",

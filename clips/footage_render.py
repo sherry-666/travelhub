@@ -66,7 +66,7 @@ def cuts_for(beats, n):
 def shot_frames(path, start, n, push):
     """n frames of footage from start, filled to 9:16, with a slow push-in."""
     vf = (f'fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},'
-          f'eq=contrast=1.06:saturation=1.08:gamma=0.98')
+          'eq=' + META.get(os.path.basename(path)[:-4], {}).get('eq', 'contrast=1.06:saturation=1.08:gamma=0.98'))
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(start), '-i', path, '-vf', vf,
                           '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                          capture_output=True, check=True).stdout
