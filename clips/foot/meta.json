@@ -728,7 +728,7 @@
   "dur": 65.56
  },
  "27393870": {
-  "group": "hainan",
+  "group": "xiamen",
   "url": "https://videos.pexels.com/video-files/27393870/12133108_2560_1440_60fps.mp4",
   "w": 2560,
   "h": 1440,
@@ -2127,5 +2127,181 @@
   "w": 1280,
   "h": 720,
   "eq": "contrast=1.1:saturation=1.05:gamma=0.97"
+ },
+ "35777365": {
+  "group": "xiamen",
+  "url": "https://videos.pexels.com/video-files/35777365/15168674_2160_3840_30fps.mp4",
+  "w": 2160,
+  "h": 3840,
+  "fps": "30000/1001",
+  "dur": 14.55
+ },
+ "30346512": {
+  "group": "xiamen",
+  "url": "https://videos.pexels.com/video-files/30346512/13007430_3840_2160_30fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "30000/1001",
+  "dur": 11.38
+ },
+ "35514415": {
+  "group": "xiamen",
+  "url": "https://videos.pexels.com/video-files/35514415/15045985_3840_2160_30fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "30000/1001",
+  "dur": 19.65
+ },
+ "35527431": {
+  "group": "xiamen",
+  "url": "https://videos.pexels.com/video-files/35527431/15050751_2160_3840_30fps.mp4",
+  "w": 2160,
+  "h": 3840,
+  "fps": "30000/1001",
+  "dur": 14.08
+ },
+ "32247891": {
+  "group": "xiamen",
+  "url": "https://videos.pexels.com/video-files/32247891/13753276_1080_1920_60fps.mp4",
+  "w": 1080,
+  "h": 1920,
+  "fps": "60/1",
+  "dur": 9.58
+ },
+ "34043259": {
+  "group": "xiamen",
+  "url": "https://videos.pexels.com/video-files/34043259/14437571_3840_2160_30fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "30000/1001",
+  "dur": 42.68
+ },
+ "cm_xiamen_vlog": {
+  "group": "xiamen",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Me_VOLVI%C3%93_LOCO_esta_CIUDAD_CHINA_-_Xiamen.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1920,
+  "h": 1080,
+  "fps": "30/1",
+  "dur": 409.0
+ },
+ "37984596": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/37984596/16119168_3840_2160_30fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "30/1",
+  "dur": 7.4
+ },
+ "33341536": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/33341536/14197098_3840_2160_24fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "24000/1001",
+  "dur": 12.6
+ },
+ "33341537": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/33341537/14197110_3840_2160_24fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "24000/1001",
+  "dur": 19.77
+ },
+ "4360050": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/4360050/4360050-uhd_2562_1440_25fps.mp4",
+  "w": 2562,
+  "h": 1440,
+  "fps": "25/1",
+  "dur": 8.36
+ },
+ "4360140": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/4360140/4360140-uhd_2562_1440_25fps.mp4",
+  "w": 2562,
+  "h": 1440,
+  "fps": "25/1",
+  "dur": 12.01
+ },
+ "9466932": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/9466932/9466932-uhd_4096_2160_25fps.mp4",
+  "w": 4096,
+  "h": 2160,
+  "fps": "25/1",
+  "dur": 16.52
+ },
+ "9480073": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/9480073/9480073-uhd_4096_2160_25fps.mp4",
+  "w": 4096,
+  "h": 2160,
+  "fps": "25/1",
+  "dur": 26.28
+ },
+ "20413444": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/20413444/20413444-hd_1080_1920_60fps.mp4",
+  "w": 1080,
+  "h": 1920,
+  "fps": "60/1",
+  "dur": 13.05
+ },
+ "11657668": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/11657668/11657668-uhd_3840_2160_24fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "24/1",
+  "dur": 2.05
+ },
+ "28713590": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/28713590/12458669_2382_1440_24fps.mp4",
+  "w": 2382,
+  "h": 1440,
+  "fps": "24/1",
+  "dur": 15.92
+ },
+ "18127092": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/18127092/18127092-hd_1080_1920_60fps.mp4",
+  "w": 1080,
+  "h": 1920,
+  "fps": "60/1",
+  "dur": 8.85
+ },
+ "37984598": {
+  "group": "mongolia",
+  "url": "https://videos.pexels.com/video-files/37984598/16119214_3840_2160_30fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "30/1",
+  "dur": 23.53
+ },
+ "cm_shiwei_horses": {
+  "group": "mongolia",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3_%E5%AE%A4%E9%9F%A6%E9%95%87%E7%95%8C%E6%B2%B3%E6%97%81%E8%8D%89%E5%9D%AA%E4%B8%8A%E5%A5%94%E9%A9%B0%E7%9A%84%E9%A9%AC.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60/1",
+  "dur": 14.77
+ },
+ "cm_kubuqi": {
+  "group": "mongolia",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/2018%E5%B9%B412%E6%9C%883%E6%97%A5_%E2%80%9C%E8%B6%85%E7%BA%A7%E5%B7%A5%E7%A8%8B%E2%80%9D%EF%BC%81%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%83%E5%A4%A7%E6%B2%99%E6%BC%A0%E5%BA%93%E5%B8%83%E5%85%B6%E6%B2%99%E6%B5%B7%E5%8F%98%E7%BB%BF%E6%B4%B2_China%27s_Seventh_Desert_Kubuqi_Sand_Sea_turned_into_Oasis.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1280,
+  "h": 720,
+  "fps": "25/1",
+  "dur": 253.78
+ },
+ "cm_chagan": {
+  "group": "mongolia",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/2020%E5%B9%B48%E6%9C%8828%E6%97%A5_%E5%AF%9F%E5%B9%B2%E4%BC%8A%E5%BE%B7%EF%BC%9A%E8%92%99%E5%8F%A4%E6%97%8F%E7%94%9F%E6%B4%BB%E4%B8%AD%E4%BC%A0%E6%89%BF%E7%9A%84%E8%88%8C%E5%B0%96%E6%96%87%E5%8C%96.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 1280,
+  "h": 720,
+  "fps": "25/1",
+  "dur": 165.54
  }
 }
