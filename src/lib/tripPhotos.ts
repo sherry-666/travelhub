@@ -111,12 +111,10 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
   },
   zhangjiajie: {
     footage: [
-      'https://commons.wikimedia.org/wiki/File:2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E5%BC%A0%E5%AE%B6%E7%95%8C%E9%9B%AA%E5%90%8E%E9%9B%BE%E5%87%87%E4%BA%91%E6%B5%B7%E6%9C%A6%E8%83%A7%E5%A6%82%E4%BB%99%E5%A2%83.webm',
-      ...[36742529, 38457333].map((n) => `https://www.pexels.com/video/${n}/`),
+      ...[6943597, 35181387, 28763948, 36742529, 38457333, 6942637].map((n) => `https://www.pexels.com/video/${n}/`),
       'https://pixabay.com/videos/mountains-zhangjiajie-travel-267749/',
     ],
     music: 'Mureka',
-    attribution: '1, 2, 3, 6: China News Service, CC BY 3.0',
   },
   'xinjiang-dunhuang': {
     footage: [
