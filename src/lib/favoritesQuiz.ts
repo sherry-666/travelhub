@@ -347,3 +347,34 @@ export function matchTrips(answers: number[], season: Season | null): Match[] {
     })
     .sort((a, b) => b.score - a.score);
 }
+
+/**
+ * The results to show: the best matches, but no strong wish (a slider pushed at least one step to a
+ * side) is left without a result that is good at it. If the top n leave one out, the best-scoring trip
+ * that has it takes the place of the weakest shown trip that adds nothing the others don't already cover.
+ */
+export function topTrips(answers: number[], season: Season | null, n = 3): Match[] {
+  const all = matchTrips(answers, season);
+  const strong: Topic[] = [];
+  PAIRS.forEach((p, i) => {
+    const v = answers[i] ?? 3;
+    if (v <= 2) strong.push(p.a);
+    if (v >= 4) strong.push(p.b);
+  });
+  const has = (m: Match, t: Topic) => (m.trip.strengths[t] ?? 0) >= 2;
+  const shown = all.slice(0, n);
+  const best = all[0]?.score ?? 0;
+  for (const t of strong) {
+    if (shown.some((m) => has(m, t))) continue;
+    const cand = all.find((m) => !shown.includes(m) && has(m, t) && m.score >= best * 0.6);
+    if (!cand) continue;
+    // Replace from the bottom, never the top match, and never a trip that alone covers another wish.
+    for (let k = shown.length - 1; k >= 1; k--) {
+      const others = shown.filter((_, j) => j !== k);
+      const needed = strong.some((u) => has(shown[k], u) && !others.some((m) => has(m, u)));
+      if (!needed) { shown[k] = cand; break; }
+    }
+  }
+  return shown.sort((a, b) => b.score - a.score);
+}
+

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ProvinceIcon } from './ProvinceIcon';
 import { TripClip, type TripClips, type TripMusicMap } from './TripClip';
 import { TripVideo } from './TripVideo';
-import { CHOICES, matchTrips, PAIRS, SEASONS, type Season, type Topic } from '@/lib/favoritesQuiz';
+import { CHOICES, PAIRS, topTrips, SEASONS, type Season, type Topic } from '@/lib/favoritesQuiz';
 import { fmt, type Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
 
@@ -42,7 +42,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
   const fader = useRef<ReturnType<typeof setInterval> | null>(null);
   const [muted, setMuted] = useState(false);
   const atResults = step === PAIRS.length + 1;
-  const top = atResults ? matchTrips(answers, season).slice(0, 3) : [];
+  const top = atResults ? topTrips(answers, season) : [];
   const topIds = top.map((m) => m.trip.id).join(' ');
 
   // Once the quiz starts, load the slider pictures so each question shows at once.
