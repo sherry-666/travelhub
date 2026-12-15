@@ -237,6 +237,18 @@ export const TRIPS: Trip[] = [
     seasons: [3, 2, 3, 1],
   },
   {
+    id: 'zhangjiajie', icon: 'hunan', zh: '张家界', cities: ['zhangjiajie', 'xiangxi'],
+    name: { en: 'Zhangjiajie', es: 'Zhangjiajie', fr: 'Zhangjiajie' },
+    tagline: { en: 'Sandstone pillars, Tianmen Mountain, Tujia and Miao towns', es: 'Pilares de arenisca, la montaña Tianmen y pueblos tujia y miao', fr: 'Piliers de grès, mont Tianmen, bourgs tujia et miao' },
+    intro: {
+      en: 'Walk among the sandstone pillars of Wulingyuan, ride the cable car up Tianmen Mountain to its glass skywalk and the cave arch of Heaven’s Gate, then sleep in Furong town by its waterfall. Hunan food is properly spicy.',
+      es: 'Camina entre los pilares de arenisca de Wulingyuan, sube en teleférico a la montaña Tianmen, con su pasarela de cristal y el arco de la Puerta del Cielo, y duerme en el pueblo de Furong junto a su cascada. La comida de Hunan pica de verdad.',
+      fr: 'Marchez parmi les piliers de grès de Wulingyuan, montez en téléphérique au mont Tianmen, avec sa passerelle de verre et l’arche de la Porte du Ciel, puis dormez au bourg de Furong près de sa cascade. La cuisine du Hunan est vraiment pimentée.',
+    },
+    strengths: { adventure: 3, spicy: 2, ethnic: 2, slow: 2, easy: 1 },
+    seasons: [3, 2, 3, 1],
+  },
+  {
     id: 'xinjiang-dunhuang', icon: 'xinjiang', zh: '新疆 · 敦煌', cities: ['urumqi', 'kashgar', 'turpan', 'ili', 'hotan', 'hami'],
     name: { en: 'Xinjiang & Dunhuang', es: 'Xinjiang y Dunhuang', fr: 'Xinjiang et Dunhuang' },
     tagline: { en: 'Deserts, the Silk Road, grasslands', es: 'Desiertos, la Ruta de la Seda y praderas', fr: 'Déserts, route de la soie, steppes' },

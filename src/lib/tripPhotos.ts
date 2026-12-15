@@ -109,16 +109,23 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     ],
     music: 'Mureka',
   },
+  zhangjiajie: {
+    footage: [
+      ...[5996221, 5996220, 5923306, 36742529, 38457333, 18028963].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://pixabay.com/videos/mountains-zhangjiajie-travel-267749/',
+    ],
+    music: 'Mureka',
+  },
   'xinjiang-dunhuang': {
     footage: [
       ...[37984605, 28840692, 31103846].map((n) => `https://www.pexels.com/video/${n}/`),
       'https://commons.wikimedia.org/wiki/File:Kashgar_hotel.webm',
       'https://www.pexels.com/video/35979137/',
-      'https://commons.wikimedia.org/wiki/File:%E2%80%9C%E4%BA%94%E4%B8%80%E2%80%9D%E9%BB%84%E9%87%91%E5%91%A8_%E6%8E%A2%E8%AE%BF%E6%96%B0%E7%96%86%E5%9B%BD%E9%99%85%E5%A4%A7%E5%B7%B4%E6%89%8E.webm',
+      'https://commons.wikimedia.org/wiki/File:Western_Wei_Dynasty_in_Feitian,_Cave_285,_konghou_player.jpg',
       'https://www.pexels.com/video/37984549/',
     ],
     music: 'Mureka',
-    attribution: '4, 6: China News Service, CC BY 3.0',
+    attribution: '4: China News Service, CC BY 3.0; 6: Mogao Cave 285 mural, public domain',
   },
   'suzhou-hangzhou': {
     footage: [26727896, 30931843, 32790353, 34318622, 40033232, 40034067, 35214755].map((n) => `https://www.pexels.com/video/${n}/`),
