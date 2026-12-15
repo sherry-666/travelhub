@@ -2057,10 +2057,10 @@
   "group": "manual",
   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Western_Wei_Dynasty_in_Feitian%2C_Cave_285%2C_konghou_player.jpg",
   "pan": [
-   0.35,
-   0.95
+   0.8,
+   1.0
   ],
-  "dur": 6,
+  "dur": 2.2,
   "w": 1075,
   "h": 704,
   "eq": "contrast=1.04:saturation=1.05"
