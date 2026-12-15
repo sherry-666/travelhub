@@ -213,10 +213,11 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
   const restart = () => { stopMusic(); setAnswers(PAIRS.map(() => MID)); setSeason(null); setShown([]); setPlaying(null); setStep(-1); };
 
   return (
-    <div className="flex flex-col gap-4">
-      <h2 className="font-serif text-3xl">{t.resultsTitle}</h2>
+    // On desktop the three cards are tall (9:16, the shape of the clips), sized to fit the window's height.
+    <div className="flex flex-col gap-4 lg:gap-6 lg:w-full lg:max-w-[calc((82dvh_-_230px)*0.5625*3_+_48px)] lg:mx-auto">
+      <h2 className="font-serif text-3xl lg:text-[40px]">{t.resultsTitle}</h2>
       <audio ref={audio} preload="none" className="hidden" />
-      <ol className="grid gap-4 grid-cols-1 md:grid-cols-3">
+      <ol className="grid gap-4 lg:gap-6 grid-cols-1 md:grid-cols-3">
         {top.map((m, i) => {
           const { trip } = m;
           const cs = trip.cities.map((id) => cities[id]).filter(Boolean);
@@ -227,7 +228,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
           return (
             <li key={trip.id} ref={(el) => { if (el) cardEls.current.set(trip.id, el); else cardEls.current.delete(trip.id); }}
               className="[perspective:1600px] scroll-mt-4">
-            <div className="relative grid h-full transition-transform duration-700 ease-out [transform-style:preserve-3d] motion-reduce:transition-none" style={{ transform: `rotateY(${turn}deg)` }}>
+            <div className="relative grid h-full lg:aspect-[9/16] lg:min-h-0 lg:grid-rows-[minmax(0,1fr)] transition-transform duration-700 ease-out [transform-style:preserve-3d] motion-reduce:transition-none" style={{ transform: `rotateY(${turn}deg)` }}>
             <div inert={!on} aria-hidden={!on} className="absolute inset-0 [backface-visibility:hidden]">
               {videos[trip.id] ? (
                 <TripVideo video={(el) => { if (el) videoEls.current.set(trip.id, el); else videoEls.current.delete(trip.id); }}
@@ -241,7 +242,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
                 </div>
               )}
             </div>
-            <div inert={!up} aria-hidden={!up} className="[grid-area:1/1] [backface-visibility:hidden] [transform:rotateY(180deg)] bg-white border border-line rounded-[22px] p-5 flex flex-col gap-3">
+            <div inert={!up} aria-hidden={!up} className="[grid-area:1/1] [backface-visibility:hidden] [transform:rotateY(180deg)] bg-white border border-line rounded-[22px] p-5 flex flex-col gap-3 overflow-y-auto">
               <div className="flex items-center gap-3">
                 <ProvinceIcon id={trip.icon} size={52} />
                 <div className="flex flex-col gap-0.5 min-w-0">
