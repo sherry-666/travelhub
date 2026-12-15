@@ -25,7 +25,7 @@ def clip_path(i):
     p = os.path.join(TMP, f'{i}.mp4')
     if not os.path.exists(p):
         u = META[str(i)]['url']
-        open(p, 'wb').write(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180).read())
+        open(p, 'wb').write(urllib.request.urlopen(urllib.request.Request(u, headers=({'User-Agent': 'GoChinaClipRender/1.0 (finds preview video footage; https://github.com/sherry-666/travelhub)'} if 'wikimedia.org' in u else UA)), timeout=180).read())
     return p
 
 

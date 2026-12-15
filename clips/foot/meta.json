@@ -1745,5 +1745,19 @@
   "source": "Pixabay 217684 Potala Palace",
   "w": 1920,
   "h": 1080
+ },
+ "cm_bazaar": {
+  "group": "xj2",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E2%80%9C%E4%BA%94%E4%B8%80%E2%80%9D%E9%BB%84%E9%87%91%E5%91%A8_%E6%8E%A2%E8%AE%BF%E6%96%B0%E7%96%86%E5%9B%BD%E9%99%85%E5%A4%A7%E5%B7%B4%E6%89%8E.webm",
+  "source": "Wikimedia Commons, China News Service, CC BY 3.0",
+  "w": 854,
+  "h": 480
+ },
+ "cm_kashgarhotel": {
+  "group": "xj2",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kashgar_hotel.webm",
+  "source": "Wikimedia Commons, China News Service, CC BY 3.0",
+  "w": 1920,
+  "h": 1080
  }
 }
