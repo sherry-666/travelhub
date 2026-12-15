@@ -264,6 +264,30 @@ export const TRIPS: Trip[] = [
     seasons: [1, 3, 3, 0],
   },
   {
+    id: 'xiamen', icon: 'fujian', zh: '厦门 · 土楼', cities: ['longyan'],
+    name: { en: 'Xiamen & the Tulou', es: 'Xiamen y los tulou', fr: 'Xiamen et les tulou' },
+    tagline: { en: 'Island villas, sea breeze, round earthen houses', es: 'Villas en una isla, brisa marina y casas redondas de tierra', fr: 'Villas sur une île, brise marine, maisons rondes en terre' },
+    intro: {
+      en: 'Car-free Gulangyu island with its old colonial villas and pianos, seaside walks and Minnan snacks in Xiamen, then a day trip to the round Hakka earthen houses (tulou) of Nanjing and Yongding.',
+      es: 'La isla sin coches de Gulangyu con sus viejas villas coloniales y sus pianos, paseos junto al mar y tapas minnan en Xiamen, y una excursión a las casas redondas de tierra de los hakka (tulou) en Nanjing y Yongding.',
+      fr: 'L’île sans voitures de Gulangyu avec ses vieilles villas coloniales et ses pianos, promenades en bord de mer et snacks minnan à Xiamen, puis une excursion vers les maisons rondes en terre des Hakka (tulou) de Nanjing et Yongding.',
+    },
+    strengths: { sea: 3, slow: 2, european: 2, history: 1, easy: 1 },
+    seasons: [3, 1, 3, 2],
+  },
+  {
+    id: 'inner-mongolia', icon: 'inner-mongolia', zh: '内蒙古', cities: ['chifeng', 'arxan', 'ulanqab', 'erenhot'],
+    name: { en: 'Inner Mongolia', es: 'Mongolia Interior', fr: 'Mongolie-Intérieure' },
+    tagline: { en: 'Grassland, yurts and horses, easy-to-reach desert', es: 'Praderas, yurtas y caballos, y un desierto fácil de alcanzar', fr: 'Prairies, yourtes et chevaux, un désert facile d’accès' },
+    intro: {
+      en: 'Ride horses across the Hulunbuir grassland, sleep in a yurt, eat roast lamb to the sound of the horsehead fiddle, and slide down the dunes of the Kubuqi desert. In winter Arxan turns to snow and hot springs.',
+      es: 'Monta a caballo por las praderas de Hulunbuir, duerme en una yurta, come cordero asado al son del violín cabeza de caballo y deslízate por las dunas del desierto de Kubuqi. En invierno, Arxan se cubre de nieve y aguas termales.',
+      fr: 'Chevauchez dans les prairies de Hulunbuir, dormez sous une yourte, mangez de l’agneau rôti au son de la vièle à tête de cheval et dévalez les dunes du désert de Kubuqi. En hiver, Arxan se couvre de neige et de sources chaudes.',
+    },
+    strengths: { ethnic: 3, desert: 3, snow: 2, adventure: 1, easy: 2 },
+    seasons: [1, 3, 3, 2],
+  },
+  {
     id: 'suzhou-hangzhou', icon: 'jiangsu', zh: '苏州 · 杭州', cities: ['hangzhou'],
     name: { en: 'Suzhou & Hangzhou', es: 'Suzhou y Hangzhou', fr: 'Suzhou et Hangzhou' },
     tagline: { en: 'Water towns, gardens, Longjing tea', es: 'Pueblos de canales, jardines y té Longjing', fr: 'Villes d’eau, jardins, thé Longjing' },
