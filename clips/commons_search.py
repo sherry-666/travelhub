@@ -1,14 +1,21 @@
 """Search Wikimedia Commons for video files and save titles, sizes, licenses and file URLs."""
-import json, os, urllib.request, urllib.parse
+import json, os, time, urllib.request, urllib.parse, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__))
-UA = {'User-Agent': 'travelhub-clips/1.0 (github actions)'}
+UA = {'User-Agent': 'GoChinaClipRender/1.0 (finds preview video footage; https://github.com/sherry-666/travelhub)'}
 TERMS = ['Kashgar', 'Kashi Xinjiang', 'Kaxgar', 'Id Kah', 'Urumqi', 'Ürümqi bazaar', 'Grand Bazaar Urumqi',
          'Xinjiang bazaar', 'Uyghur', 'Xinjiang', 'Turpan', 'Erdaoqiao']
 def api(params):
     u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({**params, 'format': 'json'})
-    return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60))
+    for attempt in range(6):
+        try:
+            return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60))
+        except urllib.error.HTTPError as e:
+            if e.code != 429: raise
+            wait = int(e.headers.get('Retry-After') or 10 * (attempt + 1)); print('429, waiting', wait, flush=True); time.sleep(min(wait, 60))
+    return {}
 out = {}
 for t in TERMS:
+    time.sleep(2)
     r = api({'action': 'query', 'generator': 'search', 'gsrsearch': f'{t} filetype:video', 'gsrnamespace': 6,
              'gsrlimit': 50, 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata|mediatype'})
     for p in (r.get('query', {}).get('pages', {}) or {}).values():
