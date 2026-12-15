@@ -13,6 +13,8 @@ export type CityLinks = Record<string, { href: string; name: string }>;
 const MID = 3; // each slider starts in the middle: both equally
 /** Every end of a slider has a watercolour picture at public/quiz/<topic>.webp. */
 const pic = (x: Topic) => `/quiz/${x}.webp`;
+/** How wide the left picture grows at each slider step (1..5); the right one mirrors it. The side you lean to grows. */
+const GROW = [0, 7, 6, 5, 4, 3];
 
 const card = 'bg-white border border-line rounded-[22px] p-6 sm:p-8 flex flex-col gap-6 max-w-[680px]';
 const primary = 'h-11 px-6 rounded-full bg-cobalt text-white font-semibold hover:bg-cobalt-dark';
@@ -174,7 +176,7 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
     const la = CHOICES[a].label[lang], lb = CHOICES[b].label[lang];
     const said = v === MID ? t.both : `${Math.abs(v - MID) === 2 ? t.strong : t.lean}: ${v < MID ? la : lb}`;
     const side = (on: boolean, faded: boolean) =>
-      `flex flex-col overflow-hidden text-center rounded-[16px] border transition ${on ? 'border-cobalt bg-[#E8EEF7] text-cobalt ring-2 ring-cobalt' : 'border-line bg-white'} ${faded ? 'opacity-50' : ''}`;
+      `flex flex-col overflow-hidden min-w-0 basis-0 text-center rounded-[16px] border transition-all duration-300 ease-out ${on ? 'border-cobalt bg-[#E8EEF7] text-cobalt ring-2 ring-cobalt' : 'border-line bg-white'} ${faded ? 'opacity-50' : ''}`;
     const face = (x: Topic, label: string) => (
       <>
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -186,9 +188,9 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
       <div className={card}>
         {progress}
         <h2 id="quiz-q" className="font-serif text-[28px] leading-tight">{t.pairQ}</h2>
-        <div className="grid grid-cols-2 gap-3 w-full max-w-[460px] mx-auto">
-          <button type="button" tabIndex={-1} onClick={() => set(1)} className={side(v < MID, v > MID)}>{face(a, la)}</button>
-          <button type="button" tabIndex={-1} onClick={() => set(5)} className={side(v > MID, v < MID)}>{face(b, lb)}</button>
+        <div className="flex items-end gap-3 w-full max-w-[460px] mx-auto">
+          <button type="button" tabIndex={-1} onClick={() => set(1)} style={{ flexGrow: GROW[v] }} className={side(v < MID, v > MID)}>{face(a, la)}</button>
+          <button type="button" tabIndex={-1} onClick={() => set(5)} style={{ flexGrow: GROW[6 - v] }} className={side(v > MID, v < MID)}>{face(b, lb)}</button>
         </div>
         <div className="flex flex-col gap-2">
           <input type="range" min={1} max={5} step={1} value={v} onChange={(e) => set(Number(e.target.value))}
