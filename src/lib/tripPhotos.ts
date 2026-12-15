@@ -81,6 +81,30 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     footage: [30947749, 27393870, 5636114, 35656655, 30203842, 35841406, 28278385].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
+  harbin: {
+    footage: [35822864, 4091546, 35922032, 40302999, 35674698, 36326784, 35922031].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
+  xian: {
+    footage: [39142340, 35226080, 35228648, 36926085, 35018210, 36926090].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
+  'beijing-tianjin': {
+    footage: [34811286, 34811281, 34722889, 32904874, 17138430, 17138425, 35834780].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
+  guiyang: {
+    footage: [33354461, 30352122, 18500631, 33354440, 12009026, 30352270].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
+  'xinjiang-dunhuang': {
+    footage: [37984605, 28840692, 31103846, 16283928, 35979137, 30707998, 37984549].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
+  'suzhou-hangzhou': {
+    footage: [26727896, 30931843, 32790353, 34318622, 40033232, 40034067, 35214755].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
+  },
 };
 
 /** Quiz trip id → its video clip, for trips that have one. */
