@@ -3,7 +3,7 @@ import json, os, time, urllib.request, urllib.parse, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = {'User-Agent': 'GoChinaClipRender/1.0 (finds preview video footage; https://github.com/sherry-666/travelhub)'}
 TERMS = ['Kashgar', 'Kashi Xinjiang', 'Kaxgar', 'Id Kah', 'Urumqi', 'Ürümqi bazaar', 'Grand Bazaar Urumqi',
-         'Xinjiang bazaar', 'Uyghur', 'Xinjiang', 'Turpan', 'Erdaoqiao']
+         'Xinjiang bazaar', 'Uyghur', 'Xinjiang', 'Turpan', 'Erdaoqiao', 'Wanfenglin', 'Xiaoqikong', 'Guizhou karst', 'Libo']
 def api(params):
     u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({**params, 'format': 'json'})
     for attempt in range(6):
