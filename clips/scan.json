@@ -1,0 +1,33 @@
+{
+ "scan": [
+  {
+   "key": "cm_bazaar",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E2%80%9C%E4%BA%94%E4%B8%80%E2%80%9D%E9%BB%84%E9%87%91%E5%91%A8_%E6%8E%A2%E8%AE%BF%E6%96%B0%E7%96%86%E5%9B%BD%E9%99%85%E5%A4%A7%E5%B7%B4%E6%89%8E.webm",
+   "step": 4
+  },
+  {
+   "key": "cm_kashgarhotel",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kashgar_hotel.webm",
+   "step": 5
+  },
+  {
+   "key": "cm_topo",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/El_MISTERIO_de_los_CHINOS_MUSULMANES_-_Xinjiang.webm",
+   "step": 12
+  },
+  {
+   "key": "cm_blacksmith",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Uyghur_blacksmiths_-_Yengisar_Flickr.webm",
+   "step": 3
+  }
+ ],
+ "search": [
+  "Qingdao",
+  "Tsingtao",
+  "Qingdao beer festival",
+  "Qingdao market",
+  "Pichaiyuan",
+  "Badaguan",
+  "Shandong market"
+ ]
+}
