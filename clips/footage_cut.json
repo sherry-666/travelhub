@@ -1,49 +1,39 @@
 {
  "versions": [
   {
-   "name": "zhangjiajie-silent",
+   "name": "chongqing-silent",
    "silent": true,
-   "length": 17.088,
+   "length": 10.09,
    "title": [
-    "ZHANGJIAJIE",
-    "\u5f20\u5bb6\u754c"
+    "CHONGQING",
+    "\u91cd\u5e86"
    ],
    "cuts": [
-    2.568,
-    4.801,
-    7.034,
-    9.267,
-    11.5,
-    13.733
+    1.88,
+    3.6,
+    5.32,
+    7.04
    ],
    "shots": [
     [
-     "cm_zjjsnow",
-     12
-    ],
-    [
-     "cm_zjjsnow",
-     0.3
-    ],
-    [
-     "cm_zjjsnow",
-     24.5
-    ],
-    [
-     36742529,
-     5
-    ],
-    [
-     38457333,
-     5.5
-    ],
-    [
-     "cm_zjjsnow",
-     33
-    ],
-    [
-     "pxb267749",
+     41483093,
      3
+    ],
+    [
+     35452779,
+     3
+    ],
+    [
+     35693786,
+     2
+    ],
+    [
+     36323522,
+     4
+    ],
+    [
+     32036078,
+     6
     ]
    ]
   }
