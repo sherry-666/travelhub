@@ -1,15 +1,21 @@
 {
- "scan": [],
+ "scan": [
+  {
+   "key": "cm_tianmen999",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E6%B5%B7%E5%86%85%E5%A4%96%E8%B7%91%E9%85%B7%E8%BE%BE%E4%BA%BA%E6%B9%96%E5%8D%97%E5%BC%A0%E5%AE%B6%E7%95%8C%E2%80%9C%E5%A4%A9%E6%A2%AF%E2%80%9D%E7%82%AB%E6%8A%80.webm",
+   "step": 3
+  },
+  {
+   "key": "cm_zjjsnow",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/2019%E5%B9%B41%E6%9C%883%E6%97%A5_%E5%BC%A0%E5%AE%B6%E7%95%8C%E9%9B%AA%E5%90%8E%E9%9B%BE%E5%87%87%E4%BA%91%E6%B5%B7%E6%9C%A6%E8%83%A7%E5%A6%82%E4%BB%99%E5%A2%83.webm",
+   "step": 4
+  }
+ ],
  "search": [
-  "Zhangjiajie",
-  "Tianmen Mountain",
-  "Tianmen",
-  "\u5929\u95e8\u5c71",
-  "\u5f20\u5bb6\u754c",
-  "Wulingyuan",
-  "Heaven's Gate Hunan",
-  "Hunan mountain",
-  "Zhangjiajie glass bridge",
-  "Bailong elevator"
+  "Tianmen Cave",
+  "\u5929\u95e8\u6d1e",
+  "Wulingyuan Scenic Area",
+  "Zhangjiajie National Forest Park",
+  "Hunan Zhangjiajie aerial"
  ]
 }
