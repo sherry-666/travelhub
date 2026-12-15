@@ -99,6 +99,8 @@ export type Trip = {
   cities: string[];
   /** 1..3 per topic; missing means not known for it. */
   strengths: Partial<Record<Topic, number>>;
+  /** Strong in a mix of both sides of one pair (1..3): counts most when that slider sits in the middle. */
+  balance?: { a: Topic; b: Topic; w: number };
   /** How good it is in spring, summer, autumn, winter: 0 (avoid) to 3 (its best time). */
   seasons: [number, number, number, number];
 };
@@ -221,7 +223,8 @@ export const TRIPS: Trip[] = [
       es: 'La Ciudad Prohibida, la Gran Muralla y los hutongs, con las calles antiguas de estilo europeo de Tianjin a media hora en tren rápido.',
       fr: 'La Cité interdite, la Grande Muraille et les hutongs, avec les vieilles rues européennes de Tianjin à trente minutes en train rapide.',
     },
-    strengths: { history: 3, easy: 3, european: 1, future: 1, lively: 1 },
+    strengths: { history: 1, easy: 2, lively: 1 },
+    balance: { a: 'history', b: 'future', w: 3 },
     seasons: [2, 1, 3, 1],
   },
   {
@@ -302,6 +305,13 @@ export function matchTrips(answers: number[], season: Season | null): Match[] {
         dot += p * wt;
         norm += wt * wt;
         if (p > 0.3) parts.push({ t, v: p * wt });
+      }
+      if (trip.balance) {
+        const { a, b, w } = trip.balance;
+        const p = 2 * Math.min(pref[a] ?? 0, pref[b] ?? 0);
+        dot += p * w;
+        norm += w * w;
+        if (p > 0.3) parts.push({ t: a, v: p * w }, { t: b, v: p * w - 0.01 });
       }
       const fit = season ? trip.seasons[SEASONS.indexOf(season)] : 2;
       const because = parts.sort((a, b) => b.v - a.v).slice(0, 3).map((x) => x.t);
