@@ -66,7 +66,7 @@ export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: stri
     music: 'Mureka',
   },
   qingdao: {
-    footage: [30806444, 30806364, 6150107, 17138421, 30806366, 26459397].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [30806444, 30806364, 30806439, 17138421, 30806366, 26459397].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   'west-sichuan': {
