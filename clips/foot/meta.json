@@ -1759,5 +1759,133 @@
   "source": "Wikimedia Commons, China News Service, CC BY 3.0",
   "w": 1920,
   "h": 1080
+ },
+ "38368345": {
+  "group": "guilin",
+  "url": "https://videos.pexels.com/video-files/38368345/16294062_3840_2160_60fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60/1",
+  "dur": 9.45
+ },
+ "38368355": {
+  "group": "guilin",
+  "url": "https://videos.pexels.com/video-files/38368355/16294105_3840_2160_60fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60/1",
+  "dur": 11.3
+ },
+ "38368342": {
+  "group": "guilin",
+  "url": "https://videos.pexels.com/video-files/38368342/16294063_3840_2160_60fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60/1",
+  "dur": 8.88
+ },
+ "38517105": {
+  "group": "guilin",
+  "url": "https://videos.pexels.com/video-files/38517105/16357327_3840_2160_25fps.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "25/1",
+  "dur": 11.52
+ },
+ "pxb207393": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/04/09/207393_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 56.22
+ },
+ "pxb205404": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/03/24/205404-926967095_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60/1",
+  "dur": 31.38
+ },
+ "pxb205739": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/03/26/205739-927672979_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 14.78
+ },
+ "pxb205740": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/03/26/205740-927672989_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 27.41
+ },
+ "pxb205741": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/03/26/205741-927672995_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 33.75
+ },
+ "pxb205742": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/03/26/205742-927673000_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 27.38
+ },
+ "pxb205743": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/03/26/205743-927673011_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 20.79
+ },
+ "pxb206369": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/04/01/206369_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 64.91
+ },
+ "pxb206371": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/04/01/206371_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 59.49
+ },
+ "pxb207396": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/04/09/207396_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 26.76
+ },
+ "pxb207397": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/04/09/207397_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 49.75
+ },
+ "pxb207398": {
+  "group": "guilin",
+  "url": "https://cdn.pixabay.com/video/2024/04/09/207398_large.mp4",
+  "w": 3840,
+  "h": 2160,
+  "fps": "60000/1001",
+  "dur": 29.51
  }
 }
