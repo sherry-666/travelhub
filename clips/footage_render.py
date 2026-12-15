@@ -24,7 +24,16 @@ CUT = json.load(open(os.path.join(HERE, 'footage_cut.json')))
 def clip_path(i):
     p = os.path.join(TMP, f'{i}.mp4')
     if not os.path.exists(p):
-        u = META[str(i)]['url']
+        m = META[str(i)]
+        if 'img' in m:  # still picture: slow pan across it, made into a short clip
+            ip = os.path.join(TMP, f'{i}.img')
+            open(ip, 'wb').write(urllib.request.urlopen(urllib.request.Request(m['img'], headers={'User-Agent': 'GoChinaClipRender/1.0 (finds preview video footage; https://github.com/sherry-666/travelhub)'}), timeout=180).read())
+            d = m.get('dur', 6); a, b = m.get('pan', [0.5, 0.5])
+            vf = (f"scale=-2:1920:flags=lanczos,crop=1080:1920:x='(iw-1080)*({a}+({b}-{a})*t/{d})':y=0,unsharp=5:5:0.6")
+            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-loop', '1', '-i', ip, '-vf', vf, '-t', str(d), '-r', '30',
+                            '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', p], check=True)
+            return p
+        u = m['url']
         open(p, 'wb').write(urllib.request.urlopen(urllib.request.Request(u, headers=({'User-Agent': 'GoChinaClipRender/1.0 (finds preview video footage; https://github.com/sherry-666/travelhub)'} if 'wikimedia.org' in u else UA)), timeout=180).read())
     return p
 
