@@ -322,6 +322,11 @@ export function matchTrips(answers: number[], season: Season | null): Match[] {
     pref[p.a] = wa;
     pref[p.b] = wb;
   });
+  const full: Topic[] = [];
+  PAIRS.forEach((p, i) => {
+    if (answers[i] === 1) full.push(p.a);
+    if (answers[i] === 5) full.push(p.b);
+  });
   return TRIPS
     .map((trip) => {
       let dot = 0, norm = 0;
@@ -343,7 +348,11 @@ export function matchTrips(answers: number[], season: Season | null): Match[] {
       }
       const fit = season ? trip.seasons[SEASONS.indexOf(season)] : 2;
       const because = parts.sort((a, b) => b.v - a.v).slice(0, 3).map((x) => x.t);
-      return { trip, score: (norm ? dot / Math.sqrt(norm) : 0) * (0.55 + 0.15 * fit), because, bestSeason: !!season && fit === 3 };
+      // A slider pushed all the way is the strongest wish: a trip that isn't good at it loses 15% per such wish,
+      // so the first result more often has what the person wanted most.
+      const missed = full.filter((t) => (trip.strengths[t] ?? 0) < 2).length;
+      const score = (norm ? dot / Math.sqrt(norm) : 0) * (0.55 + 0.15 * fit) * 0.85 ** missed;
+      return { trip, score, because, bestSeason: !!season && fit === 3 };
     })
     .sort((a, b) => b.score - a.score);
 }
@@ -366,7 +375,7 @@ export function topTrips(answers: number[], season: Season | null, n = 3): Match
   const best = all[0]?.score ?? 0;
   for (const t of strong) {
     if (shown.some((m) => has(m, t))) continue;
-    const cand = all.find((m) => !shown.includes(m) && has(m, t) && m.score >= best * 0.6);
+    const cand = all.find((m) => !shown.includes(m) && has(m, t) && m.score >= best * 0.45);
     if (!cand) continue;
     // Replace from the bottom, never the top match, and never a trip that alone covers another wish.
     for (let k = shown.length - 1; k >= 1; k--) {
