@@ -6,7 +6,7 @@ import type { Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
 
 /**
- * Explore page: a "Find my trip" button (floating on larger screens) that opens the
+ * Explore page: a floating "Find my trip" button in the bottom-right corner that opens the
  * favourites quiz in a modal.
  */
 export function TripFinder({ d, lang, cities, clips, music, videos }: {
@@ -22,7 +22,7 @@ export function TripFinder({ d, lang, cities, clips, music, videos }: {
   return (
     <>
       <button type="button" onClick={show} aria-haspopup="dialog"
-        className="self-center sm:fixed sm:z-40 sm:right-6 sm:bottom-6 h-12 sm:h-14 pl-4 pr-5 rounded-full bg-cobalt text-white font-semibold text-[15px] inline-flex items-center gap-2.5 shadow-[0_8px_24px_rgba(16,34,63,.28)] hover:bg-cobalt-dark">
+        className="fixed z-40 right-4 bottom-4 sm:right-6 sm:bottom-6 h-14 pl-4 pr-5 rounded-full bg-cobalt text-white font-semibold text-[15px] inline-flex items-center gap-2.5 shadow-[0_8px_24px_rgba(16,34,63,.28)] hover:bg-cobalt-dark">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <circle cx="12" cy="12" r="9" />
           <path d="M15.5 8.5l-2 5-5 2 2-5z" />
