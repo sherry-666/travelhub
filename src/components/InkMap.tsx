@@ -1,5 +1,5 @@
 'use client';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import type { Locale } from '@/lib/types';
 import type { MapPoint } from './MapView';
 
@@ -60,6 +60,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
   popupAuto?: boolean; popupLeaving?: boolean;
 }) {
   const box = useRef<HTMLDivElement>(null);
+  const rippleId = useId();
   const pop = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ w: 0, h: 0 });
   useEffect(() => {
@@ -91,6 +92,21 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
   const drag = useRef<{ x0: number; y0: number; sx: number; sy: number; moved: boolean } | null>(null);
   const pinch = useRef<{ d0: number; z0: number; fx: number; fy: number } | null>(null);
   const moved = useRef(false);
+  const city = points.find((p) => p.label && p.active);
+  const [cityX, cityY] = city ? project(city.lng, city.lat) : [W / 2, H / 2];
+  const centerCity = useCallback((z: number) => {
+    const next = clamp({ z, x: 50 - cityX / W * z * 100, y: 50 - cityY / H * z * 100 });
+    viewRef.current = next;
+    setView(next);
+    setLive(false);
+  }, [cityX, cityY]);
+
+  // The city carousel can select a pin outside a zoomed viewport.
+  useEffect(() => {
+    if (viewRef.current.z <= 1) return;
+    const frame = requestAnimationFrame(() => centerCity(viewRef.current.z));
+    return () => cancelAnimationFrame(frame);
+  }, [centerCity]);
 
   const frac = (cx: number, cy: number) => {
     const r = box.current!.getBoundingClientRect();
@@ -173,6 +189,10 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
   const { z, x, y } = view;
   const q = Math.pow(z, 0.75); // labels grow a little when zoomed, not with the full zoom
   const zoomed = z > 1.001;
+  const changeZoom = (level: number) => {
+    if (city) centerCity(Math.min(MAX_ZOOM, Math.max(1, level)));
+    else zoomTo(level, 0.5, 0.5);
+  };
   const btn = 'w-11 h-11 flex items-center justify-center bg-white text-cobalt hover:bg-line-soft';
 
   // Where the chosen dot sits in the visible frame, in px, after zoom and pan.
@@ -211,12 +231,12 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
         <div className="lx-sea absolute inset-0 pointer-events-none" aria-hidden="true">
           <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="absolute inset-0 w-full h-full overflow-visible">
             <defs>
-              <pattern id="lx-sea-ripple" width="60" height="22" patternUnits="userSpaceOnUse">
+              <pattern id={rippleId} width="60" height="22" patternUnits="userSpaceOnUse">
                 <path d={RIPPLE} fill="none" stroke="#2F5FA8" strokeWidth="0.45" strokeLinecap="round" />
               </pattern>
             </defs>
-            <g className="lx-sea-a"><rect x="0" y="0" width={W + 120} height={H} fill="url(#lx-sea-ripple)" /></g>
-            <g className="lx-sea-b"><rect x="-30" y="5" width={W + 120} height={H} fill="url(#lx-sea-ripple)" /></g>
+            <g className="lx-sea-a"><rect x="0" y="0" width={W + 120} height={H} fill={`url(#${rippleId})`} /></g>
+            <g className="lx-sea-b"><rect x="-30" y="5" width={W + 120} height={H} fill={`url(#${rippleId})`} /></g>
           </svg>
         </div>
         {overlay?.(z)}
@@ -243,7 +263,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
           const [px, py] = project(p.lng, p.lat);
           const size = p.size ?? 16;
           return (
-            <button key={p.id} type="button" className="lx-marker lx-ink absolute" aria-label={p.ariaLabel} aria-current={p.active || undefined}
+            <button key={p.id} type="button" data-point={p.id} className="lx-marker lx-ink absolute" aria-label={p.ariaLabel} aria-current={p.active || undefined}
               onClick={(e) => { e.stopPropagation(); if (!moved.current) onPointClick?.(p.id); }}
               style={{ left: `${px / W * 100}%`, top: `${py / H * 100}%`, transform: `translate(-50%, -50%) scale(${1 / z})`, zIndex: p.active ? 2 : 1 }}>
               {p.pulse && <>
@@ -251,18 +271,18 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
                 <span className="lx-ripple" style={{ animationDuration: `${p.period ?? 6}s`, animationDelay: `${(p.delay ?? 0) + 0.9}s` }} />
               </>}
               <span className={`dot${p.twinkle ? (p.pulse ? ' lx-twinkle' : ' lx-twinkle-soft') : ''}`}
-                style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', boxShadow: p.active ? '0 0 0 6px rgba(31,79,168,.22)' : undefined, animationDuration: `${((p.period ?? 6) * (p.pulse ? 1 : 1.4)).toFixed(2)}s`, animationDelay: `${p.delay ?? 0}s` }} />
+                style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', boxShadow: p.active && !p.label ? '0 0 0 6px rgba(31,79,168,.22)' : undefined, animationDuration: `${((p.period ?? 6) * (p.pulse ? 1 : 1.4)).toFixed(2)}s`, animationDelay: `${p.delay ?? 0}s` }} />
               {p.label && <span className="label">{p.label}</span>}
               {p.tag && p.active && !popup && <span className="tag">{p.tag}</span>}
             </button>
           );
         })}
       </div>
-      <div className="absolute right-3 bottom-3 flex flex-col rounded-[14px] overflow-hidden border border-line shadow-[0_2px_10px_rgba(16,34,63,0.18)] bg-white">
-        <button type="button" aria-label={t.zoomIn} className={btn} onClick={() => zoomTo(z * 1.6, 0.5, 0.5)}>
+      <div className="lx-zoom absolute right-3 bottom-3 flex flex-col rounded-[14px] overflow-hidden border border-line shadow-[0_2px_10px_rgba(16,34,63,0.18)] bg-white">
+        <button type="button" aria-label={t.zoomIn} className={btn} onClick={() => changeZoom(z * 1.6)}>
           <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
         </button>
-        <button type="button" aria-label={t.zoomOut} className={`${btn} border-t border-line`} onClick={() => zoomTo(z / 1.6, 0.5, 0.5)}>
+        <button type="button" aria-label={t.zoomOut} className={`${btn} border-t border-line`} onClick={() => changeZoom(z / 1.6)}>
           <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
         </button>
         {zoomed && (

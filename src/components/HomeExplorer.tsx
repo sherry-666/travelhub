@@ -11,6 +11,25 @@ import type { Locale } from '@/lib/types';
 
 export type RecentPin = { card: VideoCardData; lng: number; lat: number; placeName: string };
 
+type Props = { d: Dict; lang: Locale; recent: RecentPin[] };
+
+export function HomeExplorer(props: Props) {
+  const [open, setOpen] = useState(false);
+  const { d } = props;
+  return (
+    <>
+      <div className="flex flex-wrap gap-x-3 items-center justify-between">
+        <h2 id="recent-videos-title" className="font-serif text-3xl">{d.home.recentVideos}</h2>
+        <button type="button" aria-expanded={open} className="py-3 text-cobalt text-sm font-semibold hover:underline"
+          onClick={() => setOpen(!open)}>
+          {open ? d.explore.close : d.home.showOnMap}
+        </button>
+      </div>
+      {open && <RecentMap {...props} />}
+    </>
+  );
+}
+
 const DAY = 86400_000;
 
 // Teaser cards: now and then a recent video's card pops up at its dot by itself, newest first, in turn.
@@ -23,7 +42,7 @@ const QUIET_AFTER_TOUCH = 10_000; // after the reader touches the map, wait this
 
 /** Home page big map: videos uploaded in the last 2 months; a click on a dot opens a card at the dot,
  *  and while nobody is using the map, each recent video's card pops up at its dot in turn. */
-export function HomeExplorer({ d, lang, recent }: { d: Dict; lang: Locale; recent: RecentPin[] }) {
+function RecentMap({ d, lang, recent }: Props) {
   const [selected, setSelected] = useState<string | null>(null);
   const now = useNow();
   const labels = agoLabels(d);
