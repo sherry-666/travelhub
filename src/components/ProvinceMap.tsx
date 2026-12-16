@@ -6,10 +6,10 @@ import { InkMap } from './InkMap';
 import { ProvinceIcon } from './ProvinceIcon';
 import { PROVINCE_BORDERS, PROVINCE_SHAPES } from '@/lib/provinceShapes';
 import NAMES from '@/lib/provinceNames.json';
-import type { Dict } from '@/lib/i18n';
+import { href, tr, type Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
 
-type Name = { zh: string; en: string; es?: string; fr?: string; name: string; dx?: number; dy?: number; intro: Record<Locale, string>; specialty: Record<Locale | 'zh', string> };
+type Name = { zh: string; en: string; es?: string; fr?: string; name: string; dx?: number; dy?: number; intro: Record<Locale, string>; place: { en: string; es?: string; fr?: string } };
 const N = NAMES as Record<string, Name>;
 export type ProvinceCities = Record<string, { href: string; name: string }[]>;
 
@@ -34,11 +34,10 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
       <svg viewBox="0 0 600 430" className={styles.provinces} aria-hidden="true">
         <g data-ink-pick="">
           {Object.entries(PROVINCE_SHAPES).map(([id, s]) => {
-            const has = !!cities[id]?.length;
             const on = sel === id;
             return (
-              <path key={id} data-province={id} d={s.d} fill={on ? '#BD402B' : '#1F4FA8'}
-                fillOpacity={on ? 0.38 : hover === id ? 0.20 : has ? 0.08 : 0}
+              <path key={id} data-province={id} data-active={on} d={s.d} fill={on ? '#BD402B' : '#1F4FA8'}
+                fillOpacity={on ? 0.32 : hover === id ? 0.14 : 0}
                 className="cursor-pointer transition-[fill-opacity] duration-150"
                 onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(id)} onPointerLeave={() => setHover(null)}
                 onPointerDown={(e) => { down.current = { x: e.clientX, y: e.clientY }; }}
@@ -51,7 +50,7 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
             );
           })}
         </g>
-        <path d={PROVINCE_BORDERS} fill="none" stroke="#1F4FA8" strokeOpacity="0.75" strokeWidth={0.6 / q}
+        <path d={PROVINCE_BORDERS} fill="none" stroke="#1F4FA8" strokeOpacity="0.48" strokeWidth={0.6 / q}
           strokeDasharray={`${2 / q} ${1.2 / q}`} strokeLinecap="round" pointerEvents="none" />
         <g pointerEvents="none" style={{ fontFamily: 'var(--font-serif)' }}>
           {Object.entries(PROVINCE_SHAPES).map(([id, s]) => {
@@ -62,7 +61,7 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
             const lines = real(n).split(' ');
             const y0 = y - ((lines.length - 1) * lh) / 2 + f * 0.35;
             return (
-              <g key={id} data-selected={sel === id} data-zoomed={z > 1.4}>
+              <g key={id} data-selected={sel === id || hover === id} data-major={s.area > 2700 || ['beijing', 'shanghai', 'guangdong', 'hubei'].includes(id)} data-zoomed={z > 1.4}>
                 {n.dx != null && <line x1={s.lx} y1={s.ly} x2={x} y2={y} stroke="#1F4FA8" strokeWidth={0.5 / q} />}
                 <text x={x} y={y0} textAnchor="middle" fontSize={f} fill={sel === id ? '#982F1E' : '#10223F'}
                   stroke="#F5F8FC" strokeWidth={1.6 / q} paintOrder="stroke" strokeLinejoin="round">
@@ -82,7 +81,7 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
 
   return (
     <>
-      <div className={styles.map}>
+      <div className={`${styles.map} ${styles.provinceMap}`}>
         <InkMap key={reset} points={[]} lang={lang} label={d.lists.provAria} plain overlay={overlay} t={d.home} />
       </div>
       <div className={styles.region}>
@@ -95,11 +94,15 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
         </div>
         <div aria-live="polite" className="flex flex-col gap-3 mt-3">
           <h2 className="sr-only">{real(n)}</h2>
+          <figure className={styles.landscape}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img key={sel} src={`/provinces/${sel}.webp`} alt={tr(n.place, lang)} />
+            <figcaption>
+              <span>{tr(n.place, lang)}</span>
+              <Link href={`${href(lang, '/credits')}#photo-${sel}`} aria-label={d.photos.seeCredits}>©</Link>
+            </figcaption>
+          </figure>
           <p>{n.intro[lang]}</p>
-          <div className="border-l-2 border-[#bd402b] pl-3">
-            <h3 className="text-sm font-bold text-[#a33524] mb-1">{d.explore.specialty} · <span lang="zh" className="font-hanzi">{n.specialty.zh}</span></h3>
-            <p>{n.specialty[lang]}</p>
-          </div>
           {list.length > 0 && (
             <div>
               <h3 className="text-sm font-bold mb-1">{d.home.modeGuides}</h3>

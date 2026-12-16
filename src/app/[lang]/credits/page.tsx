@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import provinces from '@/lib/provinceNames.json';
+import photos from '@/lib/provincePhotos.json';
 import { PhotoCredit } from '@/components/PhotoCredit';
 import { allCityImages, commonsPage, licenceUrl } from '@/lib/cityImages';
 import { getCities, loadData } from '@/lib/data';
@@ -30,6 +32,19 @@ export default async function CreditsPage({ params }: PageProps<'/[lang]/credits
     <main className="max-w-[900px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
       <h1 className="font-serif text-[44px]">{d.photos.creditsTitle}</h1>
       <p className="text-muted -mt-2 max-w-[68ch]">{d.photos.creditsIntro}</p>
+      <section>
+        <h2 className="font-serif text-2xl mb-3">{d.explore.provincePhotos}</h2>
+        <ul className="divide-y divide-line bg-white rounded-[22px]">
+          {Object.entries(photos).map(([id, img]) => (
+            <li key={id} id={`photo-${id}`} className="p-4 flex flex-wrap gap-x-4 scroll-mt-16 target:bg-line-soft">
+              <Link className="font-semibold sm:w-44" href={`${href(lang, '/destinations')}#provinces/${id}`}>
+                {tr(provinces[id as keyof typeof provinces], lang)}
+              </Link>
+              <PhotoCredit img={{ ...img, page: commonsPage(img) }} d={d} className="text-sm text-muted" />
+            </li>
+          ))}
+        </ul>
+      </section>
       <ul className="flex flex-col divide-y divide-line bg-white border border-line rounded-[22px]">
         {getCities().map((c) => {
           const img = imgs.get(c.id);

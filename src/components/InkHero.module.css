@@ -234,3 +234,51 @@
   .story { min-height: calc(15.75cqw + 226px); }
   .region { min-height: 32cqw; }
 }
+
+.landscape {
+  position: relative;
+  aspect-ratio: 1.85;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--color-line-soft);
+}
+.landscape img { width: 100%; height: 100%; object-fit: cover; }
+.landscape a {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  background: #10223fa8;
+  color: white;
+  border-radius: 50%;
+}
+.provinces g[data-zoomed="false"][data-selected="false"][data-major="false"] { display: none; }
+.provinces g[data-selected="false"] text { fill: #48638b; }
+@container (min-width: 740px) {
+  .provinceMap { width: 74%; }
+  .region { width: 29%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .landscape img { animation: reveal .55s ease-out; }
+  .provinces path[data-province][data-active="true"] { animation: breathe 6s ease-in-out infinite; }
+  .map [aria-current="true"] :global(.dot) { animation: halo 5s ease-in-out infinite; }
+  .map :global(.lx-ripple) { display: none; }
+}
+@keyframes reveal { from { opacity: .4; transform: scale(1.025); } }
+@keyframes breathe { 0%, 100% { fill-opacity: .24; } 50% { fill-opacity: .4; } }
+@keyframes halo {
+  0%, 100% { box-shadow: 0 0 0 4px #bd402b38, 0 0 0 7px #bd402b15; }
+  50% { box-shadow: 0 0 0 7px #bd402b2a, 0 0 0 15px #bd402b10; }
+}
+.landscape figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  background: linear-gradient(transparent, #071830cc);
+  padding: 32px 44px 12px 15px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}

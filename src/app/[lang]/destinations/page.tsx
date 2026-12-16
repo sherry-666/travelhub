@@ -58,6 +58,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
       <ExploreMap cities={cities} byProvince={byProvince} lang={lang} d={d} />
+      <TripFinder d={d} lang={lang} cities={cityLinks} clips={getTripClips()} music={getTripMusic()} videos={getTripVideos()} />
       <div id="top" className="flex flex-col gap-10 pt-6 scroll-mt-20">
         <TopDestinations lang={lang} d={d} allHref="#all-destinations" />
         <section id="all-destinations" className="flex flex-col gap-4" aria-labelledby="all-dest-title">
@@ -71,7 +72,6 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
         </section>
         <p className="text-[13px] text-muted pb-16">{d.photos.tilesNote} <Link href={href(lang, '/credits')}>{d.photos.seeCredits}</Link></p>
       </div>
-      <TripFinder d={d} lang={lang} cities={cityLinks} clips={getTripClips()} music={getTripMusic()} videos={getTripVideos()} />
     </main>
   );
 }

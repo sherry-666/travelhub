@@ -8,11 +8,10 @@
    "es": "La antigua capital imperial: la Ciudad Prohibida, el Templo del Cielo y la Gran Muralla a una hora.",
    "fr": "L’ancienne capitale impériale : la Cité interdite, le Temple du Ciel et la Grande Muraille à une heure."
   },
-  "specialty": {
-   "zh": "烤鸭",
-   "en": "Wrap slices of roast duck and crisp skin in a thin pancake with scallions and sweet bean sauce.",
-   "es": "Envuelve el pato asado y su piel crujiente en una tortita fina con cebolleta y salsa dulce de judías.",
-   "fr": "Enroulez le canard laqué et sa peau croustillante dans une fine crêpe avec de la ciboule et de la sauce sucrée aux haricots."
+  "place": {
+   "en": "Great Wall",
+   "es": "Gran Muralla",
+   "fr": "Grande Muraille"
   }
  },
  "tianjin": {
@@ -26,11 +25,8 @@
    "es": "Ciudad portuaria con calles de edificios antiguos de estilo europeo, cuna de la comedia xiangsheng y una noria sobre el río.",
    "fr": "Ville portuaire aux rues bordées d’anciens bâtiments de style européen, berceau du dialogue comique xiangsheng, avec une grande roue sur le fleuve."
   },
-  "specialty": {
-   "zh": "煎饼馃子",
-   "en": "For breakfast, try a mung bean crêpe folded around egg, scallions and a crisp fried dough stick.",
-   "es": "Para desayunar, prueba una crepe de judía mungo con huevo, cebolleta y una tira de masa frita.",
-   "fr": "Au petit déjeuner, goûtez une crêpe de haricots mungo garnie d’œuf, de ciboule et d’un bâtonnet de pâte frite."
+  "place": {
+   "en": "Tianjin Eye"
   }
  },
  "shanghai": {
@@ -40,15 +36,14 @@
   "dx": 24,
   "dy": 1,
   "intro": {
-   "en": "China’s biggest city, where the Bund’s old banks face Pudong’s skyscrapers, and soup dumplings are everywhere.",
-   "es": "La ciudad más grande de China: los viejos bancos del Bund frente a los rascacielos de Pudong, y xiaolongbao por todas partes.",
-   "fr": "La plus grande ville de Chine : les vieilles banques du Bund face aux gratte-ciel de Pudong, et des raviolis à la soupe partout."
+   "en": "From the Bund, look across the Huangpu River to the towers of Pudong as the city lights come on.",
+   "es": "Desde el Bund, mira cómo se iluminan las torres de Pudong al otro lado del río Huangpu.",
+   "fr": "Depuis le Bund, regardez les tours de Pudong s’illuminer sur l’autre rive du Huangpu."
   },
-  "specialty": {
-   "zh": "生煎馒头",
-   "en": "Look for pan-fried pork buns with golden bottoms and hot broth inside. Take a small bite first.",
-   "es": "Busca panecillos de cerdo dorados en la sartén. Da un mordisco pequeño para probar el caldo caliente.",
-   "fr": "Goûtez les brioches au porc dorées à la poêle. Croquez doucement pour laisser sortir le bouillon chaud."
+  "place": {
+   "en": "The Bund",
+   "es": "El Bund",
+   "fr": "Le Bund"
   }
  },
  "chongqing": {
@@ -56,15 +51,12 @@
   "en": "Chongqing",
   "name": "Double\nCelebration",
   "intro": {
-   "en": "A mountain megacity where two rivers meet, with trains running through buildings, glittering night views and fiery hotpot.",
-   "es": "Megaciudad de montaña donde se unen dos ríos, con trenes que atraviesan edificios, vistas nocturnas deslumbrantes y hotpot picante.",
-   "fr": "Mégapole de montagne au confluent de deux fleuves : trains qui traversent les immeubles, vues nocturnes scintillantes et fondue pimentée."
+   "en": "Climb the hillside lanes above the Jialing River for a view of Hongya Cave’s stacked wooden facades at dusk.",
+   "es": "Sube por las calles sobre el río Jialing para ver las fachadas de madera de Hongyadong al anochecer.",
+   "fr": "Grimpez dans les ruelles au-dessus du Jialing pour admirer les façades en bois de Hongyadong au crépuscule."
   },
-  "specialty": {
-   "zh": "小面",
-   "en": "Start the day with wheat noodles tossed in chili oil, garlic and tingling Sichuan pepper.",
-   "es": "Empieza el día con fideos de trigo, aceite de chile, ajo y pimienta de Sichuan.",
-   "fr": "Commencez la journée par des nouilles de blé à l’huile pimentée, à l’ail et au poivre du Sichuan."
+  "place": {
+   "en": "Hongyadong"
   }
  },
  "hebei": {
@@ -76,11 +68,8 @@
    "es": "Rodea Pekín, con los tramos más salvajes de la Gran Muralla y Shanhaiguan, donde la Muralla llega al mar.",
    "fr": "Entoure Pékin, avec les tronçons les plus sauvages de la Grande Muraille et Shanhaiguan, où la Muraille rejoint la mer."
   },
-  "specialty": {
-   "zh": "驴肉火烧",
-   "en": "In Baoding, try finely chopped donkey meat tucked into a flaky, oven-baked flatbread.",
-   "es": "En Baoding, prueba el pan plano y hojaldrado al horno relleno de carne de burro picada.",
-   "fr": "À Baoding, goûtez le pain plat feuilleté cuit au four et garni de viande d’âne hachée."
+  "place": {
+   "en": "Chengde"
   }
  },
  "shanxi": {
@@ -88,15 +77,12 @@
   "en": "Shanxi",
   "name": "Mountwest",
   "intro": {
-   "en": "Merchant towns like Pingyao, the Yungang Grottoes, and noodles in every shape.",
-   "es": "Pueblos de mercaderes como Pingyao, las grutas de Yungang y fideos de todas las formas.",
-   "fr": "Des villes marchandes comme Pingyao, les grottes de Yungang et des nouilles de toutes les formes."
+   "en": "Walk the ramparts of Pingyao above a sea of grey tiled roofs, then explore the Buddhist carvings of Yungang.",
+   "es": "Recorre las murallas de Pingyao sobre un mar de tejados grises y descubre las esculturas budistas de Yungang.",
+   "fr": "Parcourez les remparts de Pingyao au-dessus des toits gris, puis découvrez les sculptures bouddhiques de Yungang."
   },
-  "specialty": {
-   "zh": "刀削面",
-   "en": "Watch cooks shave ribbons of dough straight into boiling water. Add a splash of aged local vinegar.",
-   "es": "Mira cómo cortan la masa en cintas sobre el agua hirviendo. Añade un poco de vinagre añejo local.",
-   "fr": "Observez les cuisiniers tailler la pâte en rubans au-dessus de l’eau bouillante. Ajoutez un trait de vinaigre local vieilli."
+  "place": {
+   "en": "Pingyao"
   }
  },
  "inner-mongolia": {
@@ -110,11 +96,8 @@
    "es": "Praderas, yurtas, caballos y desierto junto a la frontera con Mongolia.",
    "fr": "Prairies, yourtes, chevaux et désert le long de la frontière mongole."
   },
-  "specialty": {
-   "zh": "手把肉",
-   "en": "Try bone-in mutton simmered in salted water, then sliced at the table.",
-   "es": "Prueba el cordero con hueso cocido en agua con sal y cortado en la mesa.",
-   "fr": "Goûtez le mouton cuit sur l’os dans de l’eau salée et découpé à table."
+  "place": {
+   "en": "Hulunbuir"
   }
  },
  "liaoning": {
@@ -126,11 +109,8 @@
    "es": "El palacio Qing de Shenyang y Dalian junto al mar, la puerta del noreste.",
    "fr": "Le palais Qing de Shenyang et Dalian au bord de la mer, porte d’entrée du Nord-Est."
   },
-  "specialty": {
-   "zh": "老边饺子",
-   "en": "In Shenyang, try Laobian dumplings, known for their savory filling of braised meat.",
-   "es": "En Shenyang, prueba los raviolis Laobian, famosos por su relleno de carne guisada.",
-   "fr": "À Shenyang, goûtez les raviolis Laobian, réputés pour leur farce de viande braisée."
+  "place": {
+   "en": "Dalian"
   }
  },
  "jilin": {
@@ -138,15 +118,14 @@
   "en": "Jilin",
   "name": "Lucky Forest",
   "intro": {
-   "en": "Changbai Mountain’s crater lake, frost-covered trees along the Songhua River, and Korean food in Yanbian.",
-   "es": "El lago del cráter del monte Changbai, árboles escarchados junto al río Songhua y comida coreana en Yanbian.",
-   "fr": "Le lac de cratère du mont Changbai, les arbres givrés le long de la Songhua et la cuisine coréenne de Yanbian."
+   "en": "A deep blue crater lake crowns the Changbai Mountains. In winter, frost turns the trees along the Songhua River white.",
+   "es": "Un lago azul corona los montes Changbai. En invierno, la escarcha blanquea los árboles junto al río Songhua.",
+   "fr": "Un lac de cratère bleu couronne les monts Changbai. En hiver, le givre blanchit les arbres au bord de la Songhua."
   },
-  "specialty": {
-   "zh": "延吉冷面",
-   "en": "In Yanji, cool off with chewy buckwheat noodles in a chilled, sweet and tangy broth.",
-   "es": "En Yanji, refréscate con fideos de trigo sarraceno en caldo frío agridulce.",
-   "fr": "À Yanji, rafraîchissez-vous avec des nouilles de sarrasin dans un bouillon froid aigre-doux."
+  "place": {
+   "en": "Heaven Lake",
+   "es": "Lago del Cielo",
+   "fr": "Lac du Ciel"
   }
  },
  "heilongjiang": {
@@ -158,11 +137,8 @@
    "es": "El extremo norte de China: el festival de hielo de Harbin, calles de estilo ruso e inviernos largos.",
    "fr": "Le Grand Nord chinois : le festival de glace de Harbin, des rues de style russe et de longs hivers."
   },
-  "specialty": {
-   "zh": "锅包肉",
-   "en": "Harbin’s sweet-and-sour pork comes in thin, crispy slices with a light vinegar glaze.",
-   "es": "El cerdo agridulce de Harbin se sirve en lonchas finas y crujientes con un ligero glaseado de vinagre.",
-   "fr": "À Harbin, le porc aigre-doux se déguste en fines tranches croustillantes glacées au vinaigre."
+  "place": {
+   "en": "Harbin"
   }
  },
  "jiangsu": {
@@ -174,11 +150,8 @@
    "es": "Los jardines clásicos y pueblos de agua de Suzhou, y las murallas de la antigua capital, Nankín.",
    "fr": "Les jardins classiques et villages d’eau de Suzhou, et les remparts de l’ancienne capitale, Nankin."
   },
-  "specialty": {
-   "zh": "盐水鸭",
-   "en": "Try Nanjing’s saltwater duck, gently poached with spices and served cool in slices.",
-   "es": "Prueba el pato de Nankín, cocido a fuego lento en agua salada con especias y servido frío en rodajas.",
-   "fr": "Goûtez le canard de Nankin, poché aux épices dans de l’eau salée et servi froid en tranches."
+  "place": {
+   "en": "Zhouzhuang"
   }
  },
  "zhejiang": {
@@ -190,11 +163,10 @@
    "es": "El Lago del Oeste de Hangzhou, las colinas de té Longjing y pueblos de canales como Wuzhen.",
    "fr": "Le lac de l’Ouest à Hangzhou, les collines de thé Longjing et des villages de canaux comme Wuzhen."
   },
-  "specialty": {
-   "zh": "龙井虾仁",
-   "en": "In Hangzhou, taste the subtle fragrance of Longjing green tea in stir-fried river shrimp.",
-   "es": "En Hangzhou, saborea el aroma del té verde Longjing en las gambas de río salteadas.",
-   "fr": "À Hangzhou, retrouvez le parfum du thé vert Longjing dans les crevettes de rivière sautées."
+  "place": {
+   "en": "West Lake",
+   "es": "Lago del Oeste",
+   "fr": "Lac de l’Ouest"
   }
  },
  "anhui": {
@@ -206,11 +178,8 @@
    "es": "Los picos de granito de Huangshan entre las nubes y el pueblo de muros blancos de Hongcun.",
    "fr": "Les pics de granit du Huangshan dans les nuages et le village aux murs blancs de Hongcun."
   },
-  "specialty": {
-   "zh": "毛豆腐",
-   "en": "Look for Huizhou’s fermented tofu, with a delicate white fuzz that crisps up in the pan.",
-   "es": "Busca el tofu fermentado de Huizhou, cuya fina pelusa blanca queda crujiente al freírse.",
-   "fr": "Goûtez le tofu fermenté de Huizhou, dont le fin duvet blanc devient croustillant à la poêle."
+  "place": {
+   "en": "Huangshan"
   }
  },
  "fujian": {
@@ -218,15 +187,14 @@
   "en": "Fujian",
   "name": "Fortune\nFounded",
   "intro": {
-   "en": "Round earthen tulou houses, the island lanes of Xiamen, and Wuyi oolong tea.",
-   "es": "Las casas redondas de tierra tulou, los callejones de la isla de Xiamen y el té oolong de Wuyi.",
-   "fr": "Les maisons rondes en terre tulou, les ruelles insulaires de Xiamen et le thé oolong de Wuyi."
+   "en": "Round earthen tulou rise among wooded hills inland, while the lanes of Gulangyu wind down to the sea.",
+   "es": "Los tulou circulares de tierra se alzan entre colinas boscosas. En Gulangyu, las callejuelas bajan hasta el mar.",
+   "fr": "Dans les collines boisées se dressent les tulou circulaires en terre. À Gulangyu, les ruelles descendent vers la mer."
   },
-  "specialty": {
-   "zh": "沙茶面",
-   "en": "In Xiamen, pick your own toppings for noodles in a rich broth of peanuts, dried shrimp and spices.",
-   "es": "En Xiamen, elige los ingredientes de tus fideos en caldo de cacahuete, gamba seca y especias.",
-   "fr": "À Xiamen, choisissez la garniture de vos nouilles dans un bouillon aux cacahuètes, aux crevettes séchées et aux épices."
+  "place": {
+   "en": "Fujian Tulou",
+   "es": "Tulou de Fujian",
+   "fr": "Tulou du Fujian"
   }
  },
  "jiangxi": {
@@ -238,11 +206,10 @@
    "es": "Visita los talleres de porcelana azul y blanca de Jingdezhen y las cumbres brumosas del monte Lu.",
    "fr": "Visitez les ateliers de porcelaine bleue et blanche de Jingdezhen et les sommets brumeux du mont Lu."
   },
-  "specialty": {
-   "zh": "南昌拌粉",
-   "en": "Pair Nanchang’s spicy rice noodles with a small clay pot of slow-cooked soup.",
-   "es": "Acompaña los fideos de arroz picantes de Nanchang con sopa cocida a fuego lento en una vasija de barro.",
-   "fr": "Accompagnez les nouilles de riz épicées de Nanchang d’une soupe mijotée en pot de terre."
+  "place": {
+   "en": "Mount Lu",
+   "es": "Monte Lu",
+   "fr": "Mont Lu"
   }
  },
  "shandong": {
@@ -250,15 +217,14 @@
   "en": "Shandong",
   "name": "Mounteast",
   "intro": {
-   "en": "Qufu, the hometown of Confucius, sacred Mount Tai, and Qingdao’s beer and beaches.",
-   "es": "Qufu, la ciudad natal de Confucio, el sagrado monte Tai y la cerveza y las playas de Qingdao.",
-   "fr": "Qufu, ville natale de Confucius, le mont sacré Tai, et la bière et les plages de Qingdao."
+   "en": "Follow the stone steps up Mount Tai, visit Confucius’s hometown of Qufu or walk the coast of Qingdao.",
+   "es": "Sube los peldaños del monte Tai, visita Qufu, cuna de Confucio, o pasea por la costa de Qingdao.",
+   "fr": "Gravissez les marches du mont Tai, visitez Qufu, ville natale de Confucius, ou longez la côte de Qingdao."
   },
-  "specialty": {
-   "zh": "鲅鱼水饺",
-   "en": "On the Jiaodong coast, try boiled dumplings filled with Spanish mackerel and garlic chives.",
-   "es": "En la costa de Jiaodong, prueba los raviolis hervidos de caballa y cebollino chino.",
-   "fr": "Sur la côte du Jiaodong, goûtez les raviolis pochés au maquereau espagnol et à la ciboule de Chine."
+  "place": {
+   "en": "Mount Tai",
+   "es": "Monte Tai",
+   "fr": "Mont Tai"
   }
  },
  "henan": {
@@ -270,11 +236,10 @@
    "es": "Cuna de la civilización china: el templo Shaolin, las grutas de Longmen y los mercados nocturnos de Kaifeng.",
    "fr": "Berceau de la civilisation chinoise : le temple Shaolin, les grottes de Longmen et les marchés de nuit de Kaifeng."
   },
-  "specialty": {
-   "zh": "烩面",
-   "en": "In Zhengzhou, order broad hand-pulled noodles in a milky lamb broth with fresh cilantro.",
-   "es": "En Zhengzhou, pide fideos anchos estirados a mano en caldo de cordero con cilantro fresco.",
-   "fr": "À Zhengzhou, commandez de larges nouilles étirées à la main dans un bouillon d’agneau à la coriandre fraîche."
+  "place": {
+   "en": "Longmen Grottoes",
+   "es": "Grutas de Longmen",
+   "fr": "Grottes de Longmen"
   }
  },
  "hubei": {
@@ -286,11 +251,8 @@
    "es": "Wuhan a orillas del Yangtsé, las Tres Gargantas y las montañas taoístas de Wudang.",
    "fr": "Wuhan sur le Yangtsé, les Trois Gorges et les montagnes taoïstes de Wudang."
   },
-  "specialty": {
-   "zh": "热干面",
-   "en": "Join the breakfast crowd in Wuhan for springy noodles tossed in sesame paste and pickled vegetables.",
-   "es": "Desayuna en Wuhan unos fideos con pasta de sésamo y verduras encurtidas.",
-   "fr": "À Wuhan, prenez au petit déjeuner des nouilles à la pâte de sésame et aux légumes marinés."
+  "place": {
+   "en": "Wudang"
   }
  },
  "hunan": {
@@ -298,15 +260,12 @@
   "en": "Hunan",
   "name": "Lakesouth",
   "intro": {
-   "en": "Zhangjiajie’s stone pillars, Fenghuang’s riverside stilt houses, and very spicy food.",
-   "es": "Los pilares de piedra de Zhangjiajie, las casas sobre pilotes de Fenghuang y comida muy picante.",
-   "fr": "Les piliers de pierre de Zhangjiajie, les maisons sur pilotis de Fenghuang et une cuisine très épicée."
+   "en": "Mist winds among the sandstone pillars of Zhangjiajie. In Fenghuang, wooden stilt houses line the river.",
+   "es": "La niebla envuelve las torres de arenisca de Zhangjiajie. En Fenghuang, las casas sobre pilotes bordean el río.",
+   "fr": "La brume serpente entre les piliers de grès de Zhangjiajie. À Fenghuang, les maisons sur pilotis bordent la rivière."
   },
-  "specialty": {
-   "zh": "剁椒鱼头",
-   "en": "Share a steamed fish head piled high with chopped, salted red chilies. Dip noodles in the juices.",
-   "es": "Comparte una cabeza de pescado al vapor cubierta de chiles rojos picados en sal. Moja los fideos en la salsa.",
-   "fr": "Partagez une tête de poisson cuite à la vapeur et couverte de piments rouges hachés et salés. Trempez les nouilles dans le jus."
+  "place": {
+   "en": "Zhangjiajie"
   }
  },
  "guangdong": {
@@ -314,15 +273,12 @@
   "en": "Guangdong",
   "name": "Broadeast",
   "intro": {
-   "en": "Dim sum and Cantonese food in Guangzhou, and tech-city Shenzhen next to Hong Kong.",
-   "es": "Dim sum y cocina cantonesa en Cantón, y Shenzhen, la ciudad tecnológica junto a Hong Kong.",
-   "fr": "Dim sum et cuisine cantonaise à Canton, et Shenzhen, la ville tech voisine de Hong Kong."
+   "en": "Watch the lights of Canton Tower ripple across the Pearl River, then follow the coast to Shenzhen’s bays.",
+   "es": "Mira el reflejo de la Torre de Cantón en el río de las Perlas y sigue la costa hasta las bahías de Shenzhen.",
+   "fr": "Admirez les reflets de la tour de Canton sur la rivière des Perles, puis suivez la côte jusqu’aux baies de Shenzhen."
   },
-  "specialty": {
-   "zh": "肠粉",
-   "en": "At morning tea in Guangzhou, try silky steamed rice rolls with shrimp and a drizzle of soy sauce.",
-   "es": "Con el té matinal en Cantón, prueba los rollitos de arroz al vapor con gambas y salsa de soja.",
-   "fr": "À Canton, accompagnez le thé du matin de rouleaux de riz vapeur aux crevettes et d’un filet de sauce soja."
+  "place": {
+   "en": "Guangzhou"
   }
  },
  "guangxi": {
@@ -334,11 +290,10 @@
    "es": "Las colinas kársticas de Guilin y Yangshuo junto al río Li, y las terrazas de arroz de Longji.",
    "fr": "Les collines karstiques de Guilin et Yangshuo le long de la rivière Li, et les rizières en terrasses de Longji."
   },
-  "specialty": {
-   "zh": "螺蛳粉",
-   "en": "Liuzhou’s rice noodles get their distinctive aroma from sour bamboo shoots in a spicy river snail broth.",
-   "es": "Los fideos de arroz de Liuzhou deben su aroma a los brotes de bambú fermentados en caldo picante de caracoles de río.",
-   "fr": "Les nouilles de riz de Liuzhou doivent leur parfum aux pousses de bambou fermentées dans un bouillon pimenté aux escargots de rivière."
+  "place": {
+   "en": "Li River",
+   "es": "Río Li",
+   "fr": "Rivière Li"
   }
  },
  "hainan": {
@@ -346,15 +301,12 @@
   "en": "Hainan",
   "name": "Seasouth",
   "intro": {
-   "en": "China’s tropical island, with Sanya’s beaches, coconut palms and seafood.",
-   "es": "La isla tropical de China: playas de Sanya, cocoteros y marisco.",
-   "fr": "L’île tropicale de la Chine : les plages de Sanya, les cocotiers et les fruits de mer."
+   "en": "Palm trees trace the curve of Sanya’s sandy bays. Inland, forest trails lead into the rainforest of Wuzhi Mountain.",
+   "es": "Las palmeras siguen la curva de las bahías de Sanya. Tierra adentro, los senderos se adentran en la selva del monte Wuzhi.",
+   "fr": "Les palmiers dessinent les courbes des baies de Sanya. À l’intérieur des terres, les sentiers traversent la forêt tropicale du mont Wuzhi."
   },
-  "specialty": {
-   "zh": "文昌鸡",
-   "en": "Try Wenchang chicken with rice cooked in chicken broth and a dip of lime and garlic.",
-   "es": "Prueba el pollo de Wenchang con arroz cocido en caldo de pollo y salsa de lima y ajo.",
-   "fr": "Goûtez le poulet de Wenchang avec du riz cuit dans son bouillon et une sauce au citron vert et à l’ail."
+  "place": {
+   "en": "Sanya"
   }
  },
  "sichuan": {
@@ -362,15 +314,12 @@
   "en": "Sichuan",
   "name": "Four Rivers",
   "intro": {
-   "en": "Chengdu’s pandas, numbing spicy food, and the road to Jiuzhaigou’s lakes.",
-   "es": "Los pandas de Chengdu, la comida picante que adormece y el camino a los lagos de Jiuzhaigou.",
-   "fr": "Les pandas de Chengdu, une cuisine épicée qui engourdit et la route des lacs de Jiuzhaigou."
+   "en": "Beyond Chengdu’s panda reserves, the forested valleys of Jiuzhaigou hold turquoise lakes and terraced waterfalls.",
+   "es": "Más allá de las reservas de pandas de Chengdu, los valles boscosos de Jiuzhaigou esconden lagos turquesa y cascadas escalonadas.",
+   "fr": "Au-delà des réserves de pandas de Chengdu, les vallées boisées de Jiuzhaigou abritent des lacs turquoise et des cascades en gradins."
   },
-  "specialty": {
-   "zh": "担担面",
-   "en": "Stir the minced pork, preserved mustard greens and chili oil up from the bottom of a bowl of dan dan noodles.",
-   "es": "Mezcla los fideos dan dan con la carne de cerdo picada, las hojas de mostaza encurtidas y el aceite de chile del fondo.",
-   "fr": "Mélangez les nouilles dan dan avec le porc haché, les feuilles de moutarde marinées et l’huile pimentée au fond du bol."
+  "place": {
+   "en": "Jiuzhaigou"
   }
  },
  "guizhou": {
@@ -382,11 +331,8 @@
    "es": "La cascada de Huangguoshu, aldeas miao y dong y valles kársticos.",
    "fr": "La cascade de Huangguoshu, des villages miao et dong, et des vallées karstiques."
   },
-  "specialty": {
-   "zh": "酸汤鱼",
-   "en": "In Kaili, share a pot of fish simmered in a tangy broth of fermented tomatoes and chilies.",
-   "es": "En Kaili, comparte una olla de pescado en caldo ácido de tomates fermentados y chiles.",
-   "fr": "À Kaili, partagez une marmite de poisson mijoté dans un bouillon acidulé de tomates fermentées et de piments."
+  "place": {
+   "en": "Huangguoshu"
   }
  },
  "yunnan": {
@@ -394,15 +340,12 @@
   "en": "Yunnan",
   "name": "Cloudsouth",
   "intro": {
-   "en": "Dali, Lijiang and Shangri-La, many ethnic cultures, flowers and Pu’er tea.",
-   "es": "Dali, Lijiang y Shangri-La, muchas culturas étnicas, flores y té Pu’er.",
-   "fr": "Dali, Lijiang et Shangri-La, de nombreuses cultures, des fleurs et le thé Pu’er."
+   "en": "Follow the canals through Lijiang’s old town, then head to Dali for views across Erhai Lake to the Cangshan range.",
+   "es": "Sigue los canales del casco antiguo de Lijiang y viaja a Dali para ver las montañas Cangshan desde el lago Erhai.",
+   "fr": "Longez les canaux de la vieille ville de Lijiang, puis rejoignez Dali pour admirer les monts Cangshan depuis le lac Erhai."
   },
-  "specialty": {
-   "zh": "过桥米线",
-   "en": "In Mengzi, watch thin slices of meat cook in piping hot broth before the rice noodles go in.",
-   "es": "En Mengzi, observa cómo se cuecen finas láminas de carne en el caldo muy caliente antes de añadir los fideos de arroz.",
-   "fr": "À Mengzi, regardez les fines tranches de viande cuire dans le bouillon brûlant avant l’ajout des nouilles de riz."
+  "place": {
+   "en": "Lijiang"
   }
  },
  "tibet": {
@@ -416,11 +359,10 @@
    "es": "El palacio de Potala en Lhasa, monasterios y la carretera de altura hacia el Everest.",
    "fr": "Le palais du Potala à Lhassa, des monastères et la route d’altitude vers l’Everest."
   },
-  "specialty": {
-   "zh": "糌粑",
-   "en": "Try tsampa, roasted barley flour kneaded with butter tea into small bites.",
-   "es": "Prueba la tsampa, harina de cebada tostada amasada con té de mantequilla en pequeños bocados.",
-   "fr": "Goûtez la tsampa, de la farine d’orge grillée pétrie avec du thé au beurre en petites bouchées."
+  "place": {
+   "en": "Potala Palace",
+   "es": "Palacio de Potala",
+   "fr": "Palais du Potala"
   }
  },
  "shaanxi": {
@@ -428,15 +370,14 @@
   "en": "Shaanxi",
   "name": "Gorgewest",
   "intro": {
-   "en": "Xi’an, where the Silk Road began: the Terracotta Warriors, the city wall and Muslim Quarter food.",
-   "es": "Xi’an, donde empezaba la Ruta de la Seda: los Guerreros de Terracota, la muralla y la comida del barrio musulmán.",
-   "fr": "Xi’an, point de départ de la Route de la soie : les guerriers de terre cuite, les remparts et la cuisine du quartier musulman."
+   "en": "East of Xi’an’s city walls and the Terracotta Warriors, granite peaks rise above the steep paths of Mount Hua.",
+   "es": "Al este de las murallas de Xi’an y los guerreros de terracota, las cumbres de granito dominan los senderos del monte Hua.",
+   "fr": "À l’est des remparts de Xi’an et des guerriers de terre cuite, les pics de granit dominent les sentiers du mont Hua."
   },
-  "specialty": {
-   "zh": "肉夹馍",
-   "en": "In Xi’an, watch slow-braised pork get chopped and tucked into a freshly baked flatbread.",
-   "es": "En Xi’an, observa cómo pican el cerdo guisado a fuego lento y lo meten en un pan recién hecho.",
-   "fr": "À Xi’an, regardez les cuisiniers hacher du porc longuement braisé et en garnir un pain plat tout chaud."
+  "place": {
+   "en": "Mount Hua",
+   "es": "Monte Hua",
+   "fr": "Mont Hua"
   }
  },
  "gansu": {
@@ -448,11 +389,8 @@
    "es": "El desierto de la Ruta de la Seda: las cuevas de Mogao en Dunhuang, dunas que cantan y las montañas arcoíris de Zhangye.",
    "fr": "Le désert de la Route de la soie : les grottes de Mogao à Dunhuang, les dunes chantantes et les montagnes arc-en-ciel de Zhangye."
   },
-  "specialty": {
-   "zh": "兰州牛肉面",
-   "en": "In Lanzhou, choose the width of your hand-pulled noodles, served in clear beef broth with white radish.",
-   "es": "En Lanzhou, elige el grosor de los fideos estirados a mano en caldo claro de ternera con rábano blanco.",
-   "fr": "À Lanzhou, choisissez la largeur de vos nouilles étirées à la main dans un bouillon de bœuf clair au radis blanc."
+  "place": {
+   "en": "Zhangye"
   }
  },
  "qinghai": {
@@ -464,11 +402,10 @@
    "es": "El lago Qinghai, praderas de altura y el monasterio tibetano de Ta’er.",
    "fr": "Le lac Qinghai, les prairies d’altitude et le monastère tibétain de Ta’er."
   },
-  "specialty": {
-   "zh": "青海酸奶",
-   "en": "In Xining, look for thick, tart yogurt in small bowls, served with sugar on the side.",
-   "es": "En Xining, busca el yogur espeso y ácido servido en cuencos pequeños con azúcar aparte.",
-   "fr": "À Xining, cherchez les petits bols de yaourt épais et acidulé, servis avec du sucre à part."
+  "place": {
+   "en": "Qinghai Lake",
+   "es": "Lago Qinghai",
+   "fr": "Lac Qinghai"
   }
  },
  "ningxia": {
@@ -476,15 +413,12 @@
   "en": "Ningxia",
   "name": "Peaceful\nSummer",
   "intro": {
-   "en": "Where the Yellow River meets the desert at Shapotou, the Western Xia tombs, and wine country.",
-   "es": "Donde el río Amarillo se encuentra con el desierto en Shapotou, las tumbas Xia Occidental y tierra de vinos.",
-   "fr": "Là où le fleuve Jaune rencontre le désert à Shapotou, les tombeaux des Xia de l’Ouest et un pays de vignobles."
+   "en": "At Shapotou, dunes drop down to a bend in the Yellow River. Near Yinchuan, the Western Xia tombs stand below the Helan Mountains.",
+   "es": "En Shapotou, las dunas descienden hasta un meandro del río Amarillo. Cerca de Yinchuan, las tumbas de Xia Occidental se alzan al pie de los montes Helan.",
+   "fr": "À Shapotou, les dunes plongent vers un méandre du fleuve Jaune. Près de Yinchuan, les tombeaux des Xia occidentaux se dressent au pied des monts Helan."
   },
-  "specialty": {
-   "zh": "手抓羊肉",
-   "en": "Try tender Yanchi lamb served on the bone with a vinegar and garlic dip.",
-   "es": "Prueba el tierno cordero de Yanchi servido con hueso y una salsa de vinagre y ajo.",
-   "fr": "Goûtez l’agneau tendre de Yanchi servi sur l’os avec une sauce au vinaigre et à l’ail."
+  "place": {
+   "en": "Shapotou"
   }
  },
  "xinjiang": {
@@ -492,15 +426,14 @@
   "en": "Xinjiang",
   "name": "New Frontier",
   "intro": {
-   "en": "Kashgar’s old town, the lakes of the Tianshan mountains, Turpan’s grapes and Uyghur food.",
-   "es": "El casco antiguo de Kashgar, los lagos de los montes Tianshan, las uvas de Turpan y la comida uigur.",
-   "fr": "La vieille ville de Kachgar, les lacs des monts Tianshan, les raisins de Tourfan et la cuisine ouïghoure."
+   "en": "From the forested shores of Kanas Lake to the desert around Turpan, the scenery changes with every mountain range.",
+   "es": "Desde las orillas boscosas del lago Kanas hasta el desierto de Turfán, el paisaje cambia con cada cordillera.",
+   "fr": "Des rives boisées du lac Kanas au désert de Turpan, le paysage change à chaque chaîne de montagnes."
   },
-  "specialty": {
-   "zh": "烤包子",
-   "en": "In Kashgar, look for samsa, golden pastries filled with diced lamb and onion, baked in a clay oven.",
-   "es": "En Kashgar, busca las samsas, empanadas doradas de cordero y cebolla cocidas en horno de barro.",
-   "fr": "À Kachgar, goûtez les samsas, des chaussons dorés à l’agneau et à l’oignon cuits au four en terre."
+  "place": {
+   "en": "Kanas Lake",
+   "es": "Lago Kanas",
+   "fr": "Lac Kanas"
   }
  },
  "taiwan": {
@@ -516,11 +449,10 @@
    "es": "Taipei 101, mercados nocturnos, la garganta de Taroko y el lago Sol y Luna.",
    "fr": "Taipei 101, les marchés de nuit, les gorges de Taroko et le lac du Soleil et de la Lune."
   },
-  "specialty": {
-   "zh": "蚵仔煎",
-   "en": "At a night market, try an oyster omelet with leafy greens and a sweet, tangy sauce.",
-   "es": "En un mercado nocturno, prueba la tortilla de ostras con verduras y una salsa agridulce.",
-   "fr": "Au marché de nuit, goûtez une omelette aux huîtres et aux légumes verts nappée de sauce aigre-douce."
+  "place": {
+   "en": "Sun Moon Lake",
+   "es": "Lago del Sol y la Luna",
+   "fr": "Lac du Soleil et de la Lune"
   }
  },
  "hong-kong": {
@@ -532,15 +464,14 @@
   "es": "Hong Kong",
   "fr": "Hong Kong",
   "intro": {
-   "en": "The harbour skyline, the Star Ferry, dim sum and mountain trails.",
-   "es": "El skyline del puerto, el Star Ferry, el dim sum y senderos de montaña.",
-   "fr": "La skyline du port, le Star Ferry, les dim sum et les sentiers de montagne."
+   "en": "Cross Victoria Harbour on the Star Ferry or climb the trails above the skyline for views of the outlying islands.",
+   "es": "Cruza el puerto Victoria en el Star Ferry o sube por los senderos sobre la ciudad para ver las islas cercanas.",
+   "fr": "Traversez le port Victoria à bord du Star Ferry ou suivez les sentiers au-dessus de la ville pour voir les îles voisines."
   },
-  "specialty": {
-   "zh": "菠萝油",
-   "en": "Order a warm pineapple bun with cold butter. Its name comes from the cracked sugar crust.",
-   "es": "Pide un bollo de piña caliente con mantequilla fría. Su nombre viene de la corteza de azúcar agrietada.",
-   "fr": "Commandez une brioche ananas chaude au beurre froid. Son nom vient de sa croûte de sucre craquelée."
+  "place": {
+   "en": "Victoria Harbour",
+   "es": "Puerto Victoria",
+   "fr": "Port Victoria"
   }
  },
  "macau": {
@@ -552,15 +483,14 @@
   "es": "Macao",
   "fr": "Macao",
   "intro": {
-   "en": "Portuguese-era squares and churches, egg tarts and casinos.",
-   "es": "Plazas e iglesias de la época portuguesa, pastéis de nata y casinos.",
-   "fr": "Places et églises de l’époque portugaise, pastéis de nata et casinos."
+   "en": "Walk from the wave-patterned paving of Senado Square to the stone steps beneath the ruins of St Paul’s.",
+   "es": "Camina desde el pavimento ondulado de la plaza del Senado hasta la escalinata de las ruinas de San Pablo.",
+   "fr": "Du pavage ondulé de la place du Sénat, rejoignez le grand escalier au pied des ruines de Saint-Paul."
   },
-  "specialty": {
-   "zh": "猪扒包",
-   "en": "In Taipa, try a crisp bread roll filled with a freshly fried pork chop.",
-   "es": "En Taipa, prueba un panecillo crujiente relleno de una chuleta de cerdo recién frita.",
-   "fr": "À Taipa, goûtez un petit pain croustillant garni d’une côte de porc tout juste poêlée."
+  "place": {
+   "en": "Ruins of St Paul’s",
+   "es": "Ruinas de San Pablo",
+   "fr": "Ruines de Saint-Paul"
   }
  }
 }

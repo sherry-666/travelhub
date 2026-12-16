@@ -75,7 +75,7 @@ const en = {
     filterLang: 'Video language', filterCity: 'City',
   },
   explore: {
-    specialty: 'Local specialty', tabCities: 'Featured cities',
+    provincePhotos: 'Province photos · Resized and cropped for display', tabCities: 'Featured cities',
     tabProvinces: 'Explore provinces', close: 'Close',
     findTitle: 'Find my trip', findSub: 'Tell us when you’re going, then pick between two kinds of trip {n} times. Slide toward the one you prefer, or leave it in the middle if you like both. We’ll match you with the places in China that fit you best.',
     start: 'Start', back: 'Back', next: 'Next', seeMatches: 'See my matches', again: 'Start over',
@@ -158,7 +158,7 @@ const es: Dict = {
     filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
   },
   explore: {
-    specialty: 'Especialidad local', tabCities: 'Ciudades destacadas',
+    provincePhotos: 'Fotos de las provincias · Redimensionadas y recortadas', tabCities: 'Ciudades destacadas',
     tabProvinces: 'Explorar provincias', close: 'Cerrar',
     findTitle: 'Encontrar mi viaje', findSub: 'Dinos cuándo vas y elige entre dos tipos de viaje {n} veces. Desliza hacia el que prefieras, o déjalo en el centro si te gustan los dos. Te diremos qué lugares de China encajan mejor contigo.',
     start: 'Empezar', back: 'Atrás', next: 'Siguiente', seeMatches: 'Ver mis resultados', again: 'Empezar de nuevo',
@@ -240,7 +240,7 @@ const fr: Dict = {
     filterLang: 'Langue de la vidéo', filterCity: 'Ville',
   },
   explore: {
-    specialty: 'Spécialité locale', tabCities: 'Villes à découvrir',
+    provincePhotos: 'Photos des provinces · Redimensionnées et recadrées', tabCities: 'Villes à découvrir',
     tabProvinces: 'Explorer les provinces', close: 'Fermer',
     findTitle: 'Trouver mon voyage', findSub: 'Dites-nous quand vous partez, puis choisissez entre deux types de voyage {n} fois. Glissez vers celui que vous préférez, ou laissez au milieu si vous aimez les deux. Nous vous dirons quels endroits de Chine vous correspondent le mieux.',
     start: 'Commencer', back: 'Retour', next: 'Suivant', seeMatches: 'Voir mes résultats', again: 'Recommencer',
