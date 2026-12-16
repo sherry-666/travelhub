@@ -14,7 +14,7 @@ const N = NAMES as Record<string, Name>;
 export type ProvinceCities = Record<string, { href: string; name: string }[]>;
 
 // Bigger provinces get bigger names, in the 600 x 430 frame's units.
-const fontSize = (area: number) => (area > 3000 ? 9 : area > 1200 ? 7 : area > 400 ? 6 : 5.4);
+const fontSize = (area: number) => (area > 3000 ? 8 : area > 1200 ? 6.2 : area > 400 ? 5.2 : 4.4);
 
 export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Locale; cities: ProvinceCities; initial?: string }) {
   const [sel, setSel] = useState(initial && Object.hasOwn(N, initial) ? initial : 'yunnan');
@@ -58,14 +58,15 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
             if (!n) return null;
             const f = fontSize(s.area) / q, lh = f * 1.1;
             const x = s.lx + (n.dx ?? 0) / q, y = s.ly + (n.dy ?? 0) / q;
-            const lines = real(n).split(' ');
+            // Preserve the original literal names and their hand-set line breaks.
+            const lines = n.name.split('\n');
             const y0 = y - ((lines.length - 1) * lh) / 2 + f * 0.35;
             return (
-              <g key={id} data-selected={sel === id || hover === id} data-major={s.area > 2700 || ['beijing', 'shanghai', 'guangdong', 'hubei'].includes(id)} data-zoomed={z > 1.4}>
+              <g key={id} data-selected={sel === id || hover === id} lang="en" data-zoomed={z > 1.4}>
                 {n.dx != null && <line x1={s.lx} y1={s.ly} x2={x} y2={y} stroke="#1F4FA8" strokeWidth={0.5 / q} />}
                 <text x={x} y={y0} textAnchor="middle" fontSize={f} fill={sel === id ? '#982F1E' : '#10223F'}
                   stroke="#F5F8FC" strokeWidth={1.6 / q} paintOrder="stroke" strokeLinejoin="round">
-                  {lines.map((l, i) => <tspan key={i} x={x} dy={i ? lh : 0}>{l}</tspan>)}
+                  {lines.map((l, i) => <tspan key={i} x={x} dy={i ? '1.1em' : 0}>{l}</tspan>)}
                 </text>
               </g>
             );
@@ -93,7 +94,10 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
           </select>
         </div>
         <div aria-live="polite" className="flex flex-col gap-3 mt-3">
-          <h2 className="sr-only">{real(n)}</h2>
+          <h2 className="font-serif text-2xl leading-tight text-ink">
+            <span className="sr-only">{real(n)} · </span>
+            <span lang="en">{n.name.replaceAll('\n', ' ')}</span>
+          </h2>
           <figure className={styles.landscape}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img key={sel} src={`/provinces/${sel}.webp`} alt={tr(n.place, lang)} />

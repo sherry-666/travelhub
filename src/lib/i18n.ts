@@ -70,7 +70,7 @@ const en = {
   },
   lists: {
     destinationsTitle: 'Explore', allTitle: 'All destinations', kindCity: 'Destination', destinationsSub: '{n} cities so far. More are added as new videos are mapped.',
-    provNone: 'No mapped videos here yet.', provAria: 'Explore provinces on the map',
+    provNone: 'No mapped videos here yet.', provAria: 'Map of China’s provinces, each labelled with the meaning of its Chinese name',
     creatorsTitle: 'Creators', creatorsSub: 'The travelers whose videos are mapped here.',
     searchTitle: 'Search', searchNone: 'Nothing found for “{q}”.', searchHint: 'Try a city, a sight or a creator name.',
     filterLang: 'Video language', filterCity: 'City',
@@ -154,7 +154,7 @@ const es: Dict = {
   },
   lists: {
     destinationsTitle: 'Explorar', allTitle: 'Todos los destinos', kindCity: 'Destino', destinationsSub: '{n} ciudades por ahora. Se añaden más a medida que se mapean nuevos vídeos.',
-    provNone: 'Aún no hay vídeos mapeados aquí.', provAria: 'Explorar provincias en el mapa',
+    provNone: 'Aún no hay vídeos mapeados aquí.', provAria: 'Mapa de las provincias de China, cada una con el significado de su nombre chino',
     creatorsTitle: 'Creadores', creatorsSub: 'Los viajeros cuyos vídeos están mapeados aquí.',
     searchTitle: 'Buscar', searchNone: 'No hay resultados para «{q}».', searchHint: 'Prueba con una ciudad, un lugar o un creador.',
     filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
@@ -237,7 +237,7 @@ const fr: Dict = {
   },
   lists: {
     destinationsTitle: 'Explorer', allTitle: 'Toutes les destinations', kindCity: 'Destination', destinationsSub: '{n} villes pour l’instant. D’autres s’ajoutent au fil des nouvelles vidéos.',
-    provNone: 'Pas encore de vidéos cartographiées ici.', provAria: 'Explorer les provinces sur la carte',
+    provNone: 'Pas encore de vidéos cartographiées ici.', provAria: 'Carte des provinces de Chine, chacune avec le sens de son nom chinois',
     creatorsTitle: 'Créateurs', creatorsSub: 'Les voyageurs dont les vidéos sont cartographiées ici.',
     searchTitle: 'Recherche', searchNone: 'Aucun résultat pour « {q} ».', searchHint: 'Essayez une ville, un site ou un créateur.',
     filterLang: 'Langue de la vidéo', filterCity: 'Ville',

@@ -255,8 +255,7 @@
   color: white;
   border-radius: 50%;
 }
-.provinces g[data-zoomed="false"][data-selected="false"][data-major="false"] { display: none; }
-.provinces g[data-selected="false"] text { fill: #48638b; }
+.provinces g[data-selected="false"] text { fill: #354f76; }
 @container (min-width: 740px) {
   .provinceMap { width: 74%; }
   .region { width: 29%; }
