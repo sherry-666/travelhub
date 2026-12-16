@@ -1,13 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { FootprintMap } from '@/components/FootprintMap';
-import { VideoGrid } from '@/components/VideoGrid';
+import { CreatorExplorer } from '@/components/CreatorExplorer';
 import { Avatar, SampleTag } from '@/components/VideoCard';
 import { videoCard } from '@/lib/cards';
 import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosByCreator, loadData } from '@/lib/data';
-import { isApprox } from '@/lib/tags';
-import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
+import { isApprox, poiTags } from '@/lib/tags';
+import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;
@@ -39,6 +38,16 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
     return { id: v.id, tripId: v.tripId, color: trips.find((t) => t.id === v.tripId)?.color ?? c.tint, coords: r.filter((s) => !isApprox(s.poi)).map((s) => [s.poi.lng, s.poi.lat] as [number, number]) };
   });
 
+  // Places from this creator's videos, most-filmed first, then in the order they first appear.
+  const videosAt = new Map<string, Set<string>>();
+  const firstSeen = new Map<string, number>();
+  [...videos].reverse().forEach((v, i) => getRoute(v.id).forEach((s, j) => {
+    const set = videosAt.get(s.poiId) ?? new Set(); set.add(v.id); videosAt.set(s.poiId, set);
+    if (!firstSeen.has(s.poiId)) firstSeen.set(s.poiId, i * 1000 + j);
+  }));
+  const sights = fp.map(({ poi }) => ({ poi, n: videosAt.get(poi.id)?.size ?? 0 }))
+    .sort((a, b) => b.n - a.n || (firstSeen.get(a.poi.id) ?? 0) - (firstSeen.get(b.poi.id) ?? 0));
+
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-10">
       <nav aria-label="Breadcrumb" className="text-sm text-muted"><Link href={href(lang, '/creators')}>{d.nav.creators}</Link> / {c.name}</nav>
@@ -51,28 +60,27 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
         </div>
       </header>
 
-      <section className="bg-white border border-line rounded-[28px] p-4 sm:p-5 flex flex-col gap-3" aria-labelledby="fp-h">
-        <h2 id="fp-h" className="font-serif text-2xl">{d.creator.footprint}</h2>
-        <FootprintMap label={d.creator.footprint} allLabel={d.creator.allTrips} inProgressLabel={d.common.inProgress} initialTrip={tripQ}
-          places={[
-            ...fp.filter(({ poi }) => !isApprox(poi)).map(({ poi, visits }) => ({ id: poi.id, name: tr(poi.name, lang), lng: poi.lng, lat: poi.lat, visits, href: href(lang, `/sight/${poi.id}`), tripIds: [...(tripsOfPoi.get(poi.id) ?? [])] })),
-            // Places without an exact spot show as one marker per city.
-            ...[...new Set(fp.filter(({ poi }) => isApprox(poi)).map(({ poi }) => poi.cityId))].map((cid) => {
-              const city = getCity(cid)!;
-              const here = fp.filter(({ poi }) => isApprox(poi) && poi.cityId === cid);
-              return { id: `city-${cid}`, name: fmt(d.common.approxArea, { city: tr(city.name, lang) }), lng: city.lng, lat: city.lat, visits: here.length,
-                href: href(lang, `/city/${cid}`), tripIds: [...new Set(here.flatMap(({ poi }) => [...(tripsOfPoi.get(poi.id) ?? [])]))] };
-            }),
-          ]}
-          routes={routes}
-          trips={trips.map((t) => ({ id: t.id, name: tr(t.name, lang), color: t.color, inProgress: t.inProgress, count: videos.filter((v) => v.tripId === t.id).length }))} />
-        <p className="text-[13px] text-muted">{cityIds.map((id) => tr(getCity(id)?.name, lang)).join(' · ')} — {d.common.straightLines}</p>
-      </section>
-
-      <section className="flex flex-col gap-4" aria-labelledby="v-h">
-        <h2 id="v-h" className="font-serif text-3xl">{d.creator.videosTitle}</h2>
-        <VideoGrid cards={videos.map((v) => videoCard(v, lang))} d={d} />
-      </section>
+      <CreatorExplorer d={d} initialTrip={tripQ}
+        places={[
+          ...fp.filter(({ poi }) => !isApprox(poi)).map(({ poi, visits }) => ({ id: poi.id, name: tr(poi.name, lang), lng: poi.lng, lat: poi.lat, visits, href: href(lang, `/sight/${poi.id}`), tripIds: [...(tripsOfPoi.get(poi.id) ?? [])], cityId: poi.cityId })),
+          // Places without an exact spot show as one marker per city.
+          ...[...new Set(fp.filter(({ poi }) => isApprox(poi)).map(({ poi }) => poi.cityId))].map((cid) => {
+            const city = getCity(cid)!;
+            const here = fp.filter(({ poi }) => isApprox(poi) && poi.cityId === cid);
+            return { id: `city-${cid}`, name: fmt(d.common.approxArea, { city: tr(city.name, lang) }), lng: city.lng, lat: city.lat, visits: here.length,
+              href: href(lang, `/city/${cid}`), tripIds: [...new Set(here.flatMap(({ poi }) => [...(tripsOfPoi.get(poi.id) ?? [])]))], cityId: cid };
+          }),
+        ]}
+        routes={routes}
+        trips={trips.map((t) => ({ id: t.id, name: tr(t.name, lang), color: t.color, inProgress: t.inProgress, count: videos.filter((v) => v.tripId === t.id).length }))}
+        cities={cityIds.map((id) => ({ id, name: tr(getCity(id)?.name, lang) }))}
+        cityLine={`${cityIds.map((id) => tr(getCity(id)?.name, lang)).join(' · ')} — ${d.common.straightLines}`}
+        videos={videos.map((v) => ({ ...videoCard(v, lang), cityIds: [...new Set([...v.cityIds, ...getRoute(v.id).map((s) => s.poi.cityId)])] }))}
+        sights={sights.map(({ poi, n }) => ({
+          id: poi.id, cityId: poi.cityId, name: tr(poi.name, lang), zh: poi.zh, summary: tr(poi.summary, lang), href: href(lang, `/sight/${poi.id}`),
+          meta: [tr(getCity(poi.cityId)?.name, lang), visitTime(poi.visitTime, d), fmt(d.creator.inTheirVideos, { n })].filter(Boolean).join(' · '),
+          tags: poiTags(poi), tripUrl: poi.tripUrl,
+        }))} />
     </main>
   );
 }

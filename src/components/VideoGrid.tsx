@@ -6,12 +6,16 @@ import type { VideoCardData } from '@/lib/view';
 import { LOCALES, type Locale } from '@/lib/types';
 
 /** Video cards with a language filter and, optionally, a city filter. */
-export function VideoGrid({ cards, d, cities, initialLang = 'all', cols = 'lg:grid-cols-3' }: {
+export function VideoGrid({ cards, d, cities, initialLang = 'all', cols = 'lg:grid-cols-3', city: cityProp, onCity }: {
   cards: (VideoCardData & { cityIds?: string[] })[]; d: Dict; cities?: { id: string; name: string }[];
   initialLang?: Locale | 'all'; cols?: string;
+  /** Pass both to control the city filter from outside (e.g. a map). */
+  city?: string; onCity?: (city: string) => void;
 }) {
   const [lang, setLang] = useState<Locale | 'all'>(initialLang);
-  const [city, setCity] = useState<string>('all');
+  const [ownCity, setOwnCity] = useState<string>('all');
+  const city = cityProp ?? ownCity;
+  const setCity = onCity ?? setOwnCity;
   const shown = cards.filter((c) => (lang === 'all' || c.lang === lang) && (city === 'all' || c.cityIds?.includes(city)));
   const chip = (on: boolean) => `h-9 px-3.5 rounded-full text-sm font-semibold border ${on ? 'bg-cobalt text-white border-cobalt' : 'bg-white text-ink border-line hover:border-mist'}`;
   return (
