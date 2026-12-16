@@ -1,0 +1,57 @@
+.sky {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse at 50% 43%, black 59%, transparent 74%);
+}
+
+.sky span {
+  position: absolute;
+  aspect-ratio: 600 / 215;
+  background: url('/maps/mist.svg') center / contain no-repeat;
+  animation: drift 16s linear -5s infinite;
+}
+
+.sky span:nth-child(1) { width: 53%; top: 21%; left: 6%; }
+.sky span:nth-child(2) { width: 47%; top: 43%; left: 26%; animation-duration: 12s; animation-delay: -8s; }
+.sky span:nth-child(3) { width: 41%; top: 15%; left: 57%; animation-duration: 14s; animation-delay: -6s; }
+.sky span:nth-child(4) { width: 35%; top: 58%; left: 14%; animation-duration: 11s; animation-delay: -2.7s; }
+
+@keyframes drift {
+  0% { transform: translate(-72%, 18%); opacity: 0; }
+  20%, 75% { opacity: .94; }
+  100% { transform: translate(75%, -18%); opacity: 0; }
+}
+
+.sky svg {
+  position: absolute;
+  top: 19%;
+  left: 42%;
+  width: 17%;
+  fill: #254e76;
+  animation: fly 16s linear -7s infinite;
+}
+
+@keyframes fly {
+  0% { transform: translate(-188%, 88%); opacity: 0; }
+  18%, 77% { opacity: 1; }
+  45% { transform: translate(-10%, -4%); }
+  100% { transform: translate(185%, -72%); opacity: 0; }
+}
+
+.sky path {
+  transform-box: fill-box;
+  transform-origin: center 75%;
+  animation: flap 1.45s ease-in-out infinite;
+}
+.sky g:nth-child(even) path { animation-delay: -.7s; animation-duration: 1.22s; }
+.sky g:nth-child(3) path { animation-delay: -.33s; }
+
+@keyframes flap {
+  0%, 60%, 100% { transform: scaleY(1); }
+  30% { transform: scaleY(-.48); }
+}
+
+@container (max-width: 740px) { .sky svg { width: 21%; } }
+@media (prefers-reduced-motion: reduce) { .sky { display: none; } }

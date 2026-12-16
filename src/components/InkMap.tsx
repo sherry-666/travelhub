@@ -2,6 +2,22 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import type { Locale } from '@/lib/types';
 import type { MapPoint } from './MapView';
+import styles from './InkSky.module.css';
+
+function InkSky() {
+  return (
+    <div className={styles.sky} aria-hidden="true">
+      <span /><span /><span /><span />
+      <svg viewBox="0 0 140 70">
+        {[[18, 40, .65], [50, 30, .88], [86, 20, 1], [112, 37, .75], [76, 48, .5]].map(([x, y, scale]) => (
+          <g key={x} transform={`translate(${x} ${y}) scale(${scale})`}>
+            <path d="M-15 -6 Q-6 -7 0 -1 Q5 -9 16 -10 Q5 -6 1 2 L-1 2 Q-6 -4 -15 -6" />
+          </g>
+        ))}
+      </svg>
+    </div>
+  );
+}
 
 // The illustrated map is drawn in a 600 x 430 frame: China's 520 x 370 box plus a margin of
 // 40 left/right and 30 top/bottom for the ink fade (see scripts/big-map/). Keep both in step
@@ -50,7 +66,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', a
   /** Noninteractive label kept inside the visible frame, anchored to the active pin. */
   activeLabel?: React.ReactNode;
   children?: React.ReactNode;
-  /** Leave out the mountain and river names and the drifting clouds. */
+  /** Use mist and birds instead of geographic labels and ornamental clouds. */
   plain?: boolean;
   /** Drawn on the picture, in the 600 x 430 frame; gets the zoom. */
   overlay?: (z: number) => React.ReactNode;
@@ -193,6 +209,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', a
         style={{ transform: `translate(${x}%, ${y}%) scale(${z})`, transition: live ? 'none' : 'transform 0.28s ease' }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/maps/china-ink-blue.webp" alt="" draggable={false} className="absolute inset-0 w-full h-full" />
+        {plain && <InkSky />}
         <div className="lx-sea absolute inset-0 pointer-events-none" aria-hidden="true">
           <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="absolute inset-0 w-full h-full overflow-visible">
             <defs>
