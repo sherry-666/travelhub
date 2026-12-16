@@ -54,6 +54,7 @@ const en = {
     watched: 'Watched so far', ahead: 'Still ahead', checked: 'Route checked by our editors against the video.',
     samplePlayer: 'Sample video', samplePlayerNote: 'This is invented sample data, so there is no YouTube video to play. The timeline below runs on its own so you can see the map follow along.',
     playSim: 'Play', pauseSim: 'Pause', speed: 'Speed', published: 'Published {date}', partOfTrip: 'Part of the trip',
+    miniPlayer: 'Mini player', backToVideo: 'Back to the video', closeMini: 'Close the mini player',
   },
   creator: {
     footprint: 'Footprint in China', placesVisited: '{n} places in {c} cities', trips: 'Trips', allTrips: 'All videos',
@@ -137,6 +138,7 @@ const es: Dict = {
     watched: 'Visto', ahead: 'Por ver', checked: 'Ruta revisada por nuestro equipo con el vídeo.',
     samplePlayer: 'Vídeo de ejemplo', samplePlayerNote: 'Son datos de ejemplo inventados, así que no hay vídeo de YouTube. La línea de tiempo avanza sola para que veas cómo el mapa la sigue.',
     playSim: 'Reproducir', pauseSim: 'Pausa', speed: 'Velocidad', published: 'Publicado el {date}', partOfTrip: 'Parte del viaje',
+    miniPlayer: 'Minirreproductor', backToVideo: 'Volver al vídeo', closeMini: 'Cerrar el minirreproductor',
   },
   creator: {
     footprint: 'Huella en China', placesVisited: '{n} lugares en {c} ciudades', trips: 'Viajes', allTrips: 'Todos los vídeos',
@@ -219,6 +221,7 @@ const fr: Dict = {
     watched: 'Déjà vu', ahead: 'À venir', checked: 'Itinéraire vérifié par notre équipe avec la vidéo.',
     samplePlayer: 'Vidéo d’exemple', samplePlayerNote: 'Ce sont des données d’exemple inventées : il n’y a pas de vidéo YouTube. La frise avance seule pour montrer la carte qui suit.',
     playSim: 'Lecture', pauseSim: 'Pause', speed: 'Vitesse', published: 'Publiée le {date}', partOfTrip: 'Fait partie du voyage',
+    miniPlayer: 'Mini-lecteur', backToVideo: 'Revenir à la vidéo', closeMini: 'Fermer le mini-lecteur',
   },
   creator: {
     footprint: 'Empreinte en Chine', placesVisited: '{n} lieux dans {c} villes', trips: 'Voyages', allTrips: 'Toutes les vidéos',

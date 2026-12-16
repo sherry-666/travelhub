@@ -13,7 +13,9 @@ export type RouteStop = {
   approx?: boolean; address?: string;
 };
 
-type YTPlayer = { getCurrentTime(): number; seekTo(s: number, allow: boolean): void; playVideo(): void; destroy(): void };
+type YTPlayer = { getCurrentTime(): number; seekTo(s: number, allow: boolean): void; playVideo(): void; pauseVideo(): void; destroy(): void };
+/** What the YouTube player is doing, from its onStateChange event. */
+type YTState = 'idle' | 'playing' | 'paused' | 'ended';
 declare global {
   interface Window { YT?: { Player: new (el: HTMLElement, opts: object) => YTPlayer }; onYouTubeIframeAPIReady?: () => void }
 }
@@ -46,6 +48,15 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
   const player = useRef<YTPlayer | null>(null);
   const ytEl = useRef<HTMLDivElement>(null);
   const listRef = useRef<HTMLOListElement>(null);
+  // Mini player: when the playing video scrolls out of view it keeps playing in a corner box.
+  // The iframe never moves in the DOM (only its wrapper's CSS changes), so playback isn't reloaded.
+  const slotRef = useRef<HTMLDivElement>(null);
+  const [ytState, setYtState] = useState<YTState>('idle');
+  const [offscreen, setOffscreen] = useState(false);
+  const [dismissed, setDismissed] = useState(false);
+  // Paused while out of view, i.e. paused in the mini player: keep the box so it can be resumed there.
+  const [pausedAway, setPausedAway] = useState(false);
+  const offscreenRef = useRef(false);
 
   // Real video: the YouTube player drives the time.
   useEffect(() => {
@@ -55,12 +66,42 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
     loadYT().then(() => {
       if (!alive || !ytEl.current || !window.YT) return;
       player.current = new window.YT.Player(ytEl.current, {
-        videoId: youtubeVideoId, playerVars: { start: Math.floor(initialT), rel: 0, modestbranding: 1 },
+        videoId: youtubeVideoId, width: '100%', height: '100%',
+        playerVars: { start: Math.floor(initialT), rel: 0, modestbranding: 1, playsinline: 1 },
+        events: {
+          onStateChange: (e: { data: number }) => {
+            // 1 playing, 3 buffering (e.g. right after a seek), 2 paused, 0 ended.
+            if (e.data === 1 || e.data === 3) setYtState('playing');
+            else if (e.data === 2) { setYtState('paused'); setPausedAway(offscreenRef.current); }
+            else if (e.data === 0) setYtState('ended');
+          },
+        },
       });
       poll = setInterval(() => { const ct = player.current?.getCurrentTime?.(); if (typeof ct === 'number') setT(ct); }, 500);
     });
     return () => { alive = false; clearInterval(poll); player.current?.destroy?.(); player.current = null; };
   }, [youtubeVideoId, initialT]);
+
+  // Watch the video's place on the page; under the sticky header counts as out of view.
+  useEffect(() => {
+    const el = slotRef.current;
+    if (!youtubeVideoId || !el || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(([e]) => {
+      const away = e.intersectionRatio < 0.5;
+      offscreenRef.current = away;
+      setOffscreen(away);
+      // Back in view: the mini player may show again next time.
+      if (!away) { setDismissed(false); setPausedAway(false); }
+    }, { rootMargin: '-72px 0px 0px 0px', threshold: [0, 0.5, 1] });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [youtubeVideoId]);
+
+  // Float only while playing, or after a pause in the mini player itself.
+  const floating = offscreen && !dismissed && (ytState === 'playing' || (ytState === 'paused' && pausedAway));
+
+  const closeMini = useCallback(() => { player.current?.pauseVideo?.(); setDismissed(true); }, []);
+  const backToVideo = useCallback(() => { slotRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, []);
 
   // Sample video: a simulated clock drives the time.
   useEffect(() => {
@@ -81,6 +122,7 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
 
   const seek = useCallback((sec: number, play = true) => {
     setT(sec);
+    if (play) setDismissed(false);
     if (player.current) { player.current.seekTo(sec, true); if (play) player.current.playVideo(); }
     else if (play) setPlaying(true);
   }, []);
@@ -116,7 +158,25 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
       <div className="grid gap-5 lg:grid-cols-[1.1fr_1fr] items-start">
         <div className="flex flex-col gap-3">
           {youtubeVideoId ? (
-            <div className="aspect-video rounded-[18px] overflow-hidden bg-ink"><div ref={ytEl} className="w-full h-full" /></div>
+            <div ref={slotRef} className="relative aspect-video rounded-[18px] bg-line-soft">
+              <div role={floating ? 'region' : undefined} aria-label={floating ? d.video.miniPlayer : undefined}
+                className={floating
+                  ? 'fixed z-40 right-3 bottom-3 sm:right-6 sm:bottom-6 w-[min(66vw,300px)] sm:w-[380px] flex flex-col rounded-[16px] overflow-hidden bg-ink shadow-[0_12px_32px_rgba(16,34,63,.32)] ring-1 ring-black/10'
+                  : 'absolute inset-0 flex flex-col rounded-[18px] overflow-hidden bg-ink'}>
+                <div className={floating ? 'flex items-center gap-1 h-9 pl-3 pr-1 text-white' : 'hidden'}>
+                  <span className="flex-1 min-w-0 truncate text-[13px] opacity-90">{title}</span>
+                  <button type="button" onClick={backToVideo} aria-label={d.video.backToVideo} title={d.video.backToVideo}
+                    className="h-8 w-8 grid place-items-center rounded-full hover:bg-white/15">
+                    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+                  </button>
+                  <button type="button" onClick={closeMini} aria-label={d.video.closeMini} title={d.video.closeMini}
+                    className="h-8 w-8 grid place-items-center rounded-full hover:bg-white/15">
+                    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+                  </button>
+                </div>
+                <div className={floating ? 'aspect-video' : 'flex-1'}><div ref={ytEl} className="w-full h-full" /></div>
+              </div>
+            </div>
           ) : (
             <div className="relative aspect-video rounded-[18px] overflow-hidden text-white flex flex-col justify-between p-5" style={{ background: tint }}>
               <svg viewBox="0 0 400 60" preserveAspectRatio="none" className="absolute bottom-0 left-0 w-full h-16 opacity-40" aria-hidden="true">
