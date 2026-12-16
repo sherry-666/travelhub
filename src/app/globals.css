@@ -65,8 +65,6 @@
 .lx-pop { background: #fff; border: 1px solid var(--color-line); border-radius: 14px; box-shadow: 0 8px 24px rgba(16,34,63,.2); padding: 8px 10px; animation: lx-pop-in .55s cubic-bezier(.2,1.4,.4,1); }
 /* Pops out of its dot (transform-origin is set at the dot) with a small bounce. */
 @keyframes lx-pop-in { from { opacity: 0; transform: scale(.2); } 40% { opacity: 1; } }
-.lx-pop-out { animation: lx-pop-out 1.2s ease-in-out forwards; pointer-events: none; }
-@keyframes lx-pop-out { to { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .lx-pop { animation: none; } }
 
 /* Find my trip: the 10-second photo clip on Reveal. Each photo drifts slowly (a Ken Burns move),

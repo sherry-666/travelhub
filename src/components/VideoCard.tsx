@@ -5,12 +5,12 @@ import type { VideoCardData } from '@/lib/view';
 import { TagIcons } from './TagIcons';
 import { LangTag } from './LangTag';
 
-export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?: React.ReactNode }) {
+export function VideoCover({ v, photo }: { v: VideoCardData; photo?: string }) {
   return (
-    <div className="relative aspect-video rounded-[12px] overflow-hidden" style={{ background: v.tint }}>
-      {v.youtubeVideoId ? (
+    <span className="absolute inset-0" style={{ background: v.tint }}>
+      {photo ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={`https://i.ytimg.com/vi/${v.youtubeVideoId}/hqdefault.jpg`} alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <img src={photo} alt="" className="absolute inset-0 w-full h-full object-cover" />
       ) : (
         <svg viewBox="0 0 160 90" className="absolute inset-0 w-full h-full" aria-hidden="true">
           <path d="M0 70 Q 20 60 40 70 T 80 70 T 120 70 T 160 70" fill="none" stroke="rgba(255,255,255,.18)" strokeWidth="1.2" />
@@ -19,6 +19,18 @@ export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?:
           {v.thumbPts.split(' ').map((p, i) => { const [x, y] = p.split(','); return <circle key={i} cx={x} cy={y} r="2.6" fill="#fff" />; })}
         </svg>
       )}
+      {v.youtubeVideoId && (
+        <span className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(https://i.ytimg.com/vi/${encodeURIComponent(v.youtubeVideoId)}/hqdefault.jpg)` }} />
+      )}
+    </span>
+  );
+}
+
+export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?: React.ReactNode }) {
+  return (
+    <div className="relative aspect-video rounded-[12px] overflow-hidden">
+      <VideoCover v={v} />
       <LangTag lang={v.lang} d={d} className="absolute left-2.5 top-2.5 bg-white text-ink" />
       {badge}
       <span className="absolute right-2.5 bottom-2.5 bg-[rgba(16,34,63,.85)] text-white text-xs font-semibold px-2 py-1 rounded-md">

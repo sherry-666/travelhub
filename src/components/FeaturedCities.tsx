@@ -5,9 +5,9 @@ import { useState } from 'react';
 import type { Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
 import { InkMap } from './InkMap';
-import styles from './FeaturedCities.module.css';
+import styles from './InkHero.module.css';
 
-type FeaturedCity = {
+export type FeaturedCity = {
   id: string;
   name: string;
   zh: string;
@@ -25,7 +25,7 @@ export function FeaturedCities({ cities, lang, t }: {
   const [selected, setSelected] = useState('chongqing');
   const index = Math.max(0, cities.findIndex((city) => city.id === selected));
   const city = cities[index];
-  if (!city) return <h1 className="font-serif text-4xl">{t.title}</h1>;
+  if (!city) return null;
 
   const points = cities.map(({ id, name, lng, lat }) => ({
     id, lng, lat, label: name, ariaLabel: name, active: id === city.id,
@@ -35,10 +35,7 @@ export function FeaturedCities({ cities, lang, t }: {
   const step = (delta: number) => setSelected(cities[(index + delta + cities.length) % cities.length].id);
 
   return (
-    <section className={styles.hero} aria-labelledby="featured-title">
-      <h1 id="featured-title" className={styles.title}>
-        {t.exploreChina}<span lang="zh" aria-hidden="true">山河</span>
-      </h1>
+    <>
       <div className={styles.map}>
         <InkMap plain points={points} onPointClick={setSelected} label={t.modeGuides} lang={lang} t={t} />
       </div>
@@ -70,6 +67,6 @@ export function FeaturedCities({ cities, lang, t }: {
           )}
         </div>
       </div>
-    </section>
+    </>
   );
 }

@@ -44,24 +44,19 @@ const clamp = (v: View): View => {
 export const INK_FRAME = { W, H } as const;
 
 /** Home page big map: a hand-made ink-wash picture of China with zoom, pan and clickable pins. */
-export function InkMap({ points, onPointClick, label, lang, t, className = '', popup, popupFor, onPopupClose, children, plain, overlay, popupAnchor, popupAuto, popupLeaving }: {
+export function InkMap({ points, onPointClick, label, lang, t, className = '', activeLabel, children, plain, overlay }: {
   points: MapPoint[]; onPointClick?: (id: string) => void; label: string; lang: Locale;
   t: { zoomIn: string; zoomOut: string; zoomReset: string }; className?: string;
-  /** Content of a small card anchored at the point whose id is popupFor. */
-  popup?: React.ReactNode; popupFor?: string | null; onPopupClose?: () => void;
+  /** Noninteractive label kept inside the visible frame, anchored to the active pin. */
+  activeLabel?: React.ReactNode;
   children?: React.ReactNode;
   /** Leave out the mountain and river names and the drifting clouds. */
   plain?: boolean;
   /** Drawn on the picture, in the 600 x 430 frame; gets the zoom. */
   overlay?: (z: number) => React.ReactNode;
-  /** Where to anchor the card when popupFor isn't one of the points, in the 600 x 430 frame. */
-  popupAnchor?: { x: number; y: number; label: string } | null;
-  /** The card came up by itself (a teaser), not from a click: no dialog role; popupLeaving fades it out. */
-  popupAuto?: boolean; popupLeaving?: boolean;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const rippleId = useId();
-  const pop = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ w: 0, h: 0 });
   useEffect(() => {
     const el = box.current;
@@ -71,19 +66,6 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
     return () => ro.disconnect();
   }, []);
 
-  // Close the card on Esc, or on a press anywhere outside it that isn't another dot.
-  useEffect(() => {
-    if (!popupFor || !onPopupClose) return;
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onPopupClose(); };
-    const onDown = (e: PointerEvent) => {
-      const t = e.target as Element | null;
-      if (pop.current?.contains(t) || t?.closest?.('.lx-marker, [data-ink-pick]')) return;
-      onPopupClose();
-    };
-    document.addEventListener('keydown', onKey);
-    document.addEventListener('pointerdown', onDown);
-    return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', onDown); };
-  }, [popupFor, onPopupClose]);
   const [view, setView] = useState<View>({ z: 1, x: 0, y: 0 });
   const [live, setLive] = useState(false);
   const viewRef = useRef(view);
@@ -92,7 +74,7 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
   const drag = useRef<{ x0: number; y0: number; sx: number; sy: number; moved: boolean } | null>(null);
   const pinch = useRef<{ d0: number; z0: number; fx: number; fy: number } | null>(null);
   const moved = useRef(false);
-  const city = points.find((p) => p.label && p.active);
+  const city = points.find((p) => p.active);
   const [cityX, cityY] = city ? project(city.lng, city.lat) : [W / 2, H / 2];
   const centerCity = useCallback((z: number) => {
     const next = clamp({ z, x: 50 - cityX / W * z * 100, y: 50 - cityY / H * z * 100 });
@@ -195,28 +177,11 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
   };
   const btn = 'w-11 h-11 flex items-center justify-center bg-white text-cobalt hover:bg-line-soft';
 
-  // Where the chosen dot sits in the visible frame, in px, after zoom and pan.
-  let card: React.ReactNode = null;
-  const pt = popupFor ? points.find((p) => p.id === popupFor) : undefined;
-  const anchor = pt ? { label: pt.ariaLabel, xy: project(pt.lng, pt.lat) } : popupFor && popupAnchor ? { label: popupAnchor.label, xy: [popupAnchor.x, popupAnchor.y] as const } : undefined;
-  if (anchor && popup && size.w > 0) {
-    const [px, py] = anchor.xy;
-    const ax = (x / 100 + px / W * z) * size.w, ay = (y / 100 + py / H * z) * size.h;
-    if (ax >= 0 && ax <= size.w && ay >= 0 && ay <= size.h) {
-      const m = 10, cw = Math.min(250, size.w - 2 * m);
-      const left = Math.min(Math.max(ax - cw / 2, m), size.w - cw - m);
-      const below = ay < size.h * 0.45;
-      const room = below ? size.h - ay - 16 - m : ay - 16 - m;
-      card = (
-        <div ref={pop} key={popupFor ?? ''} role={popupAuto ? undefined : 'dialog'} aria-label={popupAuto ? undefined : anchor.label}
-          onPointerDown={(e) => e.stopPropagation()} onDoubleClick={(e) => e.stopPropagation()}
-          className={`lx-pop absolute z-10 cursor-auto overflow-auto${popupLeaving ? ' lx-pop-out' : ''}`}
-          style={{ left, width: cw, maxHeight: Math.max(room, 96), transformOrigin: `${Math.round(ax - left)}px ${below ? '-16px' : 'calc(100% + 16px)'}`, ...(below ? { top: ay + 16 } : { bottom: size.h - ay + 16 }) }}>
-          {popup}
-        </div>
-      );
-    }
-  }
+  const ax = (x / 100 + cityX / W * z) * size.w;
+  const ay = (y / 100 + cityY / H * z) * size.h;
+  const labelWidth = Math.min(size.w < 500 ? 144 : 184, size.w - 12);
+  const labelLeft = Math.min(Math.max(ax - labelWidth / 2, 6), size.w - labelWidth - 6);
+  const showLabel = activeLabel && city && size.w > 0 && ax >= 0 && ax <= size.w && ay >= 0 && ay <= size.h;
 
   return (
     <div ref={box} role="region" aria-label={label}
@@ -271,9 +236,9 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
                 <span className="lx-ripple" style={{ animationDuration: `${p.period ?? 6}s`, animationDelay: `${(p.delay ?? 0) + 0.9}s` }} />
               </>}
               <span className={`dot${p.twinkle ? (p.pulse ? ' lx-twinkle' : ' lx-twinkle-soft') : ''}`}
-                style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', boxShadow: p.active && !p.label ? '0 0 0 6px rgba(31,79,168,.22)' : undefined, animationDuration: `${((p.period ?? 6) * (p.pulse ? 1 : 1.4)).toFixed(2)}s`, animationDelay: `${p.delay ?? 0}s` }} />
+                style={{ position: 'relative', width: size, height: size, background: p.color ?? '#1F4FA8', animationDuration: `${((p.period ?? 6) * (p.pulse ? 1 : 1.4)).toFixed(2)}s`, animationDelay: `${p.delay ?? 0}s` }} />
               {p.label && <span className="label">{p.label}</span>}
-              {p.tag && p.active && !popup && <span className="tag">{p.tag}</span>}
+              {p.tag && p.active && !activeLabel && <span className="tag">{p.tag}</span>}
             </button>
           );
         })}
@@ -292,7 +257,12 @@ export function InkMap({ points, onPointClick, label, lang, t, className = '', p
         )}
       </div>
       {children}
-      {card}
+      {showLabel && (
+        <div aria-hidden="true" key={city.id} className="lx-pop pointer-events-none absolute"
+          style={{ left: labelLeft, width: labelWidth, ...(ay < 75 ? { top: ay + 16 } : { bottom: size.h - ay + 16 }) }}>
+          {activeLabel}
+        </div>
+      )}
       {zoomed && (
         <span className="absolute left-3 bottom-3 bg-white/90 text-cobalt text-[13px] font-semibold px-2.5 py-1.5 rounded-full border border-line">
           {z.toFixed(1).replace('.0', '')}×
