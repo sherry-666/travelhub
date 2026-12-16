@@ -28,6 +28,8 @@ const featured = [
   { id: 'shenzhen', route: 'ken-shenzhen-advanced-city' },
   { id: 'chongqing', route: 'ken-chongqing-confusing-city' },
   { id: 'dali', route: 'jetlag-yunnan-favorite-province' },
+  { id: 'harbin', route: 'itchy-boots-harbin', photo: '/provinces/heilongjiang.webp' },
+  { id: 'lhasa', route: 'josie-lhasa-tibet', photo: '/provinces/tibet.webp' },
 ];
 
 export default async function DestinationsPage({ params }: PageProps<'/[lang]/destinations'>) {
@@ -35,7 +37,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
   await loadData();
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
-  const cities = featured.flatMap(({ id, route }) => {
+  const cities = featured.flatMap(({ id, route, photo }) => {
     const city = getCity(id);
     if (!city) return [];
     const videos = getVideosByCity(id);
@@ -43,7 +45,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
     const video = videos.find((v) => v.id === route && hasStops(v)) ?? videos.find(hasStops);
     return [{
       id, name: tr(city.name, lang), zh: city.zh, description: tr(city.tagline, lang),
-      lng: city.lng, lat: city.lat, photo: getCityImage(id)?.src,
+      lng: city.lng, lat: city.lat, photo: photo ?? getCityImage(id)?.src,
       guide: href(lang, `/city/${id}`), route: video && href(lang, `/video/${video.id}`),
     }];
   });
