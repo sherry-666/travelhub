@@ -1,9 +1,18 @@
 import Link from 'next/link';
+import localFont from 'next/font/local';
 import 'server-only';
 import { getCityImage } from '@/lib/cityImages';
 import { getCities, getPoisByCity, getVideosAtPoi, getVideosByCity } from '@/lib/data';
 import { fmt, href, mmss, tr, type Dict } from '@/lib/i18n';
 import type { City, Locale, Poi, Video } from '@/lib/types';
+
+// Only the single-character seals on ranked city photos use this brush font.
+const sealFont = localFont({
+  src: './fonts/MaShanZheng-Seals.woff2',
+  preload: false,
+  adjustFontFallback: false,
+  fallback: ['var(--font-hanzi)'],
+});
 
 /** Places that are not sights (food, shopping, lodging) stay out of "Top sights". */
 const NOT_SIGHTS = new Set(['restaurant', 'cafe', 'market', 'food-street', 'shop', 'hotel']);
@@ -80,7 +89,7 @@ function DestCard({ x, rank, lang, d }: { x: Dest; rank: number; lang: Locale; d
           <path d="M0 42 Q 25 27 50 42 T 100 42 T 150 42 T 200 42" fill="none" stroke="rgba(255,255,255,.45)" strokeWidth="2" />
         </svg>
         <span className="absolute left-3 top-3 min-w-8 h-8 px-2 rounded-full bg-white text-ink text-sm font-bold flex items-center justify-center">{rank}</span>
-        <span lang="zh" aria-hidden="true" className="absolute right-3 bottom-3 w-10 h-10 rounded-[11px] border-2 border-white/80 text-white font-hanzi text-[20px] flex items-center justify-center shadow-sm" style={{ background: c.tint }}>{c.seal}</span>
+        <span lang="zh" aria-hidden="true" className={`absolute right-3 bottom-3 w-10 h-10 rounded-[11px] border-2 border-white/80 text-white ${sealFont.className} text-[20px] flex items-center justify-center shadow-sm`} style={{ background: c.tint }}>{c.seal}</span>
       </Link>
       <div className="p-4 flex flex-col gap-3 flex-1">
         <div className="flex items-baseline justify-between gap-2 flex-wrap">
