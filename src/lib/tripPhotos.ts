@@ -54,94 +54,108 @@ export const allTripMusic = () => getTripMusicInfos().filter((m) => musicFile(m)
 // (portrait 720x1280, sound included). The footage and music behind each one, for the credits page.
 export const TRIP_VIDEO_SOURCES: Record<string, { footage: string[]; music: string; attribution?: string }> = {
   shanghai: {
-    footage: [16032126, 15911231, 15911226, 18803234, 15911233, 15911227].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [15911231, 14499409, 39455293, 39455296, 8094305, 7361121, 15911226, 15911233, 39516329, 41165816, 31776600].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   chongqing: {
-    footage: [41483093, 35452779, 35693786, 36323522, 32036078].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [41483093, 38906655, 39718215, 35452779, 36323516, 35693786, 35510473, 35636021, 39746189, 39731930, 36323522].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   yunnan: {
-    footage: [36117621, 39894903, 41656528, 41120103, 39288259, 36591534].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [
+      ...[36117621, 39894903, 40442540, 41656528, 41120103, 40793637].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://commons.wikimedia.org/wiki/File:%E5%91%8A%E5%BA%84%E8%A5%BF%E5%8F%8C%E6%99%AF_2026-04-02_12.jpg',
+      'https://pixabay.com/videos/china-yunnan-sea-of-clouds-rural-270153/',
+      'https://pixabay.com/videos/pagoda-three-pagodas-dali-yunnan-377456/',
+    ],
     music: 'Mureka',
+    attribution: '7: Roller Coaster Philosophy, CC BY 4.0 (cropped and graded)',
   },
   qingdao: {
-    footage: [30806444, 30806364, 30806439, 17138421, 30806366, 26459397].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [30806444, 30806439, 17138421, 30806366, 38683328, 4752641, 13024528, 41033324, 30806368, 26459397].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   'west-sichuan': {
     footage: [
-      ...[39727541, 38012665, 38994126].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://pixabay.com/videos/landscape-sichuan-341802/',
+      ...[38012665, 38994126].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://pixabay.com/videos/waterfall-cascade-lake-turquoise-389840/',
+      'https://pixabay.com/videos/hot-pot-sichuan-hot-pot-spicy-broth-50146/',
+      'https://pixabay.com/videos/highway-road-suv-driving-mountain-214950/',
       'https://pixabay.com/videos/potala-palace-palace-landmark-tibet-217684/',
-      ...[13978901, 13978310].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://pixabay.com/videos/potala-palace-palace-lhasa-tibet-1564/',
+      'https://www.pexels.com/video/13978310/',
     ],
     music: 'Mureka',
   },
   'shenzhen-hk': {
-    footage: [35987652, 36837813, 30073057, 31946278, 5396816].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [35720034, 36837813, 19835645, 20712257, 8354426, 30073057, 40449672, 2856781].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   hainan: {
-    footage: [30947749, 27393870, 5636114, 35656655, 30203842, 35841406, 28278385].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [1918465, 30947749, 10386782, 35841406, 5636114, 32791236, 8249555, 30203842].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   harbin: {
-    footage: [35483782, 4091546, 35922032, 40302999, 35674698, 36326784, 35922031].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [35674698, 32436150, 40302999, 37678996, 7299442, 4091546, 35483782, 35922032].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   xian: {
-    footage: [39142340, 33524757, 35228648, 36926085, 35018210, 36926090].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [36926085, 33524757, 35228648, 35018210, 38802950, 41018185, 39142220].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
   'beijing-tianjin': {
-    footage: [40155867, 40156140, 40205496, 32904874, 35548691, 17138425, 35834780].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [
+      ...[40155867, 40156140, 40205496, 40137839, 5848629].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://commons.wikimedia.org/wiki/File:Xiaobailou_21351-Tianjin_%2849063235813%29.jpg',
+      ...[17138425, 36620856].map((n) => `https://www.pexels.com/video/${n}/`),
+    ],
     music: 'Mureka',
+    attribution: '6: xiquinhosilva, CC BY 2.0 (cropped and graded)',
   },
   guilin: {
     footage: [
-      'https://www.pexels.com/video/38517105/',
+      'https://www.pexels.com/video/38368352/',
       'https://pixabay.com/videos/mountain-fog-xianggong-mountain-207396/',
       'https://pixabay.com/videos/longji-rice-terraces-jinkeng-terraces-205739/',
-      'https://www.pexels.com/video/38368345/',
-      'https://pixabay.com/videos/mountains-river-village-guilin-206371/',
       'https://pixabay.com/videos/terraces-golden-fields-205742/',
-      'https://www.pexels.com/video/38368342/',
+      ...[38368354, 40874791, 38368520].map((n) => `https://www.pexels.com/video/${n}/`),
     ],
     music: 'Mureka',
   },
   zhangjiajie: {
     footage: [
-      ...[6943597, 35181387, 28763948, 36742529, 38457333, 6942637].map((n) => `https://www.pexels.com/video/${n}/`),
-      'https://pixabay.com/videos/mountains-zhangjiajie-travel-267749/',
+      ...[5996220, 35181387, 28763948, 36742529, 38457333, 13024528, 7934026].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://pixabay.com/videos/mountain-zhangjiajie-china-267749/',
     ],
     music: 'Mureka',
   },
   'xinjiang-dunhuang': {
     footage: [
-      ...[37984605, 28840692, 31103846].map((n) => `https://www.pexels.com/video/${n}/`),
+      ...[28840692, 31103846].map((n) => `https://www.pexels.com/video/${n}/`),
       'https://commons.wikimedia.org/wiki/File:Kashgar_hotel.webm',
-      'https://www.pexels.com/video/35979137/',
+      'https://www.pexels.com/video/41319310/',
+      'https://commons.wikimedia.org/wiki/File:Summer_Vacation_2007%2C_263%2C_Watchtower_In_The_Morning_Light%2C_Dunhuang%2C_Gansu_Province.jpg',
       'https://commons.wikimedia.org/wiki/File:Western_Wei_Dynasty_in_Feitian,_Cave_285,_konghou_player.jpg',
-      'https://www.pexels.com/video/37984549/',
+      'https://www.pexels.com/video/37984605/',
     ],
     music: 'Mureka',
-    attribution: '4: China News Service, CC BY 3.0; 6: Mogao Cave 285 mural, public domain',
+    attribution: '3: China News Service, CC BY 3.0 (excerpt, cropped and graded); 5: The Real Bear, CC BY 2.0 (cropped and graded); 6: Mogao Cave 285 mural, public domain',
   },
   xiamen: {
-    footage: [27393870, 35777365, 32247891, 35527431, 30346512, 35514415].map((n) => `https://www.pexels.com/video/${n}/`),
-    music: 'Mureka',
-  },
-  'inner-mongolia': {
     footage: [
-      'https://www.pexels.com/video/33341536/',
-      'https://commons.wikimedia.org/wiki/File:%E9%A2%9D%E5%B0%94%E5%8F%A4%E7%BA%B3_%E5%AE%A4%E9%9F%A6%E9%95%87%E7%95%8C%E6%B2%B3%E6%97%81%E8%8D%89%E5%9D%AA%E4%B8%8A%E5%A5%94%E9%A9%B0%E7%9A%84%E9%A9%AC.webm',
-      ...[4360050, 9466932, 20413444, 18127092].map((n) => `https://www.pexels.com/video/${n}/`),
+      'https://commons.wikimedia.org/wiki/File:2018%E5%B9%B4%E7%9A%84%E9%BC%93%E6%B5%AA%E5%B1%BF.jpg',
+      ...[35777365, 35527431, 41033324, 8354426, 30346512, 32247891].map((n) => `https://www.pexels.com/video/${n}/`),
     ],
     music: 'Mureka',
-    attribution: '2: Liuxingy, CC BY-SA 4.0',
+    attribution: '1: -森屿-, CC BY 2.5 (cropped and graded)',
+  },
+  'inner-mongolia': {
+    footage: [33341536, 33341537, 4360050, 9466932, 9466935, 15046015, 20413444, 18127092].map((n) => `https://www.pexels.com/video/${n}/`),
+    music: 'Mureka',
   },
   'suzhou-hangzhou': {
-    footage: [26727896, 30931843, 32790353, 34318622, 40033232, 40034067, 35214755].map((n) => `https://www.pexels.com/video/${n}/`),
+    footage: [26727896, 26727895, 32790353, 34318622, 40137840, 39778378, 40033232, 39970362].map((n) => `https://www.pexels.com/video/${n}/`),
     music: 'Mureka',
   },
 };
