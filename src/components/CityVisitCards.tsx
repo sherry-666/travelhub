@@ -5,7 +5,7 @@ import { Pager, usePaged } from './Pager';
 
 export type CityVisitPlace = { id: string; name: string; zh: string; href: string; tripIds: string[] };
 export type CityVisitCard = {
-  id: string; name: string; zh: string; seal: string; tint: string; href: string; img?: { src: string; alt: string };
+  id: string; name: string; zh: string; seal: string; tint: string; href: string; intro: string; img?: { src: string; alt: string };
   /** The creator's places in this city, most visited (across all videos on the site) first. */
   places: CityVisitPlace[];
 };
@@ -44,6 +44,7 @@ export function CityVisitCards({ cards, videoCount, trip, d, rows, resetKey }: {
               </span>
             </Link>
             <div className="p-4 flex flex-col gap-2">
+              {c.intro && <p className="text-[14px] text-muted leading-snug line-clamp-3 mb-1">{c.intro}</p>}
               <span className="text-[12px] font-semibold uppercase tracking-wide text-muted-2">{d.creator.topPlaces}</span>
               <ol className="flex flex-col gap-1.5">
                 {places.slice(0, TOP).map((p) => (

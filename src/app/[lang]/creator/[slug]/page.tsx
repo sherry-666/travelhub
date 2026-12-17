@@ -58,7 +58,7 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
     const city = getCity(id);
     const img = getCityImage(id);
     return {
-      id, name: tr(city?.name, lang), zh: city?.zh ?? '', seal: city?.seal ?? '', tint: city?.tint ?? c.tint, href: href(lang, `/city/${id}`),
+      id, name: tr(city?.name, lang), zh: city?.zh ?? '', seal: city?.seal ?? '', tint: city?.tint ?? c.tint, href: href(lang, `/city/${id}`), intro: city ? tr(city.intro, lang) : '',
       img: img ? { src: img.src, alt: img.shows ?? '' } : undefined,
       places: ranked.filter(({ poi }) => poi.cityId === id).map(({ poi }) => ({
         id: poi.id, name: tr(poi.name, lang), zh: poi.zh, href: href(lang, `/sight/${poi.id}`), tripIds: [...(tripsOfPoi.get(poi.id) ?? [])],
