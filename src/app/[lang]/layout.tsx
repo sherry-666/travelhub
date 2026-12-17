@@ -1,16 +1,20 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { DM_Sans, DM_Serif_Display, Noto_Serif_SC } from 'next/font/google';
+import { DM_Sans, DM_Serif_Display, Ma_Shan_Zheng, Noto_Serif_SC } from 'next/font/google';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import '../globals.css';
+import '../account.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
+import { AccountProvider } from '@/components/account/AccountProvider';
 import { getDict, isLocale } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
 
 const sans = DM_Sans({ variable: '--font-dm-sans', subsets: ['latin', 'latin-ext'] });
 const serif = DM_Serif_Display({ variable: '--font-dm-serif', weight: '400', subsets: ['latin', 'latin-ext'] });
 const hanzi = Noto_Serif_SC({ variable: '--font-noto-serif-sc', weight: '700', preload: false });
+// Brush lettering on travel stamps only; loaded on demand.
+const brush = Ma_Shan_Zheng({ variable: '--font-brush', weight: '400', preload: false });
 
 export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
@@ -31,12 +35,14 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[la
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
   return (
-    <html lang={lang} className={`${sans.variable} ${serif.variable} ${hanzi.variable} antialiased`}>
+    <html lang={lang} className={`${sans.variable} ${serif.variable} ${hanzi.variable} ${brush.variable} antialiased`}>
       <body className="min-h-screen flex flex-col">
-        <Header lang={lang} d={d.nav} langNames={d.langName} />
-        <Wave />
-        <div className="flex-1">{children}</div>
-        <Footer lang={lang} d={d} />
+        <AccountProvider lang={lang}>
+          <Header lang={lang} d={d.nav} langNames={d.langName} />
+          <Wave />
+          <div className="flex-1">{children}</div>
+          <Footer lang={lang} d={d} />
+        </AccountProvider>
       </body>
     </html>
   );

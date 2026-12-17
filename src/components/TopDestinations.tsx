@@ -2,6 +2,8 @@ import Link from 'next/link';
 import localFont from 'next/font/local';
 import 'server-only';
 import { getCityImage } from '@/lib/cityImages';
+import { Heart } from './account/Heart';
+import { cityItem } from './account/items';
 import { getCities, getPoisByCity, getVideosAtPoi, getVideosByCity } from '@/lib/data';
 import { fmt, href, mmss, tr, type Dict } from '@/lib/i18n';
 import type { City, Locale, Poi, Video } from '@/lib/types';
@@ -74,7 +76,7 @@ function DestCard({ x, rank, lang, d }: { x: Dest; rank: number; lang: Locale; d
   const cityHref = href(lang, `/city/${c.id}`);
   const name = tr(c.name, lang);
   return (
-    <li className="flex flex-col bg-white border border-line rounded-[22px] overflow-hidden">
+    <li className="relative flex flex-col bg-white border border-line rounded-[22px] overflow-hidden">
       <Link href={cityHref} className="group relative block h-44 overflow-hidden no-underline" style={{ background: c.tint }}>
         {img ? (
           <>
@@ -91,6 +93,7 @@ function DestCard({ x, rank, lang, d }: { x: Dest; rank: number; lang: Locale; d
         <span className="absolute left-3 top-3 min-w-8 h-8 px-2 rounded-full bg-white text-ink text-sm font-bold flex items-center justify-center">{rank}</span>
         <span lang="zh" aria-hidden="true" className={`absolute right-3 bottom-3 w-10 h-10 rounded-[11px] border-2 border-white/80 text-white ${sealFont.className} text-[20px] flex items-center justify-center shadow-sm`} style={{ background: c.tint }}>{c.seal}</span>
       </Link>
+      <Heart item={cityItem(c.id)} label={name} onImage />
       <div className="p-4 flex flex-col gap-3 flex-1">
         <div className="flex items-baseline justify-between gap-2 flex-wrap">
           <Link href={cityHref} className="font-serif text-[26px] leading-tight text-ink no-underline hover:underline">{name}</Link>

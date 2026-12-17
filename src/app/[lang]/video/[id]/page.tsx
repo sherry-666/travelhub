@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Heart } from '@/components/account/Heart';
+import { videoItem } from '@/components/account/items';
 import { notFound } from 'next/navigation';
 import { VideoRoute, type RouteStop } from '@/components/VideoRoute';
 import { Avatar, SampleTag } from '@/components/VideoCard';
@@ -35,7 +37,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
   const stops: RouteStop[] = route.map((s) => ({
     seq: s.seq, poiId: s.poiId, name: tr(s.poi.name, lang), zh: s.poi.zh, lng: s.poi.lng, lat: s.poi.lat,
     startSec: s.startSec ?? 0, note: tr(s.note, lang), legToNext: tr(s.legToNext, lang), sightHref: href(lang, `/sight/${s.poiId}`),
-    tags: poiTags(s.poi), approx: isApprox(s.poi), address: s.poi.address,
+    tags: poiTags(s.poi), approx: isApprox(s.poi), address: s.poi.address, cityId: s.poi.cityId,
   }));
   const areaCity = getCity(route.find((s) => isApprox(s.poi))?.poi.cityId ?? '');
   const area = areaCity ? { lng: areaCity.lng, lat: areaCity.lat, label: fmt(d.common.approxArea, { city: tr(areaCity.name, lang) }) } : undefined;
@@ -49,7 +51,10 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
         ))}
       </nav>
       <header className="flex flex-col gap-3">
-        <h1 className="font-serif text-[34px] sm:text-[44px] leading-[1.1]">{v.title}</h1>
+        <div className="flex items-start justify-between gap-3">
+          <h1 className="font-serif text-[34px] sm:text-[44px] leading-[1.1]">{v.title}</h1>
+          <Heart item={videoItem(v.id, v.cityIds[0], v.creatorId)} label={v.title} className="sm:mt-1" />
+        </div>
         {tags.length > 0 && <TagIcons tags={tags} labels={d.tags} size={34} />}
         <div className="flex flex-wrap items-center gap-3 text-[15px] text-muted">
           <Link href={href(lang, `/creator/${c.id}`)} className="flex items-center gap-2 no-underline text-ink font-semibold hover:underline">
@@ -63,7 +68,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
         </div>
       </header>
       {stops.length > 0
-        ? <VideoRoute d={d} youtubeVideoId={v.youtubeVideoId} durationSec={v.durationSec} stops={stops} initialT={initialT} tint={c.tint} title={v.title} area={area} />
+        ? <VideoRoute d={d} youtubeVideoId={v.youtubeVideoId} durationSec={v.durationSec} stops={stops} initialT={initialT} tint={c.tint} title={v.title} area={area} videoId={v.id} creatorId={v.creatorId} />
         : <p className="text-muted">—</p>}
       <p className="text-[13px] text-muted">{d.video.checked}</p>
     </main>

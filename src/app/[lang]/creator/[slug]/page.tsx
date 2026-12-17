@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Heart } from '@/components/account/Heart';
+import { creatorItem } from '@/components/account/items';
 import { notFound } from 'next/navigation';
 import { CreatorExplorer } from '@/components/CreatorExplorer';
 import { CreatorCover } from '@/components/CreatorCover';
@@ -98,6 +100,7 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
           <div className="flex gap-1.5 flex-wrap items-center text-[13px] font-semibold text-cobalt-dark">
             {profile.styles.map(style => <span key={style} className="bg-ground rounded-full px-2.5 py-1">{d.creator.styles[style]}</span>)}
             <span className="text-muted font-medium">{d.langName[c.language]}</span>
+            <Heart item={creatorItem(c.id)} label={c.name} small className="ml-auto -my-2 -mr-2" />
           </div>
           {c.bio && <p className="text-muted text-[15px] leading-relaxed max-w-[85ch]">{c.bio}</p>}
         </div>

@@ -5,12 +5,17 @@ import { MapView, type MapLine, type MapPoint } from './MapView';
 import { fmt, mmss, type Dict } from '@/lib/i18n';
 import type { Tag } from '@/lib/types';
 import { TagIcons } from './TagIcons';
+import { Heart } from './account/Heart';
+import { SaveMoment } from './account/SaveMoment';
+import { momentItem } from './account/items';
 
 export type RouteStop = {
   seq: number; poiId: string; name: string; zh: string; lng: number; lat: number;
   startSec: number; note: string; legToNext: string; sightHref: string; tags: Tag[];
   /** Exact spot unknown: lng/lat are the city centre, so no numbered pin is drawn. */
   approx?: boolean; address?: string;
+  /** City of this stop, for saving the moment. */
+  cityId?: string;
 };
 
 type YTPlayer = { getCurrentTime(): number; seekTo(s: number, allow: boolean): void; playVideo(): void; pauseVideo(): void; destroy(): void };
@@ -37,7 +42,9 @@ function loadYT(): Promise<void> {
 
 const SPEEDS = [1, 10, 30];
 
-export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, tint, title, area }: {
+export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, tint, title, area, videoId, creatorId }: {
+  /** For saving moments; leave out to hide the save buttons. */
+  videoId?: string; creatorId?: string;
   d: Dict; youtubeVideoId: string | null; durationSec: number; stops: RouteStop[]; initialT: number; tint: string; title: string;
   /** One marker for the city when some stops have no exact spot yet. */
   area?: { lng: number; lat: number; label: string };
@@ -218,7 +225,10 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
 
           <div className="flex flex-wrap items-center gap-3 justify-between">
             <p className="text-sm text-muted" aria-live="polite">{fmt(d.video.stopOf, { n: active + 1, total: stops.length })}</p>
-            <div className="flex gap-2">
+            <div className="flex flex-wrap gap-2">
+              {videoId && creatorId && cur && (
+                <SaveMoment item={momentItem(videoId, t, cur.cityId, creatorId, cur.poiId)} />
+              )}
               <button type="button" disabled={active === 0} onClick={() => seek(stops[active - 1].startSec)}
                 className="h-11 px-4 rounded-full border border-line bg-white font-semibold disabled:opacity-40">← {d.video.prev}</button>
               <button type="button" disabled={active === stops.length - 1} onClick={() => seek(stops[active + 1].startSec)}
@@ -252,7 +262,10 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
               <div className={`mb-3 rounded-[18px] border p-4 ${i === active ? 'bg-white border-cobalt' : 'bg-white border-line'}`} aria-current={i === active ? 'step' : undefined}>
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="font-semibold text-[17px] flex flex-wrap items-center gap-2"><TagIcons tags={s.tags} labels={d.tags} size={26} /><span>{s.name} <span lang="zh" className="font-hanzi text-sm text-muted">{s.zh}</span></span></h3>
-                  <div className="flex gap-2">
+                  <div className="flex items-center gap-2">
+                    {videoId && creatorId && (
+                      <Heart item={momentItem(videoId, s.startSec, s.cityId, creatorId, s.poiId)} label={`${s.name} ${mmss(s.startSec)}`} small />
+                    )}
                     <Link href={s.sightHref} className="h-9 px-3 rounded-full border border-line text-sm font-semibold inline-flex items-center no-underline text-ink hover:border-mist">{d.city.sightGuide}</Link>
                     <button type="button" onClick={() => seek(s.startSec)} className="h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold">▶ {fmt(d.video.play, { t: mmss(s.startSec) })}</button>
                   </div>

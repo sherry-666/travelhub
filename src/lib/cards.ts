@@ -15,5 +15,6 @@ export function videoCard(v: Video, l: Locale): VideoCardData {
     lang: v.language, durationSec: v.durationSec, stopCount: route.length, publishedAt: v.publishedAt!,
     thumbPts: thumbPoints(route.map((s) => s.poi)), youtubeVideoId: v.youtubeVideoId, sample: !!v.sample,
     tags: tagsOf(route.map((s) => s.poi)),
+    cityId: v.cityIds[0], creatorId: v.creatorId,
   };
 }

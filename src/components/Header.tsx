@@ -4,6 +4,7 @@ import { LogoMark } from '@/components/Logo';
 import { usePathname } from 'next/navigation';
 import type { Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
+import { UserMenu } from './account/UserMenu';
 import { LangMenu } from '@/components/LangMenu';
 
 export function Header({ lang, d, langNames }: { lang: Locale; d: Dict['nav']; langNames: Dict['langName'] }) {
@@ -39,6 +40,7 @@ export function Header({ lang, d, langNames }: { lang: Locale; d: Dict['nav']; l
               className="bg-transparent outline-none text-[15px] w-full min-w-0 placeholder:text-muted-2" />
           </form>
           <LangMenu lang={lang} rest={rest} names={langNames} />
+          <UserMenu />
         </div>
       </div>
       <nav aria-label="Main mobile" className="md:hidden flex gap-1 px-4 pb-2 overflow-x-auto">

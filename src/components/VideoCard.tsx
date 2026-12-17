@@ -4,6 +4,8 @@ import { fmt, mmss } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
 import { TagIcons } from './TagIcons';
 import { LangTag } from './LangTag';
+import { Heart } from './account/Heart';
+import { videoItem } from './account/items';
 
 export function VideoCover({ v, photo }: { v: VideoCardData; photo?: string }) {
   return (
@@ -42,11 +44,16 @@ export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?:
 
 export function VideoCard({ v, d, badge, action }: { v: VideoCardData; d: Dict; badge?: React.ReactNode; action?: React.ReactNode }) {
   return (
-    <article className="flex flex-col gap-2.5 bg-white border border-line rounded-[22px] p-2.5 pb-3.5">
+    <article className="relative flex flex-col gap-2.5 bg-white border border-line rounded-[22px] p-2.5 pb-3.5">
       <Link href={v.href} className="flex flex-col gap-2.5 no-underline text-ink">
         <VideoThumb v={v} d={d} badge={badge} />
         <span className="px-1 font-semibold text-[15px] leading-snug">{v.title}</span>
       </Link>
+      {v.creatorId && (
+        // Over the thumbnail: top right, or bottom left when a badge already sits top right.
+        <Heart item={videoItem(v.id, v.cityId, v.creatorId)} label={v.title} onImage small
+          style={badge ? { top: 0, right: 'auto', left: 14, marginTop: 'calc(10px + (100% - 20px) * 9 / 16 - 44px)' } : { top: 14, right: 14 }} />
+      )}
       <div className="px-1 flex items-center justify-between gap-2">
         <span className="min-w-0 text-[13px] text-muted-2"><Link href={v.creatorHref} className="text-muted-2 no-underline hover:underline">{v.creatorName}</Link> · {v.cityLabel}</span>
         <span className="flex items-center gap-2 shrink-0"><TagIcons tags={v.tags} labels={d.tags} size={26} />{action}</span>

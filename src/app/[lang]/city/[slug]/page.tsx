@@ -14,6 +14,7 @@ import { LOCALES } from '@/lib/types';
 import { getCityImage } from '@/lib/cityImages';
 import { PhotoCredit } from '@/components/PhotoCredit';
 import { ProvinceIcon } from '@/components/ProvinceIcon';
+import { CityFootprint } from '@/components/account/CityFootprint';
 import PROVINCES from '@/lib/provinceNames.json';
 
 const PROV = PROVINCES as Record<string, { zh: string; en: string; es?: string; fr?: string; name: string }>;
@@ -98,6 +99,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
           <p className="text-lg text-cobalt font-semibold">{tr(c.tagline, lang)}</p>
           <p className="text-muted max-w-[68ch] leading-relaxed">{tr(c.intro, lang)}</p>
           {c.tripUrl && <a href={c.tripUrl} target="_blank" rel="noopener noreferrer" className="self-start h-11 px-4 rounded-full bg-cobalt text-white font-semibold inline-flex items-center no-underline">{fmt(d.city.tripCity, { city: name })} ↗</a>}
+          <CityFootprint city={{ id: c.id, name, zh: c.zh, seal: c.seal }} />
         </div>
         <dl className="grid grid-cols-2 lg:grid-cols-1 gap-3 lg:w-[240px]">
           <div className="bg-white border border-line rounded-[18px] p-4"><dt className="text-[13px] text-muted">{d.common.bestTime}</dt><dd className="font-semibold">{tr(c.bestTime, lang)}</dd></div>
@@ -138,7 +140,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
 
       <section className="flex flex-col gap-4" aria-labelledby="sights-h">
         <h2 id="sights-h" className="font-serif text-3xl">{fmt(d.city.sightsTitle, { city: name })}</h2>
-        <SightGrid d={d} sights={pois.map((p) => {
+        <SightGrid d={d} cityId={c.id} sights={pois.map((p) => {
           const n = getVideosAtPoi(p.id).length;
           return {
             id: p.id, name: tr(p.name, lang), zh: p.zh, summary: tr(p.summary, lang), href: href(lang, `/sight/${p.id}`),

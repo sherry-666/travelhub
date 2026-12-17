@@ -5,6 +5,8 @@ import type { CreatorProfile } from '@/lib/creatorProfiles';
 import { href, type Dict } from '@/lib/i18n';
 import type { Locale } from '@/lib/types';
 import { CreatorCover } from './CreatorCover';
+import { Heart } from './account/Heart';
+import { creatorItem } from './account/items';
 
 type Option = { id: string; name: string };
 
@@ -56,7 +58,7 @@ export function CreatorDirectory({ profiles, cities, d, lang, initialCity, initi
       </div>}
       <ul className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map(c => (
-          <li key={c.id}>
+          <li key={c.id} className="relative">
             <Link href={href(lang, `/creator/${c.id}${city ? '?city=' + encodeURIComponent(city) : ''}`)}
               className="group flex flex-col h-full overflow-hidden rounded-card border border-line bg-white text-ink no-underline shadow-[0_4px_16px_#163a7d0b] hover:border-mist">
               <CreatorCover c={c} d={d} />
@@ -72,6 +74,8 @@ export function CreatorDirectory({ profiles, cities, d, lang, initialCity, initi
                 </div>
               </div>
             </Link>
+            {/* Top left of the cover: the brush name sits top right. */}
+            <Heart item={creatorItem(c.id)} label={c.name} onImage small style={{ top: c.sample ? 40 : 4, left: 4, right: 'auto' }} />
           </li>
         ))}
       </ul>

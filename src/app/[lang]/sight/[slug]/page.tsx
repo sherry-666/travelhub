@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Heart } from '@/components/account/Heart';
+import { placeItem } from '@/components/account/items';
 import { notFound } from 'next/navigation';
 import { StaticPinMap } from '@/components/StaticPinMap';
 import { Avatar, SampleTag } from '@/components/VideoCard';
@@ -49,7 +51,10 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
 
       <section className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
         <div className="flex flex-col gap-4">
-          <h1 className="font-serif text-[40px] sm:text-[52px] leading-[1.05]">{tr(p.name, lang)}</h1>
+          <div className="flex items-start justify-between gap-3">
+            <h1 className="font-serif text-[40px] sm:text-[52px] leading-[1.05]">{tr(p.name, lang)}</h1>
+            <Heart item={placeItem(p.id, p.cityId)} label={tr(p.name, lang)} className="mt-0.5 sm:mt-1.5" />
+          </div>
           <p lang="zh" className="font-hanzi text-xl text-muted">{p.zh}</p>
           {(tags.length > 0 || p.tripUrl) && (
             <div className="flex flex-wrap items-center gap-3">

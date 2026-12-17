@@ -4,10 +4,13 @@ import { getCityImage } from '@/lib/cityImages';
 import { getPoisByCity, getVideosByCity } from '@/lib/data';
 import { fmt, href, tr, type Dict } from '@/lib/i18n';
 import type { City, Locale } from '@/lib/types';
+import { Heart } from './account/Heart';
+import { cityItem } from './account/items';
 
 export function CityTile({ c, lang, d, wide }: { c: City; lang: Locale; d: Dict; wide?: boolean }) {
   const img = getCityImage(c.id);
   return (
+    <div className="relative grid">
     <Link href={href(lang, `/city/${c.id}`)} className="group flex flex-col bg-white border border-line rounded-[22px] overflow-hidden no-underline text-ink hover:border-mist hover:shadow-[0_6px_20px_rgba(31,79,168,.12)]">
       {img ? (
         <div className={`relative ${wide ? 'h-44' : 'h-36'} overflow-hidden`} style={{ background: c.tint }}>
@@ -34,5 +37,7 @@ export function CityTile({ c, lang, d, wide }: { c: City; lang: Locale; d: Dict;
         <span className="text-[13px] text-muted-2 mt-1">{fmt(d.common.sights, { n: getPoisByCity(c.id).length })} · {fmt(d.common.videos, { n: getVideosByCity(c.id).length })}</span>
       </div>
     </Link>
+    <Heart item={cityItem(c.id)} label={tr(c.name, lang)} onImage />
+    </div>
   );
 }
