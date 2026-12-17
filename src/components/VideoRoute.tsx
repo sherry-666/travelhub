@@ -47,7 +47,6 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
   const [speed, setSpeed] = useState(10);
   const player = useRef<YTPlayer | null>(null);
   const ytEl = useRef<HTMLDivElement>(null);
-  const listRef = useRef<HTMLOListElement>(null);
   // Mini player: when the playing video scrolls out of view it keeps playing in a corner box.
   // The iframe never moves in the DOM (only its wrapper's CSS changes), so playback isn't reloaded.
   const slotRef = useRef<HTMLDivElement>(null);
@@ -127,11 +126,9 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
     else if (play) setPlaying(true);
   }, []);
 
-  // Keep the active stop visible in the list without stealing focus.
-  useEffect(() => {
-    const li = listRef.current?.querySelector<HTMLElement>(`[data-i="${active}"]`);
-    li?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  }, [active]);
+  // The active stop is highlighted in the list, map and timeline, but the page is never scrolled for it:
+  // on phones the list sits below the player, and scrolling to it (on load, on ?t= links or as stops
+  // change during playback) pushed the video off screen. Only the user moves the page.
 
   const anyApprox = stops.some((s) => s.approx);
   const points: MapPoint[] = useMemo(() => [
@@ -245,7 +242,7 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
 
       <section aria-labelledby="route-h" className="flex flex-col gap-3">
         <h2 id="route-h" className="font-serif text-3xl">{d.video.routeTitle}</h2>
-        <ol ref={listRef} className="flex flex-col">
+        <ol className="flex flex-col">
           {stops.map((s, i) => (
             <li key={i} data-i={i} className="grid grid-cols-[44px_1fr] gap-3">
               <div className="flex flex-col items-center">
