@@ -59,7 +59,7 @@ const en = {
   creator: {
     footprint: 'Footprint in China', placesVisited: '{n} places in {c} cities', trips: 'Trips', allTrips: 'All videos',
     videosTitle: 'Videos', channel: 'Channel',
-    placesTitle: 'Places in these videos', mapHint: 'Tap a dot to see the videos from that city.', showAllPlaces: 'Show all {n} places', inTheirVideos: 'In {n} of their videos',
+    citiesVisited: 'Cities visited', mapHint: 'Tap a dot to see the videos from that city.', topPlaces: 'Top places they visited', morePlaces: '+{n} more',
   },
   poi: {
     approxNote: 'The exact spot isn’t on the map yet, so the map shows {city}.',
@@ -144,7 +144,7 @@ const es: Dict = {
   creator: {
     footprint: 'Huella en China', placesVisited: '{n} lugares en {c} ciudades', trips: 'Viajes', allTrips: 'Todos los vídeos',
     videosTitle: 'Vídeos', channel: 'Canal',
-    placesTitle: 'Lugares de estos vídeos', mapHint: 'Toca un punto para ver los vídeos de esa ciudad.', showAllPlaces: 'Ver los {n} lugares', inTheirVideos: 'En {n} de sus vídeos',
+    citiesVisited: 'Ciudades visitadas', mapHint: 'Toca un punto para ver los vídeos de esa ciudad.', topPlaces: 'Lugares destacados de sus vídeos', morePlaces: '+{n} más',
   },
   poi: {
     approxNote: 'El lugar exacto aún no está en el mapa, así que se muestra {city}.',
@@ -228,7 +228,7 @@ const fr: Dict = {
   creator: {
     footprint: 'Empreinte en Chine', placesVisited: '{n} lieux dans {c} villes', trips: 'Voyages', allTrips: 'Toutes les vidéos',
     videosTitle: 'Vidéos', channel: 'Chaîne',
-    placesTitle: 'Lieux de ces vidéos', mapHint: 'Touchez un point pour voir les vidéos de cette ville.', showAllPlaces: 'Voir les {n} lieux', inTheirVideos: 'Dans {n} de ses vidéos',
+    citiesVisited: 'Villes visitées', mapHint: 'Touchez un point pour voir les vidéos de cette ville.', topPlaces: 'Lieux phares de ses vidéos', morePlaces: '+{n} autres',
   },
   poi: {
     approxNote: 'L’emplacement exact n’est pas encore sur la carte, qui montre donc {city}.',

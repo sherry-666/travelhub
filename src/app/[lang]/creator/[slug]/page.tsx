@@ -4,9 +4,10 @@ import { notFound } from 'next/navigation';
 import { CreatorExplorer } from '@/components/CreatorExplorer';
 import { Avatar, SampleTag } from '@/components/VideoCard';
 import { videoCard } from '@/lib/cards';
-import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosByCreator, loadData } from '@/lib/data';
-import { isApprox, poiTags } from '@/lib/tags';
-import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
+import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosAtPoi, getVideosByCreator, loadData } from '@/lib/data';
+import { getCityImage } from '@/lib/cityImages';
+import { isApprox } from '@/lib/tags';
+import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;
@@ -38,15 +39,28 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
     return { id: v.id, tripId: v.tripId, color: trips.find((t) => t.id === v.tripId)?.color ?? c.tint, coords: r.filter((s) => !isApprox(s.poi)).map((s) => [s.poi.lng, s.poi.lat] as [number, number]) };
   });
 
-  // Places from this creator's videos, most-filmed first, then in the order they first appear.
+  // Places from this creator's videos, grouped by city: most visited across the site first
+  // (number of videos on the site that stop there), then most filmed by this creator, then first seen.
   const videosAt = new Map<string, Set<string>>();
   const firstSeen = new Map<string, number>();
   [...videos].reverse().forEach((v, i) => getRoute(v.id).forEach((s, j) => {
     const set = videosAt.get(s.poiId) ?? new Set(); set.add(v.id); videosAt.set(s.poiId, set);
     if (!firstSeen.has(s.poiId)) firstSeen.set(s.poiId, i * 1000 + j);
   }));
-  const sights = fp.map(({ poi }) => ({ poi, n: videosAt.get(poi.id)?.size ?? 0 }))
-    .sort((a, b) => b.n - a.n || (firstSeen.get(a.poi.id) ?? 0) - (firstSeen.get(b.poi.id) ?? 0));
+  const siteVideos = (poiId: string) => new Set(getVideosAtPoi(poiId).map((x) => x.video.id)).size;
+  const ranked = fp.map(({ poi }) => ({ poi, site: siteVideos(poi.id), mine: videosAt.get(poi.id)?.size ?? 0 }))
+    .sort((a, b) => b.site - a.site || b.mine - a.mine || (firstSeen.get(a.poi.id) ?? 0) - (firstSeen.get(b.poi.id) ?? 0));
+  const cityCards = cityIds.map((id) => {
+    const city = getCity(id);
+    const img = getCityImage(id);
+    return {
+      id, name: tr(city?.name, lang), zh: city?.zh ?? '', seal: city?.seal ?? '', tint: city?.tint ?? c.tint, href: href(lang, `/city/${id}`),
+      img: img ? { src: img.src, alt: img.shows ?? '' } : undefined,
+      places: ranked.filter(({ poi }) => poi.cityId === id).map(({ poi }) => ({
+        id: poi.id, name: tr(poi.name, lang), zh: poi.zh, href: href(lang, `/sight/${poi.id}`), tripIds: [...(tripsOfPoi.get(poi.id) ?? [])],
+      })),
+    };
+  });
 
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-10">
@@ -76,11 +90,7 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
         cities={cityIds.map((id) => ({ id, name: tr(getCity(id)?.name, lang) }))}
         cityLine={`${cityIds.map((id) => tr(getCity(id)?.name, lang)).join(' · ')} — ${d.common.straightLines}`}
         videos={videos.map((v) => ({ ...videoCard(v, lang), tripId: v.tripId, cityIds: [...new Set([...v.cityIds, ...getRoute(v.id).map((s) => s.poi.cityId)])] }))}
-        sights={sights.map(({ poi, n }) => ({
-          id: poi.id, cityId: poi.cityId, tripIds: [...(tripsOfPoi.get(poi.id) ?? [])], name: tr(poi.name, lang), zh: poi.zh, summary: tr(poi.summary, lang), href: href(lang, `/sight/${poi.id}`),
-          meta: [tr(getCity(poi.cityId)?.name, lang), visitTime(poi.visitTime, d), fmt(d.creator.inTheirVideos, { n })].filter(Boolean).join(' · '),
-          tags: poiTags(poi), tripUrl: poi.tripUrl,
-        }))} />
+        cityCards={cityCards} />
     </main>
   );
 }

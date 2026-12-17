@@ -4,24 +4,21 @@ import type { Dict } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
 import { FootprintMap, type FpPlace, type FpRoute, type FpTrip } from './FootprintMap';
 import { VideoGrid } from './VideoGrid';
-import { SightGrid, type SightCardData } from './SightGrid';
-
-const FIRST_PLACES = 12;
+import { CityVisitCards, type CityVisitCard } from './CityVisitCards';
 
 /**
- * Creator page body: footprint map, videos and places. Tapping a dot on the map filters the
- * videos and places to that dot's city instead of opening the city page.
+ * Creator page body: footprint map, videos and the cities they visited. Tapping a dot on the map
+ * filters the videos and city cards to that dot's city instead of opening the city page.
  */
-export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities, cityLine, videos, sights }: {
+export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities, cityLine, videos, cityCards }: {
   d: Dict; places: FpPlace[]; routes: FpRoute[]; trips: FpTrip[]; initialTrip: string | null;
   cities: { id: string; name: string }[]; cityLine: string;
   videos: (VideoCardData & { cityIds: string[]; tripId: string | null })[];
-  sights: (SightCardData & { cityId: string; tripIds: string[] })[];
+  cityCards: CityVisitCard[];
 }) {
   const [city, setCity] = useState('all');
   const [trip, setTrip] = useState<string | null>(initialTrip);
   const tripName = trips.find((t) => t.id === trip)?.name;
-  const [allPlaces, setAllPlaces] = useState(false);
   const videosRef = useRef<HTMLElement>(null);
   const cityName = cities.find((c) => c.id === city)?.name;
 
@@ -32,9 +29,10 @@ export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities,
   };
 
   const tripVideos = trip ? videos.filter((v) => v.tripId === trip) : videos;
-  const shownSights = sights.filter((s) => (city === 'all' || s.cityId === city) && (!trip || s.tripIds.includes(trip)));
+  const videoCount = (cid: string) => tripVideos.filter((v) => v.cityIds.includes(cid)).length;
+  const shownCities = cityCards.filter((c) => (city === 'all' || c.id === city)
+    && (!trip || videoCount(c.id) > 0 || c.places.some((p) => p.tripIds.includes(trip))));
   const suffix = [tripName, cityName].filter(Boolean).join(' · ');
-  const cut = !allPlaces && shownSights.length > FIRST_PLACES + 3;
 
   return (
     <>
@@ -51,16 +49,10 @@ export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities,
         <VideoGrid cards={tripVideos} d={d} cities={cities.length > 1 ? cities : undefined} city={city} onCity={setCity} />
       </section>
 
-      {shownSights.length > 0 && (
-        <section className="flex flex-col gap-4" aria-labelledby="pl-h">
-          <h2 id="pl-h" className="font-serif text-3xl">{suffix ? `${d.creator.placesTitle} · ${suffix}` : d.creator.placesTitle}</h2>
-          <SightGrid d={d} sights={cut ? shownSights.slice(0, FIRST_PLACES) : shownSights} />
-          {cut && (
-            <button type="button" onClick={() => setAllPlaces(true)}
-              className="self-start h-10 px-4 rounded-full text-sm font-semibold border bg-white border-line hover:border-mist">
-              {d.creator.showAllPlaces.replace('{n}', String(shownSights.length))}
-            </button>
-          )}
+      {shownCities.length > 0 && (
+        <section className="flex flex-col gap-4" aria-labelledby="cv-h">
+          <h2 id="cv-h" className="font-serif text-3xl">{tripName ? `${d.creator.citiesVisited} · ${tripName}` : d.creator.citiesVisited}</h2>
+          <CityVisitCards cards={shownCities} videoCount={videoCount} trip={trip} d={d} />
         </section>
       )}
     </>
