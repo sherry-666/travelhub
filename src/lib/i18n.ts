@@ -34,7 +34,7 @@ const en = {
   },
   common: {
     approxMap: 'Exact shop locations aren’t mapped yet, so the map marks the city. Each stop’s address from its sign is in the list.', approxArea: '{city}: exact spots not mapped yet', signAddress: 'Address on the sign',
-    stops: '{n} stops', videos: '{n} videos', sights: '{n} sights', visits: '{n} visits', minutes: '{n} min',
+    stops: '{n} stops', videos: '{n} videos', sights: '{n} sights', visits: '{n} visits', minutes: '{n} min', pages: 'Pages', prevPage: 'Previous page', nextPage: 'Next page',
     sample: 'Sample data', sampleNote: 'Creators and videos on this site are invented sample data until real channels are added.',
     englishOnly: 'English only', allLanguages: 'All languages', bestTime: 'Best time to go', days: 'Suggested stay',
     daysValue: '{n} days', visitTime: 'Time to allow', halfDay: 'Half day', fullDay: 'Full day',
@@ -119,7 +119,7 @@ const es: Dict = {
   },
   common: {
     approxMap: 'Las ubicaciones exactas de los locales aún no están en el mapa, así que se marca la ciudad. La dirección del letrero de cada parada está en la lista.', approxArea: '{city}: ubicaciones exactas pendientes', signAddress: 'Dirección del letrero',
-    stops: '{n} paradas', videos: '{n} vídeos', sights: '{n} lugares', visits: '{n} visitas', minutes: '{n} min',
+    stops: '{n} paradas', videos: '{n} vídeos', sights: '{n} lugares', visits: '{n} visitas', minutes: '{n} min', pages: 'Páginas', prevPage: 'Página anterior', nextPage: 'Página siguiente',
     sample: 'Datos de ejemplo', sampleNote: 'Los creadores y vídeos de este sitio son datos de ejemplo inventados hasta que se añadan canales reales.',
     englishOnly: 'Solo en inglés', allLanguages: 'Todos los idiomas', bestTime: 'Mejor época', days: 'Estancia recomendada',
     daysValue: '{n} días', visitTime: 'Tiempo necesario', halfDay: 'Medio día', fullDay: 'Día completo',
@@ -203,7 +203,7 @@ const fr: Dict = {
   },
   common: {
     approxMap: 'Les emplacements exacts des adresses ne sont pas encore sur la carte, qui indique donc la ville. L’adresse de l’enseigne de chaque étape figure dans la liste.', approxArea: '{city} : emplacements exacts à venir', signAddress: 'Adresse sur l’enseigne',
-    stops: '{n} étapes', videos: '{n} vidéos', sights: '{n} sites', visits: '{n} visites', minutes: '{n} min',
+    stops: '{n} étapes', videos: '{n} vidéos', sights: '{n} sites', visits: '{n} visites', minutes: '{n} min', pages: 'Pages', prevPage: 'Page précédente', nextPage: 'Page suivante',
     sample: 'Données d’exemple', sampleNote: 'Les créateurs et les vidéos de ce site sont des données d’exemple inventées, en attendant l’ajout de vraies chaînes.',
     englishOnly: 'En anglais uniquement', allLanguages: 'Toutes les langues', bestTime: 'Meilleure période', days: 'Séjour conseillé',
     daysValue: '{n} jours', visitTime: 'Durée de visite', halfDay: 'Demi-journée', fullDay: 'Journée',

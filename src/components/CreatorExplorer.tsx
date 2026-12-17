@@ -46,13 +46,13 @@ export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities,
 
       <section ref={videosRef} className="flex flex-col gap-4 scroll-mt-24" aria-labelledby="v-h">
         <h2 id="v-h" className="font-serif text-3xl">{suffix ? `${d.creator.videosTitle} · ${suffix}` : d.creator.videosTitle}</h2>
-        <VideoGrid cards={tripVideos} d={d} cities={cities.length > 1 ? cities : undefined} city={city} onCity={setCity} />
+        <VideoGrid cards={tripVideos} d={d} cities={cities.length > 1 ? cities : undefined} city={city} onCity={setCity} rows={2} />
       </section>
 
       {shownCities.length > 0 && (
         <section className="flex flex-col gap-4" aria-labelledby="cv-h">
           <h2 id="cv-h" className="font-serif text-3xl">{tripName ? `${d.creator.citiesVisited} · ${tripName}` : d.creator.citiesVisited}</h2>
-          <CityVisitCards cards={shownCities} videoCount={videoCount} trip={trip} d={d} />
+          <CityVisitCards cards={shownCities} videoCount={videoCount} trip={trip} d={d} rows={2} resetKey={`${trip ?? ''}|${city}`} />
         </section>
       )}
     </>

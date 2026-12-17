@@ -6,6 +6,7 @@ import { Avatar, SampleTag } from '@/components/VideoCard';
 import { videoCard } from '@/lib/cards';
 import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosAtPoi, getVideosByCreator, loadData } from '@/lib/data';
 import { getCityImage } from '@/lib/cityImages';
+import { getTopDestinations } from '@/components/TopDestinations';
 import { isApprox } from '@/lib/tags';
 import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
@@ -50,7 +51,10 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
   const siteVideos = (poiId: string) => new Set(getVideosAtPoi(poiId).map((x) => x.video.id)).size;
   const ranked = fp.map(({ poi }) => ({ poi, site: siteVideos(poi.id), mine: videosAt.get(poi.id)?.size ?? 0 }))
     .sort((a, b) => b.site - a.site || b.mine - a.mine || (firstSeen.get(a.poi.id) ?? 0) - (firstSeen.get(b.poi.id) ?? 0));
-  const cityCards = cityIds.map((id) => {
+  // Cities in Top destinations order (most creators, then most videos across the site).
+  const rank = new Map(getTopDestinations(Infinity).map((x, i) => [x.city.id, i]));
+  const byFame = [...cityIds].sort((a, b) => (rank.get(a) ?? 1e9) - (rank.get(b) ?? 1e9));
+  const cityCards = byFame.map((id) => {
     const city = getCity(id);
     const img = getCityImage(id);
     return {

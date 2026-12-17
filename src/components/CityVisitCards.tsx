@@ -1,5 +1,7 @@
+'use client';
 import Link from 'next/link';
 import type { Dict } from '@/lib/i18n';
+import { Pager, usePaged } from './Pager';
 
 export type CityVisitPlace = { id: string; name: string; zh: string; href: string; tripIds: string[] };
 export type CityVisitCard = {
@@ -11,12 +13,16 @@ export type CityVisitCard = {
 const TOP = 5;
 
 /** Creator page: one card per city they visited, with the city's top places from their videos. */
-export function CityVisitCards({ cards, videoCount, trip, d }: {
+export function CityVisitCards({ cards, videoCount, trip, d, rows, resetKey }: {
   cards: CityVisitCard[]; videoCount: (cityId: string) => number; trip: string | null; d: Dict;
+  /** Show this many rows at a time, with page buttons; back to page 1 when resetKey changes. */
+  rows?: number; resetKey: string;
 }) {
+  const paged = usePaged(cards, rows, resetKey);
   return (
+    <div className="flex flex-col gap-4">
     <ul className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-      {cards.map((c) => {
+      {paged.shown.map((c) => {
         const places = trip ? c.places.filter((p) => p.tripIds.includes(trip)) : c.places;
         const more = places.length - TOP;
         const n = videoCount(c.id);
@@ -53,5 +59,7 @@ export function CityVisitCards({ cards, videoCount, trip, d }: {
         );
       })}
     </ul>
+    <Pager page={paged.page} pages={paged.pages} setPage={paged.setPage} d={d} />
+    </div>
   );
 }
