@@ -38,7 +38,7 @@ export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities,
         <h2 id="fp-h" className="font-serif text-2xl">{d.creator.footprint}</h2>
         <p className="text-sm text-muted -mt-1">{d.creator.mapHint}</p>
         <FootprintMap label={d.creator.footprint} allLabel={d.creator.allTrips} inProgressLabel={d.common.inProgress} initialTrip={initialTrip}
-          places={places} routes={routes} trips={trips} onPlaceClick={pickFromMap} selectedCity={city === 'all' ? null : city} />
+          places={places} routes={routes} trips={trips} onPlaceClick={pickFromMap} selectedCity={city === 'all' ? null : city} onAll={() => setCity('all')} />
         <p className="text-[13px] text-muted">{cityLine}</p>
       </section>
 
