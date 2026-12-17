@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Avatar, SampleTag } from '@/components/VideoCard';
-import { getCreators, getFootprint, getVideosByCreator, loadData } from '@/lib/data';
-import { fmt, getDict, href, isLocale } from '@/lib/i18n';
+import { CreatorDirectory } from '@/components/CreatorDirectory';
+import { creatorProfile } from '@/lib/creatorProfiles';
+import { getCreators, getCities, loadData } from '@/lib/data';
+import { getDict, isLocale, tr } from '@/lib/i18n';
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;
@@ -14,32 +14,27 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/creators'>
   return { title: getDict(isLocale(lang) ? lang : 'en').lists.creatorsTitle };
 }
 
-export default async function CreatorsPage({ params }: PageProps<'/[lang]/creators'>) {
+export default async function CreatorsPage({ params, searchParams }: PageProps<'/[lang]/creators'>) {
   const { lang } = await params;
   await loadData();
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
+  const q = await searchParams;
+  const profiles = getCreators().map(creatorProfile);
+  const ids = new Set(profiles.flatMap(p => p.cityIds));
+  const cities = getCities().filter(c => ids.has(c.id)).map(c => ({ id: c.id, name: tr(c.name, lang) }))
+    .sort((a, b) => a.name.localeCompare(b.name, lang));
+  const city = typeof q.city === 'string' && ids.has(q.city) ? q.city : '';
+  const style = typeof q.style === 'string' && profiles.some(p => p.styles.some(s => s === q.style)) ? q.style : '';
+
   return (
-    <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
-      <div className="flex flex-wrap items-center gap-3"><h1 className="font-serif text-[44px]">{d.lists.creatorsTitle}</h1></div>
-      <p className="text-muted -mt-4">{d.lists.creatorsSub}</p>
-      <ul className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-        {getCreators().map((c) => {
-          const fp = getFootprint(c.id);
-          return (
-            <li key={c.id}>
-              <Link href={href(lang, `/creator/${c.id}`)} className="flex gap-4 h-full bg-white border border-line rounded-[22px] p-5 no-underline text-ink hover:border-mist">
-                <Avatar initials={c.initials} tint={c.tint} src={c.avatar} size={56} />
-                <span className="flex flex-col gap-1 min-w-0">
-                  <span className="flex flex-wrap items-center gap-2"><span className="font-serif text-xl">{c.name}</span>{c.sample && <SampleTag d={d} />}</span>
-                  <span className="text-[14px] text-muted line-clamp-2">{c.bio}</span>
-                  <span className="text-[13px] text-muted-2">{d.langName[c.language]} · {fmt(d.common.videos, { n: getVideosByCreator(c.id).length })} · {fmt(d.common.sights, { n: fp.length })}</span>
-                </span>
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
+    <main className="max-w-[1200px] mx-auto px-4 sm:px-6 pb-10">
+      <div className="relative isolate py-6 sm:py-9">
+        <div aria-hidden="true" className="absolute inset-y-0 -right-4 sm:right-0 -z-10 w-[min(65vw,360px)] bg-[url(/creators/ridges.svg)] bg-contain bg-no-repeat bg-right mask-l-from-55%" />
+        <h1 className="font-serif text-[42px] leading-tight">{d.lists.creatorsTitle}</h1>
+        <p className="text-muted text-[15px] sm:text-base mt-1">{d.lists.creatorsSub}</p>
+      </div>
+      <CreatorDirectory profiles={profiles} cities={cities} lang={lang} d={d} initialCity={city} initialStyle={style} />
     </main>
   );
 }

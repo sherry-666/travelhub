@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 130">
+<defs>
+ <linearGradient id="wash" x2="0" y2="1"><stop stop-color="#476fa6"/><stop offset=".91" stop-color="#d0deee" stop-opacity=".08"/></linearGradient>
+ <filter id="f" x="-15%" y="-20%" width="135%" height="145%"><feTurbulence type="fractalNoise" baseFrequency=".06 .09" numOctaves="4" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="17"/></filter>
+ <path id="bird" d="M-10 -4Q-3 -4 0 0Q4 -5 12 -6Q4 -4 0 2Q-2 -1 -10 -4" fill="#50769e"/>
+ <g id="roof" fill="#55789f"><path d="M-13 0Q-8 1 0 -5 Q8 1 13 0 Q10 3 6 3 L6 7 H-6V3Q-11 3 -13 0"/></g>
+</defs>
+<circle cx="175" cy="43" r="18" fill="#e5ac85" opacity=".64"/>
+<g fill="url(#wash)" filter="url(#f)">
+<path d="M8 104L87 79 117 54 130 64 166 33 184 55 195 58 219 27 225 33 237 12 253 36 264 29 295 58 330 50V115H8Z" opacity=".35"/>
+<path d="M26 109L100 96 139 71 152 74 186 48 197 47 208 64 227 53 240 72 295 34 317 48V112H26Z" opacity=".52"/>
+<path d="M95 109Q138 94 154 79L167 89 183 83 211 74 231 85 254 63 279 61 305 46 330 66V120H95Z" opacity=".7"/>
+<path d="M137 118L210 95 225 92 249 75 272 74 305 60 328 62V126H137Z" opacity=".97"/>
+</g>
+<g transform="translate(259 44)" opacity=".88"><path stroke="#55789f" stroke-width="1" d="M0 -10V33"/><use href="#roof" transform="scale(.56)"/><use href="#roof" transform="translate(0 6) scale(.74)"/><use href="#roof" transform="translate(0 13) scale(.88)"/><use href="#roof" y="21"/><path d="M-7 25h14v7h-14z" fill="#55789f"/></g>
+<use href="#bird" transform="translate(93 40) scale(.7)"/><use href="#bird" transform="translate(114 32) scale(.54)"/><use href="#bird" transform="translate(128 41) scale(.36)"/>
+</svg>

@@ -2,12 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { CreatorExplorer } from '@/components/CreatorExplorer';
-import { Avatar, SampleTag } from '@/components/VideoCard';
+import { CreatorCover } from '@/components/CreatorCover';
+import { cityScene, creatorProfile, videoCities } from '@/lib/creatorProfiles';
 import { videoCard } from '@/lib/cards';
-import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosAtPoi, getVideosByCreator, loadData } from '@/lib/data';
+import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosByCreator, loadData } from '@/lib/data';
 import { getCityImage } from '@/lib/cityImages';
 import { getTopDestinations } from '@/components/TopDestinations';
-import { isApprox } from '@/lib/tags';
+import { isApprox, poiTags } from '@/lib/tags';
 import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
@@ -27,74 +28,86 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
   if (!c || !isLocale(lang)) notFound();
   const d = getDict(lang);
   const videos = getVideosByCreator(c.id);
-  const trips = getTripsByCreator(c.id);
+  const profile = creatorProfile(c);
   const fp = getFootprint(c.id);
-  const cityIds = [...new Set(fp.map((x) => x.poi.cityId))];
+  const trips = getTripsByCreator(c.id).filter(t => videos.some(v => v.tripId === t.id));
   const q = await searchParams;
-  const tripQ = typeof q.trip === 'string' && trips.some((t) => t.id === q.trip) ? q.trip : null;
-
-  const tripsOfPoi = new Map<string, Set<string>>();
-  const routes = videos.map((v) => {
-    const r = getRoute(v.id);
-    for (const s of r) { if (v.tripId) { const set = tripsOfPoi.get(s.poiId) ?? new Set(); set.add(v.tripId); tripsOfPoi.set(s.poiId, set); } }
-    return { id: v.id, tripId: v.tripId, color: trips.find((t) => t.id === v.tripId)?.color ?? c.tint, coords: r.filter((s) => !isApprox(s.poi)).map((s) => [s.poi.lng, s.poi.lat] as [number, number]) };
-  });
-
-  // Places from this creator's videos, grouped by city: most visited across the site first
-  // (number of videos on the site that stop there), then most filmed by this creator, then first seen.
-  const videosAt = new Map<string, Set<string>>();
-  const firstSeen = new Map<string, number>();
-  [...videos].reverse().forEach((v, i) => getRoute(v.id).forEach((s, j) => {
-    const set = videosAt.get(s.poiId) ?? new Set(); set.add(v.id); videosAt.set(s.poiId, set);
-    if (!firstSeen.has(s.poiId)) firstSeen.set(s.poiId, i * 1000 + j);
+  const tripQ = typeof q.trip === 'string' && trips.some(t => t.id === q.trip) ? q.trip : null;
+  const cards = videos.map(v => ({
+    ...videoCard(v, lang), tripId: v.tripId, cityIds: videoCities(v),
+    stops: getRoute(v.id).map(({ seq, poi, startSec }) => ({
+      seq, cityId: poi.cityId, name: tr(poi.name, lang), zh: poi.zh, startSec,
+      href: href(lang, `/sight/${poi.id}`), tags: poiTags(poi),
+    })),
   }));
-  const siteVideos = (poiId: string) => new Set(getVideosAtPoi(poiId).map((x) => x.video.id)).size;
-  const ranked = fp.map(({ poi }) => ({ poi, site: siteVideos(poi.id), mine: videosAt.get(poi.id)?.size ?? 0 }))
-    .sort((a, b) => b.site - a.site || b.mine - a.mine || (firstSeen.get(a.poi.id) ?? 0) - (firstSeen.get(b.poi.id) ?? 0));
-  // Cities in Top destinations order (most creators, then most videos across the site).
-  const rank = new Map(getTopDestinations(Infinity).map((x, i) => [x.city.id, i]));
-  const byFame = [...cityIds].sort((a, b) => (rank.get(a) ?? 1e9) - (rank.get(b) ?? 1e9));
-  const cityCards = byFame.map((id) => {
-    const city = getCity(id);
-    const img = getCityImage(id);
-    return {
-      id, name: tr(city?.name, lang), zh: city?.zh ?? '', seal: city?.seal ?? '', tint: city?.tint ?? c.tint, href: href(lang, `/city/${id}`), intro: city ? tr(city.intro, lang) : '',
-      img: img ? { src: img.src, alt: img.shows ?? '' } : undefined,
-      places: ranked.filter(({ poi }) => poi.cityId === id).map(({ poi }) => ({
-        id: poi.id, name: tr(poi.name, lang), zh: poi.zh, href: href(lang, `/sight/${poi.id}`), tripIds: [...(tripsOfPoi.get(poi.id) ?? [])],
-      })),
-    };
+  const requestedCity = typeof q.city === 'string' ? q.city : '';
+  const cityQ = cards.some(v => (!tripQ || v.tripId === tripQ) && v.cityIds.includes(requestedCity)) ? requestedCity : null;
+  const tab = q.tab === 'videos' || q.tab === 'cities' || q.tab === 'journeys' ? q.tab : tripQ ? 'journeys' : 'cities';
+
+  // Precise stops have individual markers. Collapse approximate stops into one per city.
+  const markers = new Map<string, { cityId: string; name: string; lat: number; lng: number; visits: number; tripIds: Set<string> }>();
+  const routes = videos.map((video, index) => {
+    const route = getRoute(video.id);
+    const coords: [number, number][] = [];
+    const approximate = new Set(cards[index].cityIds.filter(id => !route.some(s => s.poi.cityId === id)));
+    for (const { poi } of route) {
+      if (isApprox(poi)) {
+        approximate.add(poi.cityId);
+        continue;
+      }
+      coords.push([poi.lng, poi.lat]);
+      const marker = markers.get(poi.id) ?? {
+        cityId: poi.cityId, name: tr(poi.name, lang), lng: poi.lng, lat: poi.lat, visits: 0, tripIds: new Set<string>(),
+      };
+      marker.visits++;
+      if (video.tripId) marker.tripIds.add(video.tripId);
+      markers.set(poi.id, marker);
+    }
+    for (const id of approximate) {
+      const city = getCity(id);
+      if (!city) continue;
+      const key = 'city-' + id;
+      const marker = markers.get(key) ?? {
+        cityId: id, name: fmt(d.common.approxArea, { city: tr(city.name, lang) }), lng: city.lng, lat: city.lat,
+        visits: fp.filter(({ poi }) => isApprox(poi) && poi.cityId === id).length, tripIds: new Set<string>(),
+      };
+      if (video.tripId) marker.tripIds.add(video.tripId);
+      markers.set(key, marker);
+    }
+    const color = trips.find(t => t.id === video.tripId)?.color ?? c.tint;
+    return { id: video.id, tripId: video.tripId, color, coords };
   });
+  const places = [...markers].map(([id, marker]) => ({ ...marker, id, tripIds: [...marker.tripIds] }));
+
+  // Match the site's Top destinations order, including cities listed on a video without exact stops.
+  const rank = new Map(getTopDestinations(Infinity).map((x, i) => [x.city.id, i]));
+  const cityCards = profile.cityIds.map(id => {
+    const city = getCity(id)!;
+    return {
+      id, name: tr(city.name, lang), zh: city.zh, tint: city.tint, href: href(lang, `/city/${id}`),
+      intro: tr(city.intro, lang), img: getCityImage(id)?.src ?? cityScene(id),
+    };
+  }).sort((a, b) => (rank.get(a.id) ?? Infinity) - (rank.get(b.id) ?? Infinity));
 
   return (
-    <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-10">
-      <nav aria-label="Breadcrumb" className="text-sm text-muted"><Link href={href(lang, '/creators')}>{d.nav.creators}</Link> / {c.name}</nav>
-      <header className="flex flex-wrap items-center gap-5">
-        <Avatar initials={c.initials} tint={c.tint} src={c.avatar} size={84} />
-        <div className="flex flex-col gap-1.5 min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-3"><h1 className="font-serif text-[40px] leading-none">{c.name}</h1>{c.sample && <SampleTag d={d} />}</div>
-          <p className="text-muted max-w-[70ch]">{c.bio}</p>
-          <p className="text-sm text-muted-2">{d.langName[c.language]} · {fmt(d.common.videos, { n: videos.length })} · {fmt(d.creator.placesVisited, { n: fp.length, c: cityIds.length })}</p>
+    <main className="max-w-[1200px] mx-auto px-4 sm:px-6 pb-10">
+      <nav aria-label="Breadcrumb" className="text-sm text-muted py-4"><Link href={href(lang, '/creators')}>{d.nav.creators}</Link> / {c.name}</nav>
+      <header className="mb-5 rounded-card border border-line bg-white overflow-hidden">
+        <CreatorCover c={profile} d={d} profile />
+        <div className="px-4 py-4 sm:px-7 flex flex-col gap-2.5">
+          <div className="flex gap-1.5 flex-wrap items-center text-[13px] font-semibold text-cobalt-dark">
+            {profile.styles.map(style => <span key={style} className="bg-ground rounded-full px-2.5 py-1">{d.creator.styles[style]}</span>)}
+            <span className="text-muted font-medium">{d.langName[c.language]}</span>
+          </div>
+          {c.bio && <p className="text-muted text-[15px] leading-relaxed max-w-[85ch]">{c.bio}</p>}
         </div>
       </header>
 
-      <CreatorExplorer d={d} initialTrip={tripQ}
-        places={[
-          ...fp.filter(({ poi }) => !isApprox(poi)).map(({ poi, visits }) => ({ id: poi.id, name: tr(poi.name, lang), lng: poi.lng, lat: poi.lat, visits, href: href(lang, `/sight/${poi.id}`), tripIds: [...(tripsOfPoi.get(poi.id) ?? [])], cityId: poi.cityId })),
-          // Places without an exact spot show as one marker per city.
-          ...[...new Set(fp.filter(({ poi }) => isApprox(poi)).map(({ poi }) => poi.cityId))].map((cid) => {
-            const city = getCity(cid)!;
-            const here = fp.filter(({ poi }) => isApprox(poi) && poi.cityId === cid);
-            return { id: `city-${cid}`, name: fmt(d.common.approxArea, { city: tr(city.name, lang) }), lng: city.lng, lat: city.lat, visits: here.length,
-              href: href(lang, `/city/${cid}`), tripIds: [...new Set(here.flatMap(({ poi }) => [...(tripsOfPoi.get(poi.id) ?? [])]))], cityId: cid };
-          }),
-        ]}
+      <CreatorExplorer d={d} initialTrip={tripQ} initialCity={cityQ} initialTab={tab}
+        places={places}
         routes={routes}
         trips={trips.map((t) => ({ id: t.id, name: tr(t.name, lang), color: t.color, inProgress: t.inProgress, count: videos.filter((v) => v.tripId === t.id).length }))}
-        cities={cityIds.map((id) => ({ id, name: tr(getCity(id)?.name, lang) }))}
-        cityLine={`${cityIds.map((id) => tr(getCity(id)?.name, lang)).join(' · ')} — ${d.common.straightLines}`}
-        videos={videos.map((v) => ({ ...videoCard(v, lang), tripId: v.tripId, cityIds: [...new Set([...v.cityIds, ...getRoute(v.id).map((s) => s.poi.cityId)])] }))}
-        cityCards={cityCards} />
+        videos={cards} cityCards={cityCards} />
     </main>
   );
 }

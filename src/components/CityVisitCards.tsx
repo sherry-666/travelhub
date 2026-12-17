@@ -1,66 +1,51 @@
 'use client';
-import Link from 'next/link';
-import type { Dict } from '@/lib/i18n';
-import { Pager, usePaged } from './Pager';
+import { useState } from 'react';
+import { fmt, type Dict } from '@/lib/i18n';
 
-export type CityVisitPlace = { id: string; name: string; zh: string; href: string; tripIds: string[] };
 export type CityVisitCard = {
-  id: string; name: string; zh: string; seal: string; tint: string; href: string; intro: string; img?: { src: string; alt: string };
-  /** The creator's places in this city, most visited (across all videos on the site) first. */
-  places: CityVisitPlace[];
+  id: string; name: string; zh: string; tint: string; href: string; intro: string; img?: string;
 };
 
-const TOP = 5;
+function searchable(text: string) {
+  return text.normalize('NFD').toLowerCase().replace(/[\p{M}’'\s-]/gu, '');
+}
 
-/** Creator page: one card per city they visited, with the city's top places from their videos. */
-export function CityVisitCards({ cards, videoCount, trip, d, rows, resetKey }: {
-  cards: CityVisitCard[]; videoCount: (cityId: string) => number; trip: string | null; d: Dict;
-  /** Show this many rows at a time, with page buttons; back to page 1 when resetKey changes. */
-  rows?: number; resetKey: string;
+export function CityVisitCards({ cards, d, videoCount, onPick }: {
+  cards: CityVisitCard[]; d: Dict; videoCount: (id: string) => number; onPick: (id: string) => void;
 }) {
-  const paged = usePaged(cards, rows, resetKey);
+  const [query, setQuery] = useState('');
+  const shown = cards.filter(c => searchable(`${c.name} ${c.zh} ${c.id}`).includes(searchable(query)));
   return (
     <div className="flex flex-col gap-4">
-    <ul className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-      {paged.shown.map((c) => {
-        const places = trip ? c.places.filter((p) => p.tripIds.includes(trip)) : c.places;
-        const more = places.length - TOP;
-        const n = videoCount(c.id);
-        return (
-          <li key={c.id} className="flex flex-col bg-white border border-line rounded-[22px] overflow-hidden hover:border-mist">
-            <Link href={c.href} className="group relative h-32 block overflow-hidden no-underline" style={{ background: c.tint }}>
-              {c.img ? (
-                <>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={c.img.src} alt={c.img.alt} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
-                  <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[rgba(16,34,63,.7)] via-[rgba(16,34,63,.1)] to-transparent" />
-                </>
-              ) : (
-                <span lang="zh" aria-hidden="true" className="absolute right-4 top-3 font-hanzi text-white/80 text-[44px] leading-none">{c.zh}</span>
-              )}
-              <span className="absolute left-4 bottom-3 right-4 flex items-end justify-between gap-2 text-white">
-                <span className="font-serif text-2xl leading-tight drop-shadow-sm">{c.name}</span>
-                {n > 0 && <span className="text-[13px] font-semibold opacity-90 shrink-0">{d.common.videos.replace('{n}', String(n))}</span>}
-              </span>
-            </Link>
-            <div className="p-4 flex flex-col gap-2">
-              {c.intro && <p className="text-[14px] text-muted leading-snug line-clamp-3 mb-1">{c.intro}</p>}
-              <span className="text-[12px] font-semibold uppercase tracking-wide text-muted-2">{d.creator.topPlaces}</span>
-              <ol className="flex flex-col gap-1.5">
-                {places.slice(0, TOP).map((p) => (
-                  <li key={p.id} className="flex items-baseline justify-between gap-2">
-                    <Link href={p.href} className="text-[15px] font-semibold text-ink no-underline hover:underline truncate">{p.name}</Link>
-                    <span lang="zh" className="font-hanzi text-[13px] text-muted shrink-0">{p.zh}</span>
-                  </li>
-                ))}
-              </ol>
-              {more > 0 && <span className="text-[13px] text-muted-2">{d.creator.morePlaces.replace('{n}', String(more))}</span>}
-            </div>
-          </li>
-        );
-      })}
-    </ul>
-    <Pager page={paged.page} pages={paged.pages} setPage={paged.setPage} d={d} />
+      <label className="flex gap-2 items-center border border-line focus-within:border-cobalt px-4 rounded-full bg-white sm:max-w-sm text-muted">
+        <svg width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
+        </svg>
+        <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder={d.creator.search}
+          aria-label={d.creator.search} className="min-w-0 w-full h-11 text-ink placeholder:text-muted-2" />
+      </label>
+      {!shown.length && <p role="status" className="text-muted">{d.creator.noCities}</p>}
+      <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+        {shown.map(c => {
+          const n = videoCount(c.id);
+          return (
+            <li key={c.id}>
+              <button type="button" onClick={() => onPick(c.id)} style={{ backgroundColor: c.tint }}
+                className="group w-full relative isolate rounded-[18px] overflow-hidden min-h-36 sm:min-h-44 h-full flex flex-col justify-end p-3 sm:p-4 text-left text-white">
+                <span aria-hidden="true" className="absolute inset-0 -z-20 bg-[url(/creators/ridges.svg)] bg-cover bg-center opacity-75" />
+                {c.img && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={c.img} alt="" loading="lazy" onError={e => { e.currentTarget.style.display = 'none'; }} className="absolute inset-0 -z-20 w-full h-full object-cover motion-safe:group-hover:scale-105 transition-transform duration-500" />
+                )}
+                <span className="absolute inset-0 -z-10 bg-linear-to-t from-[#071833f2] via-[#07183355] to-transparent" />
+                <span lang="zh" className="font-hanzi text-[14px] drop-shadow-md">{c.zh}</span>
+                <span className="font-serif text-xl sm:text-2xl leading-tight wrap-anywhere">{c.name}</span>
+                <span className="text-[13px] mt-1">{n === 1 ? d.creator.video : fmt(d.common.videos, { n })}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
     </div>
   );
 }
