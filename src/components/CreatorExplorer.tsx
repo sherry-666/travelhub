@@ -15,10 +15,12 @@ const FIRST_PLACES = 12;
 export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities, cityLine, videos, sights }: {
   d: Dict; places: FpPlace[]; routes: FpRoute[]; trips: FpTrip[]; initialTrip: string | null;
   cities: { id: string; name: string }[]; cityLine: string;
-  videos: (VideoCardData & { cityIds: string[] })[];
-  sights: (SightCardData & { cityId: string })[];
+  videos: (VideoCardData & { cityIds: string[]; tripId: string | null })[];
+  sights: (SightCardData & { cityId: string; tripIds: string[] })[];
 }) {
   const [city, setCity] = useState('all');
+  const [trip, setTrip] = useState<string | null>(initialTrip);
+  const tripName = trips.find((t) => t.id === trip)?.name;
   const [allPlaces, setAllPlaces] = useState(false);
   const videosRef = useRef<HTMLElement>(null);
   const cityName = cities.find((c) => c.id === city)?.name;
@@ -29,7 +31,9 @@ export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities,
     videosRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
-  const shownSights = city === 'all' ? sights : sights.filter((s) => s.cityId === city);
+  const tripVideos = trip ? videos.filter((v) => v.tripId === trip) : videos;
+  const shownSights = sights.filter((s) => (city === 'all' || s.cityId === city) && (!trip || s.tripIds.includes(trip)));
+  const suffix = [tripName, cityName].filter(Boolean).join(' · ');
   const cut = !allPlaces && shownSights.length > FIRST_PLACES + 3;
 
   return (
@@ -38,18 +42,18 @@ export function CreatorExplorer({ d, places, routes, trips, initialTrip, cities,
         <h2 id="fp-h" className="font-serif text-2xl">{d.creator.footprint}</h2>
         <p className="text-sm text-muted -mt-1">{d.creator.mapHint}</p>
         <FootprintMap label={d.creator.footprint} allLabel={d.creator.allTrips} inProgressLabel={d.common.inProgress} initialTrip={initialTrip}
-          places={places} routes={routes} trips={trips} onPlaceClick={pickFromMap} selectedCity={city === 'all' ? null : city} onAll={() => setCity('all')} />
+          places={places} routes={routes} trips={trips} onPlaceClick={pickFromMap} selectedCity={city === 'all' ? null : city} onAll={() => setCity('all')} trip={trip} onTrip={setTrip} />
         <p className="text-[13px] text-muted">{cityLine}</p>
       </section>
 
       <section ref={videosRef} className="flex flex-col gap-4 scroll-mt-24" aria-labelledby="v-h">
-        <h2 id="v-h" className="font-serif text-3xl">{cityName ? `${d.creator.videosTitle} · ${cityName}` : d.creator.videosTitle}</h2>
-        <VideoGrid cards={videos} d={d} cities={cities.length > 1 ? cities : undefined} city={city} onCity={setCity} />
+        <h2 id="v-h" className="font-serif text-3xl">{suffix ? `${d.creator.videosTitle} · ${suffix}` : d.creator.videosTitle}</h2>
+        <VideoGrid cards={tripVideos} d={d} cities={cities.length > 1 ? cities : undefined} city={city} onCity={setCity} />
       </section>
 
-      {sights.length > 0 && (
+      {shownSights.length > 0 && (
         <section className="flex flex-col gap-4" aria-labelledby="pl-h">
-          <h2 id="pl-h" className="font-serif text-3xl">{cityName ? `${d.creator.placesTitle} · ${cityName}` : d.creator.placesTitle}</h2>
+          <h2 id="pl-h" className="font-serif text-3xl">{suffix ? `${d.creator.placesTitle} · ${suffix}` : d.creator.placesTitle}</h2>
           <SightGrid d={d} sights={cut ? shownSights.slice(0, FIRST_PLACES) : shownSights} />
           {cut && (
             <button type="button" onClick={() => setAllPlaces(true)}

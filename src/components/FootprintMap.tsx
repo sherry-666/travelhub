@@ -6,7 +6,7 @@ export type FpPlace = { id: string; name: string; lng: number; lat: number; visi
 export type FpRoute = { id: string; tripId: string | null; color: string; coords: [number, number][] };
 export type FpTrip = { id: string; name: string; color: string; inProgress: boolean; count: number };
 
-export function FootprintMap({ places, routes, trips, initialTrip, label, allLabel, inProgressLabel, onPlaceClick, selectedCity, onAll }: {
+export function FootprintMap({ places, routes, trips, initialTrip, label, allLabel, inProgressLabel, onPlaceClick, selectedCity, onAll, trip: tripProp, onTrip }: {
   places: FpPlace[]; routes: FpRoute[]; trips: FpTrip[]; initialTrip: string | null; label: string; allLabel: string; inProgressLabel: string;
   /** When set, tapping a dot calls this with the place instead of opening its page. */
   onPlaceClick?: (p: FpPlace) => void;
@@ -14,8 +14,12 @@ export function FootprintMap({ places, routes, trips, initialTrip, label, allLab
   selectedCity?: string | null;
   /** Called when "All" is pressed, so a city filter outside the map can be cleared too. */
   onAll?: () => void;
+  /** Pass both to control the trip filter from outside (so it can filter a video list too). */
+  trip?: string | null; onTrip?: (trip: string | null) => void;
 }) {
-  const [trip, setTrip] = useState<string | null>(initialTrip);
+  const [ownTrip, setOwnTrip] = useState<string | null>(initialTrip);
+  const trip = tripProp !== undefined ? tripProp : ownTrip;
+  const setTrip = onTrip ?? setOwnTrip;
   const points: MapPoint[] = useMemo(() => places
     .filter((p) => trip == null || p.tripIds.includes(trip))
     .map((p) => {

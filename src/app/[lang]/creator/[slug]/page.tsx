@@ -75,9 +75,9 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
         trips={trips.map((t) => ({ id: t.id, name: tr(t.name, lang), color: t.color, inProgress: t.inProgress, count: videos.filter((v) => v.tripId === t.id).length }))}
         cities={cityIds.map((id) => ({ id, name: tr(getCity(id)?.name, lang) }))}
         cityLine={`${cityIds.map((id) => tr(getCity(id)?.name, lang)).join(' · ')} — ${d.common.straightLines}`}
-        videos={videos.map((v) => ({ ...videoCard(v, lang), cityIds: [...new Set([...v.cityIds, ...getRoute(v.id).map((s) => s.poi.cityId)])] }))}
+        videos={videos.map((v) => ({ ...videoCard(v, lang), tripId: v.tripId, cityIds: [...new Set([...v.cityIds, ...getRoute(v.id).map((s) => s.poi.cityId)])] }))}
         sights={sights.map(({ poi, n }) => ({
-          id: poi.id, cityId: poi.cityId, name: tr(poi.name, lang), zh: poi.zh, summary: tr(poi.summary, lang), href: href(lang, `/sight/${poi.id}`),
+          id: poi.id, cityId: poi.cityId, tripIds: [...(tripsOfPoi.get(poi.id) ?? [])], name: tr(poi.name, lang), zh: poi.zh, summary: tr(poi.summary, lang), href: href(lang, `/sight/${poi.id}`),
           meta: [tr(getCity(poi.cityId)?.name, lang), visitTime(poi.visitTime, d), fmt(d.creator.inTheirVideos, { n })].filter(Boolean).join(' · '),
           tags: poiTags(poi), tripUrl: poi.tripUrl,
         }))} />
