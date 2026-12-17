@@ -1,0 +1,2883 @@
+{
+ "provinces": [
+  {
+   "id": "gansu",
+   "name": {
+    "en": "Gansu",
+    "es": "Gansu",
+    "fr": "Gansu",
+    "zh": "甘肃"
+   }
+  },
+  {
+   "id": "macau",
+   "name": {
+    "en": "Macau",
+    "es": "Macao",
+    "fr": "Macao",
+    "zh": "澳门"
+   }
+  },
+  {
+   "id": "anhui",
+   "name": {
+    "en": "Anhui",
+    "es": "Anhui",
+    "fr": "Anhui",
+    "zh": "安徽"
+   }
+  },
+  {
+   "id": "shandong",
+   "name": {
+    "en": "Shandong",
+    "es": "Shandong",
+    "fr": "Shandong",
+    "zh": "山东"
+   }
+  }
+ ],
+ "cities": [
+  {
+   "id": "chenzhou",
+   "provinceId": "hunan",
+   "wikidataId": null,
+   "zh": "郴州",
+   "seal": "郴",
+   "lng": 113.015,
+   "lat": 25.77,
+   "zoom": 11,
+   "tint": "#2C5DB5",
+   "name": {
+    "en": "Chenzhou",
+    "es": "Chenzhou",
+    "fr": "Chenzhou"
+   },
+   "tagline": {
+    "en": "Hilltop grassland and lakes in southern Hunan.",
+    "es": "Praderas en lo alto y lagos en el sur de Hunan.",
+    "fr": "Prairies d’altitude et lacs dans le sud du Hunan."
+   },
+   "intro": {
+    "en": "Chenzhou is a city in the far south of Hunan, on the high-speed line between Changsha and Guangzhou. Its best-known sights are the Yangtianhu Grassland, a high meadow with wind turbines, a lake and European-style follies, and the misty Dongjiang Lake.",
+    "es": "Chenzhou es una ciudad del extremo sur de Hunan, en la línea de alta velocidad entre Changsha y Cantón. Sus lugares más conocidos son la pradera de Yangtianhu, un prado de altura con aerogeneradores, un lago y construcciones de estilo europeo, y el brumoso lago Dongjiang.",
+    "fr": "Chenzhou est une ville de l’extrême sud du Hunan, sur la ligne à grande vitesse entre Changsha et Canton. On y vient surtout pour la prairie de Yangtianhu, un plateau d’herbe avec éoliennes, lac et fabriques à l’européenne, et pour le lac Dongjiang et ses brumes."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 2
+  },
+  {
+   "id": "dunhuang",
+   "provinceId": "gansu",
+   "wikidataId": null,
+   "zh": "敦煌",
+   "seal": "敦",
+   "lng": 94.662,
+   "lat": 40.142,
+   "zoom": 11,
+   "tint": "#1A4596",
+   "name": {
+    "en": "Dunhuang",
+    "es": "Dunhuang",
+    "fr": "Dunhuang"
+   },
+   "tagline": {
+    "en": "Sand dunes and Silk Road caves in the desert.",
+    "es": "Dunas y cuevas de la Ruta de la Seda en el desierto.",
+    "fr": "Dunes et grottes de la Route de la soie dans le désert."
+   },
+   "intro": {
+    "en": "Dunhuang is an oasis town at the western end of Gansu’s Hexi Corridor, once a major stop on the Silk Road. Visitors come for the Mogao Caves and their Buddhist murals, and for the Mingsha dunes and Crescent Spring at the edge of town, best at sunset. The night market is the place to eat.",
+    "es": "Dunhuang es un oasis en el extremo oeste del corredor de Hexi, en Gansu, y fue una gran parada de la Ruta de la Seda. Se visita por las cuevas de Mogao y sus murales budistas, y por las dunas de Mingsha y el manantial de la Media Luna, a las afueras, mejor al atardecer. El mercado nocturno es el sitio para cenar.",
+    "fr": "Dunhuang est une oasis au bout ouest du corridor du Hexi, dans le Gansu, autrefois grande étape de la Route de la soie. On y vient pour les grottes de Mogao et leurs fresques bouddhiques, et pour les dunes de Mingsha et la source du Croissant de lune, à la sortie de la ville, au coucher du soleil. Le marché de nuit est l’endroit où dîner."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 3
+  },
+  {
+   "id": "yibin",
+   "provinceId": "sichuan",
+   "wikidataId": null,
+   "zh": "宜宾",
+   "seal": "宜",
+   "lng": 104.643,
+   "lat": 28.752,
+   "zoom": 11,
+   "tint": "#24539F",
+   "name": {
+    "en": "Yibin",
+    "es": "Yibin",
+    "fr": "Yibin"
+   },
+   "tagline": {
+    "en": "Where the Yangtze begins, with karst caves to the south.",
+    "es": "Donde nace el Yangtsé, con cuevas kársticas al sur.",
+    "fr": "Là où commence le Yangtsé, avec des grottes karstiques au sud."
+   },
+   "intro": {
+    "en": "Yibin is a city in southern Sichuan where the Min River joins the Jinsha to form the Yangtze. Its Xingwen county, about two hours south, has the Stone Sea karst park with Tianquan Cave, one of China’s largest caves.",
+    "es": "Yibin es una ciudad del sur de Sichuan donde el río Min se une al Jinsha y forma el Yangtsé. En el condado de Xingwen, a unas dos horas al sur, está el parque kárstico del Mar de Piedra con la cueva Tianquan, una de las más grandes de China.",
+    "fr": "Yibin est une ville du sud du Sichuan où la rivière Min rejoint le Jinsha pour former le Yangtsé. Le district de Xingwen, à deux heures au sud, abrite le parc karstique de la Mer de pierre et la grotte de Tianquan, l’une des plus grandes de Chine."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 2
+  },
+  {
+   "id": "enshi",
+   "provinceId": "hubei",
+   "wikidataId": null,
+   "zh": "恩施",
+   "seal": "恩",
+   "lng": 109.488,
+   "lat": 30.272,
+   "zoom": 11,
+   "tint": "#2C5DB5",
+   "name": {
+    "en": "Enshi",
+    "es": "Enshi",
+    "fr": "Enshi"
+   },
+   "tagline": {
+    "en": "Deep canyons and clear rivers in western Hubei.",
+    "es": "Cañones profundos y ríos cristalinos en el oeste de Hubei.",
+    "fr": "Canyons profonds et rivières limpides dans l’ouest du Hubei."
+   },
+   "intro": {
+    "en": "Enshi is a mountainous Tujia and Miao prefecture in western Hubei, reached by high-speed train. The Enshi Grand Canyon has cliff walkways and the single stone pillar of Yizhuxiang, and Pingshan Canyon in Hefeng county is known for boat rides on a turquoise river.",
+    "es": "Enshi es una prefectura montañosa tujia y miao en el oeste de Hubei, con tren de alta velocidad. El Gran Cañón de Enshi tiene pasarelas en los acantilados y el pilar de piedra de Yizhuxiang, y el cañón de Pingshan, en el condado de Hefeng, es famoso por los paseos en barca sobre un río turquesa.",
+    "fr": "Enshi est une préfecture montagneuse tujia et miao de l’ouest du Hubei, desservie par le train à grande vitesse. Le Grand Canyon d’Enshi offre des passerelles à flanc de falaise et le pilier de pierre de Yizhuxiang, et le canyon de Pingshan, dans le district de Hefeng, est connu pour ses balades en barque sur une rivière turquoise."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 3
+  },
+  {
+   "id": "zhengzhou",
+   "provinceId": "henan",
+   "wikidataId": null,
+   "zh": "郑州",
+   "seal": "郑",
+   "lng": 113.625,
+   "lat": 34.747,
+   "zoom": 11,
+   "tint": "#1A4596",
+   "name": {
+    "en": "Zhengzhou",
+    "es": "Zhengzhou",
+    "fr": "Zhengzhou"
+   },
+   "tagline": {
+    "en": "Henan’s capital and rail hub.",
+    "es": "Capital de Henan y gran nudo ferroviario.",
+    "fr": "Capitale du Henan et grand nœud ferroviaire."
+   },
+   "intro": {
+    "en": "Zhengzhou is the capital of Henan and one of China’s busiest high-speed rail junctions. Travellers use it as a base for the Shaolin Temple, the Longmen Grottoes near Luoyang and the gorges of Yuntai Mountain, and it has large 24-hour spa resorts.",
+    "es": "Zhengzhou es la capital de Henan y uno de los nudos de alta velocidad más transitados de China. Sirve de base para el templo Shaolin, las grutas de Longmen cerca de Luoyang y los desfiladeros del monte Yuntai, y tiene grandes complejos de spa abiertos 24 horas.",
+    "fr": "Zhengzhou est la capitale du Henan et l’un des plus grands nœuds ferroviaires à grande vitesse de Chine. C’est une base pour le temple Shaolin, les grottes de Longmen près de Luoyang et les gorges du mont Yuntai, et la ville compte de grands spas ouverts 24 h/24."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 2
+  },
+  {
+   "id": "jiaozuo",
+   "provinceId": "henan",
+   "wikidataId": null,
+   "zh": "焦作",
+   "seal": "焦",
+   "lng": 113.242,
+   "lat": 35.215,
+   "zoom": 11,
+   "tint": "#24539F",
+   "name": {
+    "en": "Jiaozuo",
+    "es": "Jiaozuo",
+    "fr": "Jiaozuo"
+   },
+   "tagline": {
+    "en": "Red rock gorges of Yuntai Mountain.",
+    "es": "Desfiladeros de roca roja del monte Yuntai.",
+    "fr": "Gorges de roche rouge du mont Yuntai."
+   },
+   "intro": {
+    "en": "Jiaozuo is a city in northern Henan at the foot of the Taihang Mountains, about an hour from Zhengzhou. Its Xiuwu county has Yuntai Mountain, with the narrow Red Stone Gorge and tall waterfalls, and Fenglin Gorge, a reservoir among cliffs reached by cable car.",
+    "es": "Jiaozuo es una ciudad del norte de Henan al pie de los montes Taihang, a una hora de Zhengzhou. En el condado de Xiuwu está el monte Yuntai, con el estrecho desfiladero de la Piedra Roja y altas cascadas, y el desfiladero de Fenglin, un embalse entre acantilados al que se baja en teleférico.",
+    "fr": "Jiaozuo est une ville du nord du Henan au pied des monts Taihang, à une heure de Zhengzhou. Le district de Xiuwu abrite le mont Yuntai, avec l’étroite gorge de la Pierre rouge et de hautes cascades, et la gorge de Fenglin, un lac de barrage entre les falaises accessible en téléphérique."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 2
+  },
+  {
+   "id": "huangshan",
+   "provinceId": "anhui",
+   "wikidataId": null,
+   "zh": "黄山",
+   "seal": "黄",
+   "lng": 118.338,
+   "lat": 29.715,
+   "zoom": 11,
+   "tint": "#2C5DB5",
+   "name": {
+    "en": "Huangshan",
+    "es": "Huangshan",
+    "fr": "Huangshan"
+   },
+   "tagline": {
+    "en": "Granite peaks and Huizhou villages.",
+    "es": "Picos de granito y pueblos de Huizhou.",
+    "fr": "Pics de granit et villages de Huizhou."
+   },
+   "intro": {
+    "en": "Huangshan city in southern Anhui is the gateway to Mount Huangshan, the granite range famous for its pines and sea of clouds. Nearby are the white-walled Huizhou villages of Hongcun and Xidi, and Tunxi Old Street in the city centre.",
+    "es": "La ciudad de Huangshan, en el sur de Anhui, es la puerta de la montaña Amarilla, la sierra de granito famosa por sus pinos y su mar de nubes. Cerca están los pueblos de Huizhou de muros blancos, Hongcun y Xidi, y la calle antigua de Tunxi en el centro.",
+    "fr": "La ville de Huangshan, dans le sud de l’Anhui, est la porte des Montagnes jaunes, massif de granit célèbre pour ses pins et sa mer de nuages. À proximité se trouvent les villages aux murs blancs de Huizhou, Hongcun et Xidi, et la vieille rue de Tunxi au centre-ville."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 3
+  },
+  {
+   "id": "macau",
+   "provinceId": "macau",
+   "wikidataId": null,
+   "zh": "澳门",
+   "seal": "澳",
+   "lng": 113.544,
+   "lat": 22.199,
+   "zoom": 11,
+   "tint": "#1A4596",
+   "name": {
+    "en": "Macau",
+    "es": "Macao",
+    "fr": "Macao"
+   },
+   "tagline": {
+    "en": "Portuguese old town and giant casino resorts.",
+    "es": "Casco antiguo portugués y enormes resorts con casino.",
+    "fr": "Vieille ville portugaise et immenses complexes-casinos."
+   },
+   "intro": {
+    "en": "Macau is a special administrative region across the water from Hong Kong, reached by bridge, ferry or the land border with Zhuhai. The old peninsula has Portuguese squares, churches and the Grand Lisboa tower, while the Cotai Strip is lined with themed resorts such as The Venetian and The Londoner.",
+    "es": "Macao es una región administrativa especial frente a Hong Kong, a la que se llega por puente, ferri o por la frontera terrestre con Zhuhai. La península antigua tiene plazas e iglesias portuguesas y la torre del Grand Lisboa, y el Cotai Strip está lleno de resorts temáticos como The Venetian y The Londoner.",
+    "fr": "Macao est une région administrative spéciale face à Hong Kong, accessible par pont, ferry ou par la frontière terrestre avec Zhuhai. La vieille péninsule a ses places et églises portugaises et la tour du Grand Lisboa, tandis que le Cotai Strip aligne des complexes à thème comme The Venetian et The Londoner."
+   },
+   "bestTime": {
+    "en": "October to December",
+    "es": "De octubre a diciembre",
+    "fr": "D’octobre à décembre"
+   },
+   "daysSuggested": 2
+  },
+  {
+   "id": "changsha",
+   "provinceId": "hunan",
+   "wikidataId": null,
+   "zh": "长沙",
+   "seal": "长",
+   "lng": 112.939,
+   "lat": 28.228,
+   "zoom": 11,
+   "tint": "#24539F",
+   "name": {
+    "en": "Changsha",
+    "es": "Changsha",
+    "fr": "Changsha"
+   },
+   "tagline": {
+    "en": "Hunan’s lively capital on the Xiang River.",
+    "es": "La animada capital de Hunan junto al río Xiang.",
+    "fr": "La capitale animée du Hunan, au bord du Xiang."
+   },
+   "intro": {
+    "en": "Changsha is the capital of Hunan and the usual starting point for trips to Zhangjiajie and Fenghuang. It is known for spicy Hunan food, late nights, milk tea chains like Cha Yan Yue Se, and the riverfront along the Xiang River facing Orange Isle.",
+    "es": "Changsha es la capital de Hunan y el punto de partida habitual hacia Zhangjiajie y Fenghuang. Es conocida por su comida picante, su vida nocturna, cadenas de té con leche como Cha Yan Yue Se y el paseo del río Xiang frente a la isla Naranja.",
+    "fr": "Changsha est la capitale du Hunan et le point de départ habituel vers Zhangjiajie et Fenghuang. On la connaît pour sa cuisine pimentée, ses nuits animées, ses chaînes de thé au lait comme Cha Yan Yue Se et les quais du Xiang face à l’île des Oranges."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 2
+  },
+  {
+   "id": "qingdao",
+   "provinceId": "shandong",
+   "wikidataId": null,
+   "zh": "青岛",
+   "seal": "青",
+   "lng": 120.383,
+   "lat": 36.067,
+   "zoom": 11,
+   "tint": "#2C5DB5",
+   "name": {
+    "en": "Qingdao",
+    "es": "Qingdao",
+    "fr": "Qingdao"
+   },
+   "tagline": {
+    "en": "Beaches, beer and German-era streets.",
+    "es": "Playas, cerveza y calles de la época alemana.",
+    "fr": "Plages, bière et rues de l’époque allemande."
+   },
+   "intro": {
+    "en": "Qingdao is a coastal city in Shandong with sandy beaches, red-roofed German-era buildings and the Tsingtao brewery, founded in 1903. The seafront runs from the old town past May Fourth Square to the Olympic Sailing Center, lit up at night.",
+    "es": "Qingdao es una ciudad costera de Shandong con playas de arena, edificios de tejados rojos de la época alemana y la cervecera Tsingtao, fundada en 1903. El paseo marítimo va del casco antiguo a la plaza del Cuatro de Mayo y al Centro Olímpico de Vela, iluminado por la noche.",
+    "fr": "Qingdao est une ville côtière du Shandong, avec plages de sable, bâtiments aux toits rouges de l’époque allemande et la brasserie Tsingtao, fondée en 1903. Le front de mer va de la vieille ville à la place du 4-Mai et au centre olympique de voile, illuminé le soir."
+   },
+   "bestTime": {
+    "en": "May to October",
+    "es": "De mayo a octubre",
+    "fr": "De mai à octobre"
+   },
+   "daysSuggested": 3
+  }
+ ],
+ "pois": [
+  {
+   "id": "chenzhou-yangtianhu-grassland",
+   "cityId": "chenzhou",
+   "type": "nature",
+   "lat": 25.6,
+   "lng": 112.83,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "仰天湖大草原",
+   "name": {
+    "en": "Yangtianhu Grassland",
+    "es": "Pradera de Yangtianhu",
+    "fr": "Prairie de Yangtianhu"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A high meadow above Chenzhou with a lake, wind turbines, a hobbit house, a stone lookout tower and a grass-sledding track.",
+    "es": "Un prado de altura sobre Chenzhou con un lago, aerogeneradores, una casa hobbit, una torre mirador de piedra y una pista de trineo sobre hierba.",
+    "fr": "Une prairie d’altitude au-dessus de Chenzhou avec lac, éoliennes, maison de hobbit, tour de guet en pierre et piste de luge sur herbe."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/chenzhou/yangtianhu-grassland-79338/"
+  },
+  {
+   "id": "shenzhen-pony-ai-robotaxi",
+   "cityId": "shenzhen",
+   "type": "transport",
+   "lat": 22.543,
+   "lng": 114.058,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "小马智行",
+   "name": {
+    "en": "Pony.ai robotaxi",
+    "es": "Robotaxi de Pony.ai",
+    "fr": "Robotaxi Pony.ai"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "Driverless taxis you can book in an app in parts of Shenzhen, with no one in the driver’s seat.",
+    "es": "Taxis sin conductor que se reservan con una app en zonas de Shenzhen, sin nadie al volante.",
+    "fr": "Des taxis sans chauffeur réservables par appli dans certains quartiers de Shenzhen, sans personne au volant."
+   }
+  },
+  {
+   "id": "shenzhen-orbit-one",
+   "cityId": "shenzhen",
+   "type": "restaurant",
+   "lat": 22.543,
+   "lng": 114.058,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "orbit one 潮玩文创美食空间",
+   "name": {
+    "en": "Orbit One",
+    "es": "Orbit One",
+    "fr": "Orbit One"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A themed restaurant where dishes arrive at the table on roller-coaster style rails.",
+    "es": "Un restaurante temático donde los platos llegan a la mesa por raíles tipo montaña rusa.",
+    "fr": "Un restaurant à thème où les plats arrivent à table sur des rails façon montagnes russes."
+   }
+  },
+  {
+   "id": "shenzhen-world-exhibition-center",
+   "cityId": "shenzhen",
+   "type": "venue",
+   "lat": 22.7,
+   "lng": 113.78,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "深圳国际会展中心",
+   "name": {
+    "en": "Shenzhen World Exhibition & Convention Center",
+    "es": "Centro de Exposiciones Shenzhen World",
+    "fr": "Parc des expositions Shenzhen World"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "One of the world’s largest exhibition centres, near Shenzhen airport, which hosts the Greater Bay Area auto show.",
+    "es": "Uno de los mayores recintos feriales del mundo, cerca del aeropuerto de Shenzhen, sede del salón del automóvil de la Gran Área de la Bahía.",
+    "fr": "L’un des plus grands parcs des expositions du monde, près de l’aéroport de Shenzhen, où se tient le salon automobile de la Grande Baie."
+   }
+  },
+  {
+   "id": "shanghai-baoshan-gymnasium",
+   "cityId": "shanghai",
+   "type": "venue",
+   "lat": 31.405,
+   "lng": 121.49,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "宝山体育馆",
+   "name": {
+    "en": "Baoshan Gymnasium",
+    "es": "Pabellón de Baoshan",
+    "fr": "Gymnase de Baoshan"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "A sports hall in northern Shanghai that has hosted the URKL humanoid robot fighting league.",
+    "es": "Un pabellón deportivo del norte de Shanghái que ha acogido la liga de combates de robots humanoides URKL.",
+    "fr": "Une salle de sport du nord de Shanghai qui a accueilli la ligue de combats de robots humanoïdes URKL."
+   }
+  },
+  {
+   "id": "dunhuang-mingsha-crescent-spring",
+   "cityId": "dunhuang",
+   "type": "nature",
+   "lat": 40.088,
+   "lng": 94.676,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "鸣沙山月牙泉",
+   "name": {
+    "en": "Mingsha Mountain and Crescent Spring",
+    "es": "Monte Mingsha y manantial de la Media Luna",
+    "fr": "Mont Mingsha et source du Croissant de lune"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "Tall sand dunes at the edge of Dunhuang around a crescent-shaped spring, with camel rides, sandboarding and night lighting.",
+    "es": "Altas dunas a las afueras de Dunhuang alrededor de un manantial en forma de media luna, con camellos, sandboard e iluminación nocturna.",
+    "fr": "De hautes dunes aux portes de Dunhuang autour d’une source en forme de croissant, avec chameaux, sandboard et éclairages le soir."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/dunhuang/mingsha-mountain-and-crescent-spring-75690/"
+  },
+  {
+   "id": "dunhuang-jingjie-toilet",
+   "cityId": "dunhuang",
+   "type": "landmark",
+   "lat": 40.095,
+   "lng": 94.672,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "敦煌净界",
+   "name": {
+    "en": "Dunhuang Jingjie cave-style toilet",
+    "es": "Baño público Jingjie de Dunhuang",
+    "fr": "Toilettes Jingjie de Dunhuang"
+   },
+   "aliases": [],
+   "visitTime": "15 min",
+   "summary": {
+    "en": "A public toilet built to look like a Mogao cave, with murals and smart fittings, that has become a sight of its own.",
+    "es": "Unos baños públicos construidos como una cueva de Mogao, con murales y sanitarios inteligentes, que se han vuelto atracción.",
+    "fr": "Des toilettes publiques bâties comme une grotte de Mogao, avec fresques et équipements connectés, devenues une curiosité."
+   }
+  },
+  {
+   "id": "dunhuang-night-market",
+   "cityId": "dunhuang",
+   "type": "market",
+   "lat": 40.141,
+   "lng": 94.664,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "敦煌夜市",
+   "name": {
+    "en": "Dunhuang Night Market",
+    "es": "Mercado nocturno de Dunhuang",
+    "fr": "Marché de nuit de Dunhuang"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "The town-centre night market, with grilled lamb and fish, apricot-pulp drinks and Silk Road souvenirs.",
+    "es": "El mercado nocturno del centro, con cordero y pescado a la brasa, bebidas de albaricoque y recuerdos de la Ruta de la Seda.",
+    "fr": "Le marché de nuit du centre, avec agneau et poisson grillés, boissons à l’abricot et souvenirs de la Route de la soie."
+   }
+  },
+  {
+   "id": "yibin-xingwen-stone-sea",
+   "cityId": "yibin",
+   "type": "cave",
+   "lat": 28.19,
+   "lng": 105.1,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "兴文石海",
+   "name": {
+    "en": "Xingwen Stone Sea and Tianquan Cave",
+    "es": "Mar de Piedra de Xingwen y cueva Tianquan",
+    "fr": "Mer de pierre de Xingwen et grotte de Tianquan"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A karst geopark of rock forests and sinkholes, with a long slide and a boat ride on the underground river in Tianquan Cave.",
+    "es": "Un geoparque kárstico de bosques de roca y dolinas, con un largo tobogán y paseo en barca por el río subterráneo de la cueva Tianquan.",
+    "fr": "Un géoparc karstique de forêts de pierre et de dolines, avec un long toboggan et une balade en barque sur la rivière souterraine de la grotte de Tianquan."
+   }
+  },
+  {
+   "id": "enshi-grand-canyon",
+   "cityId": "enshi",
+   "type": "nature",
+   "lat": 30.47,
+   "lng": 109.17,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "恩施大峡谷",
+   "name": {
+    "en": "Enshi Grand Canyon",
+    "es": "Gran Cañón de Enshi",
+    "fr": "Grand Canyon d’Enshi"
+   },
+   "aliases": [],
+   "visitTime": "1 day",
+   "summary": {
+    "en": "A limestone canyon with a cable car, long cliff-edge walkways at Qixingzhai and the slender Yizhuxiang stone pillar.",
+    "es": "Un cañón de caliza con teleférico, largas pasarelas al borde del acantilado en Qixingzhai y el esbelto pilar de piedra Yizhuxiang.",
+    "fr": "Un canyon calcaire avec téléphérique, longues passerelles en bord de falaise à Qixingzhai et le fin pilier de pierre de Yizhuxiang."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/enshi-city/enshi-grand-canyon-scenic-area-83835/"
+  },
+  {
+   "id": "enshi-pingshan-canyon",
+   "cityId": "enshi",
+   "type": "nature",
+   "lat": 29.89,
+   "lng": 110.03,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "鹤峰屏山",
+   "name": {
+    "en": "Pingshan Grand Canyon",
+    "es": "Gran Cañón de Pingshan",
+    "fr": "Grand Canyon de Pingshan"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A narrow gorge in Hefeng county with steep stairs down to a clear turquoise river and boat rides between the cliffs.",
+    "es": "Un estrecho desfiladero en el condado de Hefeng con escaleras empinadas hasta un río turquesa y paseos en barca entre acantilados.",
+    "fr": "Une gorge étroite du district de Hefeng, avec des escaliers raides jusqu’à une rivière turquoise et des balades en barque entre les falaises."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/hefeng/pingshan-grand-canyon-25320264/"
+  },
+  {
+   "id": "zhengzhou-see-you-shanhai-resort",
+   "cityId": "zhengzhou",
+   "type": "spa",
+   "lat": 34.747,
+   "lng": 113.625,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "遇见山海城市度假区",
+   "name": {
+    "en": "Yujian Shanhai 24-hour spa resort",
+    "es": "Spa 24 horas Yujian Shanhai",
+    "fr": "Spa 24 h Yujian Shanhai"
+   },
+   "aliases": [],
+   "visitTime": "Overnight",
+   "summary": {
+    "en": "A 24-hour bathhouse resort with hot pools, saunas, a buffet, an arcade and a sleeping hall, all on one entry ticket.",
+    "es": "Un complejo de baños abierto 24 horas con piscinas calientes, saunas, bufé, salón recreativo y sala para dormir, todo con una entrada.",
+    "fr": "Un complexe de bains ouvert 24 h/24 avec bassins chauds, saunas, buffet, salle de jeux et dortoir, le tout avec un seul billet."
+   }
+  },
+  {
+   "id": "jiaozuo-fenglin-gorge",
+   "cityId": "jiaozuo",
+   "type": "nature",
+   "lat": 35.4,
+   "lng": 113.38,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "峰林峡",
+   "name": {
+    "en": "Fenglin Gorge",
+    "es": "Desfiladero de Fenglin",
+    "fr": "Gorge de Fenglin"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A reservoir among sheer cliffs in the Taihang Mountains, reached by cable car, with boat and mini speedboat rides.",
+    "es": "Un embalse entre paredes verticales de los montes Taihang, al que se baja en teleférico, con paseos en barca y lanchas pequeñas.",
+    "fr": "Un lac de barrage entre des falaises des monts Taihang, accessible en téléphérique, avec bateaux et petites vedettes."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/xiuwu/fenglin-gorge-87045/"
+  },
+  {
+   "id": "jiaozuo-yuntai-red-stone-gorge",
+   "cityId": "jiaozuo",
+   "type": "nature",
+   "lat": 35.43,
+   "lng": 113.35,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "云台山红石峡",
+   "name": {
+    "en": "Red Stone Gorge, Yuntai Mountain",
+    "es": "Desfiladero de la Piedra Roja, monte Yuntai",
+    "fr": "Gorge de la Pierre rouge, mont Yuntai"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "A narrow red sandstone gorge at Yuntai Mountain with a path past green pools and waterfalls.",
+    "es": "Un estrecho desfiladero de arenisca roja en el monte Yuntai, con un sendero junto a pozas verdes y cascadas.",
+    "fr": "Une gorge étroite de grès rouge au mont Yuntai, avec un sentier le long de bassins verts et de cascades."
+   }
+  },
+  {
+   "id": "guiyang-houer-sinkhole",
+   "cityId": "guiyang",
+   "type": "nature",
+   "lat": 27.06,
+   "lng": 107.0,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "猴耳天坑",
+   "name": {
+    "en": "Hou’er Sinkhole",
+    "es": "Dolina de Hou’er",
+    "fr": "Doline de Hou’er"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A huge karst sinkhole in Kaiyang county north of Guiyang, with a high suspension bridge and a rail ride that loops out over the drop.",
+    "es": "Una enorme dolina kárstica en el condado de Kaiyang, al norte de Guiyang, con un puente colgante alto y una atracción sobre raíles que vuela sobre el vacío.",
+    "fr": "Une immense doline karstique du district de Kaiyang, au nord de Guiyang, avec un haut pont suspendu et un manège sur rail au-dessus du vide."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/kaiyang/hou-er-sinkhole-scenic-area-10795378/"
+  },
+  {
+   "id": "huangshan-zhongan-dental-hospital",
+   "cityId": "huangshan",
+   "type": "clinic",
+   "lat": 29.715,
+   "lng": 118.338,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "黄山中安口腔医院",
+   "name": {
+    "en": "Huangshan Zhong’an Dental Hospital",
+    "es": "Hospital dental Zhong’an de Huangshan",
+    "fr": "Hôpital dentaire Zhong’an de Huangshan"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A dental hospital in Huangshan city that sees foreign patients for check-ups, cleaning and whitening.",
+    "es": "Un hospital dental en la ciudad de Huangshan que atiende a pacientes extranjeros para revisiones, limpieza y blanqueamiento.",
+    "fr": "Un hôpital dentaire de la ville de Huangshan qui reçoit des patients étrangers pour contrôles, détartrage et blanchiment."
+   }
+  },
+  {
+   "id": "chengdu-qiansen-spa",
+   "cityId": "chengdu",
+   "type": "spa",
+   "lat": 30.66,
+   "lng": 104.066,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "浅深",
+   "name": {
+    "en": "Qiansen 24-hour spa",
+    "es": "Spa 24 horas Qiansen",
+    "fr": "Spa 24 h Qiansen"
+   },
+   "aliases": [],
+   "visitTime": "Overnight",
+   "summary": {
+    "en": "An all-inclusive 24-hour bathhouse with pools, saunas, tea, games rooms and places to sleep.",
+    "es": "Unos baños con todo incluido abiertos 24 horas, con piscinas, saunas, té, salas de juegos y zonas para dormir.",
+    "fr": "Des bains tout compris ouverts 24 h/24, avec bassins, saunas, thé, salles de jeux et espaces pour dormir."
+   }
+  },
+  {
+   "id": "harbin-corner-coffee",
+   "cityId": "harbin",
+   "type": "cafe",
+   "lat": 45.77,
+   "lng": 126.629,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "街角咖啡",
+   "name": {
+    "en": "Corner Coffee",
+    "es": "Corner Coffee",
+    "fr": "Corner Coffee"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A wizard-themed café looking onto Saint Sophia Cathedral.",
+    "es": "Un café de temática de magos con vistas a la catedral de Santa Sofía.",
+    "fr": "Un café sur le thème des sorciers, face à la cathédrale Sainte-Sophie."
+   }
+  },
+  {
+   "id": "harbin-diamond-sea",
+   "cityId": "harbin",
+   "type": "nature",
+   "lat": 45.785,
+   "lng": 126.62,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "钻石海",
+   "name": {
+    "en": "Diamond Sea ice harvest",
+    "es": "Mar de Diamantes, cosecha de hielo",
+    "fr": "Mer de diamants, récolte de glace"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "The spot on the frozen Songhua River where ice blocks for the festival are cut, leaving clear chunks that sparkle at sunset.",
+    "es": "El lugar del río Songhua helado donde se cortan los bloques de hielo del festival; los trozos transparentes brillan al atardecer.",
+    "fr": "L’endroit du Songhua gelé où l’on découpe les blocs pour le festival ; les éclats transparents scintillent au coucher du soleil."
+   }
+  },
+  {
+   "id": "harbin-tatoc",
+   "cityId": "harbin",
+   "type": "restaurant",
+   "lat": 45.773,
+   "lng": 126.618,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "塔道斯西餐厅",
+   "name": {
+    "en": "Tatoc Restaurant",
+    "es": "Restaurante Tatoc",
+    "fr": "Restaurant Tatoc"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A Russian restaurant near Central Street that opened in 1901, with borscht, stews and live music.",
+    "es": "Un restaurante ruso junto a la calle Central abierto en 1901, con borsch, guisos y música en vivo.",
+    "fr": "Un restaurant russe près de la rue Centrale, ouvert en 1901, avec bortsch, ragoûts et musique live."
+   }
+  },
+  {
+   "id": "harbin-ice-snow-world",
+   "cityId": "harbin",
+   "type": "theme-park",
+   "lat": 45.785,
+   "lng": 126.565,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "哈尔滨冰雪大世界",
+   "name": {
+    "en": "Harbin Ice and Snow World",
+    "es": "Mundo de Hielo y Nieve de Harbin",
+    "fr": "Monde de glace et de neige de Harbin"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "The winter park of giant ice buildings and sculptures lit up at night, with ice slides; open roughly December to February.",
+    "es": "El parque invernal de enormes edificios y esculturas de hielo iluminados de noche, con toboganes; abre aproximadamente de diciembre a febrero.",
+    "fr": "Le parc d’hiver aux immenses bâtiments et sculptures de glace illuminés la nuit, avec toboggans ; ouvert environ de décembre à février."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/"
+  },
+  {
+   "id": "harbin-manhattan-mall",
+   "cityId": "harbin",
+   "type": "market",
+   "lat": 45.768,
+   "lng": 126.62,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "曼哈顿多元商厦",
+   "name": {
+    "en": "Manhattan Mall",
+    "es": "Centro comercial Manhattan",
+    "fr": "Centre commercial Manhattan"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A basement market near Central Street for cheap hats, scarves and winter clothes.",
+    "es": "Un mercado subterráneo cerca de la calle Central con gorros, bufandas y ropa de invierno baratos.",
+    "fr": "Un marché en sous-sol près de la rue Centrale pour bonnets, écharpes et vêtements d’hiver bon marché."
+   }
+  },
+  {
+   "id": "harbin-mockba",
+   "cityId": "harbin",
+   "type": "restaurant",
+   "lat": 45.77,
+   "lng": 126.628,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "老莫俄餐",
+   "name": {
+    "en": "Mockba (Lao Mo) Russian Restaurant",
+    "es": "Restaurante ruso Mockba (Lao Mo)",
+    "fr": "Restaurant russe Mockba (Lao Mo)"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A Russian restaurant by Sophia Square with meat platters and pot pies.",
+    "es": "Un restaurante ruso junto a la plaza Sofía con bandejas de carne y pasteles en cazuela.",
+    "fr": "Un restaurant russe près de la place Sophie, avec plateaux de viandes et tourtes en cocotte."
+   }
+  },
+  {
+   "id": "harbin-all-nations-firm",
+   "cityId": "harbin",
+   "type": "street-food",
+   "lat": 45.775,
+   "lng": 126.616,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "万国洋行",
+   "name": {
+    "en": "All Nations Firm chimney bread",
+    "es": "Pan chimenea de All Nations Firm",
+    "fr": "Pain cheminée d’All Nations Firm"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A snack shop on Central Street selling chimney bread filled with ice cream.",
+    "es": "Un puesto de la calle Central que vende pan chimenea relleno de helado.",
+    "fr": "Une échoppe de la rue Centrale qui vend du pain cheminée garni de glace."
+   }
+  },
+  {
+   "id": "harbin-schock-courtyard",
+   "cityId": "harbin",
+   "type": "street",
+   "lat": 45.774,
+   "lng": 126.617,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "肖克庭院",
+   "name": {
+    "en": "Schock Courtyard",
+    "es": "Patio Schock",
+    "fr": "Cour Schock"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A restored old courtyard lane off Central Street with shops and cafés, often compared to Diagon Alley.",
+    "es": "Un antiguo callejón restaurado junto a la calle Central con tiendas y cafés, a menudo comparado con el callejón Diagon.",
+    "fr": "Une ancienne ruelle restaurée près de la rue Centrale, avec boutiques et cafés, souvent comparée au Chemin de Traverse."
+   }
+  },
+  {
+   "id": "harbin-mcfee",
+   "cityId": "harbin",
+   "type": "restaurant",
+   "lat": 45.772,
+   "lng": 126.617,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "麦菲餐厅",
+   "name": {
+    "en": "McFee Beerhouse",
+    "es": "Cervecería McFee",
+    "fr": "Brasserie McFee"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A beer house near Central Street with craft beer, Russian skewers and beef pie.",
+    "es": "Una cervecería cerca de la calle Central con cerveza artesana, brochetas rusas y pastel de ternera.",
+    "fr": "Une brasserie près de la rue Centrale avec bière artisanale, brochettes russes et tourte au bœuf."
+   }
+  },
+  {
+   "id": "guangzhou-party-pier",
+   "cityId": "guangzhou",
+   "type": "waterfront",
+   "lat": 23.104,
+   "lng": 113.364,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "珠江琶醍",
+   "name": {
+    "en": "Party Pier",
+    "es": "Party Pier",
+    "fr": "Party Pier"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "Old riverside warehouses on the Pearl River turned into bars, clubs and restaurants with views of Canton Tower.",
+    "es": "Antiguos almacenes junto al río Perla convertidos en bares, discotecas y restaurantes con vistas a la Torre de Cantón.",
+    "fr": "D’anciens entrepôts au bord de la rivière des Perles devenus bars, clubs et restaurants avec vue sur la tour de Canton."
+   }
+  },
+  {
+   "id": "guangzhou-jojos-riverside",
+   "cityId": "guangzhou",
+   "type": "restaurant",
+   "lat": 23.104,
+   "lng": 113.363,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "JoJo's Riverside",
+   "name": {
+    "en": "JoJo’s Riverside",
+    "es": "JoJo’s Riverside",
+    "fr": "JoJo’s Riverside"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A Southeast Asian restaurant and rooftop bar at Party Pier facing Canton Tower.",
+    "es": "Un restaurante del sudeste asiático con terraza en Party Pier, frente a la Torre de Cantón.",
+    "fr": "Un restaurant d’Asie du Sud-Est avec terrasse sur le toit à Party Pier, face à la tour de Canton."
+   }
+  },
+  {
+   "id": "guangzhou-beijing-road",
+   "cityId": "guangzhou",
+   "type": "street",
+   "lat": 23.126,
+   "lng": 113.27,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "北京路步行街",
+   "name": {
+    "en": "Beijing Road Pedestrian Street",
+    "es": "Calle peatonal Beijing",
+    "fr": "Rue piétonne de Pékin"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "Guangzhou’s old shopping street, with glass panels showing road surfaces from earlier dynasties.",
+    "es": "La antigua calle comercial de Cantón, con paneles de cristal que muestran firmes de dinastías anteriores.",
+    "fr": "La vieille rue commerçante de Canton, avec des dalles de verre montrant les chaussées des dynasties passées."
+   }
+  },
+  {
+   "id": "guangzhou-canton-tower",
+   "cityId": "guangzhou",
+   "type": "viewpoint",
+   "lat": 23.106,
+   "lng": 113.324,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "广州塔",
+   "name": {
+    "en": "Canton Tower",
+    "es": "Torre de Cantón",
+    "fr": "Tour de Canton"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "The 600-metre TV tower on the Pearl River, lit up in colour at night, with observation decks and a rooftop ride.",
+    "es": "La torre de televisión de 600 metros junto al río Perla, iluminada de colores por la noche, con miradores y una atracción en la azotea.",
+    "fr": "La tour de télévision de 600 mètres au bord de la rivière des Perles, illuminée le soir, avec observatoires et manège sur le toit."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/guangzhou/canton-tower-90706/"
+  },
+  {
+   "id": "guangzhou-rosewood",
+   "cityId": "guangzhou",
+   "type": "restaurant",
+   "lat": 23.119,
+   "lng": 113.326,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "广州瑰丽酒店",
+   "name": {
+    "en": "Rosewood Guangzhou",
+    "es": "Rosewood Guangzhou",
+    "fr": "Rosewood Guangzhou"
+   },
+   "aliases": [],
+   "visitTime": "2 h",
+   "summary": {
+    "en": "A hotel at the top of a Zhujiang New Town tower, with restaurants and bars high above the city.",
+    "es": "Un hotel en lo alto de una torre de Zhujiang New Town, con restaurantes y bares muy por encima de la ciudad.",
+    "fr": "Un hôtel au sommet d’une tour de Zhujiang New Town, avec restaurants et bars loin au-dessus de la ville."
+   }
+  },
+  {
+   "id": "guangzhou-yongqingfang",
+   "cityId": "guangzhou",
+   "type": "neighborhood",
+   "lat": 23.123,
+   "lng": 113.244,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "永庆坊",
+   "name": {
+    "en": "Yongqingfang",
+    "es": "Yongqingfang",
+    "fr": "Yongqingfang"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "Restored Lingnan alleys in Xiguan with cafés, craft shops, a canal and the Bruce Lee ancestral house.",
+    "es": "Callejones lingnan restaurados en Xiguan con cafés, tiendas de artesanía, un canal y la casa ancestral de Bruce Lee.",
+    "fr": "Des ruelles lingnan restaurées à Xiguan, avec cafés, artisans, un canal et la maison ancestrale de Bruce Lee."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/guangzhou/xiguan-yongqingfang-tourist-area-58280089/"
+  },
+  {
+   "id": "guangzhou-tao-tao-ju",
+   "cityId": "guangzhou",
+   "type": "restaurant",
+   "lat": 23.132,
+   "lng": 113.327,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "陶陶居",
+   "name": {
+    "en": "Tao Tao Ju",
+    "es": "Tao Tao Ju",
+    "fr": "Tao Tao Ju"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A century-old Cantonese teahouse brand for dim sum and roast goose; this branch is in Grandview Mall.",
+    "es": "Una marca cantonesa centenaria de dim sum y ganso asado; esta sucursal está en el centro comercial Grandview.",
+    "fr": "Une maison de thé cantonaise centenaire pour les dim sum et l’oie rôtie ; cette adresse est au Grandview Mall."
+   }
+  },
+  {
+   "id": "macau-grand-lisboa",
+   "cityId": "macau",
+   "type": "landmark",
+   "lat": 22.19,
+   "lng": 113.543,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "新葡京",
+   "name": {
+    "en": "Grand Lisboa",
+    "es": "Grand Lisboa",
+    "fr": "Grand Lisboa"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "The lotus-shaped casino tower that dominates the old Macau peninsula.",
+    "es": "La torre del casino en forma de loto que domina la vieja península de Macao.",
+    "fr": "La tour-casino en forme de lotus qui domine la vieille péninsule de Macao."
+   }
+  },
+  {
+   "id": "macau-rua-nova-a-guia",
+   "cityId": "macau",
+   "type": "viewpoint",
+   "lat": 22.195,
+   "lng": 113.546,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "东望洋新街",
+   "name": {
+    "en": "Rua Nova à Guia",
+    "es": "Rua Nova à Guia",
+    "fr": "Rua Nova à Guia"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A hilly street near Hotel Royal with the famous view of the Grand Lisboa rising above old shop signs.",
+    "es": "Una calle en cuesta cerca del Hotel Royal con la famosa vista del Grand Lisboa sobre los viejos letreros.",
+    "fr": "Une rue en pente près de l’Hotel Royal, avec la célèbre vue du Grand Lisboa au-dessus des vieilles enseignes."
+   }
+  },
+  {
+   "id": "macau-londoner",
+   "cityId": "macau",
+   "type": "landmark",
+   "lat": 22.147,
+   "lng": 113.563,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "澳门伦敦人",
+   "name": {
+    "en": "The Londoner Macao",
+    "es": "The Londoner Macao",
+    "fr": "The Londoner Macao"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A Cotai resort dressed as London, with a Big Ben clock tower, red phone boxes and themed halls.",
+    "es": "Un resort de Cotai ambientado en Londres, con su Big Ben, cabinas rojas y salones temáticos.",
+    "fr": "Un complexe de Cotai aux airs de Londres, avec Big Ben, cabines rouges et salles à thème."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/macau/the-londoner-107330861/"
+  },
+  {
+   "id": "macau-venetian",
+   "cityId": "macau",
+   "type": "landmark",
+   "lat": 22.149,
+   "lng": 113.56,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "澳门威尼斯人",
+   "name": {
+    "en": "The Venetian Macao",
+    "es": "The Venetian Macao",
+    "fr": "The Venetian Macao"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A giant Cotai resort with indoor canals, gondolas and a painted-sky shopping arcade.",
+    "es": "Un enorme resort de Cotai con canales interiores, góndolas y una galería comercial bajo un cielo pintado.",
+    "fr": "Un immense complexe de Cotai avec canaux intérieurs, gondoles et galerie marchande sous un ciel peint."
+   }
+  },
+  {
+   "id": "macau-mgm-cotai",
+   "cityId": "macau",
+   "type": "landmark",
+   "lat": 22.142,
+   "lng": 113.567,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "美狮美高梅",
+   "name": {
+    "en": "MGM Cotai",
+    "es": "MGM Cotai",
+    "fr": "MGM Cotai"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A Cotai resort known for its huge glass-roofed atrium with changing art displays.",
+    "es": "Un resort de Cotai conocido por su enorme atrio de techo de cristal con exposiciones que cambian.",
+    "fr": "Un complexe de Cotai connu pour son immense atrium vitré aux installations changeantes."
+   }
+  },
+  {
+   "id": "macau-border-gate",
+   "cityId": "macau",
+   "type": "transport",
+   "lat": 22.215,
+   "lng": 113.549,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "关闸",
+   "name": {
+    "en": "Border Gate (Portas do Cerco)",
+    "es": "Puerta de la Frontera (Portas do Cerco)",
+    "fr": "Porte de la frontière (Portas do Cerco)"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "The main land crossing between Macau and Zhuhai on the mainland, open around the clock.",
+    "es": "El principal paso terrestre entre Macao y Zhuhai, en el continente, abierto día y noche.",
+    "fr": "Le principal poste frontière terrestre entre Macao et Zhuhai, sur le continent, ouvert jour et nuit."
+   }
+  },
+  {
+   "id": "xiangxi-fenghuang-ancient-town",
+   "cityId": "xiangxi",
+   "type": "village",
+   "lat": 27.948,
+   "lng": 109.6,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "凤凰古城",
+   "name": {
+    "en": "Fenghuang Ancient Town",
+    "es": "Ciudad antigua de Fenghuang",
+    "fr": "Vieille ville de Fenghuang"
+   },
+   "aliases": [],
+   "visitTime": "1–2 days",
+   "summary": {
+    "en": "A riverside old town of stilt houses on the Tuojiang River, packed and lit up at night, with bars along the water.",
+    "es": "Una ciudad antigua de casas sobre pilotes a orillas del río Tuojiang, llena e iluminada de noche, con bares junto al agua.",
+    "fr": "Une vieille ville de maisons sur pilotis au bord du Tuojiang, bondée et illuminée le soir, avec des bars au fil de l’eau."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/fenghuang/fenghuang-ancient-town-10558753/"
+  },
+  {
+   "id": "changsha-xiangjiang-riverfront",
+   "cityId": "changsha",
+   "type": "waterfront",
+   "lat": 28.2,
+   "lng": 112.965,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "湘江风光带",
+   "name": {
+    "en": "Xiang River riverfront",
+    "es": "Paseo del río Xiang",
+    "fr": "Quais du Xiang"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "The promenade along the Xiang River facing Orange Isle, with a light show on the skyline in the evening.",
+    "es": "El paseo junto al río Xiang frente a la isla Naranja, con espectáculo de luces en los rascacielos al anochecer.",
+    "fr": "La promenade le long du Xiang face à l’île des Oranges, avec un spectacle de lumières sur les tours le soir."
+   }
+  },
+  {
+   "id": "zhangjiajie-72-strange-towers",
+   "cityId": "zhangjiajie",
+   "type": "landmark",
+   "lat": 29.125,
+   "lng": 110.47,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "七十二奇楼",
+   "name": {
+    "en": "72 Strange Towers",
+    "es": "Las 72 Torres Extrañas",
+    "fr": "Les 72 Tours étranges"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "A huge stacked tower complex in Zhangjiajie city with food stalls, bowl-smashing rice wine shops and an evening light show.",
+    "es": "Un enorme complejo de torres apiladas en la ciudad de Zhangjiajie con puestos de comida, tiendas de vino de arroz donde se rompen cuencos y espectáculo de luces.",
+    "fr": "Un immense ensemble de tours empilées dans la ville de Zhangjiajie, avec stands, boutiques de vin de riz où l’on brise les bols et spectacle de lumières."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/zhangjiajie/72-wonder-tower-135452452/"
+  },
+  {
+   "id": "taizhou-shenxianju",
+   "cityId": "taizhou",
+   "type": "mountain",
+   "lat": 28.66,
+   "lng": 120.62,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "神仙居",
+   "name": {
+    "en": "Shenxianju",
+    "es": "Shenxianju",
+    "fr": "Shenxianju"
+   },
+   "aliases": [],
+   "visitTime": "1 day",
+   "summary": {
+    "en": "A volcanic rock mountain in Xianju county with cable cars, cliff paths, the Nantian glass viewing terrace and the Lotus Terrace.",
+    "es": "Una montaña de roca volcánica en el condado de Xianju con teleféricos, senderos en el acantilado, el mirador de cristal de Nantian y la Terraza del Loto.",
+    "fr": "Une montagne de roche volcanique du district de Xianju avec téléphériques, sentiers de falaise, la plateforme de verre de Nantian et la terrasse du Lotus."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/xianju/shenxianju-79275/"
+  },
+  {
+   "id": "taizhou-luqiao-old-street",
+   "cityId": "taizhou",
+   "type": "street",
+   "lat": 28.58,
+   "lng": 121.37,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "十里长街",
+   "name": {
+    "en": "Luqiao Old Street (Shili Changjie)",
+    "es": "Calle antigua de Luqiao (Shili Changjie)",
+    "fr": "Vieille rue de Luqiao (Shili Changjie)"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A long canal-side old street in Luqiao with stone bridges, snack makers and costume parades.",
+    "es": "Una larga calle antigua junto al canal en Luqiao, con puentes de piedra, puestos de dulces y desfiles de época.",
+    "fr": "Une longue vieille rue au bord d’un canal à Luqiao, avec ponts de pierre, artisans de douceurs et défilés en costume."
+   }
+  },
+  {
+   "id": "qingdao-no3-bathing-beach",
+   "cityId": "qingdao",
+   "type": "beach",
+   "lat": 36.05,
+   "lng": 120.36,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "青岛第三海水浴场",
+   "name": {
+    "en": "Qingdao No. 3 Bathing Beach",
+    "es": "Playa n.º 3 de Qingdao",
+    "fr": "Plage n° 3 de Qingdao"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A sandy city beach by Taiping Bay, with the Olympic skyline lights in the evening.",
+    "es": "Una playa urbana de arena en la bahía Taiping, con las luces de los rascacielos al anochecer.",
+    "fr": "Une plage urbaine de sable sur la baie de Taiping, avec les tours illuminées le soir."
+   }
+  },
+  {
+   "id": "qingdao-beer-street",
+   "cityId": "qingdao",
+   "type": "street",
+   "lat": 36.075,
+   "lng": 120.337,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "青岛啤酒街",
+   "name": {
+    "en": "Qingdao Beer Street (Dengzhou Road)",
+    "es": "Calle de la Cerveza de Qingdao (Dengzhou)",
+    "fr": "Rue de la bière de Qingdao (Dengzhou)"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "The street outside the Tsingtao brewery lined with bars serving fresh draught beer, often in bags.",
+    "es": "La calle junto a la cervecera Tsingtao llena de bares que sirven cerveza fresca de barril, a menudo en bolsas.",
+    "fr": "La rue devant la brasserie Tsingtao, bordée de bars servant de la bière pression fraîche, souvent en sachet."
+   }
+  },
+  {
+   "id": "qingdao-tsingtao-beer-museum",
+   "cityId": "qingdao",
+   "type": "museum",
+   "lat": 36.075,
+   "lng": 120.335,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "青岛啤酒博物馆",
+   "name": {
+    "en": "Tsingtao Beer Museum",
+    "es": "Museo de la Cerveza Tsingtao",
+    "fr": "Musée de la bière Tsingtao"
+   },
+   "aliases": [],
+   "visitTime": "2 h",
+   "summary": {
+    "en": "The 1903 brewery turned museum, with tastings of fresh beer and a bakery using beer yeast.",
+    "es": "La cervecera de 1903 convertida en museo, con cata de cerveza fresca y una panadería que usa levadura de cerveza.",
+    "fr": "La brasserie de 1903 devenue musée, avec dégustation de bière fraîche et boulangerie à la levure de bière."
+   },
+   "tripUrl": "https://www.trip.com/travel-guide/attraction/qingdao/tsingtao-beer-museum-10559061/"
+  },
+  {
+   "id": "qingdao-lucai-daka-bbq",
+   "cityId": "qingdao",
+   "type": "restaurant",
+   "lat": 36.075,
+   "lng": 120.336,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "鲁菜大咖烧烤",
+   "name": {
+    "en": "Lucai Daka BBQ",
+    "es": "Lucai Daka BBQ",
+    "fr": "Lucai Daka BBQ"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "An outdoor barbecue restaurant across from the beer museum, with prawn dumplings, skewers and Tsingtao on tap.",
+    "es": "Un restaurante de barbacoa al aire libre frente al museo de la cerveza, con empanadillas de gamba, brochetas y Tsingtao de barril.",
+    "fr": "Un restaurant de grillades en plein air face au musée de la bière, avec raviolis aux crevettes, brochettes et Tsingtao pression."
+   }
+  },
+  {
+   "id": "qingdao-may-fourth-square",
+   "cityId": "qingdao",
+   "type": "square",
+   "lat": 36.062,
+   "lng": 120.384,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "五四广场",
+   "name": {
+    "en": "May Fourth Square",
+    "es": "Plaza del Cuatro de Mayo",
+    "fr": "Place du 4-Mai"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "The seafront square with the red spiral “May Wind” sculpture, busiest during the evening light show.",
+    "es": "La plaza junto al mar con la escultura roja en espiral “Viento de Mayo”, más animada durante el espectáculo de luces.",
+    "fr": "La place du front de mer avec la sculpture rouge en spirale « Vent de mai », très animée pendant le spectacle de lumières."
+   }
+  },
+  {
+   "id": "qingdao-olympic-sailing-center",
+   "cityId": "qingdao",
+   "type": "waterfront",
+   "lat": 36.057,
+   "lng": 120.392,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "青岛奥帆中心",
+   "name": {
+    "en": "Qingdao Olympic Sailing Center",
+    "es": "Centro Olímpico de Vela de Qingdao",
+    "fr": "Centre olympique de voile de Qingdao"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "The 2008 Olympic sailing marina, with a flag promenade, the Olympic torch and skyline views.",
+    "es": "La marina de vela de los Juegos de 2008, con paseo de banderas, la antorcha olímpica y vistas de los rascacielos.",
+    "fr": "La marina de voile des Jeux de 2008, avec promenade des drapeaux, flambeau olympique et vue sur les tours."
+   }
+  },
+  {
+   "id": "chongqing-raffles-city-mall",
+   "cityId": "chongqing",
+   "type": "shop",
+   "lat": 29.567,
+   "lng": 106.586,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "重庆来福士购物中心",
+   "name": {
+    "en": "Raffles City Chongqing mall",
+    "es": "Centro comercial Raffles City Chongqing",
+    "fr": "Centre commercial Raffles City Chongqing"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "The mall under the Raffles City towers at Chaotianmen, with coffee, milk tea, a food court and claw-machine arcades.",
+    "es": "El centro comercial bajo las torres Raffles City en Chaotianmen, con café, té con leche, zona de comidas y máquinas de gancho.",
+    "fr": "Le centre commercial au pied des tours Raffles City à Chaotianmen, avec cafés, thés au lait, aire de restauration et machines à pinces."
+   }
+  },
+  {
+   "id": "chongqing-huanghuayuan-bridge-walk",
+   "cityId": "chongqing",
+   "type": "viewpoint",
+   "lat": 29.57,
+   "lng": 106.572,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "黄花园大桥步道",
+   "name": {
+    "en": "Riverside walkway under Huanghuayuan Bridge",
+    "es": "Paseo bajo el puente Huanghuayuan",
+    "fr": "Promenade sous le pont Huanghuayuan"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A riverside path under the lit-up bridge with views across to Hongyadong and the skyline.",
+    "es": "Un sendero junto al río bajo el puente iluminado, con vistas a Hongyadong y los rascacielos.",
+    "fr": "Un chemin au bord de l’eau sous le pont illuminé, avec vue sur Hongyadong et les tours."
+   }
+  },
+  {
+   "id": "chongqing-the-ring",
+   "cityId": "chongqing",
+   "type": "shop",
+   "lat": 29.583,
+   "lng": 106.528,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "光环购物公园",
+   "name": {
+    "en": "The Ring mall",
+    "es": "Centro comercial The Ring",
+    "fr": "Centre commercial The Ring"
+   },
+   "aliases": [],
+   "visitTime": "2 h",
+   "summary": {
+    "en": "A mall in Lijia built around a huge glass botanical garden atrium with a waterfall.",
+    "es": "Un centro comercial en Lijia construido alrededor de un gran jardín botánico acristalado con cascada.",
+    "fr": "Un centre commercial de Lijia bâti autour d’un vaste jardin botanique vitré avec cascade."
+   }
+  }
+ ],
+ "creators": [
+  {
+   "id": "travis-leon",
+   "avatar": "/creators/travis-leon.jpg",
+   "name": "Travis Leon",
+   "language": "en",
+   "initials": "TL",
+   "tint": "#B45309",
+   "youtubeChannelId": "UCcHxmsoQ4RUrdvhXg701fQw",
+   "bio": "A solo traveller filming China’s big cities and odd corners, from Harbin’s ice festival and Macau’s casinos to robot cafés in Shenzhen, 24-hour spas and Zhangjiajie."
+  }
+ ],
+ "videos": [
+  {
+   "id": "travis-leon-yangtianhu-grassland",
+   "youtubeVideoId": "_RYVYKQ7kRU",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "The Future We Were All Promised Is in China 🇨🇳",
+   "durationSec": 864,
+   "publishedAt": "2026-11-28T00:00:00Z",
+   "cityIds": [
+    "chenzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-shenzhen-no-humans",
+   "youtubeVideoId": "qTNsxfLMZOk",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "This City in China No Longer Needs Humans 🇨🇳",
+   "durationSec": 1062,
+   "publishedAt": "2026-10-31T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-shanghai-robot-fighting",
+   "youtubeVideoId": "GTSXcCs-SJE",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "Real Steel Is Finally Here…in China 🇨🇳",
+   "durationSec": 732,
+   "publishedAt": "2026-09-27T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-dunhuang",
+   "youtubeVideoId": "iHdTAhVqdQU",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "The Last Thing I Expected to See in China 🇨🇳",
+   "durationSec": 1161,
+   "publishedAt": "2026-08-29T00:00:00Z",
+   "cityIds": [
+    "dunhuang"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-xingwen-enshi",
+   "youtubeVideoId": "0SpKBijTysM",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "China Lets You Slide Through a 3 Million Year Old Cave 🇨🇳",
+   "durationSec": 1076,
+   "publishedAt": "2026-08-21T00:00:00Z",
+   "cityIds": [
+    "yibin",
+    "enshi"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-zhengzhou-24h-spa",
+   "youtubeVideoId": "nRuA46U175o",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "We Need to Talk About China's 24-Hour Spas 🇨🇳",
+   "durationSec": 781,
+   "publishedAt": "2026-08-13T00:00:00Z",
+   "cityIds": [
+    "zhengzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-jiaozuo-kaiyang",
+   "youtubeVideoId": "MwsckIZlc0Q",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "I Can't Believe China Let Me Do This 🇨🇳",
+   "durationSec": 1081,
+   "publishedAt": "2026-07-28T00:00:00Z",
+   "cityIds": [
+    "jiaozuo",
+    "guiyang"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-thames-town",
+   "youtubeVideoId": "v1Kr5WYfc50",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "China Built Their Own British Town... Why?",
+   "durationSec": 617,
+   "publishedAt": "2026-03-25T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-shenzhen-auto-show",
+   "youtubeVideoId": "2MYLCXLyei8",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "The Real Reason Chinese EV Cars Will Never Reach the West 🇨🇳⚡",
+   "durationSec": 928,
+   "publishedAt": "2026-02-18T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-huangshan-dentist",
+   "youtubeVideoId": "2wiC9PhfoYE",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "I flew all the way to China to visit the Dentist  🦷🇨🇳",
+   "durationSec": 620,
+   "publishedAt": "2026-01-21T00:00:00Z",
+   "cityIds": [
+    "huangshan"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-harbin",
+   "youtubeVideoId": "PMUhjTuq0NM",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "Visiting China's Giant Ice City before it melts ❄️ HARBIN, CHINA 🇨🇳",
+   "durationSec": 1000,
+   "publishedAt": "2026-01-03T00:00:00Z",
+   "cityIds": [
+    "harbin"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-chengdu-24h-spa",
+   "youtubeVideoId": "mHBuhtcYHrE",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "24 -Hour Spas in China are Life changing! 🇨🇳",
+   "durationSec": 484,
+   "publishedAt": "2025-08-21T00:00:00Z",
+   "cityIds": [
+    "chengdu"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-guangzhou",
+   "youtubeVideoId": "nWZXstjBlfE",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "This Megacity in China is bigger than most countries 🇨🇳",
+   "durationSec": 1105,
+   "publishedAt": "2025-08-14T00:00:00Z",
+   "cityIds": [
+    "guangzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-macau",
+   "youtubeVideoId": "6Tm8yrUOZTY",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "Inside the Mega Rich Las Vegas of China 🇲🇴",
+   "durationSec": 1260,
+   "publishedAt": "2025-07-08T00:00:00Z",
+   "cityIds": [
+    "macau"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-furong-fenghuang",
+   "youtubeVideoId": "aRiuPBjZ3zU",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "Visiting the Ancient Chinese Town built on a Waterfall 🇨🇳",
+   "durationSec": 1382,
+   "publishedAt": "2025-06-21T00:00:00Z",
+   "cityIds": [
+    "xiangxi",
+    "changsha"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-zhangjiajie",
+   "youtubeVideoId": "Z9GbRNrMzrg",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "AVATARS FLOATING MOUNTAINS ARE REAL....THEY'RE IN CHINA",
+   "durationSec": 869,
+   "publishedAt": "2025-05-16T00:00:00Z",
+   "cityIds": [
+    "zhangjiajie"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-taizhou",
+   "youtubeVideoId": "3AT6iTjJxLQ",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "This place in China has the Craziest Bridges and Friendliest People 🇨🇳",
+   "durationSec": 641,
+   "publishedAt": "2024-12-05T00:00:00Z",
+   "cityIds": [
+    "taizhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-qingdao",
+   "youtubeVideoId": "pLxauXxcuBY",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "The Cyber City in China that no one talks about",
+   "durationSec": 868,
+   "publishedAt": "2024-09-25T00:00:00Z",
+   "cityIds": [
+    "qingdao"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-chongqing-cyberpunk",
+   "youtubeVideoId": "BaOsIYqIl3c",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "I flew to 'Cyberpunk City' in China",
+   "durationSec": 1399,
+   "publishedAt": "2023-11-22T00:00:00Z",
+   "cityIds": [
+    "chongqing"
+   ],
+   "tripId": null,
+   "status": "published"
+  }
+ ],
+ "video_stops": [
+  {
+   "videoId": "travis-leon-yangtianhu-grassland",
+   "poiId": "chenzhou-yangtianhu-grassland",
+   "seq": 1,
+   "startSec": 103,
+   "note": {
+    "en": "Hikes to the stone chapel and explores the hobbit house"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-yangtianhu-grassland",
+   "poiId": "chenzhou-yangtianhu-grassland",
+   "seq": 2,
+   "startSec": 713,
+   "note": {
+    "en": "Rides the grass-sledding cart down the hill"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-yangtianhu-grassland",
+   "poiId": "chenzhou-yangtianhu-grassland",
+   "seq": 3,
+   "startSec": 761,
+   "note": {
+    "en": "Climbs the stone lookout tower for views over the ridges"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-shenzhen-no-humans",
+   "poiId": "shenzhen-talent-park",
+   "seq": 1,
+   "startSec": 88,
+   "note": {
+    "en": "Buys ice cream and coffee from a robot kiosk, then gets lunch by Meituan drone"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-shenzhen-no-humans",
+   "poiId": "shenzhen-pony-ai-robotaxi",
+   "seq": 2,
+   "startSec": 403,
+   "note": {
+    "en": "Rides a Pony.ai driverless taxi across the city"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-shenzhen-no-humans",
+   "poiId": "shenzhen-galaxy-world",
+   "seq": 3,
+   "startSec": 541,
+   "note": {
+    "en": "Robot massage, robot dance show and drinks at a robot store"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-shenzhen-no-humans",
+   "poiId": "shenzhen-orbit-one",
+   "seq": 4,
+   "startSec": 792,
+   "note": {
+    "en": "Steak and wine delivered to the table on rails"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-shanghai-robot-fighting",
+   "poiId": "shanghai-baoshan-gymnasium",
+   "seq": 1,
+   "startSec": 32,
+   "note": {
+    "en": "Watches the URKL humanoid robot fighting tournament"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-dunhuang",
+   "poiId": "dunhuang-mingsha-crescent-spring",
+   "seq": 1,
+   "startSec": 146,
+   "note": {
+    "en": "Climbs the big dunes above Crescent Spring"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-dunhuang",
+   "poiId": "dunhuang-jingjie-toilet",
+   "seq": 2,
+   "startSec": 528,
+   "note": {
+    "en": "Looks inside the cave-style smart public toilet"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-dunhuang",
+   "poiId": "dunhuang-mingsha-crescent-spring",
+   "seq": 3,
+   "startSec": 732,
+   "note": {
+    "en": "Comes back in the evening to sandboard and see the spring lit up"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-dunhuang",
+   "poiId": "dunhuang-night-market",
+   "seq": 4,
+   "startSec": 790,
+   "note": {
+    "en": "Grilled fish, meat and shaved ice at the night market"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-xingwen-enshi",
+   "poiId": "yibin-xingwen-stone-sea",
+   "seq": 1,
+   "startSec": 117,
+   "note": {
+    "en": "Rides the slide and takes the boat through Tianquan Cave"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-xingwen-enshi",
+   "poiId": "enshi-grand-canyon",
+   "seq": 2,
+   "startSec": 572,
+   "note": {
+    "en": "Cable car, cliff walkway, Echo Valley and the stone pillar"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-xingwen-enshi",
+   "poiId": "enshi-pingshan-canyon",
+   "seq": 3,
+   "startSec": 826,
+   "note": {
+    "en": "Climbs down to the gorge floor and rides a boat on the turquoise river"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-zhengzhou-24h-spa",
+   "poiId": "zhengzhou-see-you-shanhai-resort",
+   "seq": 1,
+   "startSec": 83,
+   "note": {
+    "en": "Spends a night at the spa: hot pools, arcade, buffet and the sleeping hall"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-jiaozuo-kaiyang",
+   "poiId": "jiaozuo-fenglin-gorge",
+   "seq": 1,
+   "startSec": 144,
+   "note": {
+    "en": "Cable car down into the gorge and a mini speedboat race on the reservoir"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-jiaozuo-kaiyang",
+   "poiId": "jiaozuo-yuntai-red-stone-gorge",
+   "seq": 2,
+   "startSec": 461,
+   "note": {
+    "en": "Hikes the red rock gorge past waterfalls"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-jiaozuo-kaiyang",
+   "poiId": "guiyang-houer-sinkhole",
+   "seq": 3,
+   "startSec": 764,
+   "note": {
+    "en": "Crosses the high bridge and rides the rail coaster over the sinkhole"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-thames-town",
+   "poiId": "shanghai-thames-town",
+   "seq": 1,
+   "startSec": 59,
+   "note": {
+    "en": "Walks Oxford Street, the canal at Carnaby and Music Square"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-thames-town",
+   "poiId": "shanghai-thames-town",
+   "seq": 2,
+   "startSec": 309,
+   "note": {
+    "en": "Looks along Prince, Eynders and Gower Streets for a British pub"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-shenzhen-auto-show",
+   "poiId": "shenzhen-world-exhibition-center",
+   "seq": 1,
+   "startSec": 164,
+   "note": {
+    "en": "Sees humanoid robots, flying cars and new EVs at the Greater Bay Area auto show"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-huangshan-dentist",
+   "poiId": "huangshan-zhongan-dental-hospital",
+   "seq": 1,
+   "startSec": 0,
+   "note": {
+    "en": "Consultation, cleaning and whitening at the dental hospital"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-saint-sophia",
+   "seq": 1,
+   "startSec": 0,
+   "note": {
+    "en": "Starts the trip in front of Saint Sophia Cathedral"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-corner-coffee",
+   "seq": 2,
+   "startSec": 62,
+   "note": {
+    "en": "Coffee in a wizard-themed café on Sophia Square"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-diamond-sea",
+   "seq": 3,
+   "startSec": 75,
+   "note": {
+    "en": "Walks among the ice blocks cut from the frozen river"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-central-street",
+   "seq": 4,
+   "startSec": 267,
+   "note": {
+    "en": "Walks Central Street lit up at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-tatoc",
+   "seq": 5,
+   "startSec": 313,
+   "note": {
+    "en": "Dinner at a Russian restaurant from 1901"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-ice-snow-world",
+   "seq": 6,
+   "startSec": 439,
+   "note": {
+    "en": "Ice buildings, sculptures and the food court at Ice and Snow World"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-manhattan-mall",
+   "seq": 7,
+   "startSec": 807,
+   "note": {
+    "en": "Buys cheap winter clothes in the basement market"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-mockba",
+   "seq": 8,
+   "startSec": 829,
+   "note": {
+    "en": "Russian meat platter and pot pie"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-all-nations-firm",
+   "seq": 9,
+   "startSec": 841,
+   "note": {
+    "en": "Chimney bread with ice cream on Central Street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-schock-courtyard",
+   "seq": 10,
+   "startSec": 863,
+   "note": {
+    "en": "Walks into the Diagon Alley-like courtyard"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-harbin",
+   "poiId": "harbin-mcfee",
+   "seq": 11,
+   "startSec": 891,
+   "note": {
+    "en": "Craft beer, skewers and beef pie"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-chengdu-24h-spa",
+   "poiId": "chengdu-qiansen-spa",
+   "seq": 1,
+   "startSec": 59,
+   "note": {
+    "en": "Tours the all-inclusive 24-hour spa: pools, saunas, tea and game rooms"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-guangzhou",
+   "poiId": "guangzhou-party-pier",
+   "seq": 1,
+   "startSec": 257,
+   "note": {
+    "en": "Evening walk past the riverside bars and clubs"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-guangzhou",
+   "poiId": "guangzhou-jojos-riverside",
+   "seq": 2,
+   "startSec": 302,
+   "note": {
+    "en": "Roast chicken on a rooftop facing Canton Tower"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-guangzhou",
+   "poiId": "guangzhou-beijing-road",
+   "seq": 3,
+   "startSec": 454,
+   "note": {
+    "en": "Walks the shopping street and looks at the old road layers under glass"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-guangzhou",
+   "poiId": "guangzhou-canton-tower",
+   "seq": 4,
+   "startSec": 658,
+   "note": {
+    "en": "Stands under the lit-up tower by the river"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-guangzhou",
+   "poiId": "guangzhou-rosewood",
+   "seq": 5,
+   "startSec": 706,
+   "note": {
+    "en": "Dinner and drinks high above the skyline"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-guangzhou",
+   "poiId": "guangzhou-yongqingfang",
+   "seq": 6,
+   "startSec": 862,
+   "note": {
+    "en": "Old Lingnan alleys, the Bruce Lee ancestral house and the Moon Bridge"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-guangzhou",
+   "poiId": "guangzhou-tao-tao-ju",
+   "seq": 7,
+   "startSec": 1020,
+   "note": {
+    "en": "Dim sum and roast goose"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-macau",
+   "poiId": "macau-grand-lisboa",
+   "seq": 1,
+   "startSec": 182,
+   "note": {
+    "en": "Looks at the Grand Lisboa and Casino Lisboa in the rain"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-macau",
+   "poiId": "macau-rua-nova-a-guia",
+   "seq": 2,
+   "startSec": 330,
+   "note": {
+    "en": "The famous street view of the Grand Lisboa"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-macau",
+   "poiId": "macau-londoner",
+   "seq": 3,
+   "startSec": 726,
+   "note": {
+    "en": "Walks the London-themed halls"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-macau",
+   "poiId": "macau-venetian",
+   "seq": 4,
+   "startSec": 1043,
+   "note": {
+    "en": "Walks through the Venetian’s lobby and corridors"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-macau",
+   "poiId": "macau-mgm-cotai",
+   "seq": 5,
+   "startSec": 1090,
+   "note": {
+    "en": "Sees the atrium display"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-macau",
+   "poiId": "macau-border-gate",
+   "seq": 6,
+   "startSec": 1224,
+   "note": {
+    "en": "Crosses the border to Zhuhai on the mainland"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-furong-fenghuang",
+   "poiId": "xiangxi-furong-town",
+   "seq": 1,
+   "startSec": 28,
+   "note": {
+    "en": "Arrives at night and climbs the stone stairs with luggage"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-furong-fenghuang",
+   "poiId": "xiangxi-furong-town",
+   "seq": 2,
+   "startSec": 178,
+   "note": {
+    "en": "Walks down the gorge path under the waterfall"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-furong-fenghuang",
+   "poiId": "xiangxi-fenghuang-ancient-town",
+   "seq": 3,
+   "startSec": 289,
+   "note": {
+    "en": "Arrives in Fenghuang through the narrow alleys"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-furong-fenghuang",
+   "poiId": "xiangxi-fenghuang-ancient-town",
+   "seq": 4,
+   "startSec": 407,
+   "note": {
+    "en": "The Tuojiang riverfront and lit bridges at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-furong-fenghuang",
+   "poiId": "xiangxi-fenghuang-ancient-town",
+   "seq": 5,
+   "startSec": 680,
+   "note": {
+    "en": "Daytime views of the old town from the bridge and riverbank"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-furong-fenghuang",
+   "poiId": "changsha-xiangjiang-riverfront",
+   "seq": 6,
+   "startSec": 1283,
+   "note": {
+    "en": "Evening walk along the river with the skyline light show"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-zhangjiajie",
+   "poiId": "zhangjiajie-tianmen-mountain",
+   "seq": 1,
+   "startSec": 156,
+   "note": {
+    "en": "Cable car up, the cliff walkway and wingsuit jumpers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-zhangjiajie",
+   "poiId": "zhangjiajie-tianmen-mountain",
+   "seq": 2,
+   "startSec": 305,
+   "note": {
+    "en": "Escalators down to Tianmen Cave and the 999 steps"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-zhangjiajie",
+   "poiId": "zhangjiajie-tianmen-mountain",
+   "seq": 3,
+   "startSec": 361,
+   "note": {
+    "en": "The light show on Tianmen Cave at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-zhangjiajie",
+   "poiId": "zhangjiajie-72-strange-towers",
+   "seq": 4,
+   "startSec": 387,
+   "note": {
+    "en": "Giant salamander buns, the evening show and bowl-smashing rice wine"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-zhangjiajie",
+   "poiId": "zhangjiajie-bailong-elevator",
+   "seq": 5,
+   "startSec": 727,
+   "note": {
+    "en": "Reaches the cliff elevator"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-zhangjiajie",
+   "poiId": "zhangjiajie-yuanjiajie",
+   "seq": 6,
+   "startSec": 747,
+   "note": {
+    "en": "Views of the sandstone pillars from Mihun Terrace"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-zhangjiajie",
+   "poiId": "zhangjiajie-tianzi-mountain",
+   "seq": 7,
+   "startSec": 841,
+   "note": {
+    "en": "Takes the Tianzi cable car down"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-taizhou",
+   "poiId": "taizhou-shenxianju",
+   "seq": 1,
+   "startSec": 170,
+   "note": {
+    "en": "Cable car up and onto the Nantian glass viewing terrace"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-taizhou",
+   "poiId": "taizhou-shenxianju",
+   "seq": 2,
+   "startSec": 366,
+   "note": {
+    "en": "Cliff path to the Lotus Terrace"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-taizhou",
+   "poiId": "taizhou-luqiao-old-street",
+   "seq": 3,
+   "startSec": 480,
+   "note": {
+    "en": "Old street, a costume parade and free egg-white puffs from a vendor"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-qingdao",
+   "poiId": "qingdao-no3-bathing-beach",
+   "seq": 1,
+   "startSec": 26,
+   "note": {
+    "en": "Evening on the beach watching the skyline light show"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-qingdao",
+   "poiId": "qingdao-beer-street",
+   "seq": 2,
+   "startSec": 387,
+   "note": {
+    "en": "Walks the bar-lined beer street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-qingdao",
+   "poiId": "qingdao-tsingtao-beer-museum",
+   "seq": 3,
+   "startSec": 426,
+   "note": {
+    "en": "Fresh beer tasting and beer-yeast pastries at the brewery"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-qingdao",
+   "poiId": "qingdao-lucai-daka-bbq",
+   "seq": 4,
+   "startSec": 501,
+   "note": {
+    "en": "Prawn dumplings, skewers and Tsingtao across from the museum"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-qingdao",
+   "poiId": "qingdao-may-fourth-square",
+   "seq": 5,
+   "startSec": 619,
+   "note": {
+    "en": "Walks past the red May Wind sculpture at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-qingdao",
+   "poiId": "qingdao-olympic-sailing-center",
+   "seq": 6,
+   "startSec": 640,
+   "note": {
+    "en": "Walks the Olympic marina and flag promenade"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-chongqing-cyberpunk",
+   "poiId": "hongyadong",
+   "seq": 1,
+   "startSec": 162,
+   "note": {
+    "en": "Walks by the lit-up Hongyadong and has hotpot there"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-chongqing-cyberpunk",
+   "poiId": "chongqing-kuixinglou-square",
+   "seq": 2,
+   "startSec": 523,
+   "note": {
+    "en": "The rooftop plaza 22 floors up"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-chongqing-cyberpunk",
+   "poiId": "liziba",
+   "seq": 3,
+   "startSec": 584,
+   "note": {
+    "en": "Watches the monorail run through the building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-chongqing-cyberpunk",
+   "poiId": "chongqing-raffles-city-mall",
+   "seq": 4,
+   "startSec": 777,
+   "note": {
+    "en": "Coffee, milk tea, yogurt, claw machines and lunch in the mall"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-chongqing-cyberpunk",
+   "poiId": "chongqing-huanghuayuan-bridge-walk",
+   "seq": 5,
+   "startSec": 1061,
+   "note": {
+    "en": "Riverside walk under the bridge with views of Hongyadong"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-chongqing-cyberpunk",
+   "poiId": "chongqing-the-ring",
+   "seq": 6,
+   "startSec": 1180,
+   "note": {
+    "en": "The indoor botanical garden and Beef Wellington"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-chongqing-cyberpunk",
+   "poiId": "chongqing-jiefangbei",
+   "seq": 7,
+   "startSec": 1231,
+   "note": {
+    "en": "Neon streets and fried cartilage cups at Jiefangbei"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  }
+ ]
+}
