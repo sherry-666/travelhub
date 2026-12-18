@@ -20,6 +20,7 @@ const LIST = {
   "itchy-boots": { channel: "@ItchyBoots", video: "xQ8GKOhAFVA" },
   "seek-more-life": { channel: "@seekmorelife", video: "ECWK52G3xdY" },
   "travis-leon": { channel: "@travisleon1", video: "MwsckIZlc0Q" },
+  "the-china-adventure": { channel: "@TheChinaAdventure", video: "L_AUMr_z1hc" },
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = async (s) => { console.log(s); await sleep(30); };
