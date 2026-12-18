@@ -307,8 +307,6 @@ a.gc-btn.gc-sec,a.gc-btn.gc-sec:hover{color:var(--gc-ink)}
 .gc-mkb:focus-visible{outline:2px solid var(--gc-sky)}
 .gc-legend i.gc-lg-w,.gc-legend i.gc-lg-b{flex:none}
 .gc-cs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 2px}
-.gc-fpc{margin:14px 0 4px;padding:14px;border:1px solid var(--gc-line);border-radius:18px;background:#fff}
-.gc-fpc h2{font:700 12px var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gc-muted2);margin:0 0 10px}
 .gc-acct{max-width:560px;margin:0 auto;padding:26px 16px 60px}
 .gc-acct h1{font:400 34px/1.1 var(--font-serif);margin:0 0 8px}
 .gc-acct p{color:var(--gc-muted);line-height:1.55}
@@ -371,13 +369,6 @@ a.gc-btn.gc-sec,a.gc-btn.gc-sec:hover{color:var(--gc-ink)}
 .gc-btn.gc-del{background:#fff;border:1.5px solid #C9705E;color:#A93A28}
 .gc-btn.gc-del.gc-solid{background:#A93A28;border-color:#A93A28;color:#fff}
 .gc-acct-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-/* City page footprint box */
-.gc-fpc{max-width:440px;margin:4px 0 0}
-.gc-fpc-hd{display:flex;align-items:center;justify-content:space-between;margin:-8px -8px 2px 0}
-.gc-fpc-hd h2{margin:0}
-.gc-fpc .gc-cc-hint{margin:8px 0 0}
-.gc-fpc-a{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--gc-cobalt);text-decoration:none}
-.gc-fpc-a:hover{text-decoration:underline}
 /* Video page: save the current moment */
 .gc-savem{height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--gc-line);background:#fff;font-weight:600;display:inline-flex;align-items:center;gap:8px;color:var(--gc-ink)}
 .gc-savem:hover{border-color:var(--gc-mist)}

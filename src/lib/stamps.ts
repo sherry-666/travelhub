@@ -218,29 +218,39 @@ export const FRAMES: Record<Shape, { outer: string; art: [number, number, number
 };
 
 let n = 0;
-export function stampSVG(s: StampDef, opts: { locked?: boolean; text?: boolean; size?: number; uid?: string } = {}) {
+export function stampSVG(s: StampDef, opts: { locked?: boolean; text?: boolean; size?: number; uid?: string; cityIntro?: boolean } = {}) {
   const { locked = false, text = true, size } = opts;
-  const f = FRAMES[s.shape] || FRAMES.square;
+  const f = opts.cityIntro ? FRAMES.round : FRAMES[s.shape] || FRAMES.square;
   const color = locked ? '#C3CCDA' : s.color;
   const id = `gcink-${(opts.uid || String(++n)).replace(/[^\w-]/g, '')}`;
   const seed = [...s.id].reduce((a, c) => a + c.charCodeAt(0), 0) % 97;
-  const art = s.custom ? (ART[s.id] || '') : FALLBACK(esc(s.seal || s.zh[0]));
-  const [ax, ay, sc] = f.art;
+  const art = opts.cityIntro && s.id === 'hangzhou' ? `
+    ${tiersPagoda(74, 77, 5, 27, 4, 11)}
+    <path d="M74 22V10M67 15h14M0 76Q31 39 62 76H47a16 16 0 0 0-32 0ZM1 69Q31 33 61 69M6 65v5m8-11v5m8-8v5m9-7v5m9-3v5m8-2v5"/>
+    <path d="M0 36Q15 17 31 42Q45 28 54 43M39 16q5-5 10 0q5-5 10 0M0 78H100"/>
+    ${waves(86, 8, 2, 12, 3)}${waves(94, 6, 14, 12, 3)}` : s.custom ? (ART[s.id] || '') : FALLBACK(esc(s.seal || s.zh[0]));
+  const [ax, ay, sc] = opts.cityIntro ? [33, 31, .54] : f.art;
   const zhSize = s.zh.length > 2 ? 14 : 16.5;
   const filter = locked ? '' : `<defs><filter id="${id}" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
       <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="${seed}" result="warp"/>
-      <feDisplacementMap in="SourceGraphic" in2="warp" scale="2.6" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="${opts.cityIntro ? 1.1 : 2.6}" xChannelSelector="R" yChannelSelector="G" result="rough"/>
       <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="${seed + 5}" result="grain"/>
       <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.4 0 0 0 2.75" result="holes"/>
       <feComposite in="rough" in2="holes" operator="in"/>
     </filter></defs>`;
-  const texts = text ? `<text x="60" y="${f.zh}" text-anchor="middle" style="font-family:var(--font-brush),'Ma Shan Zheng',var(--font-hanzi),serif" font-size="${zhSize}" fill="currentColor" stroke="none">${esc(s.zh)}</text>
+  const texts = opts.cityIntro ? `
+    <path id="${id}-arc" d="M15 60 A45 45 0 0 0 105 60" stroke="none"/>
+    <g fill="currentColor" stroke="none" text-anchor="middle">
+      <text x="60" y="33" style="font-family:var(--font-brush),serif" font-size="${Math.min(18, 58 / s.zh.length)}">${esc(s.zh)}</text>
+      <text font-size="${Math.min(9.5, 99 / s.en.length)}" font-weight="700" letter-spacing="1.2"><textPath href="#${id}-arc" startOffset="50%">${esc(s.en.toUpperCase())}</textPath></text>
+      <circle cx="20" cy="63" r="2"/><circle cx="100" cy="63" r="2"/>
+    </g>` : text ? `<text x="60" y="${f.zh}" text-anchor="middle" style="font-family:var(--font-brush),'Ma Shan Zheng',var(--font-hanzi),serif" font-size="${zhSize}" fill="currentColor" stroke="none">${esc(s.zh)}</text>
     <text x="60" y="${f.en}" text-anchor="middle" style="font-family:var(--font-sans),sans-serif" font-size="5.6" font-weight="700" letter-spacing="1.3" fill="currentColor" stroke="none">${esc(s.en.toUpperCase())}</text>` : '';
   const lockedArt = locked ? art.replace(/fill="currentColor"/g, 'fill="none"').replace(/fill-opacity="[^"]*"/g, '') : art;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" ${size ? `width="${size}" height="${size}"` : ''} style="color:${color}" color="${color}" aria-hidden="true">${filter}
     <g ${locked ? '' : `filter="url(#${id})"`} fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round" opacity="${locked ? 1 : .93}">
       <g fill="none">${f.outer}</g>
-      <g transform="translate(${ax} ${ay}) scale(${sc})" stroke-width="${2.3 / sc}" color="${color}">${lockedArt.replace(/currentColor/g, color)}</g>
+      <g transform="translate(${ax} ${ay}) scale(${sc})" stroke-width="${(opts.cityIntro ? 1.65 : 2.3) / sc}" color="${color}">${lockedArt.replace(/currentColor/g, color)}</g>
       ${texts.replace(/currentColor/g, color)}
     </g></svg>`;
 }

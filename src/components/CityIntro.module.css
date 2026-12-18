@@ -1,0 +1,139 @@
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 36%);
+  align-items: start;
+  gap: clamp(28px, 4vw, 56px);
+}
+.story {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.province {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  flex-wrap: wrap;
+  gap: 2px 9px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.province > svg > rect { display: none; }
+.province > svg > g { stroke: currentColor; stroke-width: 3; }
+.province:hover span:last-child, .passport a:hover { text-decoration: underline; }
+.title {
+  font: 400 clamp(44px, 5.3vw, 68px)/1.08 var(--font-serif);
+  letter-spacing: -.025em;
+}
+.title span {
+  display: inline-block;
+  color: var(--color-cobalt);
+  font: 400 .69em/1.15 var(--font-brush), var(--font-hanzi);
+  letter-spacing: .03em;
+}
+.scene {
+  margin-top: 4px;
+  aspect-ratio: 3.42;
+  background: center / 100% 100% no-repeat;
+  mix-blend-mode: multiply;
+  mask-image: linear-gradient(transparent, black 12% 85%, transparent);
+}
+.card {
+  position: relative;
+  background: white;
+  padding: 26px;
+  border: 1px solid var(--color-line);
+  border-radius: 24px;
+  box-shadow: 0 10px 32px #1f4fa809;
+}
+.facts {
+  display: grid;
+  gap: 19px;
+  padding: 0 25px 23px 0;
+  border-bottom: 1px solid var(--color-line);
+}
+.facts > div { position: relative; padding-left: 44px; }
+.facts svg {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 28px;
+  stroke: var(--color-cobalt);
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.facts dt { font-size: 14px; color: var(--color-muted); }
+.facts dd { font-size: 18px; font-weight: 700; line-height: 1.35; margin-top: 2px; }
+.bookmark {
+  position: absolute;
+  top: 14px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--color-cobalt);
+  cursor: pointer;
+}
+.bookmark:hover { background: var(--color-ground); }
+.passport {
+  display: grid;
+  grid-template-columns: 1fr 44%;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 18px;
+}
+.passport h2 { font: 400 26px/1.15 var(--font-serif); }
+.passport p, .passport a {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.collected { color: #916416; gap: 6px; }
+.collected svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; }
+.stamp { position: relative; max-width: 152px; }
+.stamp > div { transform: rotate(-12deg); }
+.stamp > svg {
+  position: absolute;
+  right: 3%;
+  bottom: 3%;
+  width: 24%;
+  border-radius: 50%;
+  background: white;
+  fill: var(--color-gold);
+}
+.card :global(.gc-tg3) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card :global(.gc-tg) {
+  height: auto;
+  min-height: 68px;
+  padding: 7px 3px;
+  border-radius: 13px;
+  line-height: 1.25;
+  cursor: pointer;
+}
+.card :global(.gc-tg:hover) { box-shadow: 0 2px 10px #1f4fa81a; }
+@media (max-width: 899px) {
+  .intro { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .story { gap: 12px; }
+  .scene { aspect-ratio: 3.15; }
+  .card { padding: clamp(16px, 5vw, 26px); }
+  .passport { grid-template-columns: 1fr min(43%, 145px); }
+  .bookmark { top: 6px; right: 5px; }
+}
+@media (max-width: 480px) {
+  .title { font-size: clamp(35px, 10.6vw, 44px); }
+  .province { font-size: 13px; gap: 2px 6px; }
+  .facts { gap: 14px; padding-bottom: 17px; }
+  .facts dd { font-size: 16px; }
+  .passport h2 { font-size: 22px; }
+  .passport p, .passport a { font-size: 13px; margin-top: 9px; }
+  .card :global(.gc-tg3) { gap: 6px; }
+  .card :global(.gc-tg) { font-size: 12px; }
+}

@@ -11,13 +11,24 @@ import { videoCard } from '@/lib/cards';
 import { getCities, getCity, getCreator, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
 import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
-import { getCityImage } from '@/lib/cityImages';
+import { cityScene, getCityImage } from '@/lib/cityImages';
 import { PhotoCredit } from '@/components/PhotoCredit';
 import { ProvinceIcon } from '@/components/ProvinceIcon';
 import { CityFootprint } from '@/components/account/CityFootprint';
+import styles from '@/components/CityIntro.module.css';
 import PROVINCES from '@/lib/provinceNames.json';
 
 const PROV = PROVINCES as Record<string, { zh: string; en: string; es?: string; fr?: string; name: string }>;
+
+// Shorten only unambiguous month ranges. Keep free-form and translated advice intact.
+function compactSeason(value: string) {
+  const month = '(January|February|March|April|May|June|July|August|September|October|November|December)';
+  const range = new RegExp(`^${month} to ${month}$`);
+  const parts = value.split(', ');
+  return parts.every(part => range.test(part))
+    ? parts.map(part => part.replace(range, (_, a, b) => `${a.slice(0, 3)}–${b.slice(0, 3)}`)).join(' · ')
+    : value;
+}
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;
@@ -83,28 +94,40 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
         </figure>
       )}
 
-      <section className="grid gap-6 lg:grid-cols-[auto_1fr_auto] items-start">
-        <span lang="zh" aria-hidden="true" className="w-24 h-24 rounded-[22px] text-white font-hanzi text-[52px] flex items-center justify-center" style={{ background: c.tint }}>{c.seal}</span>
-        <div className="flex flex-col gap-3">
-          <h1 className="font-serif text-[44px] sm:text-[56px] leading-none">{name} <span lang="zh" className="font-hanzi text-[0.55em] text-muted align-middle">{c.zh}</span></h1>
+      <section className={styles.intro} aria-labelledby="city-heading">
+        <div className={styles.story}>
           {prov && (
-            <Link href={`${href(lang, '/destinations')}#provinces/${c.provinceId}`} className="self-start flex items-center gap-2.5 no-underline text-ink bg-white border border-line rounded-[16px] py-1.5 pl-1.5 pr-3.5 hover:border-mist">
-              <ProvinceIcon id={c.provinceId} size={36} />
-              <span className="flex flex-col leading-tight">
-                <span className="font-serif text-[17px]">{fmt(d.city.inProvince, { province: prov.name.replace('\n', ' ') })}</span>
-                <span className="text-[12.5px] text-muted"><span lang="zh" className="font-hanzi">{prov.zh}</span> · {prov[lang] ?? prov.en}</span>
-              </span>
+            <Link href={`${href(lang, '/destinations')}#provinces/${c.provinceId}`} className={styles.province}>
+              <ProvinceIcon id={c.provinceId} size={32} />
+              <span><span lang="zh" className="font-hanzi">{prov.zh}</span>  {prov[lang] ?? prov.en}</span>
+              <span>·  {fmt(d.city.inProvince, { province: prov.name.replace('\n', ' ') })} <svg aria-hidden="true" className="inline" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M3 13 13 3M4 3h9v9" /></svg></span>
             </Link>
           )}
+          <h1 id="city-heading" className={styles.title}>{name} <span lang="zh">{c.zh}</span></h1>
           <p className="text-lg text-cobalt font-semibold">{tr(c.tagline, lang)}</p>
           <p className="text-muted max-w-[68ch] leading-relaxed">{tr(c.intro, lang)}</p>
           {c.tripUrl && <a href={c.tripUrl} target="_blank" rel="noopener noreferrer" className="self-start h-11 px-4 rounded-full bg-cobalt text-white font-semibold inline-flex items-center no-underline">{fmt(d.city.tripCity, { city: name })} ↗</a>}
+          <div aria-hidden="true" className={styles.scene} style={{ backgroundImage: `url("${cityScene(c.id)}")` }} />
+        </div>
+        <div className={styles.card}>
+          <dl className={styles.facts}>
+            <div>
+              <dt>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" /><path d="M7 3v4m10-4v4M3 10h18M8 14h.5m3.5 0h.5m3.5 0h.5M8 17h.5m3.5 0h.5" /></svg>
+                {d.common.bestTime}
+              </dt>
+              <dd>{compactSeason(tr(c.bestTime, lang))}</dd>
+            </div>
+            <div>
+              <dt>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5M2 17h20M4 12V6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6M7 12V9h4v3m2 0V9h4v3" /></svg>
+                {d.common.days}
+              </dt>
+              <dd>{fmt(d.common.daysValue, { n: c.daysSuggested })}</dd>
+            </div>
+          </dl>
           <CityFootprint city={{ id: c.id, name, zh: c.zh, seal: c.seal }} />
         </div>
-        <dl className="grid grid-cols-2 lg:grid-cols-1 gap-3 lg:w-[240px]">
-          <div className="bg-white border border-line rounded-[18px] p-4"><dt className="text-[13px] text-muted">{d.common.bestTime}</dt><dd className="font-semibold">{tr(c.bestTime, lang)}</dd></div>
-          <div className="bg-white border border-line rounded-[18px] p-4"><dt className="text-[13px] text-muted">{d.common.days}</dt><dd className="font-semibold">{fmt(d.common.daysValue, { n: c.daysSuggested })}</dd></div>
-        </dl>
       </section>
 
       <section className="bg-white border border-line rounded-[28px] p-4 sm:p-5 flex flex-col gap-3" aria-labelledby="map-h">

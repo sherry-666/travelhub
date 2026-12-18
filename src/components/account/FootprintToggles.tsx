@@ -16,11 +16,11 @@ export function FootprintToggles({ city, details = true }: { city: FpCity; detai
   return (
     <>
       <div className="gc-tg3">
-        <button type="button" className="gc-tg gc-w" aria-pressed={want} onClick={() => void setFootprint(city, { want: !want })}><WantIcon />{t.want}</button>
+        <button type="button" className="gc-tg gc-w" aria-pressed={want} onClick={() => void setFootprint(city, { want: !want })}>{details ? <WantIcon /> : <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4c5-4 9 4 15 0v10c-6 4-10-4-15 0" /></svg>}{t.want}</button>
         <button type="button" className="gc-tg gc-b" aria-pressed={been} onClick={() => void setFootprint(city, { been: !been })}><BeenIcon />{t.been}</button>
         <button type="button" className="gc-tg gc-f" aria-pressed={fav} onClick={() => void setFootprint(city, { fav: !fav }, { quiet: true })}><FavIcon />{t.favourite}</button>
       </div>
-      <p className="gc-cc-hint">{been ? t.hintBeen : want ? t.hintWant : t.hintNone}</p>
+      {details && <p className="gc-cc-hint">{been ? t.hintBeen : want ? t.hintWant : t.hintNone}</p>}
       {details && been && <VisitDetails key={city.id} city={city} visitedAt={fp?.visitedAt ?? ''} note={fp?.note ?? ''} />}
     </>
   );

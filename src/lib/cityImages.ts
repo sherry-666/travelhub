@@ -25,3 +25,10 @@ export function getCityImage(cityId: string): (CityImage & { src: string; page: 
 }
 
 export const allCityImages = (): [string, CityImage][] => getCityImageInfos().map((img) => [img.id, img]);
+
+/** Decorative watercolour for the city introduction. */
+export function cityScene(cityId: string) {
+  const available = /^[a-z0-9-]+$/.test(cityId) &&
+    fs.existsSync(path.join(process.cwd(), 'public', 'city-scenes', `${cityId}.webp`));
+  return `/city-scenes/${available ? cityId : 'scenic'}.webp`;
+}
