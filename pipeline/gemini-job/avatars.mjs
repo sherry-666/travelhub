@@ -1,6 +1,8 @@
 // JOB=avatars: download each creator's YouTube profile picture (free, no key) and print it
 // in base64 chunks (AVA_CHUNK), so it can be saved into public/creators/ in the website repo.
 // Each creator is found from one of their public videos' watch page, or from their channel page.
+import { createHash } from "node:crypto";
+// AVA_ONLY=id1,id2 limits the run to those creators. Each chunk line carries the md5 of its text, to check a copy.
 const LIST = {
   "blondie-in-china": { video: "RdB3wjdYns4" },
   "ken-abroad": { video: "eSqscdsPYRM" },
@@ -38,7 +40,9 @@ function fromVideo(html) {
   const h = html.match(/"videoOwnerRenderer".{0,3000}?"canonicalBaseUrl":"(\/@[^"]+)"/);
   return { url: m ? unesc(m[1]) : null, handle: h ? h[1] : null };
 }
+const only = (process.env.AVA_ONLY || "").split(",").filter(Boolean);
 for (const [id, src] of Object.entries(LIST)) {
+  if (only.length && !only.includes(id)) continue;
   let url = null, handle = src.channel || null;
   try {
     if (src.channel) url = fromChannel(await page(`https://www.youtube.com/${src.channel}`));
@@ -49,9 +53,9 @@ for (const [id, src] of Object.entries(LIST)) {
     const r = await fetch(url, { headers: H });
     if (!r.ok) { await log(`AVA_FAIL ${id} img-${r.status}`); continue; }
     const buf = Buffer.from(await r.arrayBuffer());
-    const b64 = buf.toString("base64"); const size = 3000; const n = Math.ceil(b64.length / size);
+    const b64 = buf.toString("base64"); const size = 1000; const n = Math.ceil(b64.length / size);
     await log(`AVA_META ${JSON.stringify({ id, handle, type: r.headers.get("content-type"), bytes: buf.length, url })}`);
-    for (let k = 0; k < n; k++) await log(`AVA_CHUNK ${id} ${k + 1}/${n} ${b64.slice(k * size, (k + 1) * size)}`);
+    for (let k = 0; k < n; k++) { const part = b64.slice(k * size, (k + 1) * size); await log(`AVA_CHUNK ${id} ${k + 1}/${n} ${createHash("md5").update(part).digest("hex").slice(0, 8)} ${part}`); }
   } catch (e) { await log(`AVA_FAIL ${id} ${String(e).slice(0, 120)}`); }
   await sleep(800);
 }
