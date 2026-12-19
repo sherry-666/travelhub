@@ -31,6 +31,7 @@ const en = {
     prevCity: 'Previous city', nextCity: 'Next city',
     justUploaded: 'Just uploaded', justUploadedSub: 'The newest mapped videos, newest first.',
     showOnMap: 'Show on map', noneThisWeek: 'No new videos in the last 2 months', recentVideos: 'Recent videos', topDest: 'Top destinations', topDestSub: 'Where the most creators have filmed.', topSights: 'Top sights', creatorsOne: '{n} creator', creatorsN: '{n} creators', videosIn: 'Videos in {city}', allDestinations: 'All destinations', exploreChina: 'Explore China',
+    viewAllVideos: 'View all videos', viewRoute: 'View route', moreCities: '{n} more cities', goToVideo: 'Go to video {n} of {total}', recentVideosRow: 'Recent videos, swipe for more', allVideosTitle: 'All videos', allVideosSub: 'Every mapped travel video, newest first.',
   },
   common: {
     approxMap: 'Exact shop locations aren’t mapped yet, so the map marks the city. Each stop’s address from its sign is in the list.', approxArea: '{city}: exact spots not mapped yet', signAddress: 'Address on the sign',
@@ -123,6 +124,7 @@ const es: Dict = {
     prevCity: 'Ciudad anterior', nextCity: 'Ciudad siguiente',
     justUploaded: 'Recién subidos', justUploadedSub: 'Los vídeos mapeados más nuevos.',
     showOnMap: 'Ver en el mapa', noneThisWeek: 'No hay vídeos nuevos en los últimos 2 meses', recentVideos: 'Vídeos recientes', topDest: 'Destinos más populares', topDestSub: 'Donde más creadores han grabado.', topSights: 'Lugares destacados', creatorsOne: '{n} creador', creatorsN: '{n} creadores', videosIn: 'Vídeos en {city}', allDestinations: 'Todos los destinos', exploreChina: 'Explora China',
+    viewAllVideos: 'Ver todos los vídeos', viewRoute: 'Ver ruta', moreCities: '{n} ciudades más', goToVideo: 'Ir al vídeo {n} de {total}', recentVideosRow: 'Vídeos recientes, desliza para ver más', allVideosTitle: 'Todos los vídeos', allVideosSub: 'Todos los vídeos de viaje con su ruta, del más nuevo al más antiguo.',
   },
   common: {
     approxMap: 'Las ubicaciones exactas de los locales aún no están en el mapa, así que se marca la ciudad. La dirección del letrero de cada parada está en la lista.', approxArea: '{city}: ubicaciones exactas pendientes', signAddress: 'Dirección del letrero',
@@ -214,6 +216,7 @@ const fr: Dict = {
     prevCity: 'Ville précédente', nextCity: 'Ville suivante',
     justUploaded: 'Tout juste publiées', justUploadedSub: 'Les vidéos cartographiées les plus récentes.',
     showOnMap: 'Voir sur la carte', noneThisWeek: 'Aucune nouvelle vidéo ces 2 derniers mois', recentVideos: 'Vidéos récentes', topDest: 'Destinations phares', topDestSub: 'Là où le plus de créateurs ont filmé.', topSights: 'Sites incontournables', creatorsOne: '{n} créateur', creatorsN: '{n} créateurs', videosIn: 'Vidéos à {city}', allDestinations: 'Toutes les destinations', exploreChina: 'Explorer la Chine',
+    viewAllVideos: 'Voir toutes les vidéos', viewRoute: 'Voir l’itinéraire', moreCities: '{n} autres villes', goToVideo: 'Aller à la vidéo {n} sur {total}', recentVideosRow: 'Vidéos récentes, faites glisser pour en voir plus', allVideosTitle: 'Toutes les vidéos', allVideosSub: 'Toutes les vidéos de voyage cartographiées, des plus récentes aux plus anciennes.',
   },
   common: {
     approxMap: 'Les emplacements exacts des adresses ne sont pas encore sur la carte, qui indique donc la ville. L’adresse de l’enseigne de chaque étape figure dans la liste.', approxArea: '{city} : emplacements exacts à venir', signAddress: 'Adresse sur l’enseigne',

@@ -1,0 +1,44 @@
+import 'server-only';
+import Link from 'next/link';
+import { videoCard } from '@/lib/cards';
+import { cityScene } from '@/lib/cityImages';
+import { getCity } from '@/lib/data';
+import { href, tr, type Dict } from '@/lib/i18n';
+import type { Locale, Video } from '@/lib/types';
+import { HomeVideoRail } from './HomeVideoRail';
+import type { HomeVideo } from './HomeVideoCard';
+import styles from './HomeRecentVideos.module.css';
+
+/** Home page "Recent videos": the newest videos as large cards that keep the YouTube thumbnail whole. */
+export function HomeRecentVideos({ videos, lang, d }: { videos: Video[]; lang: Locale; d: Dict }) {
+  const cards: HomeVideo[] = videos.map((v) => {
+    const cities = v.cityIds.flatMap((id) => {
+      const c = getCity(id);
+      return c ? [{ id: c.id, zh: c.zh, name: tr(c.name, lang), href: href(lang, `/city/${c.id}`) }] : [];
+    });
+    return {
+      ...videoCard(v, lang),
+      cities,
+      // Shown only when no YouTube thumbnail loads: the first city's ink illustration.
+      fallback: cityScene(v.cityIds[0] ?? ''),
+    };
+  });
+  if (!cards.length) return null;
+
+  return (
+    <section className={styles.section} aria-labelledby="recent-videos-title">
+      <div className={styles.head}>
+        <h2 id="recent-videos-title" className={styles.title}>
+          {d.home.recentVideos}
+          <span className={styles.seal} lang="zh" aria-hidden="true">新片</span>
+        </h2>
+        <Link href={href(lang, '/videos')} className={styles.all}>
+          <span className="hidden sm:inline">{d.home.viewAllVideos}</span>
+          <span className="sm:hidden">{d.common.viewAll}</span>
+          <span aria-hidden="true"> →</span>
+        </Link>
+      </div>
+      <HomeVideoRail cards={cards} d={d} />
+    </section>
+  );
+}

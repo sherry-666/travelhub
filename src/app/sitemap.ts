@@ -12,6 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '',
     '/destinations',
     '/creators',
+    '/videos',
     '/credits',
     ...getCities().map(({ id }) => `/city/${encodeURIComponent(id)}`),
     ...getPois().map(({ id }) => `/sight/${encodeURIComponent(id)}`),
