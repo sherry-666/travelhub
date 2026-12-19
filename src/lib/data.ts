@@ -144,6 +144,17 @@ function build(raw: Raw) {
     return [...counts.entries()].map(([id, n]) => ({ poi: poiMap.get(id)!, visits: n }));
   }
 
+  /** How many different creators feature a POI in their videos (approved stops only). */
+  const poiCreators = new Map<string, Set<string>>();
+  for (const s of stops) {
+    const v = videoMap.get(s.videoId);
+    if (!v) continue;
+    const set = poiCreators.get(s.poiId) ?? new Set<string>();
+    set.add(v.creatorId);
+    poiCreators.set(s.poiId, set);
+  }
+  const getPoiCreatorCount = (poiId: string) => poiCreators.get(poiId)?.size ?? 0;
+
   function getRecentVideos(days: number) {
     const cutoff = Date.now() - days * 86400_000;
     return videos.filter((v) => Date.parse(v.publishedAt!) >= cutoff);
@@ -169,7 +180,7 @@ function build(raw: Raw) {
 
   const stats = () => ({ cities: cities.length, creators: creators.length, routes: videos.length, sights: pois.length });
 
-  return { getProvince, getCities, getCity, getPoi, getPois, getPoisByCity, getCreators, getCreator, getVideos, getVideo, getTrip, getTripsByCreator, getRoute, getVideosByCity, getVideosByCreator, getVideosAtPoi, getFootprint, getRecentVideos, getActiveTrips, getCityImageInfo, getCityImageInfos, getTripPhotoInfos, getTripMusicInfos, stats };
+  return { getProvince, getCities, getCity, getPoi, getPois, getPoisByCity, getCreators, getCreator, getVideos, getVideo, getTrip, getTripsByCreator, getRoute, getVideosByCity, getVideosByCreator, getVideosAtPoi, getPoiCreatorCount, getFootprint, getRecentVideos, getActiveTrips, getCityImageInfo, getCityImageInfos, getTripPhotoInfos, getTripMusicInfos, stats };
 }
 
 export type StopWithPoi = VideoStop & { poi: Poi };
@@ -190,6 +201,7 @@ export const getRoute = (...a: Parameters<Snapshot['getRoute']>) => snap().getRo
 export const getVideosByCity = (...a: Parameters<Snapshot['getVideosByCity']>) => snap().getVideosByCity(...a);
 export const getVideosByCreator = (...a: Parameters<Snapshot['getVideosByCreator']>) => snap().getVideosByCreator(...a);
 export const getVideosAtPoi = (...a: Parameters<Snapshot['getVideosAtPoi']>) => snap().getVideosAtPoi(...a);
+export const getPoiCreatorCount = (...a: Parameters<Snapshot['getPoiCreatorCount']>) => snap().getPoiCreatorCount(...a);
 export const getFootprint = (...a: Parameters<Snapshot['getFootprint']>) => snap().getFootprint(...a);
 export const getRecentVideos = (...a: Parameters<Snapshot['getRecentVideos']>) => snap().getRecentVideos(...a);
 export const getActiveTrips = (...a: Parameters<Snapshot['getActiveTrips']>) => snap().getActiveTrips(...a);

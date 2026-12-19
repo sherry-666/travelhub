@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { agoLabels, fmt, type Dict } from '@/lib/i18n';
+import { agoLabels, fmt, placesLabel, type Dict } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
 import { Ago } from '../Ago';
 import { Avatar } from '../VideoCard';
@@ -13,6 +13,8 @@ export type HomeVideo = VideoCardData & {
   cities: { id: string; zh: string; name: string; href: string }[];
   /** City ink illustration, used only when no YouTube thumbnail loads. */
   fallback: string;
+  /** One or two of the video's most representative places (real POIs), best first. */
+  featured: { id: string; name: string; href: string }[];
 };
 
 // Best first. maxresdefault is 16:9; the others are padded to 4:3 with black bars, which the
@@ -56,12 +58,36 @@ function duration(sec: number) {
   return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
 }
 
-function RouteIcon() {
+function PinIcon({ size = 16 }: { size?: number }) {
   return (
-    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-      <circle cx="5" cy="15" r="2" /><circle cx="15" cy="5" r="2" />
-      <path d="M7 15h5.5a2.5 2.5 0 0 0 0-5h-5a2.5 2.5 0 0 1 0-5H13" />
+    <svg viewBox="0 0 20 20" width={size} height={size} aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M10 18s-5.5-4.9-5.5-9.5a5.5 5.5 0 0 1 11 0C15.5 13.1 10 18 10 18z" /><circle cx="10" cy="8.5" r="2" />
     </svg>
+  );
+}
+
+/** "Hongyadong · Liziba Station · +5": at most two place names, the rest as +N. Phones show one name. */
+function FeaturedPlaces({ v, d }: { v: HomeVideo; d: Dict }) {
+  const shown = v.featured;
+  if (!shown.length) return null;
+  const placesHref = `${v.href}#places-h`;
+  const moreWide = v.placeCount - shown.length;
+  const moreNarrow = v.placeCount - 1;
+  const more = (n: number, className: string) => n > 0 && (
+    <Link href={placesHref} className={`${styles.placeMore} ${className}`} aria-label={fmt(d.home.morePlaces, { n })}>+{n}</Link>
+  );
+  return (
+    <p className={styles.places}>
+      <PinIcon size={15} />
+      <span className="sr-only">{d.home.featuredPlaces}: </span>
+      {shown.map((p, i) => (
+        <span key={p.id} className={`${styles.placeItem}${i > 0 ? ` ${styles.wideOnly}` : ''}`}>
+          {i > 0 && <span className={styles.placeDot} aria-hidden="true">·</span>}
+          <Link href={p.href} className={styles.place}>{p.name}</Link>
+        </span>
+      ))}
+      {shown.length > 1 ? <>{more(moreWide, styles.wideOnly)}{more(moreNarrow, styles.narrowOnly)}</> : more(moreWide, '')}
+    </p>
   );
 }
 
@@ -121,13 +147,17 @@ export function HomeVideoCard({ v, d }: { v: HomeVideo; d: Dict }) {
           <span className={styles.ago}><Ago iso={v.publishedAt} t={agoLabels(d)} /></span>
         </div>
 
+        <FeaturedPlaces v={v} d={d} />
+
         <div className={styles.foot}>
-          <span className={styles.meta}><RouteIcon />{fmt(d.common.stops, { n: v.stopCount })}</span>
+          <span className={styles.meta}><PinIcon />{placesLabel(d, v.placeCount)}</span>
           <span className={styles.meta} title={langLabel}>
             <LanguageIcon /><span className="sr-only">{langLabel}</span><span aria-hidden="true">{langName}</span>
           </span>
-          <Link href={`${v.href}#route-h`} className={styles.route} aria-label={`${d.home.viewRoute}: ${v.title}`}>
-            {d.home.viewRoute}<span aria-hidden="true"> →</span>
+          <Link href={`${v.href}#places-h`} className={styles.route} aria-label={`${d.home.viewRoute}: ${v.title}`}>
+            <span className={styles.longLabel}>{d.home.viewRoute}</span>
+            <span className={styles.shortLabel} aria-hidden="true">{d.home.exploreShort}</span>
+            <span aria-hidden="true"> →</span>
           </Link>
         </div>
       </div>

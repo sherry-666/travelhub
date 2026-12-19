@@ -49,7 +49,6 @@ export function CreatorExplorer({ d, places, routes, trips, initialTrip, initial
           places={places} routes={routes} trips={trips} selectedCity={city} trip={trip}
           onPlaceClick={p => change({ city: p.cityId, trip, tab }, true)}
           onTrip={id => change({ trip: id, city: null, tab: id ? 'journeys' : tab })} />
-        {routes.some(r => (!trip || r.tripId === trip) && r.coords.length > 1) && <p className="text-xs text-muted">{d.common.straightLines}</p>}
       </section>}
 
       <section ref={panel} className="scroll-mt-32 flex flex-col gap-4">

@@ -3,13 +3,15 @@ import type { Locale, Tag } from './types';
 
 export type VideoCardData = {
   id: string; title: string; href: string; creatorName: string; creatorHref: string; initials: string; tint: string; avatar?: string;
-  cityLabel: string; lang: Locale; durationSec: number; stopCount: number; publishedAt: string;
+  cityLabel: string; lang: Locale; durationSec: number;
+  /** Distinct places (POIs) in the video; a place seen twice counts once. */
+  placeCount: number; publishedAt: string;
   thumbPts: string; youtubeVideoId: string | null; sample: boolean; tags: Tag[];
   /** For the save heart: the video's first city and its creator. */
   cityId?: string; creatorId?: string;
 };
 
-/** Normalise stop coordinates into a 160×90 box for the thumbnail route sketch. */
+/** Normalise place coordinates into a 160×90 box for the thumbnail's place dots (no route line). */
 export function thumbPoints(coords: { lng: number; lat: number }[]) {
   if (!coords.length) return '';
   const xs = coords.map((c) => c.lng), ys = coords.map((c) => c.lat);

@@ -36,7 +36,13 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
   const d = getDict(lang);
   const city = getCity(p.cityId)!;
   const cityName = tr(city.name, lang);
-  const seen = getVideosAtPoi(p.id);
+  // Each video once, with every time this place appears in it.
+  const seen = [...getVideosAtPoi(p.id).reduce((m, { video, stop }) => {
+    const e = m.get(video.id) ?? { video, times: [] as number[] };
+    e.times.push(stop.startSec ?? 0);
+    return m.set(video.id, e);
+  }, new Map<string, { video: ReturnType<typeof getVideosAtPoi>[number]['video']; times: number[] }>()).values()]
+    .map((e) => ({ ...e, times: [...new Set(e.times)].sort((x, y) => x - y) }));
   const more = getPoisByCity(city.id).filter((x) => x.id !== p.id).slice(0, 6);
   const tags = poiTags(p);
   // Creators who came here, with how many of their videos stop at this place.
@@ -95,19 +101,20 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
         <section className="flex flex-col gap-4" aria-labelledby="seen-h">
           <div className="flex items-center gap-3"><h2 id="seen-h" className="font-serif text-3xl">{d.poi.inVideos}</h2>{seen.some((x) => x.video.sample) && <SampleTag d={d} />}</div>
           <ul className="grid gap-3 grid-cols-1 md:grid-cols-2">
-            {seen.map(({ video, stop }) => {
+            {seen.map(({ video, times }) => {
               const c = getCreator(video.creatorId)!;
-              const t = stop.startSec ?? 0;
               return (
-                <li key={video.id}>
-                  <Link href={href(lang, `/video/${video.id}?t=${t}`)} className="flex items-center gap-4 bg-white border border-line rounded-[22px] p-4 no-underline text-ink hover:border-mist">
-                    <Avatar initials={c.initials} tint={c.tint} src={c.avatar} />
-                    <span className="min-w-0 flex-1">
-                      <span className="block font-semibold leading-snug">{video.title}</span>
-                      <span className="flex items-center gap-2 text-[13px] text-muted mt-0.5">{c.name}<LangTag lang={video.language} d={d} className="bg-line-soft text-cobalt" /><TagIcons tags={tagsOf(getRoute(video.id).map((s) => s.poi))} labels={d.tags} size={22} /></span>
-                    </span>
-                    <span className="shrink-0 h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold inline-flex items-center">▶ {fmt(d.poi.jumpAt, { t: mmss(t) })}</span>
-                  </Link>
+                <li key={video.id} className="relative flex items-center gap-4 bg-white border border-line rounded-[22px] p-4 hover:border-mist">
+                  <Avatar initials={c.initials} tint={c.tint} src={c.avatar} />
+                  <span className="min-w-0 flex-1">
+                    <Link href={href(lang, `/video/${video.id}?t=${times[0]}`)} className="block font-semibold leading-snug text-ink no-underline hover:underline">{video.title}</Link>
+                    <span className="flex items-center gap-2 text-[13px] text-muted mt-0.5">{c.name}<LangTag lang={video.language} d={d} className="bg-line-soft text-cobalt" /><TagIcons tags={tagsOf(getRoute(video.id).map((s) => s.poi))} labels={d.tags} size={22} /></span>
+                  </span>
+                  <span className="shrink-0 flex flex-col sm:flex-row flex-wrap items-end gap-1.5">
+                    {times.map((t) => (
+                      <Link key={t} href={href(lang, `/video/${video.id}?t=${t}`)} className="h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold inline-flex items-center no-underline tabular-nums hover:bg-cobalt hover:text-white">▶ {fmt(d.poi.jumpAt, { t: mmss(t) })}</Link>
+                    ))}
+                  </span>
                 </li>
               );
             })}

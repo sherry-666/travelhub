@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { Dict } from '@/lib/i18n';
-import { fmt, mmss } from '@/lib/i18n';
+import { mmss, placesLabel } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
 import { TagIcons } from './TagIcons';
 import { LangTag } from './LangTag';
@@ -17,7 +17,6 @@ export function VideoCover({ v, photo }: { v: VideoCardData; photo?: string }) {
         <svg viewBox="0 0 160 90" className="absolute inset-0 w-full h-full" aria-hidden="true">
           <path d="M0 70 Q 20 60 40 70 T 80 70 T 120 70 T 160 70" fill="none" stroke="rgba(255,255,255,.18)" strokeWidth="1.2" />
           <path d="M0 78 Q 20 68 40 78 T 80 78 T 120 78 T 160 78" fill="none" stroke="rgba(255,255,255,.12)" strokeWidth="1.2" />
-          <polyline points={v.thumbPts} fill="none" stroke="#fff" strokeWidth="2.2" strokeLinejoin="round" strokeLinecap="round" strokeDasharray="1 4.5" />
           {v.thumbPts.split(' ').map((p, i) => { const [x, y] = p.split(','); return <circle key={i} cx={x} cy={y} r="2.6" fill="#fff" />; })}
         </svg>
       )}
@@ -36,7 +35,7 @@ export function VideoThumb({ v, d, badge }: { v: VideoCardData; d: Dict; badge?:
       <LangTag lang={v.lang} d={d} className="absolute left-2.5 top-2.5 bg-white text-ink" />
       {badge}
       <span className="absolute right-2.5 bottom-2.5 bg-[rgba(16,34,63,.85)] text-white text-xs font-semibold px-2 py-1 rounded-md">
-        {mmss(v.durationSec)} · {fmt(d.common.stops, { n: v.stopCount })}
+        {mmss(v.durationSec)} · {placesLabel(d, v.placeCount)}
       </span>
     </div>
   );

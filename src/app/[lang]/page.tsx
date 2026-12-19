@@ -3,9 +3,9 @@ import { notFound } from 'next/navigation';
 import { HomeExplorer, type RecentPin } from '@/components/HomeExplorer';
 import { TopDestinations } from '@/components/TopDestinations';
 import { HomeRecentVideos } from '@/components/home/HomeRecentVideos';
-import { videoCard } from '@/lib/cards';
+import { videoCard, videoPlaces } from '@/lib/cards';
 import { getCityImage } from '@/lib/cityImages';
-import { getCity, getRoute, getVideos, loadData } from '@/lib/data';
+import { getCity, getVideos, loadData } from '@/lib/data';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // "Ago" labels and the 2-month map window depend on the current time, so refresh hourly.
@@ -20,19 +20,23 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   const d = getDict(lang);
 
   const newestFirst = [...getVideos()].sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!));
-  // Pin the last 2 months' videos where they end (their last stop). A day of slack covers the
-  // hourly cache; the browser trims to exactly 60 days.
+  // Pin the last 2 months' videos on the city where most of their places are (the city centre,
+  // not a place in the video: an edited video's last place is not where the creator is now).
+  // A day of slack covers the hourly cache; the browser trims to exactly 60 days.
   const since = daysAgo(61);
   const recent: RecentPin[] = newestFirst.filter((v) => Date.parse(v.publishedAt!) >= since).flatMap((v) => {
-    const last = getRoute(v.id).at(-1);
-    if (!last) return [];
-    const city = getCity(last.poi.cityId);
-    return [{
-      card: videoCard(v, lang), lng: last.poi.lng, lat: last.poi.lat, placeName: tr(last.poi.name, lang),
-      city: city && {
-        name: tr(city.name, lang), zh: city.zh, href: href(lang, `/city/${city.id}`), photo: getCityImage(city.id)?.src,
-      },
-    }];
+    const places = videoPlaces(v.id);
+    const perCity = new Map<string, number>();
+    for (const p of places) perCity.set(p.cityId, (perCity.get(p.cityId) ?? 0) + 1);
+    const cityIds = [...new Set([...v.cityIds, ...perCity.keys()])].filter((id) => getCity(id));
+    // Most places first; the video's own city order breaks ties.
+    cityIds.sort((a, b) => (perCity.get(b) ?? 0) - (perCity.get(a) ?? 0));
+    const cities = cityIds.map((id) => getCity(id)!).map((c) => ({
+      name: tr(c.name, lang), zh: c.zh, href: href(lang, `/city/${c.id}`), photo: getCityImage(c.id)?.src,
+    }));
+    const main = cityIds[0] ? getCity(cityIds[0]) : undefined;
+    if (!main || !places.length) return [];
+    return [{ card: videoCard(v, lang), lng: main.lng, lat: main.lat, cities }];
   });
 
   return (

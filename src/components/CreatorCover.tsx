@@ -11,8 +11,8 @@ export function CreatorCover({ c, d, profile = false }: { c: CreatorProfile; d: 
   const Heading = profile ? 'h1' : 'h2';
   const stats = [
     c.cityIds.length === 1 ? t.city : fmt(t.cityCount, { n: c.cityIds.length }),
-    c.videoCount === 1 ? t.video : fmt(d.common.videos, { n: c.videoCount }),
     c.placeCount === 1 ? t.place : fmt(t.placeCount, { n: c.placeCount }),
+    c.videoCount === 1 ? t.video : fmt(d.common.videos, { n: c.videoCount }),
   ];
   return (
     <div className={`relative isolate overflow-hidden bg-ink text-white flex items-end p-4 ${profile ? 'min-h-44 sm:min-h-60 sm:p-7' : 'min-h-40 sm:min-h-44'}`}>

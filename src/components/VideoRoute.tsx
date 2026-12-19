@@ -1,13 +1,14 @@
 'use client';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { MapView, type MapLine, type MapPoint } from './MapView';
+import { MapView, type MapPoint } from './MapView';
 import { fmt, mmss, type Dict } from '@/lib/i18n';
+import { uniquePlaces } from '@/lib/places';
 import type { Tag } from '@/lib/types';
 import { TagIcons } from './TagIcons';
 import { Heart } from './account/Heart';
 import { SaveMoment } from './account/SaveMoment';
-import { momentItem } from './account/items';
+import { momentItem, placeItem } from './account/items';
 
 export type RouteStop = {
   seq: number; poiId: string; name: string; zh: string; lng: number; lat: number;
@@ -16,6 +17,8 @@ export type RouteStop = {
   approx?: boolean; address?: string;
   /** City of this stop, for saving the moment. */
   cityId?: string;
+  /** City name and place type, shown in the list of places. */
+  cityName?: string; typeLabel?: string;
 };
 
 type YTPlayer = { getCurrentTime(): number; seekTo(s: number, allow: boolean): void; playVideo(): void; pauseVideo(): void; destroy(): void };
@@ -137,24 +140,21 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
   // on phones the list sits below the player, and scrolling to it (on load, on ?t= links or as stops
   // change during playback) pushed the video off screen. Only the user moves the page.
 
+  // One entry per place (POI), in the order each first appears in the video. A place seen more than
+  // once keeps all its times but counts once. This is the video's order, not a travel route.
+  const places = useMemo(() => uniquePlaces(stops), [stops]);
+  const cur = stops[active];
+  const activePlace = Math.max(0, places.findIndex((p) => p.poiId === cur?.poiId));
+
+  // Each place is its own marker; no lines join them, since the video's order isn't the trip's.
   const anyApprox = stops.some((s) => s.approx);
   const points: MapPoint[] = useMemo(() => [
-    ...stops.flatMap((s, i) => s.approx ? [] : [{
-      id: String(i), lng: s.lng, lat: s.lat, number: s.seq, ariaLabel: `${s.seq}. ${s.name}`,
-      color: i <= active ? '#1F4FA8' : '#8FB3E6', active: i === active, tag: s.name,
+    ...places.flatMap(({ poiId, first: s }, i) => s.approx ? [] : [{
+      id: poiId, lng: s.lng, lat: s.lat, ariaLabel: s.name, size: i === activePlace ? 20 : 15,
+      color: i === activePlace ? '#1F4FA8' : '#7FA3DC', active: i === activePlace, tag: s.name,
     }]),
-    ...(anyApprox && area ? [{ id: 'area', lng: area.lng, lat: area.lat, ariaLabel: area.label, size: 22, color: '#1F4FA8', active: true, tag: area.label }] : []),
-  ], [stops, active, anyApprox, area]);
-  const lines: MapLine[] = useMemo(() => {
-    const exact = stops.map((s, i) => ({ s, i })).filter((x) => !x.s.approx);
-    const c = (xs: typeof exact) => xs.map(({ s }) => [s.lng, s.lat] as [number, number]);
-    return [
-      { id: 'ahead', coords: c(exact.filter((x) => x.i >= active)), color: '#8FB3E6', width: 3.5, dashed: true },
-      { id: 'done', coords: c(exact.filter((x) => x.i <= active)), color: '#1F4FA8', width: 4.5 },
-    ].filter((l) => l.coords.length > 1);
-  }, [stops, active]);
-
-  const cur = stops[active];
+    ...(anyApprox && area ? [{ id: 'area', lng: area.lng, lat: area.lat, ariaLabel: area.label, size: 22, color: '#1F4FA8', active: !!cur?.approx, tag: area.label }] : []),
+  ], [places, activePlace, anyApprox, area, cur]);
   const pct = (sec: number) => `${Math.min(100, (sec / durationSec) * 100)}%`;
 
   return (
@@ -189,7 +189,7 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
               <span className="self-start bg-white/95 text-ink text-xs font-bold px-2 py-1 rounded-md">{d.video.samplePlayer}</span>
               <div className="relative flex flex-col gap-1">
                 <span className="text-sm opacity-80">{mmss(Math.floor(t))} / {mmss(durationSec)}</span>
-                <span className="font-serif text-[26px] sm:text-[32px] leading-tight">{cur.seq}. {cur.name}</span>
+                <span className="font-serif text-[26px] sm:text-[32px] leading-tight">{cur.name}</span>
                 <span lang="zh" className="font-hanzi opacity-80">{cur.zh}</span>
               </div>
               <div className="relative flex items-center gap-2">
@@ -224,7 +224,7 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
           </div>
 
           <div className="flex flex-wrap items-center gap-3 justify-between">
-            <p className="text-sm text-muted" aria-live="polite">{fmt(d.video.stopOf, { n: active + 1, total: stops.length })}</p>
+            <p className="text-sm text-muted" aria-live="polite">{fmt(d.video.stopOf, { n: activePlace + 1, total: places.length })}</p>
             <div className="flex flex-wrap gap-2">
               {videoId && creatorId && cur && (
                 <SaveMoment item={momentItem(videoId, t, cur.cityId, creatorId, cur.poiId)} />
@@ -239,44 +239,60 @@ export function VideoRoute({ d, youtubeVideoId, durationSec, stops, initialT, ti
         </div>
 
         <div className="bg-white border border-line rounded-[28px] p-3 flex flex-col gap-2 lg:sticky lg:top-24">
-          <MapView points={points} lines={lines} fitKey="route" label={d.video.routeTitle} className="h-[360px] lg:h-[460px]"
-            onPointClick={(id) => { const s = stops[Number(id)]; if (s) seek(s.startSec); }} />
-          <div className="flex flex-wrap gap-4 text-[13px] text-muted px-1">
-            <span className="flex items-center gap-2"><svg width="26" height="6" aria-hidden="true"><line x1="1" y1="3" x2="25" y2="3" stroke="#1F4FA8" strokeWidth="4" strokeLinecap="round" /></svg>{d.video.watched}</span>
-            <span className="flex items-center gap-2"><svg width="26" height="6" aria-hidden="true"><line x1="1" y1="3" x2="25" y2="3" stroke="#8FB3E6" strokeWidth="3" strokeDasharray="2 5" strokeLinecap="round" /></svg>{d.video.ahead}</span>
-            <span>{d.common.straightLines}</span>
-          </div>
+          <MapView points={points} fitKey="places" label={d.video.routeTitle} className="h-[360px] lg:h-[460px]"
+            onPointClick={(id) => {
+              const s = id === 'area' ? stops.find((x) => x.approx) : places.find((p) => p.poiId === id)?.first;
+              if (s) seek(s.startSec);
+            }} />
+          <p className="text-[13px] text-muted px-1">{d.video.pinsNote}</p>
           {anyApprox && <p className="text-[13px] text-muted px-1">{d.common.approxMap}</p>}
         </div>
       </div>
 
-      <section aria-labelledby="route-h" className="flex flex-col gap-3">
-        <h2 id="route-h" className="font-serif text-3xl">{d.video.routeTitle}</h2>
-        <ol className="flex flex-col">
-          {stops.map((s, i) => (
-            <li key={i} data-i={i} className="grid grid-cols-[44px_1fr] gap-3">
-              <div className="flex flex-col items-center">
-                <span className={`w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold ${i === active ? 'bg-cobalt text-white ring-4 ring-[rgba(31,79,168,.2)]' : i < active ? 'bg-cobalt text-white' : 'bg-white border-2 border-mist text-cobalt'}`}>{s.seq}</span>
-                {i < stops.length - 1 && <span className={`flex-1 w-0.5 my-1 ${i < active ? 'bg-cobalt' : 'border-l-2 border-dashed border-mist'}`} />}
-              </div>
-              <div className={`mb-3 rounded-[18px] border p-4 ${i === active ? 'bg-white border-cobalt' : 'bg-white border-line'}`} aria-current={i === active ? 'step' : undefined}>
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h3 className="font-semibold text-[17px] flex flex-wrap items-center gap-2"><TagIcons tags={s.tags} labels={d.tags} size={26} /><span>{s.name} <span lang="zh" className="font-hanzi text-sm text-muted">{s.zh}</span></span></h3>
-                  <div className="flex items-center gap-2">
-                    {videoId && creatorId && (
-                      <Heart item={momentItem(videoId, s.startSec, s.cityId, creatorId, s.poiId)} label={`${s.name} ${mmss(s.startSec)}`} small />
-                    )}
-                    <Link href={s.sightHref} className="h-9 px-3 rounded-full border border-line text-sm font-semibold inline-flex items-center no-underline text-ink hover:border-mist">{d.city.sightGuide}</Link>
-                    <button type="button" onClick={() => seek(s.startSec)} className="h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold">▶ {fmt(d.video.play, { t: mmss(s.startSec) })}</button>
+      <section aria-labelledby="places-h" className="flex flex-col gap-3 scroll-mt-24">
+        {/* Old links point at #route-h; keep the anchor. */}
+        <span id="route-h" aria-hidden="true" />
+        <div className="flex flex-col gap-1">
+          <h2 id="places-h" className="font-serif text-3xl scroll-mt-24">{d.video.routeTitle}</h2>
+          <p className="text-[13px] text-muted">{d.video.orderNote}</p>
+        </div>
+        <ul className="grid gap-3 grid-cols-1 md:grid-cols-2">
+          {places.map(({ poiId, first: s, stops: seen, times }, i) => {
+            const on = i === activePlace;
+            const note = seen.map((x) => x.note).find(Boolean);
+            return (
+              <li key={poiId} className={`rounded-[18px] border p-4 bg-white flex flex-col gap-2 ${on ? 'border-cobalt ring-2 ring-[rgba(31,79,168,.15)]' : 'border-line'}`}
+                aria-current={on ? 'true' : undefined}>
+                <div className="flex items-start gap-3">
+                  <span className={`mt-0.5 shrink-0 w-8 h-8 rounded-full grid place-items-center ${on ? 'bg-cobalt text-white' : 'bg-line-soft text-cobalt'}`} aria-hidden="true">
+                    <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M10 18s-5.5-4.9-5.5-9.5a5.5 5.5 0 0 1 11 0C15.5 13.1 10 18 10 18z" /><circle cx="10" cy="8.5" r="2" /></svg>
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="font-semibold text-[17px] leading-snug wrap-anywhere">
+                      <Link href={s.sightHref} className="text-ink no-underline hover:underline hover:text-cobalt">{s.name}</Link>
+                      {s.zh && <> <span lang="zh" className="font-hanzi text-sm text-muted font-normal">{s.zh}</span></>}
+                    </h3>
+                    <p className="text-[13px] text-muted mt-0.5 flex flex-wrap items-center gap-x-1.5">
+                      {[s.cityName, s.typeLabel].filter(Boolean).join(' · ')}
+                      {s.tags.length > 0 && <TagIcons tags={s.tags} labels={d.tags} size={22} />}
+                    </p>
                   </div>
+                  <Heart item={placeItem(poiId, s.cityId ?? '')} label={s.name} small />
                 </div>
-                {s.note && <p className="text-[15px] text-muted mt-1.5 leading-relaxed">{s.note}</p>}
-                {s.address && <p className="text-[13px] text-muted-2 mt-1.5">{d.common.signAddress}: <span lang="zh" className="font-hanzi">{s.address}</span></p>}
-                {s.legToNext && i < stops.length - 1 && <p className="text-[13px] text-muted-2 mt-2">→ {s.legToNext}</p>}
-              </div>
-            </li>
-          ))}
-        </ol>
+                {note && <p className="text-[15px] text-muted leading-relaxed">{note}</p>}
+                {s.address && <p className="text-[13px] text-muted-2">{d.common.signAddress}: <span lang="zh" className="font-hanzi">{s.address}</span></p>}
+                <div className="flex flex-wrap items-center gap-2" aria-label={seen.length > 1 ? fmt(d.video.timesSeen, { n: seen.length }) : d.video.seenAt} role="group">
+                  <span className="text-[13px] text-muted">{d.video.seenAt}</span>
+                  {(times.length ? times : [0]).map((t) => (
+                    <button key={t} type="button" onClick={() => seek(t)}
+                      className="h-9 px-3 rounded-full bg-line-soft text-cobalt text-sm font-semibold tabular-nums hover:bg-cobalt hover:text-white"
+                      aria-label={`${fmt(d.video.play, { t: mmss(t) })}: ${s.name}`}>▶ {mmss(t)}</button>
+                  ))}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
       </section>
     </div>
   );

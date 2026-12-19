@@ -38,7 +38,7 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
   const cards = videos.map(v => ({
     ...videoCard(v, lang), tripId: v.tripId, cityIds: videoCities(v),
     stops: getRoute(v.id).map(({ seq, poi, startSec }) => ({
-      seq, cityId: poi.cityId, name: tr(poi.name, lang), zh: poi.zh, startSec,
+      seq, poiId: poi.id, cityId: poi.cityId, name: tr(poi.name, lang), zh: poi.zh, startSec,
       href: href(lang, `/sight/${poi.id}`), tags: poiTags(poi),
     })),
   }));

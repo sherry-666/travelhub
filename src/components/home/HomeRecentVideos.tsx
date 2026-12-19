@@ -1,7 +1,7 @@
 import 'server-only';
 import Link from 'next/link';
 import { Zhi_Mang_Xing } from 'next/font/google';
-import { videoCard } from '@/lib/cards';
+import { featuredPlaces, videoCard } from '@/lib/cards';
 import { cityScene } from '@/lib/cityImages';
 import { getCity } from '@/lib/data';
 import { href, tr, type Dict } from '@/lib/i18n';
@@ -12,6 +12,11 @@ import styles from './HomeRecentVideos.module.css';
 
 // Brush lettering for the city names and the seal on these cards only; loaded on demand.
 const cardZh = Zhi_Mang_Xing({ variable: '--font-card-zh', weight: '400', preload: false });
+
+// Two featured names fit on one line of the card when they are short; otherwise show one.
+const FEATURED_CHARS = 30;
+const fitFeatured = <T extends { name: string }>(places: T[]) =>
+  places.length > 1 && places[0].name.length + places[1].name.length > FEATURED_CHARS ? places.slice(0, 1) : places;
 
 /** Home page "Recent videos": the newest videos as large cards that keep the YouTube thumbnail whole. */
 export function HomeRecentVideos({ videos, lang, d }: { videos: Video[]; lang: Locale; d: Dict }) {
@@ -25,6 +30,7 @@ export function HomeRecentVideos({ videos, lang, d }: { videos: Video[]; lang: L
       cities,
       // Shown only when no YouTube thumbnail loads: the first city's ink illustration.
       fallback: cityScene(v.cityIds[0] ?? ''),
+      featured: fitFeatured(featuredPlaces(v.id, lang, 2)),
     };
   });
   if (!cards.length) return null;

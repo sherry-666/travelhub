@@ -9,7 +9,8 @@ import { TagIcons } from '@/components/TagIcons';
 import { LangTag } from '@/components/LangTag';
 import { isApprox, poiTags, tagsOf } from '@/lib/tags';
 import { getCity, getCreator, getRoute, getTrip, getVideo, loadData } from '@/lib/data';
-import { dateFmt, fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
+import { dateFmt, fmt, getDict, href, isLocale, placesLabel, tr } from '@/lib/i18n';
+import { placeCount } from '@/lib/places';
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;
@@ -38,6 +39,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
     seq: s.seq, poiId: s.poiId, name: tr(s.poi.name, lang), zh: s.poi.zh, lng: s.poi.lng, lat: s.poi.lat,
     startSec: s.startSec ?? 0, note: tr(s.note, lang), legToNext: tr(s.legToNext, lang), sightHref: href(lang, `/sight/${s.poiId}`),
     tags: poiTags(s.poi), approx: isApprox(s.poi), address: s.poi.address, cityId: s.poi.cityId,
+    cityName: tr(getCity(s.poi.cityId)?.name, lang), typeLabel: d.poiTypes[s.poi.type] ?? d.poiTypes.other,
   }));
   const areaCity = getCity(route.find((s) => isApprox(s.poi))?.poi.cityId ?? '');
   const area = areaCity ? { lng: areaCity.lng, lat: areaCity.lat, label: fmt(d.common.approxArea, { city: tr(areaCity.name, lang) }) } : undefined;
@@ -61,7 +63,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
             <Avatar initials={c.initials} tint={c.tint} src={c.avatar} size={36} />{c.name}
           </Link>
           <LangTag lang={v.language} d={d} className="bg-line-soft text-cobalt" />
-          <span>· {fmt(d.common.stops, { n: stops.length })}</span>
+          <span>· {placesLabel(d, placeCount(stops))}</span>
           {trip && <span>· {d.video.partOfTrip}: <Link href={href(lang, `/creator/${c.id}?trip=${trip.id}`)}>{tr(trip.name, lang)}</Link></span>}
           {v.publishedAt && !v.sample && <span>· {fmt(d.video.published, { date: dateFmt(v.publishedAt, lang) })}</span>}
           {v.sample && <SampleTag d={d} />}

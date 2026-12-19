@@ -1,12 +1,12 @@
 'use client';
 import { useMemo } from 'react';
-import { MapView, type MapLine, type MapPoint } from './MapView';
+import { MapView, type MapPoint } from './MapView';
 
 export type FpPlace = { id: string; name: string; lng: number; lat: number; visits: number; tripIds: string[]; cityId: string };
 export type FpRoute = { id: string; tripId: string | null; color: string; coords: [number, number][] };
 export type FpTrip = { id: string; name: string; color: string; inProgress: boolean; count: number };
 
-export function FootprintMap({ places, routes, trips, label, allLabel, inProgressLabel, onPlaceClick, selectedCity, trip, onTrip }: {
+export function FootprintMap({ places, trips, label, allLabel, inProgressLabel, onPlaceClick, selectedCity, trip, onTrip }: {
   places: FpPlace[]; routes: FpRoute[]; trips: FpTrip[]; label: string; allLabel: string; inProgressLabel: string;
   onPlaceClick: (p: FpPlace) => void; selectedCity: string | null;
   trip: string | null; onTrip: (trip: string | null) => void;
@@ -22,12 +22,11 @@ export function FootprintMap({ places, routes, trips, label, allLabel, inProgres
     const p = places.find((x) => x.id === id);
     if (p) onPlaceClick(p);
   }, [onPlaceClick, places]);
-  const lines: MapLine[] = useMemo(() => routes
-    .filter((r) => r.coords.length > 1 && (trip == null || r.tripId === trip))
-    .map((r) => ({ id: r.id, coords: r.coords, color: r.color, width: 3, opacity: 0.8 })), [routes, trip]);
+  // Places only: no lines between them. Videos are edited and posted out of order, so joining
+  // places (or videos by date) would invent a travel route. The `routes` prop is no longer drawn.
   return (
     <div className="flex flex-col gap-3">
-      <MapView points={points} lines={lines} fitKey={trip ?? 'all'} label={label} className="h-[300px] sm:h-[350px] lg:h-[410px]" maxFitZoom={12} onPointClick={onPointClick} />
+      <MapView points={points} fitKey={trip ?? 'all'} label={label} className="h-[300px] sm:h-[350px] lg:h-[410px]" maxFitZoom={12} onPointClick={onPointClick} />
       {trips.length > 0 && <div role="group" aria-label={label} className="flex flex-wrap gap-2">
         <button type="button" aria-pressed={trip == null && !selectedCity} onClick={() => onTrip(null)}
           className={`h-10 px-4 rounded-full text-sm font-semibold border ${trip == null && !selectedCity ? 'bg-cobalt text-white border-cobalt' : 'bg-white border-line'}`}>{allLabel}</button>

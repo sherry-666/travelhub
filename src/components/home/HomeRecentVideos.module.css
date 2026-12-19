@@ -106,6 +106,31 @@
 .creator:hover { color: #1F4FA8; text-decoration: underline; text-underline-offset: 3px; }
 .ago { flex-shrink: 0; font-size: 13px; color: #8A96AB; white-space: nowrap; }
 
+/* Featured places: one quiet line under the creator, a small pin, at most two names and +N. */
+.places {
+  display: flex; align-items: center; gap: 6px; min-width: 0; margin: -2px 0 0;
+  font-size: 13.5px; line-height: 1.3; color: #4A5873; white-space: nowrap;
+}
+.places > svg { color: #6E86B0; flex-shrink: 0; }
+.placeItem { display: inline-flex; align-items: center; min-width: 0; flex: 0 1 auto; overflow: hidden; }
+.placeDot { color: #9DBBE6; margin-right: 6px; }
+.place {
+  display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis;
+  color: #2A3A57; font-weight: 500; text-decoration: none;
+}
+.place:hover { color: #1F4FA8; text-decoration: underline; text-underline-offset: 3px; }
+.placeMore {
+  flex-shrink: 0; padding: 1px 7px; border-radius: 9999px;
+  background: #EEF3FB; color: #1F4FA8; font-weight: 600; font-size: 12px; text-decoration: none;
+}
+.placeMore:hover { background: #E1EAF8; }
+.narrowOnly { display: none; }
+/* Phones (the swipe row): one place name and +N. */
+@media (max-width: 639px) {
+  .wideOnly { display: none; }
+  .narrowOnly { display: inline-flex; }
+}
+
 .foot {
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding-top: 12px;
   border-top: 1px solid #E8EEF7; font-size: 13px; color: #4A5873;
@@ -114,6 +139,12 @@
 .meta svg { color: #6E86B0; flex-shrink: 0; }
 .route { margin-left: auto; font-weight: 600; color: #1F4FA8; text-decoration: none; white-space: nowrap; }
 .route:hover { color: #163A7D; text-decoration: underline; text-underline-offset: 3px; }
+.shortLabel { display: none; }
+/* Narrow cards: the button reads "Explore →". */
+@media (max-width: 400px) {
+  .longLabel { display: none; }
+  .shortLabel { display: inline; }
+}
 
 @media (max-width: 359px) {
   .body { padding: 14px 15px 13px; }

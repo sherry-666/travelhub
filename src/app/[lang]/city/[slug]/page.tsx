@@ -8,7 +8,7 @@ import { SightGrid } from '@/components/SightGrid';
 import { TagIcons } from '@/components/TagIcons';
 import { isApprox, poiTags, tagsOf } from '@/lib/tags';
 import { videoCard } from '@/lib/cards';
-import { getCities, getCity, getCreator, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
+import { getCities, getCity, getCreator, getPoiCreatorCount, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
 import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
 import { cityScene, getCityImage } from '@/lib/cityImages';
@@ -58,10 +58,11 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
   const img = getCityImage(c.id);
   const videos = getVideosByCity(c.id);
   const cards = videos.map((v) => videoCard(v, lang));
-  const routes = videos.map((v) => ({
+  // Each video's exact-spot places in this city, so the map can highlight them (no lines).
+  const mapVideos = videos.map((v) => ({
     id: v.id, label: `${getCreator(v.creatorId)!.name}: ${v.title}`, color: getCreator(v.creatorId)!.tint,
-    coords: getRoute(v.id).filter((s) => s.poi.cityId === c.id && !isApprox(s.poi)).map((s) => [s.poi.lng, s.poi.lat] as [number, number]),
-  })).filter((r) => r.coords.length > 1);
+    poiIds: [...new Set(getRoute(v.id).filter((s) => s.poi.cityId === c.id && !isApprox(s.poi)).map((s) => s.poiId))],
+  })).filter((r) => r.poiIds.length > 0);
 
   // Creators who checked in here: their videos in this city and the places they stopped at.
   const byCreator = new Map<string, { videos: number; poiIds: Set<string> }>();
@@ -76,6 +77,10 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
     const places = pois.filter((p) => e.poiIds.has(p.id));
     return { cr, videos: e.videos, places: places.length, tags: tagsOf(places) };
   }).sort((a, b) => b.videos - a.videos || b.places - a.places);
+
+  // Popular places first: featured by the most creators, then in the most videos (each video once).
+  const popular = pois.map((p, i) => ({ p, i, creators: getPoiCreatorCount(p.id), videos: new Set(getVideosAtPoi(p.id).map((x) => x.video.id)).size }))
+    .sort((x, y) => y.creators - x.creators || y.videos - x.videos || x.i - y.i);
 
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-10">
@@ -137,8 +142,8 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
             ...pois.filter((p) => !isApprox(p)).map((p) => ({ id: p.id, name: tr(p.name, lang), lng: p.lng, lat: p.lat, href: href(lang, `/sight/${p.id}`) })),
             ...(pois.some(isApprox) ? [{ id: 'city-area', name: fmt(d.common.approxArea, { city: name }), lng: c.lng, lat: c.lat, href: '#sights-h' }] : []),
           ]}
-          routes={routes} />
-        <p className="text-[13px] text-muted">{pois.some(isApprox) ? d.common.approxMap : d.common.straightLines}</p>
+          videos={mapVideos} />
+        <p className="text-[13px] text-muted">{d.common.straightLines}{pois.some(isApprox) ? ` ${d.common.approxMap}` : ''}</p>
       </section>
 
       {who.length > 0 && (
@@ -163,8 +168,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
 
       <section className="flex flex-col gap-4" aria-labelledby="sights-h">
         <h2 id="sights-h" className="font-serif text-3xl">{fmt(d.city.sightsTitle, { city: name })}</h2>
-        <SightGrid d={d} cityId={c.id} sights={pois.map((p) => {
-          const n = getVideosAtPoi(p.id).length;
+        <SightGrid d={d} cityId={c.id} sights={popular.map(({ p, videos: n }) => {
           return {
             id: p.id, name: tr(p.name, lang), zh: p.zh, summary: tr(p.summary, lang), href: href(lang, `/sight/${p.id}`),
             meta: `${visitTime(p.visitTime, d)}${n ? ` · ${fmt(d.city.inVideos, { n })}` : ''}`, tags: poiTags(p), tripUrl: p.tripUrl,
