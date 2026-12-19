@@ -1,0 +1,39 @@
+{
+ "poi_images": [
+  {
+   "id": "chaotianmen",
+   "file": "File:20190526 151739 A.jpg",
+   "artist": "David290",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Chaotianmen gate arch"
+  },
+  {
+   "id": "chongqing-huguang-guild-hall",
+   "file": "File:Chongqing Huguang Huiguan 2014.04.21 13-14-42.jpg",
+   "artist": "Zhangzhugang",
+   "licence": "CC BY-SA 3.0",
+   "shows": "The Yu King Palace hall at the Huguang Guild Hall"
+  },
+  {
+   "id": "liziba",
+   "file": "File:A train of Chongqing Rail Transit Line 2 coming through a residential building at Liziba 2251.jpg",
+   "artist": "David290",
+   "licence": "CC BY-SA 4.0",
+   "shows": "A Line 2 train coming through the residential building at Liziba"
+  },
+  {
+   "id": "beijing-badaling-great-wall",
+   "file": "File:The Great Wall of China at Badaling in 03.2025.jpg",
+   "artist": "Dudva",
+   "licence": "CC0",
+   "shows": "The Great Wall at Badaling"
+  },
+  {
+   "id": "mangshi-menghuan-golden-pagoda",
+   "file": "File:勐焕大金塔01.jpg",
+   "artist": "瑞丽江的河水",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Menghuan Golden Pagoda"
+  }
+ ]
+}

@@ -4,7 +4,7 @@
 //
 // Input: pipeline/gemini-job/upserts/$UPSERT_FILE, a JSON object keyed by collection:
 //   { "creators": [...], "cities": [...], "pois": [...], "videos": [...], "video_stops": [...] }
-// Collections: provinces, cities, pois, creators, trips, videos, video_stops, city_images, trip_photos, trip_music.
+// Collections: provinces, cities, pois, creators, trips, videos, video_stops, city_images, trip_photos, trip_music, poi_images.
 // Each record keeps the site's shape (src/lib/types.ts). _id = record.id, or
 // "<videoId>#<seq>" for video_stops. An existing record is replaced; a new one is added
 // after the others (`order`, which sets list order on the site, e.g. for cities).
@@ -18,7 +18,7 @@ const uri = process.env.MONGODB_URI;
 if (!uri) throw new Error("MONGODB_URI is not set on this service");
 const file = process.env.UPSERT_FILE;
 if (!file || file.includes("/") || !file.endsWith(".json")) throw new Error("Set UPSERT_FILE to a .json file name in upserts/");
-const COLLECTIONS = ["provinces", "cities", "pois", "creators", "trips", "videos", "video_stops", "city_images", "trip_photos", "trip_music"];
+const COLLECTIONS = ["provinces", "cities", "pois", "creators", "trips", "videos", "video_stops", "city_images", "trip_photos", "trip_music", "poi_images"];
 const keyOf = (name, r) => (name === "video_stops" ? `${r.videoId}#${r.seq}` : r.id);
 
 const input = JSON.parse(await fs.readFile(path.join(import.meta.dirname, "upserts", file), "utf8"));
