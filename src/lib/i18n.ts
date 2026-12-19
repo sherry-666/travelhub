@@ -65,6 +65,8 @@ const en = {
     allApprox: 'Exact spots for these places aren’t on the map yet, so the map marks their cities.',
     areaPlaces: '{city}: {n} places without an exact spot', areaPlace: '{city}: 1 place without an exact spot',
     mapHint: 'Tap a pin to see the place. The video only jumps when you tap a time.',
+    cityLinks: 'Cities in this video', discoverOne: 'Discover more of {city}', discoverMany: 'Discover these cities', chooseCity: 'Choose a city', exploreCity: 'Explore {city}',
+    oneCreator: '1 creator', nCreators: '{n} creators', oneVideo: '1 video', nVideos: '{n} videos', videosOfCity: 'Videos featuring {city}', stampEarned: 'Passport stamp for {city}: you’ve been there',
   },
   creator: {
     destination: 'Destination', style: 'Travel style', view: 'View footprint', reset: 'Clear filters',
@@ -167,6 +169,8 @@ const es: Dict = {
     allApprox: 'Estos lugares aún no tienen ubicación exacta en el mapa, así que se marcan sus ciudades.',
     areaPlaces: '{city}: {n} lugares sin ubicación exacta', areaPlace: '{city}: 1 lugar sin ubicación exacta',
     mapHint: 'Toca un punto para ver el lugar. El vídeo solo salta cuando tocas un tiempo.',
+    cityLinks: 'Ciudades de este vídeo', discoverOne: 'Descubre más de {city}', discoverMany: 'Descubre estas ciudades', chooseCity: 'Elige una ciudad', exploreCity: 'Explora {city}',
+    oneCreator: '1 creador', nCreators: '{n} creadores', oneVideo: '1 vídeo', nVideos: '{n} vídeos', videosOfCity: 'Vídeos de {city}', stampEarned: 'Sello del pasaporte de {city}: ya has estado allí',
   },
   creator: {
     destination: 'Destino', style: 'Estilo de viaje', view: 'Ver su huella', reset: 'Borrar filtros',
@@ -268,6 +272,8 @@ const fr: Dict = {
     allApprox: 'Ces lieux n’ont pas encore d’emplacement exact sur la carte : la carte indique leurs villes.',
     areaPlaces: '{city} : {n} lieux sans emplacement exact', areaPlace: '{city} : 1 lieu sans emplacement exact',
     mapHint: 'Touchez un repère pour voir le lieu. La vidéo ne bouge que si vous touchez un minutage.',
+    cityLinks: 'Villes de cette vidéo', discoverOne: 'Découvrez {city}', discoverMany: 'Découvrez ces villes', chooseCity: 'Choisir une ville', exploreCity: 'Explorer {city}',
+    oneCreator: '1 créateur', nCreators: '{n} créateurs', oneVideo: '1 vidéo', nVideos: '{n} vidéos', videosOfCity: 'Vidéos à {city}', stampEarned: 'Tampon du passeport pour {city} : ville déjà visitée',
   },
   creator: {
     destination: 'Destination', style: 'Style de voyage', view: 'Voir ses lieux', reset: 'Effacer les filtres',
@@ -351,3 +357,13 @@ export const href = (l: Locale, path = '') => `/${l}${path}`;
 
 /** "1 place" / "7 places", in the site's language. */
 export const placesLabel = (d: Dict, n: number) => (n === 1 ? d.common.place : fmt(d.common.stops, { n }));
+
+/** Shorten only unambiguous month ranges ("March to May" -> "Mar–May"). Keep free-form and translated advice intact. */
+export function compactSeason(value: string) {
+  const month = '(January|February|March|April|May|June|July|August|September|October|November|December)';
+  const range = new RegExp(`^${month} to ${month}$`);
+  const parts = value.split(', ');
+  return parts.every(part => range.test(part))
+    ? parts.map(part => part.replace(range, (_, a, b) => `${a.slice(0, 3)}–${b.slice(0, 3)}`)).join(' · ')
+    : value;
+}

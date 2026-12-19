@@ -9,7 +9,7 @@ import { TagIcons } from '@/components/TagIcons';
 import { isApprox, poiTags, tagsOf } from '@/lib/tags';
 import { videoCard } from '@/lib/cards';
 import { getCities, getCity, getCreator, getPoiCreatorCount, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
-import { fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
+import { compactSeason, fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
 import { cityScene, getCityImage } from '@/lib/cityImages';
 import { PhotoCredit } from '@/components/PhotoCredit';
@@ -19,16 +19,6 @@ import styles from '@/components/CityIntro.module.css';
 import PROVINCES from '@/lib/provinceNames.json';
 
 const PROV = PROVINCES as Record<string, { zh: string; en: string; es?: string; fr?: string; name: string }>;
-
-// Shorten only unambiguous month ranges. Keep free-form and translated advice intact.
-function compactSeason(value: string) {
-  const month = '(January|February|March|April|May|June|July|August|September|October|November|December)';
-  const range = new RegExp(`^${month} to ${month}$`);
-  const parts = value.split(', ');
-  return parts.every(part => range.test(part))
-    ? parts.map(part => part.replace(range, (_, a, b) => `${a.slice(0, 3)}–${b.slice(0, 3)}`)).join(' · ')
-    : value;
-}
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;

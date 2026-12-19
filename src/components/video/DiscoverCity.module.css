@@ -1,0 +1,158 @@
+/* Video page: city tags under the title and the "Discover more of {city}" ink postcard.
+   Porcelain blue: cobalt #1F4FA8, ink #10223F, line #D6E0EE, muted #4A5873. */
+
+/* ---- City tags under the title ---- */
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; max-width: 100%; }
+.linkItem { min-width: 0; max-width: 100%; }
+.link {
+  display: inline-flex; align-items: center; gap: 9px; max-width: 100%;
+  min-height: 46px; padding: 5px 12px 5px 14px;
+  border: 1px solid #D6E0EE; border-radius: 13px; background: rgba(238, 243, 250, .6);
+  text-decoration: none; color: #10223F;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .16s ease, border-color .16s ease, transform .12s ease;
+}
+.link:hover { background: #E2EBF8; border-color: #B9CDEB; color: #10223F; }
+.link:active { transform: scale(.97); background: #D9E5F6; }
+.linkZh {
+  flex: none; white-space: nowrap; font-size: 24px; line-height: 1; color: #1F4FA8;
+  font-family: var(--font-card-zh), var(--font-brush), var(--font-noto-serif-sc), serif; font-weight: 400; letter-spacing: .02em;
+}
+.linkEn { min-width: 0; font: 400 18px/1.15 var(--font-serif); color: #10223F; overflow-wrap: anywhere; }
+.linkArrow { flex: none; margin-left: 2px; color: #1F4FA8; transition: transform .18s ease; }
+.link:hover .linkArrow { transform: translate(2px, -2px); }
+
+/* ---- Discover more of {city} ---- */
+.discover { display: flex; flex-direction: column; gap: 14px; margin-top: 28px; min-width: 0; }
+.heading { font: 400 clamp(26px, 3.4vw, 31px)/1.15 var(--font-serif); color: #10223F; }
+
+.tabs {
+  display: flex; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+  margin: 0 -16px; padding: 2px 16px 4px;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px;
+  border: 1px solid #D6E0EE; border-radius: 9999px; background: #fff; color: #10223F;
+  font: 600 15px/1 var(--font-sans); cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: background-color .16s ease, border-color .16s ease, color .16s ease;
+}
+.tab:hover { border-color: #B9CDEB; background: #F3F7FC; }
+.tab[aria-selected='true'] { background: #1F4FA8; border-color: #1F4FA8; color: #fff; }
+.tabZh { font: 400 21px/1 var(--font-card-zh), var(--font-brush), var(--font-noto-serif-sc), serif; color: #1F4FA8; }
+.tab[aria-selected='true'] .tabZh { color: #fff; }
+
+/* Every city's card shares one grid cell: the tallest sets the height, so switching never moves the page. */
+.stack { display: grid; }
+.card {
+  grid-area: 1 / 1; position: relative; min-width: 0; overflow: hidden;
+  display: flex; flex-direction: column;
+  background: #FDFEFF; border: 1px solid #D6E0EE; border-radius: 24px;
+  box-shadow: 0 10px 32px rgba(31, 79, 168, .06);
+  visibility: hidden; opacity: 0;
+}
+.shown { visibility: visible; opacity: 1; animation: dcFade .2s ease-out; }
+@keyframes dcFade { from { opacity: 0; } to { opacity: 1; } }
+
+/* The ink illustration: kept at its own proportions (cropped, never stretched), fading into the card. */
+.art { position: relative; aspect-ratio: 2 / 1; overflow: visible; }
+.artImg {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center;
+  mix-blend-mode: multiply;
+  -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 99%);
+  mask-image: linear-gradient(to bottom, #000 62%, transparent 99%);
+}
+.stamp {
+  position: absolute; right: 14px; bottom: -6px; width: 84px; height: 84px;
+  transform: rotate(-10deg); pointer-events: none;
+}
+.stamp > :global(svg) { width: 100%; height: 100%; display: block; }
+
+.bookmark {
+  position: absolute; top: 10px; right: 10px; z-index: 2; width: 44px; height: 44px;
+  display: grid; place-items: center; border-radius: 50%; border: 0; cursor: pointer;
+  color: #1F4FA8; background: rgba(255, 255, 255, .9); box-shadow: 0 1px 6px rgba(16, 34, 63, .14);
+  -webkit-tap-highlight-color: transparent; transition: background-color .16s ease, transform .12s ease;
+}
+.bookmark:hover { background: #fff; }
+.bookmark:active { transform: scale(.94); }
+
+.info { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 4px 20px 20px; min-width: 0; }
+.title { margin: 0; }
+.titleLink { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; text-decoration: none; color: #10223F; }
+.titleLink:hover .titleEn { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.titleZh {
+  font-size: 34px; line-height: 1; color: #1F4FA8; white-space: nowrap;
+  font-family: var(--font-card-zh), var(--font-brush), var(--font-noto-serif-sc), serif; font-weight: 400; letter-spacing: .02em;
+}
+.titleEn { font: 400 29px/1.1 var(--font-serif); color: #10223F; overflow-wrap: anywhere; }
+.tagline {
+  margin: 0; font: 400 15.5px/1.5 var(--font-sans); color: #4A5873;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden;
+}
+
+.people { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; }
+.faces { display: inline-flex; padding-left: 6px; }
+.face { display: block; margin-left: -6px; border-radius: 50%; box-shadow: 0 0 0 2px #fff; transition: transform .15s ease; }
+.face:hover { transform: translateY(-2px); position: relative; z-index: 1; }
+.counts { font-size: 14px; font-weight: 600; color: #4A5873; }
+.videosLink { color: #1F4FA8; text-decoration: none; }
+.videosLink:hover { text-decoration: underline; }
+
+.facts {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+  margin: 2px 0 0; padding-top: 14px; border-top: 1px solid #E3EAF4;
+}
+.facts > div { min-width: 0; }
+.facts dt { display: flex; align-items: flex-start; gap: 7px; font-size: 13px; color: #51607A; }
+.facts svg { flex: none; width: 20px; height: 20px; stroke: #1F4FA8; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.nowrap { white-space: nowrap; }
+.facts dd { margin: 3px 0 0; font-size: 16.5px; font-weight: 600; line-height: 1.35; color: #10223F; overflow-wrap: anywhere; }
+
+.cta {
+  display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 4px;
+  min-height: 48px; padding: 0 22px; border-radius: 14px;
+  background: #1F4FA8; color: #fff; font: 600 15.5px/1.2 var(--font-sans); text-decoration: none;
+  -webkit-tap-highlight-color: transparent; transition: background-color .16s ease, transform .12s ease;
+}
+.cta:hover { background: #163A7D; color: #fff; }
+.cta:active { transform: scale(.98); }
+.ctaArrow { transition: transform .18s ease; }
+.cta:hover .ctaArrow { transform: translateX(3px); }
+
+@media (max-width: 360px) {
+  .info { padding: 2px 16px 16px; }
+  .titleZh { font-size: 31px; }
+  .titleEn { font-size: 26px; }
+  .facts dd { font-size: 15.5px; }
+}
+
+/* From 768px: a landscape postcard. The painting fills the left side and fades into the text on the right. */
+@media (min-width: 768px) {
+  .tabs { margin: 0; padding: 2px 0 4px; flex-wrap: wrap; overflow: visible; }
+  .card { flex-direction: row; min-height: 330px; }
+  .art { position: absolute; inset: 0 auto 0 0; width: 58%; aspect-ratio: auto; }
+  .artImg {
+    -webkit-mask-image: linear-gradient(to right, #000 64%, transparent 98%), linear-gradient(to bottom, transparent 0, #000 9%, #000 88%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, #000 64%, transparent 98%), linear-gradient(to bottom, transparent 0, #000 9%, #000 88%, transparent 100%);
+    mask-composite: intersect;
+  }
+  .stamp { right: 15%; bottom: 20px; width: 96px; height: 96px; }
+  .bookmark { top: 14px; right: 14px; background: transparent; box-shadow: none; }
+  .bookmark:hover { background: #EEF3FA; }
+  .info { margin-left: 50%; width: 50%; justify-content: center; padding: 34px 40px 30px 24px; gap: 13px; }
+  .titleZh { font-size: 36px; }
+  .titleEn { font-size: 32px; }
+  .title { padding-right: 36px; }
+  .cta { align-self: flex-start; }
+}
+@media (min-width: 1024px) {
+  .info { padding: 36px 52px 32px 28px; }
+  .stamp { right: 18%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shown { animation: none; }
+  .link, .linkArrow, .cta, .ctaArrow, .face, .tab { transition: none; }
+}

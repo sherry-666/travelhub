@@ -9,13 +9,27 @@ import { Avatar, SampleTag } from '@/components/VideoCard';
 import { TagIcons } from '@/components/TagIcons';
 import { LangTag } from '@/components/LangTag';
 import { isApprox, poiTags, tagsOf } from '@/lib/tags';
-import { getCity, getCreator, getRoute, getTrip, getVideo, getVideosAtPoi, loadData } from '@/lib/data';
-import { getPoiImage, licenceUrl, ownCityScene } from '@/lib/cityImages';
-import { dateFmt, getDict, href, isLocale, placesLabel, tr } from '@/lib/i18n';
+import { VideoCityLinks } from '@/components/video/VideoCityLinks';
+import { DiscoverCity, type DiscoverCityData } from '@/components/video/DiscoverCity';
+import { getCity, getCreator, getRoute, getTrip, getVideo, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
+import { cityScene, getPoiImage, licenceUrl, ownCityScene } from '@/lib/cityImages';
+import { compactSeason, dateFmt, fmt, getDict, href, isLocale, placesLabel, tr } from '@/lib/i18n';
 import { uniquePlaces } from '@/lib/places';
+import type { Locale } from '@/lib/types';
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;
+
+/** The city page's short season, plus English month ranges joined by "and" ("March–May and
+ *  October–November" -> "Mar–May · Oct–Nov") so they fit the small card. Other wording stays as written. */
+function cardSeason(value: string, lang: Locale) {
+  const short = compactSeason(value);
+  if (lang !== 'en') return short;
+  const m = '(?:January|February|March|April|May|June|July|August|September|October|November|December)';
+  const range = `${m}(?:–| to )${m}`;
+  if (!new RegExp(`^${range}(?:(?:, | and )${range})*$`).test(short)) return short;
+  return short.split(/, | and /).map((r) => r.replace(new RegExp(`^(${m})(?:–| to )(${m})$`), (_, a: string, b: string) => `${a.slice(0, 3)}–${b.slice(0, 3)}`)).join(' · ');
+}
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/video/[id]'>): Promise<Metadata> {
   const { id } = await params;
@@ -77,6 +91,26 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
     .map((city) => ({ cityId: city.id, name: tr(city.name, lang), lng: city.lng, lat: city.lat }));
   const tags = tagsOf(route.map((s) => s.poi));
 
+  // The video's cities, once each, in the video's own order: separate destinations, not a route.
+  const cities = [...new Set(v.cityIds)].map((cid) => getCity(cid)).filter((x) => !!x);
+  const cityLinks = cities.map((city) => ({ id: city.id, zh: city.zh, name: tr(city.name, lang), href: href(lang, `/city/${city.id}`) }));
+  const discover: DiscoverCityData[] = cities.map((city) => {
+    // Same counts as the city page: its published videos (newest first) and their creators, each once.
+    const cityVideos = getVideosByCity(city.id);
+    const creatorIds = [...new Set(cityVideos.map((x) => x.creatorId))];
+    const name = tr(city.name, lang);
+    return {
+      id: city.id, zh: city.zh, name, seal: city.seal, href: href(lang, `/city/${city.id}`),
+      videosHref: href(lang, `/city/${city.id}#routes-h`),
+      tagline: tr(city.tagline, lang), scene: cityScene(city.id),
+      bestTime: city.bestTime?.en ? cardSeason(tr(city.bestTime, lang), lang) : '',
+      days: city.daysSuggested ? fmt(d.common.daysValue, { n: city.daysSuggested }) : '',
+      creators: creatorIds.length, videos: new Set(cityVideos.map((x) => x.id)).size,
+      faces: creatorIds.map((cid) => getCreator(cid)).filter((x) => !!x).slice(0, 4)
+        .map((x) => ({ id: x.id, name: x.name, initials: x.initials, tint: x.tint, avatar: x.avatar, href: href(lang, `/creator/${x.id}`) })),
+    };
+  });
+
   const header = (
     <header className="flex flex-col gap-2">
       <div className="flex items-start justify-between gap-2">
@@ -95,6 +129,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
         {[placesLabel(d, places.length), v.publishedAt && !v.sample ? dateFmt(v.publishedAt, lang) : ''].filter(Boolean).join(' · ')}
         {trip && <> · {d.video.partOfTrip}: <Link href={href(lang, `/creator/${c.id}?trip=${trip.id}`)}>{tr(trip.name, lang)}</Link></>}
       </p>
+      <VideoCityLinks cities={cityLinks} label={d.video.cityLinks} />
     </header>
   );
 
@@ -109,6 +144,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
         header={header} places={places} clips={clips} areas={areas} videoId={v.id} creatorId={v.creatorId}
         sampleNote={v.sample ? d.video.samplePlayerNote : undefined} />
       {places.length > 0 && <p className="text-[13px] text-muted mt-4">{d.video.checked}</p>}
+      <DiscoverCity d={d} cities={discover} />
     </main>
   );
 }
