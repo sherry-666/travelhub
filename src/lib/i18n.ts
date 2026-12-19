@@ -32,7 +32,7 @@ const en = {
     justUploaded: 'Just uploaded', justUploadedSub: 'The newest videos, newest first.',
     showOnMap: 'Show on map', noneThisWeek: 'No new videos in the last 2 months', recentVideos: 'Recent videos', topDest: 'Top destinations', topDestSub: 'Where the most creators have filmed.', topSights: 'Top sights', creatorsOne: '{n} creator', creatorsN: '{n} creators', videosIn: 'Videos in {city}', allDestinations: 'All destinations', exploreChina: 'Explore China',
     viewAllVideos: 'View all videos', viewRoute: 'Explore places', exploreShort: 'Explore', moreCities: '{n} more cities', goToVideo: 'Go to video {n} of {total}', recentVideosRow: 'Recent videos, swipe for more', allVideosTitle: 'All videos', allVideosSub: 'Every travel video with its places mapped, newest first.',
-    liveSub: 'Discover where creators have been in China.', placesFeatured: '{n} places featured', placeFeatured: '1 place featured', featuredPlaces: 'Featured places', morePlaces: '{n} more places',
+    liveSub: 'Discover where creators have been in China.', placesFeatured: '{n} places featured', placeFeatured: '1 place featured', featuredPlaces: 'Featured places', morePlaces: '{n} more places', morePlace: '1 more place',
   },
   common: {
     approxMap: 'Some places don’t have an exact spot on the map yet, so the map marks the city. Each place’s address from its sign is in the list.', approxArea: '{city}: exact spots not mapped yet', signAddress: 'Address on the sign',
@@ -128,7 +128,7 @@ const es: Dict = {
     justUploaded: 'Recién subidos', justUploadedSub: 'Los vídeos más nuevos.',
     showOnMap: 'Ver en el mapa', noneThisWeek: 'No hay vídeos nuevos en los últimos 2 meses', recentVideos: 'Vídeos recientes', topDest: 'Destinos más populares', topDestSub: 'Donde más creadores han grabado.', topSights: 'Lugares destacados', creatorsOne: '{n} creador', creatorsN: '{n} creadores', videosIn: 'Vídeos en {city}', allDestinations: 'Todos los destinos', exploreChina: 'Explora China',
     viewAllVideos: 'Ver todos los vídeos', viewRoute: 'Explorar lugares', exploreShort: 'Explorar', moreCities: '{n} ciudades más', goToVideo: 'Ir al vídeo {n} de {total}', recentVideosRow: 'Vídeos recientes, desliza para ver más', allVideosTitle: 'Todos los vídeos', allVideosSub: 'Todos los vídeos de viaje con sus lugares en el mapa, del más nuevo al más antiguo.',
-    liveSub: 'Descubre dónde han estado los creadores en China.', placesFeatured: '{n} lugares destacados', placeFeatured: '1 lugar destacado', featuredPlaces: 'Lugares destacados', morePlaces: '{n} lugares más',
+    liveSub: 'Descubre dónde han estado los creadores en China.', placesFeatured: '{n} lugares destacados', placeFeatured: '1 lugar destacado', featuredPlaces: 'Lugares destacados', morePlaces: '{n} lugares más', morePlace: '1 lugar más',
   },
   common: {
     approxMap: 'Algunos lugares aún no tienen ubicación exacta en el mapa, así que se marca la ciudad. La dirección del letrero de cada lugar está en la lista.', approxArea: '{city}: ubicaciones exactas pendientes', signAddress: 'Dirección del letrero',
@@ -223,7 +223,7 @@ const fr: Dict = {
     justUploaded: 'Tout juste publiées', justUploadedSub: 'Les vidéos les plus récentes.',
     showOnMap: 'Voir sur la carte', noneThisWeek: 'Aucune nouvelle vidéo ces 2 derniers mois', recentVideos: 'Vidéos récentes', topDest: 'Destinations phares', topDestSub: 'Là où le plus de créateurs ont filmé.', topSights: 'Sites incontournables', creatorsOne: '{n} créateur', creatorsN: '{n} créateurs', videosIn: 'Vidéos à {city}', allDestinations: 'Toutes les destinations', exploreChina: 'Explorer la Chine',
     viewAllVideos: 'Voir toutes les vidéos', viewRoute: 'Explorer les lieux', exploreShort: 'Explorer', moreCities: '{n} autres villes', goToVideo: 'Aller à la vidéo {n} sur {total}', recentVideosRow: 'Vidéos récentes, faites glisser pour en voir plus', allVideosTitle: 'Toutes les vidéos', allVideosSub: 'Toutes les vidéos de voyage avec leurs lieux sur la carte, des plus récentes aux plus anciennes.',
-    liveSub: 'Découvrez où les créateurs sont allés en Chine.', placesFeatured: '{n} lieux présentés', placeFeatured: '1 lieu présenté', featuredPlaces: 'Lieux présentés', morePlaces: '{n} autres lieux',
+    liveSub: 'Découvrez où les créateurs sont allés en Chine.', placesFeatured: '{n} lieux présentés', placeFeatured: '1 lieu présenté', featuredPlaces: 'Lieux présentés', morePlaces: '{n} autres lieux', morePlace: '1 autre lieu',
   },
   common: {
     approxMap: 'Certains lieux n’ont pas encore d’emplacement exact sur la carte, qui indique donc la ville. L’adresse de l’enseigne de chaque lieu figure dans la liste.', approxArea: '{city} : emplacements exacts à venir', signAddress: 'Adresse sur l’enseigne',

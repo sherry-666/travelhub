@@ -74,7 +74,7 @@ function FeaturedPlaces({ v, d }: { v: HomeVideo; d: Dict }) {
   const moreWide = v.placeCount - shown.length;
   const moreNarrow = v.placeCount - 1;
   const more = (n: number, className: string) => n > 0 && (
-    <Link href={placesHref} className={`${styles.placeMore} ${className}`} aria-label={fmt(d.home.morePlaces, { n })}>+{n}</Link>
+    <Link href={placesHref} className={`${styles.placeMore} ${className}`} aria-label={n === 1 ? d.home.morePlace : fmt(d.home.morePlaces, { n })}>+{n}</Link>
   );
   return (
     <p className={styles.places}>
