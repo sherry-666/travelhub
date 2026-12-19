@@ -1,5 +1,6 @@
 import 'server-only';
 import Link from 'next/link';
+import { Zhi_Mang_Xing } from 'next/font/google';
 import { videoCard } from '@/lib/cards';
 import { cityScene } from '@/lib/cityImages';
 import { getCity } from '@/lib/data';
@@ -8,6 +9,9 @@ import type { Locale, Video } from '@/lib/types';
 import { HomeVideoRail } from './HomeVideoRail';
 import type { HomeVideo } from './HomeVideoCard';
 import styles from './HomeRecentVideos.module.css';
+
+// Brush lettering for the city names and the seal on these cards only; loaded on demand.
+const cardZh = Zhi_Mang_Xing({ variable: '--font-card-zh', weight: '400', preload: false });
 
 /** Home page "Recent videos": the newest videos as large cards that keep the YouTube thumbnail whole. */
 export function HomeRecentVideos({ videos, lang, d }: { videos: Video[]; lang: Locale; d: Dict }) {
@@ -26,7 +30,7 @@ export function HomeRecentVideos({ videos, lang, d }: { videos: Video[]; lang: L
   if (!cards.length) return null;
 
   return (
-    <section className={styles.section} aria-labelledby="recent-videos-title">
+    <section className={`${styles.section} ${cardZh.variable}`} aria-labelledby="recent-videos-title">
       <div className={styles.head}>
         <h2 id="recent-videos-title" className={styles.title}>
           {d.home.recentVideos}
