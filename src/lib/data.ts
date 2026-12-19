@@ -1,13 +1,13 @@
 import 'server-only';
 import { unstable_cache } from 'next/cache';
 import { MongoClient } from 'mongodb';
-import type { City, CityImage, Creator, Poi, Province, Trip, TripMusic, TripPhoto, Video, VideoStop } from './types';
+import type { City, CityImage, Creator, Poi, PoiImage, Province, Trip, TripMusic, TripPhoto, Video, VideoStop } from './types';
 
 // Data access layer.
 //
 // The site's data lives only in MongoDB Atlas (env MONGODB_URI, database "travelhub").
 // Collections: provinces, cities, pois, creators, trips, videos, video_stops, city_images,
-// trip_photos, trip_music. Records keep the shapes in ./types.ts; _id is the record's id (video_stops:
+// trip_photos, trip_music, poi_images. Records keep the shapes in ./types.ts; _id is the record's id (video_stops:
 // "<videoId>#<seq>") and `order` sets list order. Write new records with the gemini-job
 // service (JOB=upsert, see pipeline/gemini-job/upsert.mjs) or directly in Atlas.
 //
@@ -17,11 +17,11 @@ import type { City, CityImage, Creator, Poi, Province, Trip, TripMusic, TripPhot
 // and read the current snapshot, so components and helpers don't need to be async.
 
 export const DB_NAME = 'travelhub';
-export const COLLECTIONS = ['provinces', 'cities', 'pois', 'creators', 'trips', 'videos', 'video_stops', 'city_images', 'trip_photos', 'trip_music'] as const;
+export const COLLECTIONS = ['provinces', 'cities', 'pois', 'creators', 'trips', 'videos', 'video_stops', 'city_images', 'trip_photos', 'trip_music', 'poi_images'] as const;
 type Raw = {
   provinces: Province[]; cities: City[]; pois: Poi[]; creators: Creator[];
   trips: Trip[]; videos: Video[]; video_stops: VideoStop[]; city_images: CityImage[];
-  trip_photos: TripPhoto[]; trip_music: TripMusic[];
+  trip_photos: TripPhoto[]; trip_music: TripMusic[]; poi_images: PoiImage[];
 };
 
 const g = globalThis as unknown as { __mongo?: Promise<MongoClient> };
@@ -81,6 +81,7 @@ function build(raw: Raw) {
   const creators = raw.creators;
   const trips = raw.trips;
   const cityImages = new Map(raw.city_images.map((img) => [img.id, img]));
+  const poiImages = new Map((raw.poi_images ?? []).map((img) => [img.id, img]));
   const stops = raw.video_stops.filter((s) => s.reviewStatus === 'approved');
 
   // Sample videos store "hours ago" so the home map always shows recent activity.
@@ -175,12 +176,13 @@ function build(raw: Raw) {
 
   const getCityImageInfo = (cityId: string) => cityImages.get(cityId);
   const getCityImageInfos = () => raw.city_images;
+  const getPoiImageInfo = (poiId: string) => poiImages.get(poiId);
   const getTripPhotoInfos = () => raw.trip_photos ?? [];
   const getTripMusicInfos = () => raw.trip_music ?? [];
 
   const stats = () => ({ cities: cities.length, creators: creators.length, routes: videos.length, sights: pois.length });
 
-  return { getProvince, getCities, getCity, getPoi, getPois, getPoisByCity, getCreators, getCreator, getVideos, getVideo, getTrip, getTripsByCreator, getRoute, getVideosByCity, getVideosByCreator, getVideosAtPoi, getPoiCreatorCount, getFootprint, getRecentVideos, getActiveTrips, getCityImageInfo, getCityImageInfos, getTripPhotoInfos, getTripMusicInfos, stats };
+  return { getProvince, getCities, getCity, getPoi, getPois, getPoisByCity, getCreators, getCreator, getVideos, getVideo, getTrip, getTripsByCreator, getRoute, getVideosByCity, getVideosByCreator, getVideosAtPoi, getPoiCreatorCount, getFootprint, getRecentVideos, getActiveTrips, getCityImageInfo, getCityImageInfos, getPoiImageInfo, getTripPhotoInfos, getTripMusicInfos, stats };
 }
 
 export type StopWithPoi = VideoStop & { poi: Poi };
@@ -207,6 +209,7 @@ export const getRecentVideos = (...a: Parameters<Snapshot['getRecentVideos']>) =
 export const getActiveTrips = (...a: Parameters<Snapshot['getActiveTrips']>) => snap().getActiveTrips(...a);
 export const getCityImageInfo = (...a: Parameters<Snapshot['getCityImageInfo']>) => snap().getCityImageInfo(...a);
 export const getCityImageInfos = (...a: Parameters<Snapshot['getCityImageInfos']>) => snap().getCityImageInfos(...a);
+export const getPoiImageInfo = (...a: Parameters<Snapshot['getPoiImageInfo']>) => snap().getPoiImageInfo(...a);
 export const getTripPhotoInfos = () => snap().getTripPhotoInfos();
 export const getTripMusicInfos = () => snap().getTripMusicInfos();
 export const stats = (...a: Parameters<Snapshot['stats']>) => snap().stats(...a);

@@ -63,6 +63,12 @@ export interface CityImage {
   shows?: string;   // what the photo shows, in English
 }
 
+/**
+ * One free-licence photo of a place (POI), from Wikimedia Commons (collection poi_images, id = POI id).
+ * Same shape as a city photo. Only add a photo that really shows this place.
+ */
+export type PoiImage = CityImage;
+
 /** One of the four real photos in a quiz trip's 10-second reveal clip (Wikimedia Commons). */
 export interface TripPhoto {
   id: string;       // "<quiz trip id>-<1..4>", e.g. "shanghai-1"; also the file name in public/trips/

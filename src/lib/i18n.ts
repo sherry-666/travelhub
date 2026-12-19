@@ -59,6 +59,12 @@ const en = {
     samplePlayer: 'Sample video', samplePlayerNote: 'This is invented sample data, so there is no YouTube video to play. The timeline below runs on its own so you can see the map follow along.',
     playSim: 'Play', pauseSim: 'Pause', speed: 'Speed', published: 'Published {date}', partOfTrip: 'Part of the trip',
     miniPlayer: 'Mini player', backToVideo: 'Back to the video', closeMini: 'Close the mini player',
+    nowWatching: 'Now watching', featuredPlace: 'Featured place', placesTab: 'Places', mapTab: 'Map', tabsLabel: 'Places and map',
+    explorePlace: 'Explore place', prevClip: 'Previous clip', nextClip: 'Next clip', creatorsVisited: '{n} creators visited', playing: 'Playing',
+    cityArt: 'City illustration', watchAt: 'Watch at {t}', placeOfLabel: 'Place {n} of {total}', closeInfo: 'Close',
+    allApprox: 'Exact spots for these places aren’t on the map yet, so the map marks their cities.',
+    areaPlaces: '{city}: {n} places without an exact spot', areaPlace: '{city}: 1 place without an exact spot',
+    mapHint: 'Tap a pin to see the place. The video only jumps when you tap a time.',
   },
   creator: {
     destination: 'Destination', style: 'Travel style', view: 'View footprint', reset: 'Clear filters',
@@ -155,6 +161,12 @@ const es: Dict = {
     samplePlayer: 'Vídeo de ejemplo', samplePlayerNote: 'Son datos de ejemplo inventados, así que no hay vídeo de YouTube. La línea de tiempo avanza sola para que veas cómo el mapa la sigue.',
     playSim: 'Reproducir', pauseSim: 'Pausa', speed: 'Velocidad', published: 'Publicado el {date}', partOfTrip: 'Parte del viaje',
     miniPlayer: 'Minirreproductor', backToVideo: 'Volver al vídeo', closeMini: 'Cerrar el minirreproductor',
+    nowWatching: 'Viendo ahora', featuredPlace: 'Lugar destacado', placesTab: 'Lugares', mapTab: 'Mapa', tabsLabel: 'Lugares y mapa',
+    explorePlace: 'Ver lugar', prevClip: 'Clip anterior', nextClip: 'Clip siguiente', creatorsVisited: '{n} creadores estuvieron aquí', playing: 'Reproduciendo',
+    cityArt: 'Ilustración de la ciudad', watchAt: 'Ver en {t}', placeOfLabel: 'Lugar {n} de {total}', closeInfo: 'Cerrar',
+    allApprox: 'Estos lugares aún no tienen ubicación exacta en el mapa, así que se marcan sus ciudades.',
+    areaPlaces: '{city}: {n} lugares sin ubicación exacta', areaPlace: '{city}: 1 lugar sin ubicación exacta',
+    mapHint: 'Toca un punto para ver el lugar. El vídeo solo salta cuando tocas un tiempo.',
   },
   creator: {
     destination: 'Destino', style: 'Estilo de viaje', view: 'Ver su huella', reset: 'Borrar filtros',
@@ -250,6 +262,12 @@ const fr: Dict = {
     samplePlayer: 'Vidéo d’exemple', samplePlayerNote: 'Ce sont des données d’exemple inventées : il n’y a pas de vidéo YouTube. La frise avance seule pour montrer la carte qui suit.',
     playSim: 'Lecture', pauseSim: 'Pause', speed: 'Vitesse', published: 'Publiée le {date}', partOfTrip: 'Fait partie du voyage',
     miniPlayer: 'Mini-lecteur', backToVideo: 'Revenir à la vidéo', closeMini: 'Fermer le mini-lecteur',
+    nowWatching: 'En ce moment', featuredPlace: 'Lieu à la une', placesTab: 'Lieux', mapTab: 'Carte', tabsLabel: 'Lieux et carte',
+    explorePlace: 'Voir le lieu', prevClip: 'Extrait précédent', nextClip: 'Extrait suivant', creatorsVisited: '{n} créateurs sont venus ici', playing: 'En lecture',
+    cityArt: 'Illustration de la ville', watchAt: 'Voir à {t}', placeOfLabel: 'Lieu {n} sur {total}', closeInfo: 'Fermer',
+    allApprox: 'Ces lieux n’ont pas encore d’emplacement exact sur la carte : la carte indique leurs villes.',
+    areaPlaces: '{city} : {n} lieux sans emplacement exact', areaPlace: '{city} : 1 lieu sans emplacement exact',
+    mapHint: 'Touchez un repère pour voir le lieu. La vidéo ne bouge que si vous touchez un minutage.',
   },
   creator: {
     destination: 'Destination', style: 'Style de voyage', view: 'Voir ses lieux', reset: 'Effacer les filtres',
@@ -305,6 +323,12 @@ export const getDict = (l: Locale) => dicts[l];
 export const fmt = (s: string, vars: Record<string, string | number>) =>
   s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));
 
+/** Video time as YouTube writes it: 05:43, 31:17 or 1:03:53. */
+export const hms = (sec: number) => {
+  const t = Math.max(0, Math.floor(sec)), h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60;
+  const two = (n: number) => String(n).padStart(2, '0');
+  return h ? `${h}:${two(m)}:${two(s)}` : `${two(m)}:${two(s)}`;
+};
 export const mmss = (sec: number) => `${Math.floor(sec / 60).toString().padStart(2, '0')}:${(sec % 60).toString().padStart(2, '0')}`;
 
 export type AgoLabels = Pick<Dict['common'], 'agoMin' | 'agoH' | 'agoD'>;

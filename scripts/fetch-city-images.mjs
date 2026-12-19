@@ -1,5 +1,6 @@
 // Downloads free-licence photos from Wikimedia Commons before `next build`:
 // - one per city (MongoDB collection city_images) to public/cities/<city>.jpg, for city tiles and pages;
+// - one per place (collection poi_images) to public/places/<poi>.jpg, for the video page's place cards;
 // - four per quiz trip (collection trip_photos) to public/trips/<id>.jpg, for the 10-second reveal clip;
 // - one music recording per quiz trip (collection trip_music) to public/music/, played under that clip.
 // Each record holds the Commons file name, author and licence; credits are on /[lang]/credits.
@@ -19,6 +20,7 @@ const read = async (name) => (await db.collection(name).find({}, { projection: {
 const jobs = [
   { label: 'city-images', dir: 'public/cities', list: await read('city_images') },
   { label: 'trip-photos', dir: 'public/trips', list: await read('trip_photos') },
+  { label: 'place-images', dir: 'public/places', list: await read('poi_images') },
 ];
 const music = (await read('trip_music')).map(([, m]) => m);
 await mongo.close();

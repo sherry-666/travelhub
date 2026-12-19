@@ -181,7 +181,10 @@ export function MapView({
       m.resize();
     });
     map.current = m;
-    return () => { ready.current = false; markers.current.forEach((mk) => mk.remove()); m.remove(); map.current = null; };
+    // Follow the box's size, e.g. when a hidden tab with the map is shown again.
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => m.resize()) : null;
+    ro?.observe(el.current);
+    return () => { ro?.disconnect(); ready.current = false; markers.current.forEach((mk) => mk.remove()); m.remove(); map.current = null; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
