@@ -113,6 +113,11 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
     startMusic(id);
     setPlaying(id);
   };
+  // Watch again: turn a face-up card back to its clip and play it from the start.
+  const replay = (id: string) => {
+    setShown((xs) => xs.filter((x) => x !== id));
+    reveal(id);
+  };
   const clipDone = useCallback(() => {
     stopMusic();
     if (playing) { videoEls.current.get(playing)?.pause(); turnOver(playing); }
@@ -271,14 +276,24 @@ export function FavoritesQuiz({ d, lang, cities, clips, music, videos }: {
                 {season && m.bestSeason && <p className="text-[13px] text-cobalt font-semibold">{fmt(t.bestIn, { season: seasonName(season) })}</p>}
                 {season && trip.seasons[SEASONS.indexOf(season)] <= 1 && <p className="text-[13px] text-muted">{fmt(t.seasonPoor, { season: seasonName(season) })}</p>}
               </div>
-              {cs.length > 0 && (
-                <div className="flex flex-col gap-1 mt-auto">
-                  <p className="text-[12px] font-semibold text-muted">{t.citiesHere}</p>
-                  <ul className="flex flex-wrap gap-x-3 gap-y-1 text-[14px] font-semibold">
-                    {cs.map((c) => <li key={c.href}><Link href={c.href}>{c.name}</Link></li>)}
-                  </ul>
-                </div>
-              )}
+              <div className="flex flex-col gap-3 mt-auto">
+                {cs.length > 0 && (
+                  <div className="flex flex-col gap-1">
+                    <p className="text-[12px] font-semibold text-muted">{t.citiesHere}</p>
+                    <ul className="flex flex-wrap gap-x-3 gap-y-1 text-[14px] font-semibold">
+                      {cs.map((c) => <li key={c.href}><Link href={c.href}>{c.name}</Link></li>)}
+                    </ul>
+                  </div>
+                )}
+                {(videos[trip.id] || (clips[trip.id]?.length ?? 0) > 0) && (
+                  <button type="button" onClick={() => replay(trip.id)} disabled={playing !== null}
+                    aria-label={fmt(t.watchAgainLabel, { name: trip.name[lang] })}
+                    className="self-start h-10 pl-3 pr-4 inline-flex items-center gap-2 rounded-full border border-cobalt/30 bg-white text-cobalt text-[14px] font-semibold hover:bg-[#E8EEF7] hover:border-cobalt disabled:opacity-60">
+                    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+                    {t.watchAgain}
+                  </button>
+                )}
+              </div>
             </div>
             <div inert={up || on} aria-hidden={up || on} className={`[grid-area:1/1] [backface-visibility:hidden] [transform:rotateY(180deg)] min-h-[300px] rounded-[22px] bg-cobalt transition-opacity duration-300 ${up || on ? 'opacity-0 pointer-events-none' : ''} text-white p-5 flex flex-col items-center justify-center gap-4 text-center overflow-hidden relative`}>
               <svg className="absolute inset-x-0 bottom-0 w-full h-24 text-white/15" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true">

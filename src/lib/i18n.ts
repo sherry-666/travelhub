@@ -105,7 +105,7 @@ const en = {
     springMonths: 'Mar–May', summerMonths: 'Jun–Aug', autumnMonths: 'Sep–Nov', winterMonths: 'Dec–Feb',
     strong: 'Much prefer', lean: 'Lean toward', both: 'Both equally',
     resultsTitle: 'Your best matches', because: 'Because you like {list}', and: 'and', bestIn: '{season} is one of its best times', bestTime: 'Best time to go', seasonPoor: '{season} isn’t its best time', citiesHere: 'Cities with videos',
-    reveal: 'Reveal', revealHint: 'Tap Reveal to see where', skip: 'Skip', hidden: 'Match #{i}, still hidden', clipLabel: 'Short photo clip of {name}', videoLabel: 'Short video of {name}', mute: 'Mute music', unmute: 'Turn music on',
+    reveal: 'Reveal', revealHint: 'Tap Reveal to see where', skip: 'Skip', watchAgain: 'Watch again', watchAgainLabel: 'Watch the video of {name} again', hidden: 'Match #{i}, still hidden', clipLabel: 'Short photo clip of {name}', videoLabel: 'Short video of {name}', mute: 'Mute music', unmute: 'Turn music on',
   },
   photos: {
     photo: 'Photo:', credits: 'Photo credits', creditsTitle: 'Photo credits',
@@ -209,7 +209,7 @@ const es: Dict = {
     springMonths: 'mar–may', summerMonths: 'jun–ago', autumnMonths: 'sep–nov', winterMonths: 'dic–feb',
     strong: 'Prefiero mucho', lean: 'Me inclino por', both: 'Los dos por igual',
     resultsTitle: 'Tus mejores opciones', because: 'Porque te gustan {list}', and: 'y', bestIn: '{season} es una de sus mejores épocas', bestTime: 'Mejor época para ir', seasonPoor: '{season} no es su mejor época', citiesHere: 'Ciudades con vídeos',
-    reveal: 'Descubrir', revealHint: 'Toca Descubrir para ver cuál es', skip: 'Saltar', hidden: 'Opción n.º {i}, aún oculta', clipLabel: 'Clip corto de fotos de {name}', videoLabel: 'Vídeo corto de {name}', mute: 'Silenciar música', unmute: 'Activar música',
+    reveal: 'Descubrir', revealHint: 'Toca Descubrir para ver cuál es', skip: 'Saltar', watchAgain: 'Ver de nuevo', watchAgainLabel: 'Ver de nuevo el vídeo de {name}', hidden: 'Opción n.º {i}, aún oculta', clipLabel: 'Clip corto de fotos de {name}', videoLabel: 'Vídeo corto de {name}', mute: 'Silenciar música', unmute: 'Activar música',
   },
   photos: {
     photo: 'Foto:', credits: 'Créditos de las fotos', creditsTitle: 'Créditos de las fotos',
@@ -312,7 +312,7 @@ const fr: Dict = {
     springMonths: 'mars–mai', summerMonths: 'juin–août', autumnMonths: 'sept.–nov.', winterMonths: 'déc.–févr.',
     strong: 'Je préfère nettement', lean: 'Je penche pour', both: 'Les deux autant',
     resultsTitle: 'Vos meilleurs choix', because: 'Parce que vous aimez {list}', and: 'et', bestIn: '{season} est l’une de ses meilleures saisons', bestTime: 'Meilleure saison pour y aller', seasonPoor: '{season} n’est pas sa meilleure saison', citiesHere: 'Villes avec des vidéos',
-    reveal: 'Découvrir', revealHint: 'Touchez Découvrir pour voir laquelle', skip: 'Passer', hidden: 'Choix n° {i}, encore caché', clipLabel: 'Court clip photo de {name}', videoLabel: 'Courte vidéo de {name}', mute: 'Couper la musique', unmute: 'Remettre la musique',
+    reveal: 'Découvrir', revealHint: 'Touchez Découvrir pour voir laquelle', skip: 'Passer', watchAgain: 'Revoir', watchAgainLabel: 'Revoir la vidéo de {name}', hidden: 'Choix n° {i}, encore caché', clipLabel: 'Court clip photo de {name}', videoLabel: 'Courte vidéo de {name}', mute: 'Couper la musique', unmute: 'Remettre la musique',
   },
   photos: {
     photo: 'Photo :', credits: 'Crédits photo', creditsTitle: 'Crédits photo',
