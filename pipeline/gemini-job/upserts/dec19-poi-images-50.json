@@ -1,0 +1,347 @@
+{
+ "poi_images": [
+  {
+   "id": "beijing-forbidden-city",
+   "file": "File:The Forbidden City - View from Coal Hill.jpg",
+   "artist": "Pixelflake",
+   "licence": "CC BY-SA 3.0",
+   "shows": "The Forbidden City seen from Jingshan (Coal Hill)"
+  },
+  {
+   "id": "xian-terracotta-warriors",
+   "file": "File:51714-Terracota-Army.jpg",
+   "artist": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "shows": "Rows of terracotta warriors in Pit 1"
+  },
+  {
+   "id": "dunhuang-mogao-caves",
+   "file": "File:Jiucenglou of Mogao Caves.jpg",
+   "artist": "慕尼黑啤酒",
+   "licence": "CC BY-SA 3.0",
+   "shows": "The nine-storey pavilion at the Mogao Caves"
+  },
+  {
+   "id": "hongkong-mong-kok",
+   "file": "File:Sai Yeung Choi Street South 2008 Night.jpg",
+   "artist": "Flickr user s82911",
+   "licence": "CC BY 2.0",
+   "shows": "Sai Yeung Choi Street South in Mong Kok at night"
+  },
+  {
+   "id": "hong-kong-tramways",
+   "file": "File:Hong Kong Tramways in 2017.jpg",
+   "artist": "Exploringlife",
+   "licence": "CC BY-SA 4.0",
+   "shows": "A double-decker Hong Kong tram"
+  },
+  {
+   "id": "hongkong-victoria-peak",
+   "file": "File:High West and Victoria Peak from Victoria Gap (crop1).jpg",
+   "artist": "Daniel Case",
+   "licence": "CC BY-SA 3.0",
+   "shows": "High West and Victoria Peak from Victoria Gap"
+  },
+  {
+   "id": "macau-ruins-of-st-pauls",
+   "file": "File:大三巴牌坊.jpg",
+   "artist": "GG001213",
+   "licence": "CC0",
+   "shows": "The facade of the Ruins of St. Paul's"
+  },
+  {
+   "id": "kashgar-id-kah-mosque",
+   "file": "File:Hëytgah Mosque, Kashi (20230923100109).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Id Kah Mosque gate"
+  },
+  {
+   "id": "hangzhou-west-lake",
+   "file": "File:Leifeng Pagoda and West Lake, Hangzhou 120529 2.jpg",
+   "artist": "DXR",
+   "licence": "CC BY-SA 3.0",
+   "shows": "Leifeng Pagoda above West Lake"
+  },
+  {
+   "id": "hongkong-peak-tram",
+   "file": "File:CWA 6th Generation Peak Tram.jpg",
+   "artist": "Samson Ng",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The sixth-generation Peak Tram"
+  },
+  {
+   "id": "shanghai-the-bund",
+   "file": "File:The Bund 2.jpg",
+   "artist": "钉钉",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Bund waterfront buildings"
+  },
+  {
+   "id": "lhasa-potala-palace",
+   "file": "File:Potala.jpg",
+   "artist": "Ondřej Žváček",
+   "licence": "CC BY 2.5",
+   "shows": "The Potala Palace"
+  },
+  {
+   "id": "hongkong-temple-street",
+   "file": "File:GateOfTempleInHongKong.jpg",
+   "artist": "hkgalbert",
+   "licence": "CC0",
+   "shows": "The gate of the Temple Street night market"
+  },
+  {
+   "id": "hongkong-midlevels-escalator",
+   "file": "File:Central-Mid-Levels Escalator and Walkway System 2017.jpg",
+   "artist": "Wpcpey",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Central–Mid-Levels escalator"
+  },
+  {
+   "id": "leshan-giant-buddha",
+   "file": "File:Leshan Buddha Statue View.JPG",
+   "artist": "Ariel Steiner",
+   "licence": "CC BY-SA 2.5",
+   "shows": "The Leshan Giant Buddha"
+  },
+  {
+   "id": "lhasa-jokhang-temple",
+   "file": "File:Jokhang Temple in Tibet.jpg",
+   "artist": "onwardtibet.org",
+   "licence": "CC BY-SA 2.0",
+   "shows": "The Jokhang Temple and its square"
+  },
+  {
+   "id": "shanghai-nanjing-road",
+   "file": "File:East Nanjing Road 2020 (50361842166).jpg",
+   "artist": "Melvin Loi",
+   "licence": "CC BY-SA 2.0",
+   "shows": "East Nanjing Road pedestrian street"
+  },
+  {
+   "id": "macau-venetian",
+   "file": "File:MC 澳門 Macau 路氹 Taipa 金光大道 Cotai hotel shuttle view November 2019 SS2 07 The Venetian Macao bridge.jpg",
+   "artist": "Fitsimz Gucoartem",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Venetian Macao and its bridge"
+  },
+  {
+   "id": "wuhan-yellow-crane-tower",
+   "file": "File:CN - Hubei - Wuhan - Kranichpagode.jpg",
+   "artist": "MonsieurRoi",
+   "licence": "CC BY-SA 3.0",
+   "shows": "The Yellow Crane Tower"
+  },
+  {
+   "id": "shanghai-yu-garden",
+   "file": "File:Shanghai - Yu Garden - 0035.jpg",
+   "artist": "Stefan Fussan",
+   "licence": "CC BY-SA 3.0",
+   "shows": "A pavilion and pond in Yu Garden"
+  },
+  {
+   "id": "hongkong-ladies-market",
+   "file": "File:Tung Choi Street 201705.JPG",
+   "artist": "Wpcpey",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Stalls on Tung Choi Street (Ladies’ Market)"
+  },
+  {
+   "id": "guangzhou-canton-tower",
+   "file": "File:Canton Tower at night Guangzhou 2024 dllu.jpg",
+   "artist": "Daniel Lu",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Canton Tower lit up at night"
+  },
+  {
+   "id": "harbin-ice-snow-world",
+   "file": "File:Snow and Ice World festival in Harbin, China (3238519038).jpg",
+   "artist": "Rincewind42",
+   "licence": "CC BY 2.0",
+   "shows": "Lit ice castles at Harbin Ice and Snow World"
+  },
+  {
+   "id": "xian-city-wall",
+   "file": "File:City wall of Xi'an 51550-Xian (27959363326).jpg",
+   "artist": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "shows": "A gate tower on the Xi'an City Wall"
+  },
+  {
+   "id": "macau-senado-square",
+   "file": "File:Centre of Makau.jpg",
+   "artist": "Andrey Surikov",
+   "licence": "CC BY 2.5",
+   "shows": "Senado Square"
+  },
+  {
+   "id": "kunming-stone-forest",
+   "file": "File:Shilin, Yunnan 24740.jpg",
+   "artist": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "shows": "Limestone pillars in the Stone Forest"
+  },
+  {
+   "id": "macau-grand-lisboa",
+   "file": "File:Flickr - Shinrya - Grand Lisboa Casino.jpg",
+   "artist": "Pete Stewart",
+   "licence": "CC BY-SA 2.0",
+   "shows": "The Grand Lisboa tower"
+  },
+  {
+   "id": "chengdu-panda-base",
+   "file": "File:Resting Panda - Panda Research Centre, Chengdu (1483005621).jpg",
+   "artist": "Alpha",
+   "licence": "CC BY-SA 2.0",
+   "shows": "A giant panda resting at the Chengdu Panda Base"
+  },
+  {
+   "id": "harbin-saint-sophia",
+   "file": "File:West facade of St. Sophia Cathedral, Harbin (20230721150450).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Saint Sophia Cathedral"
+  },
+  {
+   "id": "macau-londoner",
+   "file": "File:THE LONDONER MACAU 1.jpg",
+   "artist": "Hugo F.H.C",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Londoner Macao"
+  },
+  {
+   "id": "chongqing-jiefangbei",
+   "file": "File:Jiefangbei night.jpg",
+   "artist": "Baycrest",
+   "licence": "CC BY-SA 2.5",
+   "shows": "The Jiefangbei monument at night"
+  },
+  {
+   "id": "shanghai-peoples-park",
+   "file": "File:View over People's Park from the Shanghai Urban Planning Exhibition Center.jpg",
+   "artist": "Daniel Case",
+   "licence": "CC BY-SA 3.0",
+   "shows": "People's Park seen from above"
+  },
+  {
+   "id": "chengdu-peoples-park",
+   "file": "File:Peoples Park Chengdu lake and stone bridges 2026 01 23 dllu.jpg",
+   "artist": "Daniel Lu",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The lake and stone bridges in People's Park"
+  },
+  {
+   "id": "chongqing-crown-escalator",
+   "file": "File:201908 Inside the Huangguan Escalator.jpg",
+   "artist": "MNXANL",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Inside the Huangguan (Crown) Escalator"
+  },
+  {
+   "id": "chongqing-exploration-deck",
+   "file": "File:Raffles City Chongqing 2019-9.jpg",
+   "artist": "Junyi Lou",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Raffles City Chongqing and its sky bridge"
+  },
+  {
+   "id": "hongyadong",
+   "file": "File:202308 Hongya Cave at night from Qiansimen Bridge.jpg",
+   "artist": "Jonashtand",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Hongyadong lit up at night"
+  },
+  {
+   "id": "harbin-central-street",
+   "file": "File:Central Street at West 13th St (20230721112501).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Central Street in Harbin"
+  },
+  {
+   "id": "dunhuang-mingsha-crescent-spring",
+   "file": "File:Crescent Lake from the Singing Sand Dunes (20230918101214).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Crescent Spring seen from the sand dunes"
+  },
+  {
+   "id": "chongqing-ciqikou",
+   "file": "File:Ciqikou image 21.jpg",
+   "artist": "TarnishedPath",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Old houses in Ciqikou"
+  },
+  {
+   "id": "hongkong-tst-promenade",
+   "file": "File:Tsim Sha Tsui Promenade 201508.jpg",
+   "artist": "Wing1990hk",
+   "licence": "CC BY 3.0",
+   "shows": "The Tsim Sha Tsui promenade and harbour"
+  },
+  {
+   "id": "urumqi-erdaoqiao-bazaar",
+   "file": "File:新疆国际大巴扎.jpg",
+   "artist": "螺钉",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The tower of the Xinjiang International Grand Bazaar"
+  },
+  {
+   "id": "shenzhen-talent-park",
+   "file": "File:20201112 The skyline at Shenzhen Bay.jpg",
+   "artist": "Windmemories",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Shenzhen Bay skyline from Talent Park"
+  },
+  {
+   "id": "hong-kong-man-mo-temple",
+   "file": "File:Man Mo Temple, Hollywood Road. Aug. 2015.JPG",
+   "artist": "Sakaori",
+   "licence": "CC BY 3.0",
+   "shows": "Man Mo Temple on Hollywood Road"
+  },
+  {
+   "id": "harbin-songhua-river",
+   "file": "File:哈尔滨和松花江.jpg",
+   "artist": "EditQ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "The Songhua River in Harbin"
+  },
+  {
+   "id": "kashgar-khan-bazaar",
+   "file": "File:Kashgar night market (2).jpg",
+   "artist": "Radosław Botev",
+   "licence": "CC BY 3.0 PL",
+   "shows": "The night food market in Kashgar"
+  },
+  {
+   "id": "dunhuang-night-market",
+   "file": "File:Dunhuang Night Market (20230916214410).jpg",
+   "artist": "N509FZ",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Dunhuang Night Market"
+  },
+  {
+   "id": "shanghai-yuyuan-old-street",
+   "file": "File:Yuyuan Tourist Mart gate, Lishui Road, Shanghai.jpg",
+   "artist": "Daniel Case",
+   "licence": "CC BY-SA 3.0",
+   "shows": "A gate of the Yuyuan Bazaar"
+  },
+  {
+   "id": "shangrao-wangxian-valley",
+   "file": "File:Wangxiangu Scenic Area - 10 (July 19, 2025).jpg",
+   "artist": "茅野ふたば",
+   "licence": "CC BY-SA 4.0",
+   "shows": "A lantern bridge over Wangxian Valley"
+  },
+  {
+   "id": "chongqing-bayi-food-street",
+   "file": "File:八一好吃街.jpg",
+   "artist": "kmahyyg",
+   "licence": "CC BY-SA 4.0",
+   "shows": "Bayi Road Food Street"
+  }
+ ]
+}
