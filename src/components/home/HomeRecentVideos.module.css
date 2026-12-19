@@ -137,17 +137,17 @@
 }
 .meta { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .meta svg { color: #6E86B0; flex-shrink: 0; }
-.route { margin-left: auto; font-weight: 600; color: #1F4FA8; text-decoration: none; white-space: nowrap; }
-.route:hover { color: #163A7D; text-decoration: underline; text-underline-offset: 3px; }
-.shortLabel { display: none; }
-/* Narrow cards: the button reads "Explore →". */
-@media (max-width: 400px) {
-  .longLabel { display: none; }
-  .shortLabel { display: inline; }
+.watch { margin-left: auto; font-weight: 600; color: #1F4FA8; text-decoration: none; white-space: nowrap; }
+.watch:hover { color: #163A7D; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Keep the full watch label on narrow cards, including the two-column tablet grid. */
+@media (max-width: 385px), (min-width: 640px) and (max-width: 705px) {
+  .foot { column-gap: 8px; font-size: 12px; }
+  .meta { gap: 3px; }
+  .meta svg { width: 14px; }
 }
 
 @media (max-width: 359px) {
   .body { padding: 14px 15px 13px; }
-  .foot { gap: 6px 10px; font-size: 12.5px; }
   .zh { font-size: 27px; } .en { font-size: 20px; }
 }

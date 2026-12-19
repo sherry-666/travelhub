@@ -150,14 +150,12 @@ export function HomeVideoCard({ v, d }: { v: HomeVideo; d: Dict }) {
         <FeaturedPlaces v={v} d={d} />
 
         <div className={styles.foot}>
-          <span className={styles.meta}><PinIcon />{placesLabel(d, v.placeCount)}</span>
+          {v.placeCount > 0 && <span className={styles.meta}><PinIcon />{placesLabel(d, v.placeCount)}</span>}
           <span className={styles.meta} title={langLabel}>
             <LanguageIcon /><span className="sr-only">{langLabel}</span><span aria-hidden="true">{langName}</span>
           </span>
-          <Link href={`${v.href}#places-h`} className={styles.route} aria-label={`${d.home.viewRoute}: ${v.title}`}>
-            <span className={styles.longLabel}>{d.home.viewRoute}</span>
-            <span className={styles.shortLabel} aria-hidden="true">{d.home.exploreShort}</span>
-            <span aria-hidden="true"> →</span>
+          <Link href={v.href} className={styles.watch} aria-label={`${d.home.watchRoute}: ${v.title}`}>
+            {d.home.watchRoute}<span aria-hidden="true"> →</span>
           </Link>
         </div>
       </div>
