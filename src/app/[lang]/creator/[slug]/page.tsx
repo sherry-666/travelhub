@@ -7,11 +7,11 @@ import { CreatorExplorer } from '@/components/CreatorExplorer';
 import { CreatorCover } from '@/components/CreatorCover';
 import { cityScene, creatorProfile, videoCities } from '@/lib/creatorProfiles';
 import { videoCard } from '@/lib/cards';
-import { getCity, getCreator, getFootprint, getRoute, getTripsByCreator, getVideosByCreator, loadData } from '@/lib/data';
+import { getCity, getCreator, getRoute, getTripsByCreator, getVideosByCreator, loadData } from '@/lib/data';
 import { getCityImage } from '@/lib/cityImages';
 import { getTopDestinations } from '@/components/TopDestinations';
 import { isApprox, poiTags } from '@/lib/tags';
-import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
+import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
 // Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
 export const revalidate = 3600;
@@ -31,7 +31,6 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
   const d = getDict(lang);
   const videos = getVideosByCreator(c.id);
   const profile = creatorProfile(c);
-  const fp = getFootprint(c.id);
   const trips = getTripsByCreator(c.id).filter(t => videos.some(v => v.tripId === t.id));
   const q = await searchParams;
   const tripQ = typeof q.trip === 'string' && trips.some(t => t.id === q.trip) ? q.trip : null;
@@ -46,35 +45,23 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
   const cityQ = cards.some(v => (!tripQ || v.tripId === tripQ) && v.cityIds.includes(requestedCity)) ? requestedCity : null;
   const tab = q.tab === 'videos' || q.tab === 'cities' || q.tab === 'journeys' ? q.tab : tripQ ? 'journeys' : 'cities';
 
-  // Precise stops have individual markers. Collapse approximate stops into one per city.
+  // One marker per city, at the city centre. A city's places (exact or approximate) used to get a dot
+  // each, so a city with several mapped places showed a cluster of overlapping dots. Tapping the city's
+  // one dot filters the page to that city. `visits` is the number of videos filmed there (sets dot size).
   const markers = new Map<string, { cityId: string; name: string; lat: number; lng: number; visits: number; tripIds: Set<string> }>();
   const routes = videos.map((video, index) => {
     const route = getRoute(video.id);
-    const coords: [number, number][] = [];
-    const approximate = new Set(cards[index].cityIds.filter(id => !route.some(s => s.poi.cityId === id)));
-    for (const { poi } of route) {
-      if (isApprox(poi)) {
-        approximate.add(poi.cityId);
-        continue;
-      }
-      coords.push([poi.lng, poi.lat]);
-      const marker = markers.get(poi.id) ?? {
-        cityId: poi.cityId, name: tr(poi.name, lang), lng: poi.lng, lat: poi.lat, visits: 0, tripIds: new Set<string>(),
+    const coords: [number, number][] = route.filter(({ poi }) => !isApprox(poi)).map(({ poi }) => [poi.lng, poi.lat]);
+    const cityIds = new Set([...cards[index].cityIds, ...route.map(s => s.poi.cityId)]);
+    for (const id of cityIds) {
+      const city = getCity(id);
+      if (!city) continue;
+      const marker = markers.get(id) ?? {
+        cityId: id, name: tr(city.name, lang), lng: city.lng, lat: city.lat, visits: 0, tripIds: new Set<string>(),
       };
       marker.visits++;
       if (video.tripId) marker.tripIds.add(video.tripId);
-      markers.set(poi.id, marker);
-    }
-    for (const id of approximate) {
-      const city = getCity(id);
-      if (!city) continue;
-      const key = 'city-' + id;
-      const marker = markers.get(key) ?? {
-        cityId: id, name: fmt(d.common.approxArea, { city: tr(city.name, lang) }), lng: city.lng, lat: city.lat,
-        visits: fp.filter(({ poi }) => isApprox(poi) && poi.cityId === id).length, tripIds: new Set<string>(),
-      };
-      if (video.tripId) marker.tripIds.add(video.tripId);
-      markers.set(key, marker);
+      markers.set(id, marker);
     }
     const color = trips.find(t => t.id === video.tripId)?.color ?? c.tint;
     return { id: video.id, tripId: video.tripId, color, coords };
