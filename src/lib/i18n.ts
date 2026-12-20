@@ -13,9 +13,9 @@ export const isFallback = (text: I18nText | null | undefined, locale: Locale) =>
 
 const en = {
   nav: { destinations: 'Explore', routes: 'Videos', creators: 'Creators', search: 'Search a city, sight or creator', searchLabel: 'Search' },
-  langName: { en: 'English', es: 'Español', fr: 'Français' },
+  langName: { en: 'English', es: 'Español', fr: 'Français', pt: 'Português', zh: '中文' },
   /** A video's spoken language, named in the site's language. */
-  videoLang: { en: 'English', es: 'Spanish', fr: 'French' },
+  videoLang: { en: 'English', es: 'Spanish', fr: 'French', pt: 'Portuguese', zh: 'Chinese' },
   videoLangLabel: 'Video language: {lang}',
   home: {
     eyebrow: '{cities} cities · {creators} creators · {routes} mapped videos',
@@ -45,7 +45,7 @@ const en = {
     agoMin: '{n} min ago', agoH: '{n} h ago', agoD: '{n} d ago', viewAll: 'View all', inProgress: 'In progress',
   },
   tags: { food: 'Food', nature: 'Nature', culture: 'Culture', all: 'All', filter: 'Show places by topic' },
-  poiTypes: { restaurant: 'Restaurant', landmark: 'Landmark', shop: 'Shop', nature: 'Nature spot', cafe: 'Café', street: 'Street', market: 'Market', park: 'Park', village: 'Village', museum: 'Museum', viewpoint: 'Viewpoint', temple: 'Temple', other: 'Place', neighborhood: 'Neighbourhood', hotel: 'Hotel', 'theme-park': 'Theme park', mountain: 'Mountain', waterfront: 'Waterfront', lake: 'Lake', transport: 'Transport', venue: 'Venue', 'food-street': 'Food street', bar: 'Bar', beach: 'Beach', show: 'Show', square: 'Square', 'great-wall': 'Great Wall', mosque: 'Mosque', palace: 'Palace', garden: 'Garden', cave: 'Cave', spa: 'Spa', zoo: 'Zoo', 'street-food': 'Street food', clinic: 'Clinic', pagoda: 'Pagoda', wall: 'City wall', 'water-town': 'Water town' } as Record<string, string>,
+  poiTypes: { restaurant: 'Restaurant', landmark: 'Landmark', shop: 'Shop', nature: 'Nature spot', cafe: 'Café', street: 'Street', market: 'Market', park: 'Park', village: 'Village', museum: 'Museum', viewpoint: 'Viewpoint', temple: 'Temple', other: 'Place', neighborhood: 'Neighbourhood', hotel: 'Hotel', 'theme-park': 'Theme park', mountain: 'Mountain', waterfront: 'Waterfront', lake: 'Lake', transport: 'Transport', venue: 'Venue', 'food-street': 'Food street', bar: 'Bar', beach: 'Beach', show: 'Show', square: 'Square', 'great-wall': 'Great Wall', mosque: 'Mosque', palace: 'Palace', garden: 'Garden', cave: 'Cave', spa: 'Spa', zoo: 'Zoo', 'street-food': 'Street food', clinic: 'Clinic', pagoda: 'Pagoda', wall: 'City wall', 'water-town': 'Water town' },
   city: {
     whoCame: 'Creators who visited', creatorVideos: '{n} videos', creatorPlaces: '{n} places', tripCity: 'Plan {city} on Trip.com', inProvince: 'In {province}',
     sightsTitle: 'Popular places in {city}', routesTitle: 'Videos featuring {city}', mapTitle: 'Places creators visited',
@@ -119,7 +119,7 @@ export type Dict = typeof en;
 const es: Dict = {
   nav: { destinations: 'Explorar', routes: 'Vídeos', creators: 'Creadores', search: 'Busca una ciudad, lugar o creador', searchLabel: 'Buscar' },
   langName: en.langName,
-  videoLang: { en: 'Inglés', es: 'Español', fr: 'Francés' },
+  videoLang: { en: 'Inglés', es: 'Español', fr: 'Francés', pt: 'Portugués', zh: 'Chino' },
   videoLangLabel: 'Idioma del vídeo: {lang}',
   home: {
     eyebrow: '{cities} ciudades · {creators} creadores · {routes} vídeos en el mapa',
@@ -222,7 +222,7 @@ const es: Dict = {
 const fr: Dict = {
   nav: { destinations: 'Explorer', routes: 'Vidéos', creators: 'Créateurs', search: 'Chercher une ville, un site ou un créateur', searchLabel: 'Rechercher' },
   langName: en.langName,
-  videoLang: { en: 'Anglais', es: 'Espagnol', fr: 'Français' },
+  videoLang: { en: 'Anglais', es: 'Espagnol', fr: 'Français', pt: 'Portugais', zh: 'Chinois' },
   videoLangLabel: 'Langue de la vidéo : {lang}',
   home: {
     eyebrow: '{cities} villes · {creators} créateurs · {routes} vidéos cartographiées',
