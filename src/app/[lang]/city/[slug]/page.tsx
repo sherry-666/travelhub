@@ -3,15 +3,15 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { RouteMap } from '@/components/RouteMap';
 import { VideoGrid } from '@/components/VideoGrid';
-import { Avatar, SampleTag } from '@/components/VideoCard';
-import { SightGrid } from '@/components/SightGrid';
-import { TagIcons } from '@/components/TagIcons';
-import { isApprox, poiTags, tagsOf } from '@/lib/tags';
+import { SampleTag } from '@/components/VideoCard';
+import { CityDiscovery } from './CityDiscovery';
+import { uniquePlaces } from '@/lib/places';
+import { isApprox, poiTags } from '@/lib/tags';
 import { videoCard } from '@/lib/cards';
 import { getCities, getCity, getCreator, getPoiCreatorCount, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
 import { compactSeason, fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
 import { LOCALES } from '@/lib/types';
-import { cityScene, getCityImage } from '@/lib/cityImages';
+import { cityScene, getCityImage, getPoiImage, licenceUrl } from '@/lib/cityImages';
 import { PhotoCredit } from '@/components/PhotoCredit';
 import { ProvinceIcon } from '@/components/ProvinceIcon';
 import { CityFootprint } from '@/components/account/CityFootprint';
@@ -54,19 +54,14 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
     poiIds: [...new Set(getRoute(v.id).filter((s) => s.poi.cityId === c.id && !isApprox(s.poi)).map((s) => s.poiId))],
   })).filter((r) => r.poiIds.length > 0);
 
-  // Creators who checked in here: their videos in this city and the places they stopped at.
-  const byCreator = new Map<string, { videos: number; poiIds: Set<string> }>();
-  for (const v of videos) {
-    const e = byCreator.get(v.creatorId) ?? { videos: 0, poiIds: new Set<string>() };
-    e.videos += 1;
-    for (const s of getRoute(v.id)) if (s.poi.cityId === c.id) e.poiIds.add(s.poiId);
-    byCreator.set(v.creatorId, e);
+  const mentions = new Map<string, { videoId: string; times: number[] }[]>();
+  for (const video of videos) {
+    for (const { poiId, times } of uniquePlaces(getRoute(video.id))) {
+      const list = mentions.get(poiId) ?? [];
+      list.push({ videoId: video.id, times: times.filter(t => t >= 0) });
+      mentions.set(poiId, list);
+    }
   }
-  const who = [...byCreator.entries()].map(([id, e]) => {
-    const cr = getCreator(id)!;
-    const places = pois.filter((p) => e.poiIds.has(p.id));
-    return { cr, videos: e.videos, places: places.length, tags: tagsOf(places) };
-  }).sort((a, b) => b.videos - a.videos || b.places - a.places);
 
   // Popular places first: featured by the most creators, then in the most videos (each video once).
   const popular = pois.map((p, i) => ({ p, i, creators: getPoiCreatorCount(p.id), videos: new Set(getVideosAtPoi(p.id).map((x) => x.video.id)).size }))
@@ -125,51 +120,27 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
         </div>
       </section>
 
-      <section className="bg-white border border-line rounded-[28px] p-4 sm:p-5 flex flex-col gap-3" aria-labelledby="map-h">
-        <h2 id="map-h" className="font-serif text-2xl">{d.city.mapTitle}</h2>
-        <RouteMap label={d.city.mapTitle} allLabel={d.common.viewAll}
-          sights={[
-            ...pois.filter((p) => !isApprox(p)).map((p) => ({ id: p.id, name: tr(p.name, lang), lng: p.lng, lat: p.lat, href: href(lang, `/sight/${p.id}`) })),
-            ...(pois.some(isApprox) ? [{ id: 'city-area', name: fmt(d.common.approxArea, { city: name }), lng: c.lng, lat: c.lat, href: '#sights-h' }] : []),
-          ]}
-          videos={mapVideos} />
-        <p className="text-[13px] text-muted">{d.common.straightLines}{pois.some(isApprox) ? ` ${d.common.approxMap}` : ''}</p>
-      </section>
-
-      {who.length > 0 && (
-        <section className="flex flex-col gap-4" aria-labelledby="who-h">
-          <div className="flex items-center gap-3"><h2 id="who-h" className="font-serif text-3xl">{d.city.whoCame}</h2>{who.some((w) => w.cr.sample) && <SampleTag d={d} />}</div>
-          <ul className="grid gap-3 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-            {who.map(({ cr, videos: nv, places, tags }) => (
-              <li key={cr.id}>
-                <Link href={href(lang, `/creator/${cr.id}`)} className="flex items-center gap-3 h-full bg-white border border-line rounded-[22px] p-4 no-underline text-ink hover:border-mist">
-                  <Avatar initials={cr.initials} tint={cr.tint} src={cr.avatar} size={48} />
-                  <span className="flex flex-col gap-1 min-w-0">
-                    <span className="font-semibold text-[17px]">{cr.name}</span>
-                    <span className="text-[13px] text-muted">{fmt(d.city.creatorVideos, { n: nv })} · {fmt(d.city.creatorPlaces, { n: places })}</span>
-                  </span>
-                  <span className="ml-auto"><TagIcons tags={tags} labels={d.tags} size={26} /></span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      <section className="flex flex-col gap-4" aria-labelledby="sights-h">
-        <h2 id="sights-h" className="font-serif text-3xl">{fmt(d.city.sightsTitle, { city: name })}</h2>
-        <SightGrid d={d} cityId={c.id} sights={popular.map(({ p, videos: n }) => {
+      <CityDiscovery key={c.id} lang={lang} cityId={c.id} name={name} zh={c.zh} cards={cards} d={d}
+        sights={popular.map(({ p }) => {
+          const photo = getPoiImage(p.id);
           return {
             id: p.id, name: tr(p.name, lang), zh: p.zh, summary: tr(p.summary, lang), href: href(lang, `/sight/${p.id}`),
-            meta: `${visitTime(p.visitTime, d)}${n ? ` · ${fmt(d.city.inVideos, { n })}` : ''}`, tags: poiTags(p), tripUrl: p.tripUrl,
+            meta: visitTime(p.visitTime, d), tags: poiTags(p), tripUrl: p.tripUrl,
+            mentions: mentions.get(p.id) ?? [],
+            photo: photo && { src: photo.src, artist: photo.artist, page: photo.page, licence: photo.licence, licenceUrl: licenceUrl(photo.licence) },
           };
-        })} />
-      </section>
-
-      <section className="flex flex-col gap-4" aria-labelledby="routes-h">
-        <div className="flex items-center gap-3"><h2 id="routes-h" className="font-serif text-3xl">{fmt(d.city.routesTitle, { city: name })}</h2>{videos.some((v) => v.sample) && <SampleTag d={d} />}</div>
-        <VideoGrid cards={cards} d={d} />
-      </section>
+        })}
+        videoPanel={<>
+          {videos.some(v => v.sample) && <SampleTag d={d} />}
+          <VideoGrid cards={cards} d={d} rows={3} />
+        </>}
+        mapPanel={pois.some(p => !isApprox(p)) ? <>
+          <RouteMap label={d.city.mapTitle} allLabel={d.common.viewAll}
+            sights={pois.filter(p => !isApprox(p)).map(p => ({ id: p.id, name: tr(p.name, lang), lng: p.lng, lat: p.lat, href: href(lang, `/sight/${p.id}`) }))}
+            videos={mapVideos} />
+          <p className="text-sm text-muted">{d.common.straightLines}</p>
+        </> : null}
+      />
     </main>
   );
 }

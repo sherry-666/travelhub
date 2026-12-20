@@ -1,0 +1,111 @@
+.ink, .highlights span {
+  font: 400 24px/1.12 var(--font-brush), var(--font-hanzi);
+  color: var(--color-cobalt);
+}
+.highlights, .people, .filters {
+  display: flex;
+  overflow-x: auto;
+  gap: 14px;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+}
+.highlights > * {
+  flex: 1 0 30%;
+  max-width: 48%;
+  min-height: 224px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: start;
+  gap: 5px;
+  padding: 18px;
+  border-radius: 19px;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: left;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 17px;
+  scroll-snap-align: start;
+}
+.highlights span { color: white; font-size: 32px; }
+.highlights > *:hover { filter: brightness(1.1); }
+.discovery {
+  --header: 73px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  scroll-margin-top: var(--header);
+}
+.tabs {
+  display: flex;
+  gap: 6%;
+  position: sticky;
+  top: var(--header);
+  z-index: 10;
+  background: var(--color-ground);
+  border-bottom: 1px solid var(--color-line);
+}
+.tabs button {
+  font-weight: 600;
+  padding: 14px 0;
+  color: var(--color-muted);
+  scroll-margin-top: var(--header);
+}
+.tabs button[aria-pressed=true] { color: var(--color-cobalt); box-shadow: inset 0 -3px; }
+.filters { gap: 7px; }
+.filters button {
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 9px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: 99px;
+}
+.filters button[aria-pressed=true] { color: white; background: var(--color-cobalt); }
+.people button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  padding: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+  scroll-snap-align: start;
+}
+.people button[aria-pressed=true] > * { outline: 2px solid var(--color-cobalt); outline-offset: 2px; }
+.item {
+  display: flex;
+  gap: 15px;
+  border-radius: 19px;
+  padding: 12px;
+  background: white;
+  border: 1px solid var(--color-line);
+  overflow-wrap: anywhere;
+}
+.photo {
+  flex: 0 0 33%;
+  background: center / cover;
+  border-radius: 12px;
+  min-height: 130px;
+}
+.dialog {
+  margin: auto;
+  color: inherit;
+  border-radius: 22px;
+  width: min(430px, 93%);
+  max-height: 80dvh;
+  overscroll-behavior: contain;
+}
+.dialog::backdrop { background: #091c3c80; }
+@media (max-width: 767px) {
+  .discovery { --header: 117px; }
+  .tabs { justify-content: space-between; gap: 5px; font-size: 14px; }
+  .highlights > * { flex: 0 0 70%; max-width: none; min-height: 198px; font-size: 15px; }
+  .item { gap: 11px; }
+  .photo { flex-basis: 31%; }
+  .filters button { font-size: 13px; padding: 9px 11px; }
+  .discovery nav:last-child { gap: 3px; }
+  .discovery nav:last-child button { min-width: 31px; padding-inline: 5px; }
+}
