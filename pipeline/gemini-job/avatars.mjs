@@ -23,6 +23,13 @@ const LIST = {
   "seek-more-life": { channel: "@seekmorelife", video: "ECWK52G3xdY" },
   "travis-leon": { channel: "@travisleon1", video: "MwsckIZlc0Q" },
   "the-china-adventure": { channel: "@TheChinaAdventure", video: "L_AUMr_z1hc" },
+  "kara-and-nate": { channel: "@KaraandNate", video: "9cQZVzrmddg" },
+  "world-nomac": { channel: "@worldnomac", video: "T_3rXichRR0" },
+  "status-viajante": { channel: "@StatusViajante", video: "rEKbMn4WeR8" },
+  "mundo-sem-fim": { channel: "@MundoSemFim", video: "VrcexQMrCSc" },
+  "felipe-durante": { channel: "@felipedurantepelomundo", video: "PDUVxCKa8zk" },
+  "cata-e-davi": { channel: "@cataedavi", video: "icWUYMdS968" },
+  "haruyuki": { channel: "@imharuyuki", video: "Y8nP9J-H5g0" },
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = async (s) => { console.log(s); await sleep(30); };
