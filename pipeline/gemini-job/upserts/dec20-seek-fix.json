@@ -1,0 +1,28 @@
+{
+ "videos": [
+  {
+   "id": "seek-more-life-chongqing-chimelong-spaceship",
+   "youtubeVideoId": "_v4aat1q_y4",
+   "creatorId": "seek-more-life",
+   "language": "en",
+   "title": "A Private Pool inside our hotel in Chongqing… Then a Themepark That Looks Like a Spaceship!",
+   "durationSec": 1003,
+   "publishedAt": "2026-12-19T00:00:00Z",
+   "cityIds": [
+    "chongqing",
+    "zhuhai"
+   ],
+   "tripId": null,
+   "status": "published"
+  }
+ ],
+ "_delete": {
+  "video_stops": [
+   "seek-more-life-chongqing-chimelong-spaceship#4",
+   "seek-more-life-chongqing-chimelong-spaceship#5"
+  ],
+  "pois": [
+   "guangzhou-dafo-temple"
+  ]
+ }
+}
