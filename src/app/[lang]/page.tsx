@@ -8,7 +8,7 @@ import { getCityImage } from '@/lib/cityImages';
 import { getCity, getVideos, loadData } from '@/lib/data';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
 
-// "Ago" labels and the 2-month map window depend on the current time, so refresh hourly.
+// "Ago" labels and the 30-day map window depend on the current time, so refresh hourly.
 export const revalidate = 3600;
 
 const daysAgo = (n: number) => Date.now() - n * 86400_000;
@@ -20,10 +20,10 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   const d = getDict(lang);
 
   const newestFirst = [...getVideos()].sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!));
-  // Pin the last 2 months' videos on the city where most of their places are (the city centre,
+  // Pin the last 30 days' videos on the city where most of their places are (the city centre,
   // not a place in the video: an edited video's last place is not where the creator is now).
-  // A day of slack covers the hourly cache; the browser trims to exactly 60 days.
-  const since = daysAgo(61);
+  // A day of slack covers the hourly cache; the browser trims to exactly 30 days.
+  const since = daysAgo(31);
   const recent: RecentPin[] = newestFirst.filter((v) => Date.parse(v.publishedAt!) >= since).flatMap((v) => {
     const places = videoPlaces(v.id);
     const perCity = new Map<string, number>();

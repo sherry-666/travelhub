@@ -21,7 +21,7 @@ export function HomeExplorer({ d, lang, recent }: { d: Dict; lang: Locale; recen
   const now = useNow();
   const pins = now == null ? recent : recent.filter(({ card }) => {
     const age = now - Date.parse(card.publishedAt);
-    return age >= -60_000 && age < 60 * DAY;
+    return age >= -60_000 && age < 30 * DAY;
   });
   const t = d.home;
   const [selected, setSelected] = useState<string>();
