@@ -32,6 +32,11 @@ if (process.env.JOB === "ytmeta") {
   await import("./ytmeta.mjs");
   process.exit(0);
 }
+// JOB=ytlist lists the uploads of the channels in YT_LIST_HANDLES (ytlist.mjs).
+if (process.env.JOB === "ytlist") {
+  await import("./ytlist.mjs");
+  process.exit(0);
+}
 // JOB=avatars downloads each creator's YouTube profile picture (avatars.mjs).
 if (process.env.JOB === "avatars") {
   await import("./avatars.mjs");
