@@ -30,6 +30,7 @@ const LIST = {
   "felipe-durante": { channel: "@felipedurantepelomundo", video: "PDUVxCKa8zk" },
   "cata-e-davi": { channel: "@cataedavi", video: "icWUYMdS968" },
   "haruyuki": { channel: "@imharuyuki", video: "Y8nP9J-H5g0" },
+  "small-brained-american": { channel: "@SmallBrainedAmerican", video: "CQ2V7K9PuxM" },
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = async (s) => { console.log(s); await sleep(30); };
