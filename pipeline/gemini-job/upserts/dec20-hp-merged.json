@@ -1,0 +1,4585 @@
+{
+ "pois": [
+  {
+   "id": "shanghai-huaihai-road",
+   "cityId": "shanghai",
+   "type": "street",
+   "lat": 31.2185,
+   "lng": 121.465,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "淮海中路",
+   "name": {
+    "en": "Middle Huaihai Road",
+    "es": "Calle Huaihai Central",
+    "fr": "Rue Huaihai centre"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A long, tree-lined shopping avenue through the former French Concession, with department stores, flagship shops and old lane houses.",
+    "es": "Larga avenida comercial arbolada que cruza la antigua Concesión Francesa, con grandes almacenes, tiendas insignia y viejas casas de callejón.",
+    "fr": "Longue avenue commerçante bordée d’arbres qui traverse l’ancienne Concession française, avec grands magasins, boutiques phares et vieilles maisons de ruelle."
+   }
+  },
+  {
+   "id": "shanghai-st-josephs-church",
+   "cityId": "shanghai",
+   "type": "landmark",
+   "lat": 31.227,
+   "lng": 121.4875,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "洋泾浜圣若瑟堂",
+   "name": {
+    "en": "St. Joseph’s Church (Yangjingbang)",
+    "es": "Iglesia de San José (Yangjingbang)",
+    "fr": "Église Saint-Joseph (Yangjingbang)"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A 19th-century Gothic-style Catholic church on Sichuan South Road, near the Bund and the old city.",
+    "es": "Iglesia católica de estilo gótico del siglo XIX en la calle Sichuan Sur, cerca del Bund y de la ciudad antigua.",
+    "fr": "Église catholique de style gothique du XIXe siècle, rue Sichuan Sud, près du Bund et de la vieille ville."
+   }
+  },
+  {
+   "id": "shanghai-found-158",
+   "cityId": "shanghai",
+   "type": "bar",
+   "lat": 31.219,
+   "lng": 121.4565,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "FOUND 158(巨鹿路158号)",
+   "name": {
+    "en": "FOUND 158",
+    "es": "FOUND 158",
+    "fr": "FOUND 158"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A sunken courtyard on Julu Road filled with bars, restaurants and clubs, one of central Shanghai’s nightlife spots.",
+    "es": "Patio hundido en la calle Julu lleno de bares, restaurantes y clubes, uno de los puntos de ocio nocturno del centro de Shanghái.",
+    "fr": "Cour en contrebas, rue Julu, remplie de bars, de restaurants et de clubs, l’un des lieux de sortie du centre de Shanghai."
+   }
+  },
+  {
+   "id": "wuhan-jiufeng-forest-park",
+   "cityId": "wuhan",
+   "type": "park",
+   "lat": 30.512,
+   "lng": 114.471,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "九峰国家森林公园",
+   "name": {
+    "en": "Jiufeng National Forest Park",
+    "es": "Parque Forestal Nacional de Jiufeng",
+    "fr": "Parc forestier national de Jiufeng"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "A wooded hill park on the eastern edge of Wuhan near Optics Valley, with walking paths and a station of the suspended Optics Valley Sky Rail.",
+    "es": "Parque de colinas boscosas en el borde este de Wuhan, cerca de Optics Valley, con senderos y una estación del monorraíl suspendido de Optics Valley.",
+    "fr": "Parc de collines boisées à l’est de Wuhan, près d’Optics Valley, avec des sentiers et une gare du monorail suspendu d’Optics Valley."
+   }
+  },
+  {
+   "id": "wuhan-apollo-go-robotaxi",
+   "cityId": "wuhan",
+   "type": "other",
+   "lat": 30.48,
+   "lng": 114.42,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "萝卜快跑",
+   "name": {
+    "en": "Apollo Go robotaxi, Wuhan",
+    "es": "Robotaxi Apollo Go, Wuhan",
+    "fr": "Robotaxi Apollo Go, Wuhan"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "Baidu’s driverless taxi service, which runs across large parts of Wuhan and is booked through an app.",
+    "es": "Servicio de taxis sin conductor de Baidu, que circula por gran parte de Wuhan y se reserva con una aplicación.",
+    "fr": "Service de taxis sans chauffeur de Baidu, qui circule dans une grande partie de Wuhan et se réserve par une application."
+   }
+  },
+  {
+   "id": "zhangjiajie-grand-canyon",
+   "cityId": "zhangjiajie",
+   "type": "nature",
+   "lat": 29.399,
+   "lng": 110.699,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "张家界大峡谷",
+   "name": {
+    "en": "Zhangjiajie Grand Canyon",
+    "es": "Gran Cañón de Zhangjiajie",
+    "fr": "Grand Canyon de Zhangjiajie"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A deep, green canyon below the famous glass bridge, visited along boardwalks with waterfalls, a cave, a long slide and boat rides.",
+    "es": "Cañón profundo y verde bajo el famoso puente de cristal, que se recorre por pasarelas con cascadas, una cueva, un largo tobogán y paseos en barca.",
+    "fr": "Canyon profond et verdoyant sous le célèbre pont de verre, parcouru par des passerelles avec cascades, une grotte, un long toboggan et des balades en bateau."
+   }
+  },
+  {
+   "id": "chongqing-houshan-chatan",
+   "cityId": "chongqing",
+   "type": "cafe",
+   "lat": 29.556,
+   "lng": 106.605,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "后山茶滩",
+   "name": {
+    "en": "Houshan Chatan tea terrace",
+    "es": "Terraza de té Houshan Chatan",
+    "fr": "Terrasse de thé Houshan Chatan"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "An open-air hillside tea terrace in Nan’an with grilled snacks, live music and wide views over the city at sunset.",
+    "es": "Terraza de té al aire libre en una ladera de Nan’an, con aperitivos a la parrilla, música en vivo y amplias vistas de la ciudad al atardecer.",
+    "fr": "Terrasse de thé en plein air à flanc de colline à Nan’an, avec grillades, musique live et large vue sur la ville au coucher du soleil."
+   }
+  },
+  {
+   "id": "chongqing-longmenhao-old-street",
+   "cityId": "chongqing",
+   "type": "street",
+   "lat": 29.553,
+   "lng": 106.588,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "龙门浩老街",
+   "name": {
+    "en": "Longmenhao Old Street",
+    "es": "Calle Antigua de Longmenhao",
+    "fr": "Vieille rue de Longmenhao"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A restored riverside quarter in Nan’an with stone stairways, old foreign-era buildings, cafés and views across to Yuzhong.",
+    "es": "Barrio ribereño restaurado en Nan’an, con escalinatas de piedra, antiguos edificios de la época extranjera, cafés y vistas a Yuzhong.",
+    "fr": "Quartier restauré au bord du fleuve à Nan’an, avec escaliers de pierre, anciens bâtiments de l’époque étrangère, cafés et vue sur Yuzhong."
+   }
+  },
+  {
+   "id": "chongqing-capybara-house",
+   "cityId": "chongqing",
+   "type": "cafe",
+   "lat": 29.559,
+   "lng": 106.578,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "卡皮巴拉在重庆",
+   "name": {
+    "en": "Capybara House Café",
+    "es": "Café Capybara House",
+    "fr": "Café Capybara House"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "An animal café in central Chongqing where visitors can have a drink and feed the resident capybaras.",
+    "es": "Café con animales en el centro de Chongqing donde se puede tomar algo y dar de comer a los capibaras.",
+    "fr": "Café animalier du centre de Chongqing où l’on peut boire un verre et nourrir les capybaras."
+   }
+  },
+  {
+   "id": "chongqing-hongjiuge-hotpot",
+   "cityId": "chongqing",
+   "type": "restaurant",
+   "lat": 29.557,
+   "lng": 106.576,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "红九格老火锅(解放碑防空洞店)",
+   "name": {
+    "en": "Hongjiuge Hotpot, Jiefangbei Bomb Shelter",
+    "es": "Hongjiuge Hotpot, refugio antiaéreo de Jiefangbei",
+    "fr": "Hongjiuge Hotpot, abri antiaérien de Jiefangbei"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A large hotpot restaurant set inside a former air-raid shelter near Jiefangbei, serving spicy Chongqing hotpot.",
+    "es": "Gran restaurante de hotpot instalado en un antiguo refugio antiaéreo cerca de Jiefangbei, que sirve el picante hotpot de Chongqing.",
+    "fr": "Grand restaurant de fondue installé dans un ancien abri antiaérien près de Jiefangbei, qui sert la fondue épicée de Chongqing."
+   }
+  },
+  {
+   "id": "chongqing-kaixuan-road-elevator",
+   "cityId": "chongqing",
+   "type": "landmark",
+   "lat": 29.5545,
+   "lng": 106.574,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "凯旋路电梯",
+   "name": {
+    "en": "Kaixuan Road Elevator",
+    "es": "Ascensor de la calle Kaixuan",
+    "fr": "Ascenseur de la rue Kaixuan"
+   },
+   "aliases": [],
+   "visitTime": "15 min",
+   "summary": {
+    "en": "A public lift opened in 1986 that links the lower and upper streets of Yuzhong, often called China’s first city passenger elevator.",
+    "es": "Ascensor público abierto en 1986 que une las calles bajas y altas de Yuzhong, a menudo llamado el primer ascensor urbano de pasajeros de China.",
+    "fr": "Ascenseur public ouvert en 1986 qui relie les rues basses et hautes de Yuzhong, souvent présenté comme le premier ascenseur urbain de Chine."
+   }
+  },
+  {
+   "id": "chongqing-jiujie",
+   "cityId": "chongqing",
+   "type": "street",
+   "lat": 29.576,
+   "lng": 106.533,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "重庆九街",
+   "name": {
+    "en": "Jiujie Bar Street",
+    "es": "Calle de bares Jiujie",
+    "fr": "Rue des bars Jiujie"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "A busy nightlife street in Jiangbei, near Guanyinqiao, packed with bars, clubs and late-night food.",
+    "es": "Animada calle de ocio nocturno en Jiangbei, cerca de Guanyinqiao, llena de bares, discotecas y comida hasta tarde.",
+    "fr": "Rue animée de la vie nocturne à Jiangbei, près de Guanyinqiao, remplie de bars, de clubs et de restos ouverts tard."
+   }
+  },
+  {
+   "id": "guiyang-huaguoyuan",
+   "cityId": "guiyang",
+   "type": "landmark",
+   "lat": 26.564,
+   "lng": 106.695,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "花果园",
+   "name": {
+    "en": "Huaguoyuan",
+    "es": "Huaguoyuan",
+    "fr": "Huaguoyuan"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A huge high-rise district in Guiyang, often called one of Asia’s largest residential complexes, with a central square below twin towers.",
+    "es": "Enorme distrito de rascacielos en Guiyang, a menudo llamado uno de los mayores complejos residenciales de Asia, con una plaza central bajo dos torres gemelas.",
+    "fr": "Immense quartier de tours à Guiyang, souvent décrit comme l’un des plus grands ensembles résidentiels d’Asie, avec une place centrale au pied de tours jumelles."
+   }
+  },
+  {
+   "id": "guiyang-huaguoyuan-wetland-park",
+   "cityId": "guiyang",
+   "type": "park",
+   "lat": 26.558,
+   "lng": 106.692,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "花果园湿地公园",
+   "name": {
+    "en": "Huaguoyuan Wetland Park",
+    "es": "Parque del Humedal de Huaguoyuan",
+    "fr": "Parc humide de Huaguoyuan"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A landscaped lake park inside the Huaguoyuan district, with an arched bridge and walking paths among the towers.",
+    "es": "Parque paisajístico con lago dentro del distrito de Huaguoyuan, con un puente en arco y paseos entre las torres.",
+    "fr": "Parc paysager avec lac au cœur du quartier de Huaguoyuan, avec un pont en arc et des allées entre les tours."
+   }
+  },
+  {
+   "id": "shenzhen-coco-park",
+   "cityId": "shenzhen",
+   "type": "shop",
+   "lat": 22.533,
+   "lng": 114.056,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "星河COCO Park(福田)",
+   "name": {
+    "en": "COCO Park, Futian",
+    "es": "COCO Park, Futian",
+    "fr": "COCO Park, Futian"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A popular shopping and dining complex in Futian with an open-air plaza that often hosts events.",
+    "es": "Popular complejo de compras y restaurantes en Futian, con una plaza al aire libre donde suele haber eventos.",
+    "fr": "Complexe de commerces et de restaurants très fréquenté à Futian, avec une place en plein air qui accueille souvent des événements."
+   }
+  },
+  {
+   "id": "shenzhen-bit-city",
+   "cityId": "shenzhen",
+   "type": "shop",
+   "lat": 22.5385,
+   "lng": 114.064,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "大中华HUA广场 BIT CITY",
+   "name": {
+    "en": "Bit City, Great China HUA Plaza",
+    "es": "Bit City, Great China HUA Plaza",
+    "fr": "Bit City, Great China HUA Plaza"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "An underground shopping street in Futian given over to anime, games, collectibles and themed photo spots.",
+    "es": "Calle comercial subterránea en Futian dedicada al anime, los videojuegos, los objetos de colección y rincones temáticos para fotos.",
+    "fr": "Rue commerçante souterraine à Futian consacrée aux mangas, aux jeux vidéo, aux objets de collection et aux décors photo à thème."
+   }
+  },
+  {
+   "id": "shenzhen-huanggang-ancestral-hall",
+   "cityId": "shenzhen",
+   "type": "temple",
+   "lat": 22.525,
+   "lng": 114.065,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "皇岗村庄氏宗祠",
+   "name": {
+    "en": "Zhuang Ancestral Hall, Huanggang Village",
+    "es": "Salón ancestral Zhuang, aldea de Huanggang",
+    "fr": "Salle ancestrale des Zhuang, village de Huanggang"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A traditional clan hall in Huanggang Village, an old village in Futian now ringed by skyscrapers.",
+    "es": "Salón de clan tradicional en la aldea de Huanggang, un antiguo pueblo de Futian hoy rodeado de rascacielos.",
+    "fr": "Salle de clan traditionnelle du village de Huanggang, vieux village de Futian aujourd’hui cerné de gratte-ciel."
+   }
+  },
+  {
+   "id": "shenzhen-robot-6s-store",
+   "cityId": "shenzhen",
+   "type": "shop",
+   "lat": 22.72,
+   "lng": 114.24,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "全球首家机器人6S店",
+   "name": {
+    "en": "Robot 6S Store",
+    "es": "Tienda de robots 6S",
+    "fr": "Magasin de robots 6S"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A large showroom where visitors can try robot dogs, humanoid robots, exoskeletons and other consumer robots.",
+    "es": "Gran sala de exposición donde se pueden probar perros robot, robots humanoides, exoesqueletos y otros robots de consumo.",
+    "fr": "Grand showroom où l’on peut essayer des chiens robots, des robots humanoïdes, des exosquelettes et d’autres robots grand public."
+   }
+  },
+  {
+   "id": "shenzhen-huafa-snow-world",
+   "cityId": "shenzhen",
+   "type": "theme-park",
+   "lat": 22.7,
+   "lng": 113.78,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "华发冰雪热雪奇迹",
+   "name": {
+    "en": "Huafa Snow World",
+    "es": "Huafa Snow World",
+    "fr": "Huafa Snow World"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A very large indoor ski and snowboard centre in Bao’an, open all year with slopes for beginners and experienced riders.",
+    "es": "Enorme centro de esquí y snowboard cubierto en Bao’an, abierto todo el año, con pistas para principiantes y expertos.",
+    "fr": "Très grand centre de ski et de snowboard couvert à Bao’an, ouvert toute l’année, avec des pistes pour débutants et confirmés."
+   }
+  },
+  {
+   "id": "shenzhen-zhongshuge-oh-bay",
+   "cityId": "shenzhen",
+   "type": "shop",
+   "lat": 22.556,
+   "lng": 113.881,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "钟书阁(欢乐港湾店)",
+   "name": {
+    "en": "Zhongshuge Bookstore, Oh Bay",
+    "es": "Librería Zhongshuge, Oh Bay",
+    "fr": "Librairie Zhongshuge, Oh Bay"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A branch of the Zhongshuge bookstore chain at Oh Bay, known for its sweeping, sculptural shelves.",
+    "es": "Librería de la cadena Zhongshuge en Oh Bay, conocida por sus estanterías curvas y escultóricas.",
+    "fr": "Librairie de la chaîne Zhongshuge à Oh Bay, connue pour ses rayonnages courbes et sculpturaux."
+   }
+  },
+  {
+   "id": "hong-kong-chungking-mansions",
+   "cityId": "hong-kong",
+   "type": "landmark",
+   "lat": 22.2965,
+   "lng": 114.1722,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "重慶大廈",
+   "name": {
+    "en": "Chungking Mansions",
+    "es": "Chungking Mansions",
+    "fr": "Chungking Mansions"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A famous Nathan Road block in Tsim Sha Tsui full of budget guesthouses, curry houses, money changers and phone stalls.",
+    "es": "Famoso edificio de Nathan Road, en Tsim Sha Tsui, lleno de pensiones baratas, restaurantes de curry, casas de cambio y puestos de móviles.",
+    "fr": "Célèbre immeuble de Nathan Road, à Tsim Sha Tsui, rempli de pensions bon marché, de restos de curry, de bureaux de change et d’échoppes de téléphones."
+   }
+  },
+  {
+   "id": "hong-kong-kai-kai-wonton",
+   "cityId": "hong-kong",
+   "type": "restaurant",
+   "lat": 22.309,
+   "lng": 114.17,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "佳佳雲吞",
+   "name": {
+    "en": "Kai Kai Wonton",
+    "es": "Kai Kai Wonton",
+    "fr": "Kai Kai Wonton"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A small Yau Ma Tei noodle shop serving wonton noodle soup in an old Hong Kong style.",
+    "es": "Pequeño local de fideos en Yau Ma Tei que sirve sopa de fideos con wontons al estilo del viejo Hong Kong.",
+    "fr": "Petite échoppe de nouilles à Yau Ma Tei qui sert la soupe de nouilles aux wontons à la mode du vieux Hong Kong."
+   }
+  },
+  {
+   "id": "hong-kong-kowloon-park",
+   "cityId": "hong-kong",
+   "type": "park",
+   "lat": 22.3005,
+   "lng": 114.1705,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "九龍公園",
+   "name": {
+    "en": "Kowloon Park",
+    "es": "Parque de Kowloon",
+    "fr": "Parc de Kowloon"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A large green park in the middle of Tsim Sha Tsui, next to Nathan Road, with gardens, an aviary and public pools.",
+    "es": "Gran parque verde en pleno Tsim Sha Tsui, junto a Nathan Road, con jardines, un aviario y piscinas públicas.",
+    "fr": "Grand parc verdoyant au cœur de Tsim Sha Tsui, près de Nathan Road, avec jardins, volière et piscines publiques."
+   }
+  },
+  {
+   "id": "foshan-ronggui-fishermans-wharf",
+   "cityId": "foshan",
+   "type": "street",
+   "lat": 22.778,
+   "lng": 113.285,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "容桂渔人码头",
+   "name": {
+    "en": "Ronggui Fisherman’s Wharf",
+    "es": "Muelle de los Pescadores de Ronggui",
+    "fr": "Quai des Pêcheurs de Ronggui"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A riverside promenade in Ronggui, Shunde, where locals stroll, eat and gather in the evening.",
+    "es": "Paseo junto al río en Ronggui, Shunde, donde la gente pasea, come y se reúne por la tarde.",
+    "fr": "Promenade au bord du fleuve à Ronggui, Shunde, où les habitants se promènent, mangent et se retrouvent le soir."
+   }
+  },
+  {
+   "id": "kunming-yuantong-temple",
+   "cityId": "kunming",
+   "type": "temple",
+   "lat": 25.0535,
+   "lng": 102.713,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "圆通禅寺",
+   "name": {
+    "en": "Yuantong Temple",
+    "es": "Templo Yuantong",
+    "fr": "Temple Yuantong"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "Kunming’s largest and oldest Buddhist temple, set below a hill near Green Lake, with a central pond and halls joined by bridges.",
+    "es": "El templo budista más grande y antiguo de Kunming, al pie de una colina cerca del Lago Verde, con un estanque central y salas unidas por puentes.",
+    "fr": "Le plus grand et le plus ancien temple bouddhiste de Kunming, au pied d’une colline près du Lac Vert, avec un bassin central et des salles reliées par des ponts."
+   }
+  },
+  {
+   "id": "lijiang-mcdonalds-old-town",
+   "cityId": "lijiang",
+   "type": "restaurant",
+   "lat": 26.877,
+   "lng": 100.236,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "麦当劳(丽江古城店)",
+   "name": {
+    "en": "McDonald’s, Lijiang Old Town",
+    "es": "McDonald’s, Casco Antiguo de Lijiang",
+    "fr": "McDonald’s, vieille ville de Lijiang"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A McDonald’s branch at Lijiang Old Town housed in a building in traditional Naxi style.",
+    "es": "Un McDonald’s del Casco Antiguo de Lijiang ubicado en un edificio de estilo tradicional naxi.",
+    "fr": "Un McDonald’s de la vieille ville de Lijiang installé dans un bâtiment de style naxi traditionnel."
+   }
+  },
+  {
+   "id": "chengdu-new-century-global-center",
+   "cityId": "chengdu",
+   "type": "landmark",
+   "lat": 30.571,
+   "lng": 104.064,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "新世纪环球中心",
+   "name": {
+    "en": "New Century Global Center",
+    "es": "New Century Global Center",
+    "fr": "New Century Global Center"
+   },
+   "aliases": [],
+   "visitTime": "2–4 h",
+   "summary": {
+    "en": "A vast building in Chengdu’s Tianfu district, often called the world’s largest by floor area, with a mall, hotels, an ice rink and an indoor water park.",
+    "es": "Enorme edificio del distrito de Tianfu, en Chengdu, a menudo citado como el mayor del mundo por superficie, con centro comercial, hoteles, pista de hielo y parque acuático cubierto.",
+    "fr": "Immense bâtiment du quartier de Tianfu, à Chengdu, souvent présenté comme le plus grand du monde en surface, avec centre commercial, hôtels, patinoire et parc aquatique couvert."
+   }
+  },
+  {
+   "id": "chengdu-spacelab-global-center",
+   "cityId": "chengdu",
+   "type": "restaurant",
+   "lat": 30.5712,
+   "lng": 104.0645,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "失重餐厅(环球中心店)",
+   "name": {
+    "en": "Spacelab Restaurant, Global Center",
+    "es": "Restaurante Spacelab, Global Center",
+    "fr": "Restaurant Spacelab, Global Center"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A space-themed restaurant inside the Global Center where dishes slide down spiral tracks from the ceiling to the tables.",
+    "es": "Restaurante de temática espacial dentro del Global Center donde los platos bajan a las mesas por rieles en espiral desde el techo.",
+    "fr": "Restaurant sur le thème de l’espace dans le Global Center, où les plats descendent jusqu’aux tables par des rails en spirale depuis le plafond."
+   }
+  },
+  {
+   "id": "chengdu-paradise-island-water-park",
+   "cityId": "chengdu",
+   "type": "theme-park",
+   "lat": 30.5708,
+   "lng": 104.0638,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "天堂岛海洋乐园",
+   "name": {
+    "en": "Paradise Island Water Park",
+    "es": "Parque acuático Paradise Island",
+    "fr": "Parc aquatique Paradise Island"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "An indoor water park inside the Global Center with an artificial beach, wave pool and slides; it can close in the colder months.",
+    "es": "Parque acuático cubierto dentro del Global Center con playa artificial, piscina de olas y toboganes; puede cerrar en los meses fríos.",
+    "fr": "Parc aquatique couvert dans le Global Center, avec plage artificielle, piscine à vagues et toboggans ; il peut fermer pendant les mois froids."
+   }
+  },
+  {
+   "id": "chengdu-intercontinental-global-center",
+   "cityId": "chengdu",
+   "type": "hotel",
+   "lat": 30.5715,
+   "lng": 104.0635,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "环球中心洲际大饭店",
+   "name": {
+    "en": "InterContinental Chengdu Global Center",
+    "es": "InterContinental Chengdu Global Center",
+    "fr": "InterContinental Chengdu Global Center"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A large hotel built inside the Global Center, with Mediterranean-style indoor streets, an aquarium and shuttle carts between its wings.",
+    "es": "Gran hotel construido dentro del Global Center, con calles interiores de estilo mediterráneo, un acuario y carritos que unen sus alas.",
+    "fr": "Grand hôtel construit à l’intérieur du Global Center, avec des rues intérieures de style méditerranéen, un aquarium et des navettes entre ses ailes."
+   }
+  },
+  {
+   "id": "chengdu-xinglong-lake-bookstore",
+   "cityId": "chengdu",
+   "type": "shop",
+   "lat": 30.41,
+   "lng": 104.07,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "兴隆湖湖畔书店",
+   "name": {
+    "en": "Xinglong Lake Lakeside Bookstore",
+    "es": "Librería junto al lago Xinglong",
+    "fr": "Librairie au bord du lac Xinglong"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A partly sunken bookstore on the shore of Xinglong Lake in Tianfu New Area, known for its striking architecture.",
+    "es": "Librería parcialmente hundida a orillas del lago Xinglong, en la Nueva Área de Tianfu, conocida por su llamativa arquitectura.",
+    "fr": "Librairie en partie enterrée au bord du lac Xinglong, dans la nouvelle zone de Tianfu, connue pour son architecture frappante."
+   }
+  },
+  {
+   "id": "chengdu-guanyinge-teahouse",
+   "cityId": "chengdu",
+   "type": "cafe",
+   "lat": 30.5,
+   "lng": 103.86,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "观音阁老茶馆",
+   "name": {
+    "en": "Guanyinge Old Teahouse, Pengzhen",
+    "es": "Antigua casa de té Guanyinge, Pengzhen",
+    "fr": "Vieille maison de thé Guanyinge, Pengzhen"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A century-old teahouse in Pengzhen, Shuangliu District, where locals drink jasmine tea in a timeworn hall popular with photographers.",
+    "es": "Casa de té centenaria en Pengzhen, distrito de Shuangliu, donde los vecinos beben té de jazmín en una sala gastada muy querida por los fotógrafos.",
+    "fr": "Maison de thé centenaire à Pengzhen, district de Shuangliu, où les habitants boivent du thé au jasmin dans une salle patinée prisée des photographes."
+   }
+  },
+  {
+   "id": "chengdu-science-fiction-museum",
+   "cityId": "chengdu",
+   "type": "museum",
+   "lat": 30.81,
+   "lng": 103.87,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "成都科幻馆",
+   "name": {
+    "en": "Chengdu Science Fiction Museum",
+    "es": "Museo de Ciencia Ficción de Chengdu",
+    "fr": "Musée de la science-fiction de Chengdu"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A futuristic building in Pidu District built for the 2023 World Science Fiction Convention, now a museum and event venue.",
+    "es": "Edificio futurista del distrito de Pidu construido para la Convención Mundial de Ciencia Ficción de 2023, hoy museo y espacio de eventos.",
+    "fr": "Bâtiment futuriste du district de Pidu construit pour la Convention mondiale de science-fiction de 2023, aujourd’hui musée et lieu d’événements."
+   }
+  },
+  {
+   "id": "chengdu-jiuyanqiao-bar-street",
+   "cityId": "chengdu",
+   "type": "street",
+   "lat": 30.642,
+   "lng": 104.086,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "九眼桥酒吧街",
+   "name": {
+    "en": "Jiuyanqiao Bar Street",
+    "es": "Calle de bares de Jiuyanqiao",
+    "fr": "Rue des bars de Jiuyanqiao"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A riverside strip of bars and clubs by the Jiuyan Bridge, one of Chengdu’s main nightlife areas.",
+    "es": "Franja de bares y discotecas junto al río, al lado del puente Jiuyan, una de las principales zonas de vida nocturna de Chengdu.",
+    "fr": "Alignement de bars et de clubs au bord de la rivière, près du pont Jiuyan, l’un des principaux quartiers nocturnes de Chengdu."
+   }
+  },
+  {
+   "id": "chengdu-qiyi-forest-garden",
+   "cityId": "chengdu",
+   "type": "landmark",
+   "lat": 30.823,
+   "lng": 104.158,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "七一城市森林花园",
+   "name": {
+    "en": "Qiyi City Forest Garden",
+    "es": "Qiyi City Forest Garden",
+    "fr": "Qiyi City Forest Garden"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A residential complex in Xindu District whose towers have planted balconies, widely photographed as a ‘vertical forest’.",
+    "es": "Complejo residencial del distrito de Xindu cuyas torres tienen balcones con árboles, muy fotografiado como ‘bosque vertical’.",
+    "fr": "Ensemble résidentiel du district de Xindu dont les tours ont des balcons plantés d’arbres, très photographié comme « forêt verticale »."
+   }
+  },
+  {
+   "id": "chengdu-qiyi-international-plaza",
+   "cityId": "chengdu",
+   "type": "shop",
+   "lat": 30.8225,
+   "lng": 104.159,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "七一国际广场",
+   "name": {
+    "en": "Qiyi International Plaza",
+    "es": "Plaza Internacional Qiyi",
+    "fr": "Place internationale Qiyi"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A shopping plaza beside the Qiyi forest towers, with a rooftop garden terrace and evening food stalls.",
+    "es": "Centro comercial junto a las torres-bosque de Qiyi, con una terraza ajardinada en la azotea y puestos de comida por la noche.",
+    "fr": "Centre commercial à côté des tours-forêts de Qiyi, avec une terrasse-jardin sur le toit et des stands de nourriture le soir."
+   }
+  },
+  {
+   "id": "chongqing-jiangbei-airport",
+   "cityId": "chongqing",
+   "type": "other",
+   "lat": 29.719,
+   "lng": 106.642,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "重庆江北国际机场",
+   "name": {
+    "en": "Chongqing Jiangbei International Airport",
+    "es": "Aeropuerto Internacional de Chongqing Jiangbei",
+    "fr": "Aéroport international de Chongqing Jiangbei"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "Chongqing’s main airport; Terminal 3 has hourly sleep pods for travellers between flights.",
+    "es": "El principal aeropuerto de Chongqing; la Terminal 3 tiene cápsulas para dormir por horas entre vuelos.",
+    "fr": "Le principal aéroport de Chongqing ; le terminal 3 propose des capsules de repos à l’heure entre deux vols."
+   }
+  },
+  {
+   "id": "beijing-daxing-airport",
+   "cityId": "beijing",
+   "type": "landmark",
+   "lat": 39.5098,
+   "lng": 116.4105,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "北京大兴国际机场",
+   "name": {
+    "en": "Beijing Daxing International Airport",
+    "es": "Aeropuerto Internacional de Pekín-Daxing",
+    "fr": "Aéroport international de Pékin-Daxing"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "Beijing’s newer airport, a huge star-shaped terminal designed by Zaha Hadid Architects, with garden courtyards and hourly rest cabins.",
+    "es": "El aeropuerto más nuevo de Pekín, una enorme terminal en forma de estrella diseñada por Zaha Hadid Architects, con patios ajardinados y cabinas de descanso por horas.",
+    "fr": "Le plus récent aéroport de Pékin, un immense terminal en étoile conçu par Zaha Hadid Architects, avec des cours-jardins et des cabines de repos à l’heure."
+   }
+  },
+  {
+   "id": "beijing-dongsi-hutongs",
+   "cityId": "beijing",
+   "type": "street",
+   "lat": 39.929,
+   "lng": 116.417,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "东四胡同",
+   "name": {
+    "en": "Dongsi Hutongs",
+    "es": "Hutongs de Dongsi",
+    "fr": "Hutongs de Dongsi"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A well-preserved grid of old alleys and courtyard homes around Dongsi in central Beijing.",
+    "es": "Una red bien conservada de antiguos callejones y casas con patio en torno a Dongsi, en el centro de Pekín.",
+    "fr": "Un réseau bien conservé de vieilles ruelles et de maisons à cour autour de Dongsi, au centre de Pékin."
+   }
+  },
+  {
+   "id": "beijing-cctv-headquarters",
+   "cityId": "beijing",
+   "type": "landmark",
+   "lat": 39.915,
+   "lng": 116.464,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "中央电视台总部大楼",
+   "name": {
+    "en": "CCTV Headquarters",
+    "es": "Sede de CCTV",
+    "fr": "Siège de CCTV"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "The loop-shaped tower of China Central Television in the CBD, one of Beijing’s best-known modern buildings.",
+    "es": "La torre en forma de bucle de la Televisión Central de China en el distrito financiero, uno de los edificios modernos más conocidos de Pekín.",
+    "fr": "La tour en boucle de la Télévision centrale de Chine dans le quartier d’affaires, l’un des bâtiments modernes les plus connus de Pékin."
+   }
+  },
+  {
+   "id": "beijing-jingzun-roast-duck",
+   "cityId": "beijing",
+   "type": "restaurant",
+   "lat": 39.938,
+   "lng": 116.448,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "京尊烤鸭店",
+   "name": {
+    "en": "Jingzun Peking Duck Restaurant",
+    "es": "Restaurante de pato laqueado Jingzun",
+    "fr": "Restaurant de canard laqué Jingzun"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A Peking duck restaurant near Sanlitun where the duck is carved and wrapped at the table.",
+    "es": "Restaurante de pato laqueado cerca de Sanlitun donde el pato se trincha y se enrolla en la mesa.",
+    "fr": "Restaurant de canard laqué près de Sanlitun où le canard est découpé et roulé à table."
+   }
+  },
+  {
+   "id": "beijing-798-art-zone",
+   "cityId": "beijing",
+   "type": "museum",
+   "lat": 39.984,
+   "lng": 116.495,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "798艺术区",
+   "name": {
+    "en": "798 Art Zone",
+    "es": "Distrito artístico 798",
+    "fr": "Quartier d’art 798"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "A former factory complex in Chaoyang turned into galleries, studios, cafés and design shops.",
+    "es": "Antiguo complejo de fábricas en Chaoyang convertido en galerías, talleres, cafés y tiendas de diseño.",
+    "fr": "Ancien complexe d’usines à Chaoyang transformé en galeries, ateliers, cafés et boutiques de design."
+   }
+  },
+  {
+   "id": "beijing-sanlitun",
+   "cityId": "beijing",
+   "type": "street",
+   "lat": 39.934,
+   "lng": 116.454,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "三里屯",
+   "name": {
+    "en": "Sanlitun",
+    "es": "Sanlitun",
+    "fr": "Sanlitun"
+   },
+   "aliases": [],
+   "visitTime": "2–3 h",
+   "summary": {
+    "en": "A lively shopping and nightlife district in Chaoyang with modern malls, bars and street food.",
+    "es": "Animado barrio de compras y vida nocturna en Chaoyang, con centros comerciales modernos, bares y comida callejera.",
+    "fr": "Quartier animé de shopping et de vie nocturne à Chaoyang, avec centres commerciaux modernes, bars et cuisine de rue."
+   }
+  },
+  {
+   "id": "beijing-heaven-supermarket",
+   "cityId": "beijing",
+   "type": "bar",
+   "lat": 39.936,
+   "lng": 116.453,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "天堂超市",
+   "name": {
+    "en": "Heaven Supermarket",
+    "es": "Heaven Supermarket",
+    "fr": "Heaven Supermarket"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A Sanlitun spot that is part convenience store, part bar, known for its crowds spilling out late at night.",
+    "es": "Local de Sanlitun mitad tienda, mitad bar, conocido por el gentío que se forma de madrugada.",
+    "fr": "Adresse de Sanlitun, mi-supérette mi-bar, connue pour la foule qui s’y presse tard le soir."
+   }
+  },
+  {
+   "id": "beijing-south-railway-station",
+   "cityId": "beijing",
+   "type": "landmark",
+   "lat": 39.865,
+   "lng": 116.379,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "北京南站",
+   "name": {
+    "en": "Beijing South Railway Station",
+    "es": "Estación de tren de Pekín Sur",
+    "fr": "Gare de Pékin-Sud"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "Beijing’s main station for high-speed trains to Shanghai, Tianjin and the east coast.",
+    "es": "La principal estación de Pekín para los trenes de alta velocidad a Shanghái, Tianjin y la costa este.",
+    "fr": "La principale gare de Pékin pour les trains à grande vitesse vers Shanghai, Tianjin et la côte est."
+   }
+  },
+  {
+   "id": "nanjing-jiming-temple",
+   "cityId": "nanjing",
+   "type": "temple",
+   "lat": 32.062,
+   "lng": 118.795,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "鸡鸣寺",
+   "name": {
+    "en": "Jiming Temple",
+    "es": "Templo Jiming",
+    "fr": "Temple Jiming"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A Buddhist temple with roots over 1,500 years old, on a hill beside the Ming city wall and Xuanwu Lake.",
+    "es": "Templo budista con más de 1500 años de historia, en una colina junto a la muralla Ming y el lago Xuanwu.",
+    "fr": "Temple bouddhiste aux origines vieilles de plus de 1 500 ans, sur une colline près de la muraille Ming et du lac Xuanwu."
+   }
+  },
+  {
+   "id": "nanjing-vbright-dental",
+   "cityId": "nanjing",
+   "type": "other",
+   "lat": 32.045,
+   "lng": 118.784,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "小啄口腔",
+   "name": {
+    "en": "VBright Dental Clinic",
+    "es": "Clínica dental VBright",
+    "fr": "Clinique dentaire VBright"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A private dental clinic near Xinjiekou in central Nanjing that treats international patients.",
+    "es": "Clínica dental privada cerca de Xinjiekou, en el centro de Nankín, que atiende a pacientes extranjeros.",
+    "fr": "Clinique dentaire privée près de Xinjiekou, au centre de Nankin, qui reçoit des patients étrangers."
+   }
+  },
+  {
+   "id": "nanjing-laomendong",
+   "cityId": "nanjing",
+   "type": "street",
+   "lat": 32.013,
+   "lng": 118.79,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "老门东",
+   "name": {
+    "en": "Laomendong Historic District",
+    "es": "Barrio histórico de Laomendong",
+    "fr": "Quartier historique de Laomendong"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A restored old quarter by the city wall with lantern-lit lanes, snack shops and craft stores.",
+    "es": "Barrio antiguo restaurado junto a la muralla, con callejuelas iluminadas por farolillos, tiendas de aperitivos y de artesanía.",
+    "fr": "Vieux quartier restauré près de la muraille, avec ruelles éclairées de lanternes, échoppes de snacks et boutiques d’artisanat."
+   }
+  },
+  {
+   "id": "nanjing-dapaidang",
+   "cityId": "nanjing",
+   "type": "restaurant",
+   "lat": 32.041,
+   "lng": 118.784,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "南京大牌档",
+   "name": {
+    "en": "Nanjing Impressions (Nanjing Da Pai Dang)",
+    "es": "Nanjing Impressions (Nanjing Da Pai Dang)",
+    "fr": "Nanjing Impressions (Nanjing Da Pai Dang)"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A popular Nanjing restaurant chain serving local dishes such as salted duck in an old-town style dining hall.",
+    "es": "Popular cadena de restaurantes de Nankín que sirve platos locales como el pato salado en salones de estilo antiguo.",
+    "fr": "Chaîne de restaurants populaire de Nankin qui sert des plats locaux comme le canard salé dans des salles au style d’antan."
+   }
+  },
+  {
+   "id": "nanjing-niushoushan",
+   "cityId": "nanjing",
+   "type": "landmark",
+   "lat": 31.915,
+   "lng": 118.742,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "牛首山文化旅游区",
+   "name": {
+    "en": "Niushoushan Cultural Park and Usnisa Palace",
+    "es": "Parque cultural Niushoushan y Palacio Usnisa",
+    "fr": "Parc culturel de Niushoushan et palais Usnisa"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A Buddhist cultural park on a mountain south of Nanjing, centred on the domed, partly underground Usnisa Palace.",
+    "es": "Parque cultural budista en una montaña al sur de Nankín, cuyo centro es el Palacio Usnisa, con cúpula y en parte subterráneo.",
+    "fr": "Parc culturel bouddhiste sur une montagne au sud de Nankin, autour du palais Usnisa, à coupole et en partie souterrain."
+   }
+  },
+  {
+   "id": "nanjing-deji-plaza",
+   "cityId": "nanjing",
+   "type": "shop",
+   "lat": 32.044,
+   "lng": 118.785,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "德基广场",
+   "name": {
+    "en": "Deji Plaza",
+    "es": "Deji Plaza",
+    "fr": "Deji Plaza"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A luxury shopping mall at Xinjiekou, Nanjing’s main commercial centre.",
+    "es": "Centro comercial de lujo en Xinjiekou, el principal centro comercial de Nankín.",
+    "fr": "Centre commercial de luxe à Xinjiekou, le principal quartier commerçant de Nankin."
+   }
+  },
+  {
+   "id": "nanjing-presidential-palace",
+   "cityId": "nanjing",
+   "type": "museum",
+   "lat": 32.045,
+   "lng": 118.797,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "总统府",
+   "name": {
+    "en": "Presidential Palace",
+    "es": "Palacio Presidencial",
+    "fr": "Palais présidentiel"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A historic government compound with offices and classical gardens, now a museum of modern Chinese history.",
+    "es": "Antiguo complejo gubernamental con oficinas y jardines clásicos, hoy museo de historia moderna de China.",
+    "fr": "Ancien complexe gouvernemental avec bureaux et jardins classiques, aujourd’hui musée de l’histoire moderne de la Chine."
+   }
+  },
+  {
+   "id": "nanjing-fuzimiao",
+   "cityId": "nanjing",
+   "type": "landmark",
+   "lat": 32.021,
+   "lng": 118.788,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "夫子庙",
+   "name": {
+    "en": "Fuzimiao (Confucius Temple)",
+    "es": "Fuzimiao (Templo de Confucio)",
+    "fr": "Fuzimiao (temple de Confucius)"
+   },
+   "aliases": [],
+   "visitTime": "2 h",
+   "summary": {
+    "en": "A Confucius temple on the Qinhuai River surrounded by a busy pedestrian area of shops, snacks and old examination halls.",
+    "es": "Templo de Confucio junto al río Qinhuai, rodeado de una animada zona peatonal de tiendas, aperitivos y antiguos salones de exámenes.",
+    "fr": "Temple de Confucius au bord de la rivière Qinhuai, entouré d’une zone piétonne animée de boutiques, de snacks et d’anciennes salles d’examens."
+   }
+  },
+  {
+   "id": "nanjing-chaotiangong-antique-market",
+   "cityId": "nanjing",
+   "type": "market",
+   "lat": 32.035,
+   "lng": 118.77,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "朝天宫古玩市场",
+   "name": {
+    "en": "Chaotiangong Antique Market",
+    "es": "Mercado de antigüedades de Chaotiangong",
+    "fr": "Marché d’antiquités de Chaotiangong"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "An antiques and flea market around the Chaotiangong temple complex, with stalls selling jade, coins and curios.",
+    "es": "Mercado de antigüedades y pulgas en torno al complejo de Chaotiangong, con puestos de jade, monedas y curiosidades.",
+    "fr": "Marché d’antiquités et aux puces autour du complexe de Chaotiangong, avec des étals de jade, de pièces et de curiosités."
+   }
+  },
+  {
+   "id": "shanghai-suzhou-creek-walk",
+   "cityId": "shanghai",
+   "type": "park",
+   "lat": 31.249,
+   "lng": 121.45,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "苏州河步道",
+   "name": {
+    "en": "Suzhou Creek Riverside Walk",
+    "es": "Paseo junto al arroyo Suzhou",
+    "fr": "Promenade de la rivière Suzhou"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A riverside promenade along Suzhou Creek with views of 1000 Trees and old warehouses.",
+    "es": "Paseo a orillas del arroyo Suzhou con vistas a 1000 Trees y a antiguos almacenes.",
+    "fr": "Promenade le long de la rivière Suzhou avec vue sur 1000 Trees et d’anciens entrepôts."
+   }
+  },
+  {
+   "id": "shanghai-m50",
+   "cityId": "shanghai",
+   "type": "museum",
+   "lat": 31.25,
+   "lng": 121.448,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "M50创意园",
+   "name": {
+    "en": "M50 Creative Park",
+    "es": "Parque creativo M50",
+    "fr": "Parc créatif M50"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A cluster of old textile warehouses on Moganshan Road turned into art galleries and studios.",
+    "es": "Conjunto de antiguos almacenes textiles en la calle Moganshan convertidos en galerías de arte y talleres.",
+    "fr": "Ensemble d’anciens entrepôts textiles de la rue Moganshan transformés en galeries d’art et ateliers."
+   }
+  },
+  {
+   "id": "macau-hong-kung-temple",
+   "cityId": "macau",
+   "type": "temple",
+   "lat": 22.196,
+   "lng": 113.538,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "康真君廟",
+   "name": {
+    "en": "Hong Kung Temple",
+    "es": "Templo Hong Kung",
+    "fr": "Temple Hong Kung"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A small traditional Chinese temple in an old neighbourhood near the Inner Harbour.",
+    "es": "Pequeño templo chino tradicional en un barrio antiguo cerca del Puerto Interior.",
+    "fr": "Petit temple chinois traditionnel dans un vieux quartier près du port intérieur."
+   }
+  },
+  {
+   "id": "macau-nam-ping-cafe",
+   "cityId": "macau",
+   "type": "cafe",
+   "lat": 22.1955,
+   "lng": 113.5375,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "南屏雅敘",
+   "name": {
+    "en": "Nam Ping Cafe",
+    "es": "Café Nam Ping",
+    "fr": "Café Nam Ping"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A vintage cha chaan teng café serving milk tea, iced coffee and simple sandwiches.",
+    "es": "Café cha chaan teng de época que sirve té con leche, café helado y bocadillos sencillos.",
+    "fr": "Café cha chaan teng à l’ancienne qui sert thé au lait, café glacé et sandwichs simples."
+   }
+  },
+  {
+   "id": "macau-st-anthonys-church",
+   "cityId": "macau",
+   "type": "landmark",
+   "lat": 22.1985,
+   "lng": 113.54,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "花王堂",
+   "name": {
+    "en": "St. Anthony’s Church",
+    "es": "Iglesia de San Antonio",
+    "fr": "Église Saint-Antoine"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "One of Macau’s oldest churches, part of the Historic Centre of Macao World Heritage site.",
+    "es": "Una de las iglesias más antiguas de Macao, parte del Centro Histórico de Macao, Patrimonio Mundial.",
+    "fr": "L’une des plus anciennes églises de Macao, dans le centre historique de Macao inscrit au patrimoine mondial."
+   }
+  },
+  {
+   "id": "macau-old-protestant-cemetery",
+   "cityId": "macau",
+   "type": "landmark",
+   "lat": 22.198,
+   "lng": 113.5405,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "基督教墳場",
+   "name": {
+    "en": "Old Protestant Cemetery",
+    "es": "Antiguo Cementerio Protestante",
+    "fr": "Ancien cimetière protestant"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A quiet 19th-century walled cemetery with the graves of foreign merchants, missionaries and sailors.",
+    "es": "Tranquilo cementerio amurallado del siglo XIX con tumbas de comerciantes, misioneros y marinos extranjeros.",
+    "fr": "Paisible cimetière clos du XIXe siècle où reposent des marchands, missionnaires et marins étrangers."
+   }
+  },
+  {
+   "id": "macau-camoes-garden",
+   "cityId": "macau",
+   "type": "park",
+   "lat": 22.199,
+   "lng": 113.539,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "白鴿巢公園",
+   "name": {
+    "en": "Camões Garden",
+    "es": "Jardín de Camões",
+    "fr": "Jardin de Camões"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A shady hillside park with rock formations, a grotto and a bust of the Portuguese poet Luís de Camões.",
+    "es": "Parque sombreado en una ladera con formaciones rocosas, una gruta y un busto del poeta portugués Luís de Camões.",
+    "fr": "Parc ombragé à flanc de colline avec rochers, grotte et buste du poète portugais Luís de Camões."
+   }
+  },
+  {
+   "id": "macau-red-market",
+   "cityId": "macau",
+   "type": "market",
+   "lat": 22.206,
+   "lng": 113.549,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "紅街市",
+   "name": {
+    "en": "Red Market",
+    "es": "Mercado Rojo",
+    "fr": "Marché rouge"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A red-brick Art Deco municipal market from the 1930s selling fresh produce, meat and seafood.",
+    "es": "Mercado municipal art déco de ladrillo rojo de los años treinta que vende productos frescos, carne y marisco.",
+    "fr": "Marché municipal Art déco en brique rouge des années 1930 qui vend produits frais, viande et fruits de mer."
+   }
+  },
+  {
+   "id": "chenzhou-gaoyi-ridge",
+   "cityId": "chenzhou",
+   "type": "nature",
+   "lat": 25.938,
+   "lng": 113.205,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "高椅岭",
+   "name": {
+    "en": "Gaoyi Ridge",
+    "es": "Cresta de Gaoyi",
+    "fr": "Crête de Gaoyi"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A scenic area of red sandstone ridges and lakes in Chenzhou, with a glass ladder bridge and cliff swing on its official trails.",
+    "es": "Paraje de crestas de arenisca roja y lagos en Chenzhou, con un puente-escalera de cristal y un columpio sobre el acantilado en sus senderos oficiales.",
+    "fr": "Site de crêtes de grès rouge et de lacs à Chenzhou, avec une passerelle-échelle en verre et une balançoire au-dessus du vide sur ses sentiers officiels."
+   }
+  },
+  {
+   "id": "guangzhou-kinbo-market",
+   "cityId": "guangzhou",
+   "type": "market",
+   "lat": 23.15,
+   "lng": 113.258,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "金宝(外贸)服装城",
+   "name": {
+    "en": "Kinbo Fashion Market",
+    "es": "Mercado de moda Kinbo",
+    "fr": "Marché de la mode Kinbo"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A multi-storey wholesale clothing and shoe market on Zhanxi Road near Guangzhou Railway Station.",
+    "es": "Mercado mayorista de ropa y calzado de varias plantas en la calle Zhanxi, cerca de la estación de tren de Cantón.",
+    "fr": "Marché de gros de vêtements et de chaussures sur plusieurs étages, rue Zhanxi, près de la gare de Canton."
+   }
+  },
+  {
+   "id": "chongqing-art-museum",
+   "cityId": "chongqing",
+   "type": "museum",
+   "lat": 29.559,
+   "lng": 106.577,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "重庆美术馆",
+   "name": {
+    "en": "Chongqing Art Museum",
+    "es": "Museo de Arte de Chongqing",
+    "fr": "Musée d’art de Chongqing"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "An art museum near Jiefangbei in a striking red building inspired by traditional wooden bracket design.",
+    "es": "Museo de arte cerca de Jiefangbei en un llamativo edificio rojo inspirado en las ménsulas tradicionales de madera.",
+    "fr": "Musée d’art près de Jiefangbei, dans un bâtiment rouge frappant inspiré des consoles traditionnelles en bois."
+   }
+  },
+  {
+   "id": "chongqing-nanbin-road",
+   "cityId": "chongqing",
+   "type": "street",
+   "lat": 29.548,
+   "lng": 106.585,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "南滨路",
+   "name": {
+    "en": "Nanbin Road",
+    "es": "Calle Nanbin",
+    "fr": "Route Nanbin"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A riverside road on the south bank of the Yangtze with restaurants, bars and night views of the Yuzhong skyline.",
+    "es": "Avenida a orillas del Yangtsé, en la margen sur, con restaurantes, bares y vistas nocturnas de los rascacielos de Yuzhong.",
+    "fr": "Route au bord du Yangtsé, sur la rive sud, avec restaurants, bars et vue nocturne sur les gratte-ciel de Yuzhong."
+   }
+  },
+  {
+   "id": "chongqing-testbed-2",
+   "cityId": "chongqing",
+   "type": "landmark",
+   "lat": 29.564,
+   "lng": 106.573,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "贰厂文创公园",
+   "name": {
+    "en": "Testbed 2 (Erchang Creative Park)",
+    "es": "Testbed 2 (Parque creativo Erchang)",
+    "fr": "Testbed 2 (parc créatif Erchang)"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "An old printing factory turned creative park with cafés, exhibitions and rooftop views near Liziba.",
+    "es": "Antigua imprenta convertida en parque creativo con cafés, exposiciones y vistas desde la azotea, cerca de Liziba.",
+    "fr": "Ancienne imprimerie devenue parc créatif avec cafés, expositions et vue depuis le toit, près de Liziba."
+   }
+  },
+  {
+   "id": "chongqing-east-railway-station",
+   "cityId": "chongqing",
+   "type": "landmark",
+   "lat": 29.525,
+   "lng": 106.668,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "重庆东站",
+   "name": {
+    "en": "Chongqing East Railway Station",
+    "es": "Estación de tren de Chongqing Este",
+    "fr": "Gare de Chongqing-Est"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A huge new high-speed rail hub in Nan’an District, with a vast waiting hall and an outdoor terrace.",
+    "es": "Enorme nuevo nudo ferroviario de alta velocidad en el distrito de Nan’an, con una vasta sala de espera y una terraza exterior.",
+    "fr": "Immense nouveau pôle ferroviaire à grande vitesse du district de Nan’an, avec un vaste hall d’attente et une terrasse extérieure."
+   }
+  }
+ ],
+ "videos": [
+  {
+   "id": "homeless-pelican-shanghai-first-day",
+   "youtubeVideoId": "SpU63CE0JAc",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "First 24 Hours in CHINA – Complete Culture Shock!",
+   "durationSec": 1992,
+   "publishedAt": "2025-04-27T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-hangzhou-tianducheng-paris",
+   "youtubeVideoId": "IipAauxfikw",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside China's Failed $1 Billion Copy of Paris (crazy city) 🇨🇳",
+   "durationSec": 1032,
+   "publishedAt": "2025-05-04T00:00:00Z",
+   "cityIds": [
+    "hangzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "youtubeVideoId": "n7IoRhx_AtY",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "This is Wuhan Now – You Won’t Believe it (China Future City)",
+   "durationSec": 1592,
+   "publishedAt": "2025-05-11T00:00:00Z",
+   "cityIds": [
+    "wuhan"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-wuhan-ws-dream-plaza-mall",
+   "youtubeVideoId": "KYSsezR_-zc",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside the LARGEST Shopping Mall on Earth – It’s Totally Insane!",
+   "durationSec": 1201,
+   "publishedAt": "2025-05-18T00:00:00Z",
+   "cityIds": [
+    "wuhan"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-zhangjiajie-grand-canyon-day",
+   "youtubeVideoId": "RZoGLMu_Iv4",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "China’s Terrifying Glass Bridge – The World’s Scariest Walk",
+   "durationSec": 1370,
+   "publishedAt": "2025-05-25T00:00:00Z",
+   "cityIds": [
+    "zhangjiajie"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chongqing-city-walk",
+   "youtubeVideoId": "jZlgvcOMmk0",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside China’s BIGGEST and CRAZIEST City: Chongqing 🇨🇳",
+   "durationSec": 2425,
+   "publishedAt": "2025-06-08T00:00:00Z",
+   "cityIds": [
+    "chongqing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chongqing-guanyinqiao-backstreets",
+   "youtubeVideoId": "JYMaTcpvTEQ",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "The Real China Nobody Shows You (Chongqing’s Slum)",
+   "durationSec": 1304,
+   "publishedAt": "2025-06-15T00:00:00Z",
+   "cityIds": [
+    "chongqing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chongqing-jiujie-nightlife",
+   "youtubeVideoId": "iEeZov-Cr6Q",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "INSANE Nightlife in China’s Most Populated City 🇨🇳 – Partying in Chongqing!",
+   "durationSec": 1161,
+   "publishedAt": "2025-06-22T00:00:00Z",
+   "cityIds": [
+    "chongqing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-guiyang-huaguoyuan-towers",
+   "youtubeVideoId": "CknS2A-S3D4",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside China’s Largest Concrete Jungle Apartment, Where 500,000 People Live",
+   "durationSec": 1390,
+   "publishedAt": "2025-06-29T00:00:00Z",
+   "cityIds": [
+    "guiyang"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-shenzhen-futian-day",
+   "youtubeVideoId": "i08fxgiqOTk",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "I Visited the World's MOST Advanced City | Shenzhen 🇨🇳",
+   "durationSec": 1857,
+   "publishedAt": "2025-07-13T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-hong-kong-first-day",
+   "youtubeVideoId": "1JcPBv4_hAw",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "First 24 Hours in HONG KONG – Complete Culture Shock! 🇭🇰",
+   "durationSec": 3090,
+   "publishedAt": "2025-12-14T00:00:00Z",
+   "cityIds": [
+    "hong-kong"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-hong-kong-mong-kok-ladies-market",
+   "youtubeVideoId": "XGO6ei8I3gE",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside Hong Kong’s LARGEST FAKE MARKET 🇭🇰 | Designer Goods",
+   "durationSec": 1510,
+   "publishedAt": "2025-12-21T00:00:00Z",
+   "cityIds": [
+    "hong-kong"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-hong-kong-sham-shui-po-housing",
+   "youtubeVideoId": "j9eqET8ymxY",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Is the Hong Kong Situation ACTUALLY Getting Worse? 🇭🇰",
+   "durationSec": 1496,
+   "publishedAt": "2025-12-28T00:00:00Z",
+   "cityIds": [
+    "hong-kong"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-shenzhen-48-hours-tech",
+   "youtubeVideoId": "k-NNaDPdj40",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "I Spent 48 Hours in the WORLD’S Most Advanced City 🇨🇳… This Is Insane",
+   "durationSec": 2653,
+   "publishedAt": "2026-01-11T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-guangzhou-shipai-village-walk",
+   "youtubeVideoId": "9ISiEt470Cs",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside The Place China Keeps Hidden 🇨🇳 Guangzhou’s MEGA SLUM",
+   "durationSec": 2212,
+   "publishedAt": "2026-01-25T00:00:00Z",
+   "cityIds": [
+    "guangzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-foshan-shunde-sanzhou-market",
+   "youtubeVideoId": "cpLlIJW1Kc4",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside China’s Most Extreme Market 🇨🇳 Crocodiles, Cobras & Foods You’ve Never Seen",
+   "durationSec": 1657,
+   "publishedAt": "2026-02-01T00:00:00Z",
+   "cityIds": [
+    "foshan"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-kunming-yuantong-dwarves-empire",
+   "youtubeVideoId": "nzS9bTXG4yI",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside China’s Little People Kingdom 🇨🇳 (Insane)",
+   "durationSec": 1311,
+   "publishedAt": "2026-02-15T00:00:00Z",
+   "cityIds": [
+    "kunming"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-lijiang-old-town-mcdonalds",
+   "youtubeVideoId": "VsZ9H6nQPqs",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "McDonald’s in China Is WAY Different 🇨🇳 | USA vs CHINA",
+   "durationSec": 1921,
+   "publishedAt": "2026-02-22T00:00:00Z",
+   "cityIds": [
+    "lijiang"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chengdu-city-and-suburbs",
+   "youtubeVideoId": "Ps2WPW4SqYw",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Everything You Think About China is Wrong 🇨🇳 Chengdu",
+   "durationSec": 2836,
+   "publishedAt": "2026-03-01T00:00:00Z",
+   "cityIds": [
+    "chengdu"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chengdu-24-hour-spa",
+   "youtubeVideoId": "VPw__lQ7qTs",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "I Spent 24 Hours Inside China’s Most Viral Luxury Spa 🇨🇳",
+   "durationSec": 1466,
+   "publishedAt": "2026-03-08T00:00:00Z",
+   "cityIds": [
+    "chengdu"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-guiyang-huaguoyuan-estate",
+   "youtubeVideoId": "96oEURh1ndI",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Visit China’s Largest Concrete Forest Apartment, Where 500,000 People Live 🇨🇳",
+   "durationSec": 1953,
+   "publishedAt": "2026-03-22T00:00:00Z",
+   "cityIds": [
+    "guiyang"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chengdu-global-center-inside",
+   "youtubeVideoId": "JbYGwUUBDwk",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside the World's Biggest Building 🇨🇳 It has a City Indoors!",
+   "durationSec": 1846,
+   "publishedAt": "2026-03-29T00:00:00Z",
+   "cityIds": [
+    "chengdu"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chengdu-qiyi-forest-garden",
+   "youtubeVideoId": "MFICvZMBoIs",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside China’s Largest Forest Apartment: It Looks Like Avatar! 🇨🇳",
+   "durationSec": 1322,
+   "publishedAt": "2026-04-26T00:00:00Z",
+   "cityIds": [
+    "chengdu"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-airport-sleep-pods-chongqing-beijing",
+   "youtubeVideoId": "MW3P3HI0oa0",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "I Spent 48 Hours in Sleep Pods at an Airport in China 🇨🇳",
+   "durationSec": 2012,
+   "publishedAt": "2026-05-10T00:00:00Z",
+   "cityIds": [
+    "chongqing",
+    "beijing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "youtubeVideoId": "BHsdSe4VPaw",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "China is NOT What I Expected 🇨🇳 48 Hours in Beijing",
+   "durationSec": 2437,
+   "publishedAt": "2026-05-24T00:00:00Z",
+   "cityIds": [
+    "beijing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-beijing-shanghai-bullet-train",
+   "youtubeVideoId": "gVhOYUhpWlU",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Riding the WORLD’S FASTEST Bullet Train in China 🇨🇳 Beijing to Shanghai",
+   "durationSec": 1345,
+   "publishedAt": "2026-05-31T00:00:00Z",
+   "cityIds": [
+    "beijing",
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-nanjing-dental-trip",
+   "youtubeVideoId": "s2BK-8H3iMM",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "I Flew All the Way to China for a Dentist 🇨🇳🦷 The Results Shocked Me!",
+   "durationSec": 1661,
+   "publishedAt": "2026-06-07T00:00:00Z",
+   "cityIds": [
+    "nanjing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-shanghai-ap-plaza-shopping",
+   "youtubeVideoId": "OG60dBAMy74",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside China's LARGEST FAKE MARKET 🇨🇳 Full Haul",
+   "durationSec": 1968,
+   "publishedAt": "2026-06-14T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-shanghai-1000-trees-m50",
+   "youtubeVideoId": "hwKuERnmKFM",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Experience China's Sky Garden 1000 Trees, Shanghai's Architectural Marvel 🇨🇳",
+   "durationSec": 1367,
+   "publishedAt": "2026-06-21T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-macau-old-town-and-cotai",
+   "youtubeVideoId": "hoZHYHk6YLI",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside Asia's Strangest City 🇲🇴 The World's Secret Gambling Capital",
+   "durationSec": 1741,
+   "publishedAt": "2026-06-28T00:00:00Z",
+   "cityIds": [
+    "macau"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chenzhou-gaoyi-ridge",
+   "youtubeVideoId": "GXpV5h3j8dE",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside China's Most Dangerous Cliff Walk 🇨🇳",
+   "durationSec": 1415,
+   "publishedAt": "2026-07-19T00:00:00Z",
+   "cityIds": [
+    "chenzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-guangzhou-kinbo-sneaker-market",
+   "youtubeVideoId": "-tXkZlIl5-E",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "Inside the WORLD'S LARGEST Fake Sneaker Market (China) 🇨🇳",
+   "durationSec": 1533,
+   "publishedAt": "2026-07-26T00:00:00Z",
+   "cityIds": [
+    "guangzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chongqing-48-hours-city",
+   "youtubeVideoId": "fC-yPa8gr-c",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "I Spent 48 Hours in the WORLD'S Most Unreal City 🇨🇳... This Is Insane",
+   "durationSec": 2132,
+   "publishedAt": "2026-08-02T00:00:00Z",
+   "cityIds": [
+    "chongqing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-chongqing-east-station",
+   "youtubeVideoId": "4mZatCMFmkg",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "I Went Inside the WORLD'S BIGGEST Train Station 🇨🇳 Now Open",
+   "durationSec": 1591,
+   "publishedAt": "2026-08-09T00:00:00Z",
+   "cityIds": [
+    "chongqing"
+   ],
+   "tripId": null,
+   "status": "published"
+  }
+ ],
+ "video_stops": [
+  {
+   "videoId": "homeless-pelican-shanghai-first-day",
+   "poiId": "shanghai-huaihai-road",
+   "seq": 1,
+   "startSec": 1113,
+   "note": {
+    "en": "Asks delivery riders on the busy avenue about their jackets"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-first-day",
+   "poiId": "shanghai-wukang-building",
+   "seq": 2,
+   "startSec": 1325,
+   "note": {
+    "en": "Reaches the historic building among crowds of photographers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-first-day",
+   "poiId": "shanghai-yuyuan-old-street",
+   "seq": 3,
+   "startSec": 1521,
+   "note": {
+    "en": "Explores the bazaar around Yu Garden and tries free fruit tea samples"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-first-day",
+   "poiId": "shanghai-st-josephs-church",
+   "seq": 4,
+   "startSec": 1691,
+   "note": {
+    "en": "Skates past the old Catholic church on Sichuan South Road"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-first-day",
+   "poiId": "shanghai-the-bund",
+   "seq": 5,
+   "startSec": 1752,
+   "note": {
+    "en": "Takes in golden-hour views of the Pudong skyline and poses for photos"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-first-day",
+   "poiId": "shanghai-xintiandi",
+   "seq": 6,
+   "startSec": 1842,
+   "note": {
+    "en": "Walks through the dining and nightlife lanes of Xintiandi"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-first-day",
+   "poiId": "shanghai-found-158",
+   "seq": 7,
+   "startSec": 1897,
+   "note": {
+    "en": "Looks around the sunken nightlife courtyard before taking a ride back"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hangzhou-tianducheng-paris",
+   "poiId": "hangzhou-tianducheng",
+   "seq": 1,
+   "startSec": 443,
+   "note": {
+    "en": "Skates through the square lined with Paris-style buildings and a fountain"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hangzhou-tianducheng-paris",
+   "poiId": "hangzhou-tianducheng",
+   "seq": 2,
+   "startSec": 804,
+   "note": {
+    "en": "Gets a look at the replica Eiffel Tower and its reflecting pool"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hangzhou-tianducheng-paris",
+   "poiId": "hangzhou-tianducheng",
+   "seq": 3,
+   "startSec": 1004,
+   "note": {
+    "en": "Wraps up at the plaza fountain as dusk falls"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "poiId": "wuhan-jiufeng-forest-park",
+   "seq": 1,
+   "startSec": 188,
+   "note": {
+    "en": "Walks through the forest park with help from a local woman"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "poiId": "wuhan-optics-valley-sky-rail",
+   "seq": 2,
+   "startSec": 258,
+   "note": {
+    "en": "Buys a ticket at Jiufengshan Station and boards the suspended train"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "poiId": "wuhan-optics-valley-sky-rail",
+   "seq": 3,
+   "startSec": 378,
+   "note": {
+    "en": "Rides the glass-floored monorail to the end of the line"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "poiId": "wuhan-apollo-go-robotaxi",
+   "seq": 4,
+   "startSec": 572,
+   "note": {
+    "en": "Rides a driverless robotaxi through city traffic"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "poiId": "wuhan-yellow-crane-tower",
+   "seq": 5,
+   "startSec": 869,
+   "note": {
+    "en": "Joins the crowds at the viewpoint facing the tower"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "poiId": "wuhan-hubu-alley",
+   "seq": 6,
+   "startSec": 926,
+   "note": {
+    "en": "Walks into the snack alley and buys crinkle-cut fries"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "poiId": "wuhan-hubu-alley",
+   "seq": 7,
+   "startSec": 1121,
+   "note": {
+    "en": "Eats a bowl of hot dry noodles"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-sky-rail-robotaxi",
+   "poiId": "wuhan-jianghan-road",
+   "seq": 8,
+   "startSec": 1258,
+   "note": {
+    "en": "Walks the pedestrian street and watches the giant 3D screen"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-ws-dream-plaza-mall",
+   "poiId": "wuhan-wushang-dream-plaza",
+   "seq": 1,
+   "startSec": 32,
+   "note": {
+    "en": "Introduces the huge mall from the street outside"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-ws-dream-plaza-mall",
+   "poiId": "wuhan-wushang-dream-plaza",
+   "seq": 2,
+   "startSec": 251,
+   "note": {
+    "en": "Explores the basement food street styled as old Wuhan"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-ws-dream-plaza-mall",
+   "poiId": "wuhan-wushang-dream-plaza",
+   "seq": 3,
+   "startSec": 504,
+   "note": {
+    "en": "Checks out the entrance of the indoor ski park"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-ws-dream-plaza-mall",
+   "poiId": "wuhan-wushang-dream-plaza",
+   "seq": 4,
+   "startSec": 582,
+   "note": {
+    "en": "Watches children ride ponies at the rooftop riding centre"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-ws-dream-plaza-mall",
+   "poiId": "wuhan-wushang-dream-plaza",
+   "seq": 5,
+   "startSec": 619,
+   "note": {
+    "en": "Tours the open-air rooftop garden of flowers and crops"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-ws-dream-plaza-mall",
+   "poiId": "wuhan-wushang-dream-plaza",
+   "seq": 6,
+   "startSec": 761,
+   "note": {
+    "en": "Reaches the entrance of the indoor Dream Park theme park"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuhan-ws-dream-plaza-mall",
+   "poiId": "wuhan-wushang-dream-plaza",
+   "seq": 7,
+   "startSec": 973,
+   "note": {
+    "en": "Feeds budgies at an interactive bird café"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-zhangjiajie-grand-canyon-day",
+   "poiId": "zhangjiajie-grand-canyon-glass-bridge",
+   "seq": 1,
+   "startSec": 440,
+   "note": {
+    "en": "Puts on shoe covers and walks across the glass-bottom bridge"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-zhangjiajie-grand-canyon-day",
+   "poiId": "zhangjiajie-grand-canyon",
+   "seq": 2,
+   "startSec": 755,
+   "note": {
+    "en": "Rides the glass sightseeing lift down the cliff face"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-zhangjiajie-grand-canyon-day",
+   "poiId": "zhangjiajie-grand-canyon",
+   "seq": 3,
+   "startSec": 792,
+   "note": {
+    "en": "Rides a zip line across the canyon"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-zhangjiajie-grand-canyon-day",
+   "poiId": "zhangjiajie-grand-canyon",
+   "seq": 4,
+   "startSec": 867,
+   "note": {
+    "en": "Slides down the long chute into the canyon"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-zhangjiajie-grand-canyon-day",
+   "poiId": "zhangjiajie-grand-canyon",
+   "seq": 5,
+   "startSec": 971,
+   "note": {
+    "en": "Takes a boat along the green river"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-zhangjiajie-grand-canyon-day",
+   "poiId": "zhangjiajie-grand-canyon",
+   "seq": 6,
+   "startSec": 1166,
+   "note": {
+    "en": "Explores the colourfully lit Bandit Cave"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-guotai-arts-center",
+   "seq": 1,
+   "startSec": 190,
+   "note": {
+    "en": "Admires the red, chopstick-like building of the art museum"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-kuixinglou-square",
+   "seq": 2,
+   "startSec": 276,
+   "note": {
+    "en": "Takes a lift from street level up to a square on the 22nd floor"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "liziba",
+   "seq": 3,
+   "startSec": 393,
+   "note": {
+    "en": "Explores the monorail station built into a residential block"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "liziba",
+   "seq": 4,
+   "startSec": 577,
+   "note": {
+    "en": "Joins the crowds at the viewing deck as trains pass through the building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-hongyancun-station",
+   "seq": 5,
+   "startSec": 693,
+   "note": {
+    "en": "Rides the long escalators down into the very deep metro station"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-houshan-chatan",
+   "seq": 6,
+   "startSec": 1071,
+   "note": {
+    "en": "Has snacks at the hillside tea terrace as the sun sets"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-longmenhao-old-street",
+   "seq": 7,
+   "startSec": 1179,
+   "note": {
+    "en": "Walks the lit stone stairways of the restored old street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-qiansimen-bridge",
+   "seq": 8,
+   "startSec": 1224,
+   "note": {
+    "en": "Climbs down to the rocky shore under the glowing bridge to touch the river"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-jiefangbei",
+   "seq": 9,
+   "startSec": 1346,
+   "note": {
+    "en": "Strolls around the busy Liberation Monument square"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-deyi-world",
+   "seq": 10,
+   "startSec": 1435,
+   "note": {
+    "en": "Checks out the neon lights and street live-streamers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-bayi-food-street",
+   "seq": 11,
+   "startSec": 1634,
+   "note": {
+    "en": "Returns to the arched entrance of the famous snack street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-yangtze-cableway",
+   "seq": 12,
+   "startSec": 1681,
+   "note": {
+    "en": "Queues for the cable car and rides it across the Yangtze"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-capybara-house",
+   "seq": 13,
+   "startSec": 1757,
+   "note": {
+    "en": "Orders a coffee and feeds grass to the capybaras"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-hongjiuge-hotpot",
+   "seq": 14,
+   "startSec": 1945,
+   "note": {
+    "en": "Walks into the huge hotpot restaurant inside a former bomb shelter"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "chongqing-kaixuan-road-elevator",
+   "seq": 15,
+   "startSec": 2029,
+   "note": {
+    "en": "Takes the one-yuan public lift between the lower and upper streets"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-city-walk",
+   "poiId": "hongyadong",
+   "seq": 16,
+   "startSec": 2190,
+   "note": {
+    "en": "Squeezes through the packed walkways of the lit stilt-house complex"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-guanyinqiao-backstreets",
+   "poiId": "chongqing-guanyinqiao",
+   "seq": 1,
+   "startSec": 36,
+   "note": {
+    "en": "Meets a friend on the pedestrian street before heading into the old lanes behind it"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-jiujie-nightlife",
+   "poiId": "chongqing-jiujie",
+   "seq": 1,
+   "startSec": 34,
+   "note": {
+    "en": "Starts the night with a friend on the busy bar street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-jiujie-nightlife",
+   "poiId": "chongqing-jiujie",
+   "seq": 2,
+   "startSec": 145,
+   "note": {
+    "en": "Orders drinks, dances and plays dice at a packed bar"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-jiujie-nightlife",
+   "poiId": "chongqing-jiujie",
+   "seq": 3,
+   "startSec": 429,
+   "note": {
+    "en": "Looks inside a candy-themed nightclub"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-jiujie-nightlife",
+   "poiId": "chongqing-jiujie",
+   "seq": 4,
+   "startSec": 934,
+   "note": {
+    "en": "Watches guests play drinking games at a pub with a local guide"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guiyang-huaguoyuan-towers",
+   "poiId": "guiyang-huaguoyuan",
+   "seq": 1,
+   "startSec": 1051,
+   "note": {
+    "en": "Crosses the huge central square below the twin towers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guiyang-huaguoyuan-towers",
+   "poiId": "guiyang-huaguoyuan-wetland-park",
+   "seq": 2,
+   "startSec": 1155,
+   "note": {
+    "en": "Strolls around the lake and arched bridge of the park"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-futian-day",
+   "poiId": "shenzhen-ping-an-finance-centre",
+   "seq": 1,
+   "startSec": 380,
+   "note": {
+    "en": "Has drinks with skyline views at the restaurant on the 115th floor"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-futian-day",
+   "poiId": "shenzhen-coco-park",
+   "seq": 2,
+   "startSec": 648,
+   "note": {
+    "en": "Watches a gaming event with cosplayers on the mall’s plaza"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-futian-day",
+   "poiId": "shenzhen-bit-city",
+   "seq": 3,
+   "startSec": 771,
+   "note": {
+    "en": "Browses the underground anime and collectibles street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-futian-day",
+   "poiId": "shenzhen-gangxia-north-station",
+   "seq": 4,
+   "startSec": 901,
+   "note": {
+    "en": "Explores the station’s huge round atrium"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-futian-day",
+   "poiId": "shenzhen-huanggang-ancestral-hall",
+   "seq": 5,
+   "startSec": 1035,
+   "note": {
+    "en": "Visits the old clan hall surrounded by skyscrapers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-futian-day",
+   "poiId": "shenzhen-huaqiang-electronic-world",
+   "seq": 6,
+   "startSec": 1328,
+   "note": {
+    "en": "Haggles over gadgets and gets a laptop battery replaced"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hong-kong-mirador-mansion",
+   "seq": 1,
+   "startSec": 419,
+   "note": {
+    "en": "Looks for his booked guesthouse inside the building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hong-kong-chungking-mansions",
+   "seq": 2,
+   "startSec": 960,
+   "note": {
+    "en": "Checks into a room at a guesthouse inside the building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hongkong-tst-promenade",
+   "seq": 3,
+   "startSec": 1472,
+   "note": {
+    "en": "Walks the Avenue of Stars and finds the Bruce Lee statue under restoration"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hongkong-temple-street",
+   "seq": 4,
+   "startSec": 2248,
+   "note": {
+    "en": "Explores the street stalls and food vendors of the night market"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hongkong-star-ferry",
+   "seq": 5,
+   "startSec": 2425,
+   "note": {
+    "en": "Crosses Victoria Harbour to Hong Kong Island by ferry"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hongkong-midlevels-escalator",
+   "seq": 6,
+   "startSec": 2537,
+   "note": {
+    "en": "Rides the long escalator up through Soho"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hong-kong-tramways",
+   "seq": 7,
+   "startSec": 2594,
+   "note": {
+    "en": "Rides a double-decker tram"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hong-kong-sister-wah",
+   "seq": 8,
+   "startSec": 2648,
+   "note": {
+    "en": "Has a bowl of beef brisket noodle soup for dinner"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hong-kong-monster-building",
+   "seq": 9,
+   "startSec": 2765,
+   "note": {
+    "en": "Visits the famous courtyard surrounded by stacked apartments"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-first-day",
+   "poiId": "hong-kong-lan-kwai-fong",
+   "seq": 10,
+   "startSec": 2906,
+   "note": {
+    "en": "Joins the Friday-night crowds on the bar street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-mong-kok-ladies-market",
+   "poiId": "hongkong-ladies-market",
+   "seq": 1,
+   "startSec": 52,
+   "note": {
+    "en": "Arrives at the entrance of the street market"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-mong-kok-ladies-market",
+   "poiId": "hongkong-ladies-market",
+   "seq": 2,
+   "startSec": 117,
+   "note": {
+    "en": "Bargains for a Labubu keychain at a stall"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-mong-kok-ladies-market",
+   "poiId": "hongkong-ladies-market",
+   "seq": 3,
+   "startSec": 615,
+   "note": {
+    "en": "Bargains with a lively vendor and buys a chunky gold-coloured necklace"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-mong-kok-ladies-market",
+   "poiId": "hong-kong-kai-kai-wonton",
+   "seq": 4,
+   "startSec": 1412,
+   "note": {
+    "en": "Eats a bowl of pork and vegetable wonton noodle soup"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-mong-kok-ladies-market",
+   "poiId": "hongkong-temple-street",
+   "seq": 5,
+   "startSec": 1456,
+   "note": {
+    "en": "Walks through the night market and ends by a neon music parlour"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-sham-shui-po-housing",
+   "poiId": "hong-kong-kowloon-park",
+   "seq": 1,
+   "startSec": 70,
+   "note": {
+    "en": "Walks through the park while talking about the cost of living"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-sham-shui-po-housing",
+   "poiId": "hongkong-sham-shui-po",
+   "seq": 2,
+   "startSec": 160,
+   "note": {
+    "en": "Walks through the street markets and side lanes of the district"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-sham-shui-po-housing",
+   "poiId": "hong-kong-tim-ho-wan",
+   "seq": 3,
+   "startSec": 1331,
+   "note": {
+    "en": "Has a dim sum dinner with a local friend"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-hong-kong-sham-shui-po-housing",
+   "poiId": "hong-kong-chungking-mansions",
+   "seq": 4,
+   "startSec": 1385,
+   "note": {
+    "en": "Gets dropped off outside and heads back to his guesthouse"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-robot-6s-store",
+   "seq": 1,
+   "startSec": 160,
+   "note": {
+    "en": "Tries robot dogs, an exoskeleton and a mind-controlled toy car"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-mocaup",
+   "seq": 2,
+   "startSec": 718,
+   "note": {
+    "en": "Tours the futuristic museum and its city planning exhibition"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-huafa-snow-world",
+   "seq": 3,
+   "startSec": 1071,
+   "note": {
+    "en": "Rents gear and goes snowboarding indoors"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-oh-bay",
+   "seq": 4,
+   "startSec": 1512,
+   "note": {
+    "en": "Walks through the waterfront shopping area and meets viewers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-zhongshuge-oh-bay",
+   "seq": 5,
+   "startSec": 1572,
+   "note": {
+    "en": "Explores the bookstore’s sweeping shelves"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-oh-bay",
+   "seq": 6,
+   "startSec": 1688,
+   "note": {
+    "en": "Walks under the lit archway to the giant Ferris wheel"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-orbit-one",
+   "seq": 7,
+   "startSec": 1890,
+   "note": {
+    "en": "Has dinner delivered on tabletop rails at the robot restaurant"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-huaqiang-electronic-world",
+   "seq": 8,
+   "startSec": 2117,
+   "note": {
+    "en": "Bargains for retro handheld game consoles"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shenzhen-48-hours-tech",
+   "poiId": "shenzhen-civic-center",
+   "seq": 9,
+   "startSec": 2464,
+   "note": {
+    "en": "Watches the evening light show across the Futian skyline"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guangzhou-shipai-village-walk",
+   "poiId": "guangzhou-shipai-village",
+   "seq": 1,
+   "startSec": 519,
+   "note": {
+    "en": "Meets a Romanian traveller in a narrow lane and chats about life in China"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guangzhou-shipai-village-walk",
+   "poiId": "guangzhou-shipai-village",
+   "seq": 2,
+   "startSec": 711,
+   "note": {
+    "en": "Buys a fresh flatbread for 3 yuan and eats it inside a small eatery"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guangzhou-shipai-village-walk",
+   "poiId": "guangzhou-shipai-village",
+   "seq": 3,
+   "startSec": 2151,
+   "note": {
+    "en": "Finds a lit pond with pavilions among the tall tenements"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-foshan-shunde-sanzhou-market",
+   "poiId": "foshan-sanzhou-market",
+   "seq": 1,
+   "startSec": 121,
+   "note": {
+    "en": "Explores stalls of live poultry, reptiles and other unusual foods"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-foshan-shunde-sanzhou-market",
+   "poiId": "foshan-sanzhou-market",
+   "seq": 2,
+   "startSec": 1164,
+   "note": {
+    "en": "Tries a sweet iced jelly-noodle drink from a street cart"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-foshan-shunde-sanzhou-market",
+   "poiId": "foshan-ronggui-fishermans-wharf",
+   "seq": 3,
+   "startSec": 1618,
+   "note": {
+    "en": "Listens to friends sing Cantonese pop songs on the riverside promenade"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-kunming-yuantong-dwarves-empire",
+   "poiId": "kunming-yuantong-temple",
+   "seq": 1,
+   "startSec": 202,
+   "note": {
+    "en": "Walks around the temple halls and turtle pond with a friend"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-kunming-yuantong-dwarves-empire",
+   "poiId": "kunming-dwarves-empire",
+   "seq": 2,
+   "startSec": 260,
+   "note": {
+    "en": "Visits the theme park, talks to performers and watches their show"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-lijiang-old-town-mcdonalds",
+   "poiId": "lijiang-old-town",
+   "seq": 1,
+   "startSec": 396,
+   "note": {
+    "en": "Buys a can of bottled oxygen and tries it in the street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-lijiang-old-town-mcdonalds",
+   "poiId": "lijiang-mcdonalds-old-town",
+   "seq": 2,
+   "startSec": 586,
+   "note": {
+    "en": "Samples China-only menu items at the Naxi-style McDonald’s"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-tianfu-square",
+   "seq": 1,
+   "startSec": 188,
+   "note": {
+    "en": "Arrives at the central square and meets monks resting by the fountains"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-peoples-park",
+   "seq": 2,
+   "startSec": 240,
+   "note": {
+    "en": "Tests a drone and joins locals doing tai chi and exercises"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-kuanzhai-alley",
+   "seq": 3,
+   "startSec": 489,
+   "note": {
+    "en": "Plays with a spinner toy, samples tea and browses the shops"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-panda-base",
+   "seq": 4,
+   "startSec": 855,
+   "note": {
+    "en": "Watches giant pandas munching bamboo"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-new-century-global-center",
+   "seq": 5,
+   "startSec": 1062,
+   "note": {
+    "en": "Takes in the vast exterior of the Global Center"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-skp",
+   "seq": 6,
+   "startSec": 1187,
+   "note": {
+    "en": "Gets sprayed by the tall bamboo-like fountain towers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-xinglong-lake-bookstore",
+   "seq": 7,
+   "startSec": 1377,
+   "note": {
+    "en": "Eats a guokui flatbread and explores the sunken lakeside bookstore"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-guanyinge-teahouse",
+   "seq": 8,
+   "startSec": 1548,
+   "note": {
+    "en": "Drinks jasmine tea and chats with locals in the old teahouse"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-science-fiction-museum",
+   "seq": 9,
+   "startSec": 1932,
+   "note": {
+    "en": "Longboards with local skaters and explores the futuristic museum"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-zhongshuge-sunac",
+   "seq": 10,
+   "startSec": 2231,
+   "note": {
+    "en": "Admires the mirrored shelves of the bookstore and buys souvenirs"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-anshun-bridge",
+   "seq": 11,
+   "startSec": 2367,
+   "note": {
+    "en": "Crosses the lit-up covered bridge and plays a football carnival game"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-jiuyanqiao-bar-street",
+   "seq": 12,
+   "startSec": 2485,
+   "note": {
+    "en": "Walks the riverside bar street at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-city-and-suburbs",
+   "poiId": "chengdu-chunxi-road",
+   "seq": 13,
+   "startSec": 2562,
+   "note": {
+    "en": "Sees the climbing panda on IFS and the giant 3D screens"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-24-hour-spa",
+   "poiId": "chengdu-qiansen-spa",
+   "seq": 1,
+   "startSec": 44,
+   "note": {
+    "en": "Spends 24 hours using the baths, saunas, buffet, cinema and sleeping pods"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guiyang-huaguoyuan-estate",
+   "poiId": "guiyang-huaguoyuan",
+   "seq": 1,
+   "startSec": 194,
+   "note": {
+    "en": "Walks among the high-rise towers and the arcades beneath them"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guiyang-huaguoyuan-estate",
+   "poiId": "guiyang-huaguoyuan-wetland-park",
+   "seq": 2,
+   "startSec": 607,
+   "note": {
+    "en": "Visits the lakeside plaza facing the ‘White House’ building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guiyang-huaguoyuan-estate",
+   "poiId": "guiyang-huaguoyuan",
+   "seq": 3,
+   "startSec": 1811,
+   "note": {
+    "en": "Watches crowds of livestreamers on the lit-up pedestrian street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-global-center-inside",
+   "poiId": "chengdu-new-century-global-center",
+   "seq": 1,
+   "startSec": 76,
+   "note": {
+    "en": "Arrives at the giant building and tours its mall and shops"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-global-center-inside",
+   "poiId": "chengdu-spacelab-global-center",
+   "seq": 2,
+   "startSec": 1056,
+   "note": {
+    "en": "Has dinner delivered down spiral tracks from the ceiling"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-global-center-inside",
+   "poiId": "chengdu-paradise-island-water-park",
+   "seq": 3,
+   "startSec": 1242,
+   "note": {
+    "en": "Finds the indoor water park closed for the winter"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-global-center-inside",
+   "poiId": "chengdu-intercontinental-global-center",
+   "seq": 4,
+   "startSec": 1262,
+   "note": {
+    "en": "Tours the hotel’s indoor Mediterranean-style streets and koi aquarium"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-global-center-inside",
+   "poiId": "chengdu-skp",
+   "seq": 5,
+   "startSec": 1772,
+   "note": {
+    "en": "Watches the lit-up bamboo-shaped fountain towers across the street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-qiyi-forest-garden",
+   "poiId": "chengdu-qiyi-forest-garden",
+   "seq": 1,
+   "startSec": 74,
+   "note": {
+    "en": "Flies a drone around the towers covered in balcony trees"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-qiyi-forest-garden",
+   "poiId": "chengdu-qiyi-forest-garden",
+   "seq": 2,
+   "startSec": 678,
+   "note": {
+    "en": "Tours two apartments with forest balcony gardens with an estate agent"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chengdu-qiyi-forest-garden",
+   "poiId": "chengdu-qiyi-international-plaza",
+   "seq": 3,
+   "startSec": 1186,
+   "note": {
+    "en": "Checks out the rooftop terrace and sky garden of the plaza"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-airport-sleep-pods-chongqing-beijing",
+   "poiId": "chongqing-jiangbei-airport",
+   "seq": 1,
+   "startSec": 44,
+   "note": {
+    "en": "Sleeps overnight in a capsule pod in Terminal 3"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-airport-sleep-pods-chongqing-beijing",
+   "poiId": "beijing-daxing-airport",
+   "seq": 2,
+   "startSec": 570,
+   "note": {
+    "en": "Checks into an hourly capsule cabin and tries the terminal’s shops and food"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-airport-sleep-pods-chongqing-beijing",
+   "poiId": "beijing-daxing-airport",
+   "seq": 3,
+   "startSec": 1738,
+   "note": {
+    "en": "Visits the Porcelain Garden courtyard and the terminal library"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-dongsi-hutongs",
+   "seq": 1,
+   "startSec": 174,
+   "note": {
+    "en": "Explores the narrow alleys and courtyards around Dongsi"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-zengshengkui-snacks",
+   "seq": 2,
+   "startSec": 450,
+   "note": {
+    "en": "Buys and eats a traditional red bean pastry"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-jingshan-park",
+   "seq": 3,
+   "startSec": 501,
+   "note": {
+    "en": "Climbs to the viewpoint over the Forbidden City"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-forbidden-city",
+   "seq": 4,
+   "startSec": 618,
+   "note": {
+    "en": "Enters through the Meridian Gate and tours the palace grounds"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-cctv-headquarters",
+   "seq": 5,
+   "startSec": 861,
+   "note": {
+    "en": "Photographs the loop-shaped CCTV tower"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-jingzun-roast-duck",
+   "seq": 6,
+   "startSec": 918,
+   "note": {
+    "en": "Eats Peking duck wrapped at the table"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-mutianyu-great-wall",
+   "seq": 7,
+   "startSec": 1242,
+   "note": {
+    "en": "Hikes along the wall and rides the toboggan down"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-798-art-zone",
+   "seq": 8,
+   "startSec": 1792,
+   "note": {
+    "en": "Browses galleries and shops in the old factory buildings"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-sanlitun",
+   "seq": 9,
+   "startSec": 2103,
+   "note": {
+    "en": "Meets locals and buys street food on the shopping streets"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-48-hours-hutongs-great-wall",
+   "poiId": "beijing-heaven-supermarket",
+   "seq": 10,
+   "startSec": 2268,
+   "note": {
+    "en": "Watches the late-night crowd at the supermarket bar"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-shanghai-bullet-train",
+   "poiId": "beijing-south-railway-station",
+   "seq": 1,
+   "startSec": 24,
+   "note": {
+    "en": "Goes through security and waits for the G19 bullet train"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-beijing-shanghai-bullet-train",
+   "poiId": "shanghai-hongqiao-railway-station",
+   "seq": 2,
+   "startSec": 1087,
+   "note": {
+    "en": "Arrives and looks at the rows of bullet trains at the platforms"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-jiming-temple",
+   "seq": 1,
+   "startSec": 127,
+   "note": {
+    "en": "Visits the old Buddhist temple"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-xuanwu-lake",
+   "seq": 2,
+   "startSec": 154,
+   "note": {
+    "en": "Walks along the Ming city wall above the lake"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-xuanwu-lake",
+   "seq": 3,
+   "startSec": 208,
+   "note": {
+    "en": "Rents a yellow duck-shaped boat on the lake"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-vbright-dental",
+   "seq": 4,
+   "startSec": 264,
+   "note": {
+    "en": "Gets a consultation and 3D teeth scans at the clinic"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-laomendong",
+   "seq": 5,
+   "startSec": 426,
+   "note": {
+    "en": "Strolls under the lanterns of the old quarter in the evening"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-dapaidang",
+   "seq": 6,
+   "startSec": 435,
+   "note": {
+    "en": "Eats Nanjing duck and gets a free dessert from the staff"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-niushoushan",
+   "seq": 7,
+   "startSec": 532,
+   "note": {
+    "en": "Rides escalators up the mountain and explores the domed Usnisa Palace"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-deji-plaza",
+   "seq": 8,
+   "startSec": 853,
+   "note": {
+    "en": "Looks around the luxury boutiques next to the clinic"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-presidential-palace",
+   "seq": 9,
+   "startSec": 923,
+   "note": {
+    "en": "Tours the historic offices and gardens"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-fuzimiao",
+   "seq": 10,
+   "startSec": 955,
+   "note": {
+    "en": "Explores the shopping lanes and river bridge by the Confucius Temple"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-chaotiangong-antique-market",
+   "seq": 11,
+   "startSec": 1168,
+   "note": {
+    "en": "Browses antique stalls and bargains for bracelets"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-nanjing-dental-trip",
+   "poiId": "nanjing-vbright-dental",
+   "seq": 12,
+   "startSec": 1329,
+   "note": {
+    "en": "Gets porcelain veneers fitted and shows the result"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-ap-plaza-shopping",
+   "poiId": "shanghai-ap-plaza",
+   "seq": 1,
+   "startSec": 78,
+   "note": {
+    "en": "Bargains with stallholders for bags, clothes, shoes and perfume"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-1000-trees-m50",
+   "poiId": "shanghai-suzhou-creek-walk",
+   "seq": 1,
+   "startSec": 36,
+   "note": {
+    "en": "Walks the creek promenade and crosses the bridge"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-1000-trees-m50",
+   "poiId": "shanghai-1000-trees",
+   "seq": 2,
+   "startSec": 196,
+   "note": {
+    "en": "Explores the planted terraces and concrete tree columns"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-1000-trees-m50",
+   "poiId": "shanghai-1000-trees",
+   "seq": 3,
+   "startSec": 390,
+   "note": {
+    "en": "Goes inside to see the shops and a Heatherwick Studio exhibition"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-1000-trees-m50",
+   "poiId": "shanghai-m50",
+   "seq": 4,
+   "startSec": 948,
+   "note": {
+    "en": "Wanders through galleries in the old warehouses"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-shanghai-1000-trees-m50",
+   "poiId": "shanghai-suzhou-creek-walk",
+   "seq": 5,
+   "startSec": 1220,
+   "note": {
+    "en": "Watches 1000 Trees light up from the opposite bank"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-hong-kung-temple",
+   "seq": 1,
+   "startSec": 197,
+   "note": {
+    "en": "Visits the quiet temple in the old neighbourhood"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-nam-ping-cafe",
+   "seq": 2,
+   "startSec": 244,
+   "note": {
+    "en": "Has iced coffee and a meat-and-egg sandwich"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-st-anthonys-church",
+   "seq": 3,
+   "startSec": 367,
+   "note": {
+    "en": "Stops by the church square and fountain"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-old-protestant-cemetery",
+   "seq": 4,
+   "startSec": 399,
+   "note": {
+    "en": "Looks into the historic cemetery garden"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-ruins-of-st-pauls",
+   "seq": 5,
+   "startSec": 530,
+   "note": {
+    "en": "Visits the stone facade of the old church"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-st-dominics-church",
+   "seq": 6,
+   "startSec": 635,
+   "note": {
+    "en": "Passes the church during a religious service"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-senado-square",
+   "seq": 7,
+   "startSec": 659,
+   "note": {
+    "en": "Walks the wave-patterned square and chats with tourists"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-choi-heong-yuen",
+   "seq": 8,
+   "startSec": 829,
+   "note": {
+    "en": "Buys a hot Portuguese egg tart"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-sao-domingos-market",
+   "seq": 9,
+   "startSec": 888,
+   "note": {
+    "en": "Takes a quick walk through the indoor food market"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-camoes-garden",
+   "seq": 10,
+   "startSec": 969,
+   "note": {
+    "en": "Explores the park’s waterfall and narrow rock cleft"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-red-market",
+   "seq": 11,
+   "startSec": 1051,
+   "note": {
+    "en": "Looks around the red heritage market building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-rua-do-cunha",
+   "seq": 12,
+   "startSec": 1155,
+   "note": {
+    "en": "Walks the busy pedestrian streets of Taipa Village"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-venetian",
+   "seq": 13,
+   "startSec": 1317,
+   "note": {
+    "en": "Sees the indoor canal and gondolas under the painted sky"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-parisian",
+   "seq": 14,
+   "startSec": 1503,
+   "note": {
+    "en": "Admires the domed lobby and the Eiffel Tower replica"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-macau-old-town-and-cotai",
+   "poiId": "macau-londoner",
+   "seq": 15,
+   "startSec": 1561,
+   "note": {
+    "en": "Walks past the Londoner and its Big Ben replica"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chenzhou-gaoyi-ridge",
+   "poiId": "chenzhou-gaoyi-ridge",
+   "seq": 1,
+   "startSec": 36,
+   "note": {
+    "en": "Hikes along the narrow, unfenced sandstone ridges"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chenzhou-gaoyi-ridge",
+   "poiId": "chenzhou-gaoyi-ridge",
+   "seq": 2,
+   "startSec": 539,
+   "note": {
+    "en": "Buys tickets and enters the official scenic area"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chenzhou-gaoyi-ridge",
+   "poiId": "chenzhou-gaoyi-ridge",
+   "seq": 3,
+   "startSec": 710,
+   "note": {
+    "en": "Crosses the glass ladder bridge in a safety harness"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chenzhou-gaoyi-ridge",
+   "poiId": "chenzhou-gaoyi-ridge",
+   "seq": 4,
+   "startSec": 1008,
+   "note": {
+    "en": "Rides the giant cliff swing over the canyon"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chenzhou-gaoyi-ridge",
+   "poiId": "chenzhou-gaoyi-ridge",
+   "seq": 5,
+   "startSec": 1215,
+   "note": {
+    "en": "Ties a red wish plaque at the Meilitan viewpoint"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-guangzhou-kinbo-sneaker-market",
+   "poiId": "guangzhou-kinbo-market",
+   "seq": 1,
+   "startSec": 124,
+   "note": {
+    "en": "Browses sneaker, cap and streetwear stalls across several floors"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-kuixinglou-square",
+   "seq": 1,
+   "startSec": 67,
+   "note": {
+    "en": "Walks out on the 22nd-floor square and skybridge"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-art-museum",
+   "seq": 2,
+   "startSec": 143,
+   "note": {
+    "en": "Walks past the red museum building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-luohan-temple",
+   "seq": 3,
+   "startSec": 244,
+   "note": {
+    "en": "Visits the old temple tucked between skyscrapers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-raffles-city-mall",
+   "seq": 4,
+   "startSec": 354,
+   "note": {
+    "en": "Looks up at the towers linked by the sky bridge"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-sujiaba-interchange",
+   "seq": 5,
+   "startSec": 581,
+   "note": {
+    "en": "Walks the elevated ramps around the huge interchange"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-tongyuan-city-terrace",
+   "seq": 6,
+   "startSec": 712,
+   "note": {
+    "en": "Looks over the interchange from the observation deck"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "hongyadong",
+   "seq": 7,
+   "startSec": 907,
+   "note": {
+    "en": "Joins the crowds on Qiansimen Bridge to view the stilt houses"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-nanbin-road",
+   "seq": 8,
+   "startSec": 1026,
+   "note": {
+    "en": "Takes part in a night motorcycle photo shoot along the river"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-xiahao-lane",
+   "seq": 9,
+   "startSec": 1306,
+   "note": {
+    "en": "Explores the renovated old lanes"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-rooftop-gas-station",
+   "seq": 10,
+   "startSec": 1410,
+   "note": {
+    "en": "Visits the petrol station on top of a building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "liziba",
+   "seq": 11,
+   "startSec": 1518,
+   "note": {
+    "en": "Rides the monorail through the building at Liziba"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-testbed-2",
+   "seq": 12,
+   "startSec": 1738,
+   "note": {
+    "en": "Looks at retro exhibits, graffiti and the rooftop bar"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-qiansimen-bridge",
+   "seq": 13,
+   "startSec": 1856,
+   "note": {
+    "en": "Walks down to the riverbank under the red-lit bridge"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-48-hours-city",
+   "poiId": "chongqing-deyi-world",
+   "seq": 14,
+   "startSec": 1902,
+   "note": {
+    "en": "Walks the neon-lit entertainment street full of livestreamers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-east-station",
+   "poiId": "chongqing-east-railway-station",
+   "seq": 1,
+   "startSec": 120,
+   "note": {
+    "en": "Skateboards around the plazas and roads outside the new station"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-east-station",
+   "poiId": "chongqing-east-railway-station",
+   "seq": 2,
+   "startSec": 611,
+   "note": {
+    "en": "Goes through security into the huge waiting hall"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-chongqing-east-station",
+   "poiId": "chongqing-east-railway-station",
+   "seq": 3,
+   "startSec": 937,
+   "note": {
+    "en": "Watches the sunset from the outdoor terrace"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  }
+ ],
+ "creators": [
+  {
+   "id": "homeless-pelican",
+   "avatar": "/creators/homeless-pelican.jpg",
+   "name": "Homeless Pelican",
+   "language": "en",
+   "initials": "HP",
+   "tint": "#0E7490",
+   "youtubeChannelId": "UClcims42eEtToBX3YDQ45Yg",
+   "bio": "A solo travel vlogger drawn to the unusual; his China videos cover Chongqing, Shenzhen, Beijing, Hong Kong and Macau, plus megastructures, giant markets and urban villages.",
+   "order": 28
+  }
+ ]
+}
