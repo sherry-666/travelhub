@@ -1,0 +1,682 @@
+{
+ "pois": [
+  {
+   "id": "shenzhen-bay-culture-square",
+   "cityId": "shenzhen",
+   "type": "landmark",
+   "lat": 22.5168,
+   "lng": 113.946,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "深圳湾文化广场",
+   "name": {
+    "en": "Shenzhen Bay Culture Square",
+    "es": "Plaza Cultural de la Bahía de Shenzhen",
+    "fr": "Place culturelle de la baie de Shenzhen"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A new cultural complex in Nanshan with curved, futuristic buildings and walkways near Shenzhen Bay.",
+    "es": "Un nuevo complejo cultural en Nanshan con edificios curvos y futuristas y paseos junto a la bahía de Shenzhen.",
+    "fr": "Un nouveau complexe culturel à Nanshan, aux bâtiments et passerelles courbes et futuristes, près de la baie de Shenzhen."
+   }
+  },
+  {
+   "id": "shenzhen-inno100",
+   "cityId": "shenzhen",
+   "type": "shop",
+   "lat": 22.52,
+   "lng": 113.945,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "inno100 全球创新旗舰店",
+   "name": {
+    "en": "inno100 Global Innovation Flagship Store",
+    "es": "Tienda insignia de innovación inno100",
+    "fr": "Boutique phare d’innovation inno100"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A gadget store showing new consumer tech you can try on the spot.",
+    "es": "Una tienda de aparatos con tecnología de consumo nueva que se puede probar allí mismo.",
+    "fr": "Une boutique de gadgets où l’on peut essayer sur place des nouveautés technologiques."
+   }
+  },
+  {
+   "id": "shenzhen-yili-nutco",
+   "cityId": "shenzhen",
+   "type": "shop",
+   "lat": 22.54,
+   "lng": 113.95,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "一栗 nutco",
+   "name": {
+    "en": "Yili nutco",
+    "es": "Yili nutco",
+    "fr": "Yili nutco"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A bakery and nut shop known for fresh chestnut buns and roasted nuts.",
+    "es": "Una panadería y tienda de frutos secos conocida por sus bollos de castaña y frutos secos tostados.",
+    "fr": "Une boulangerie et boutique de fruits secs connue pour ses brioches aux châtaignes et ses noix grillées."
+   }
+  },
+  {
+   "id": "shenzhen-haus-nowhere",
+   "cityId": "shenzhen",
+   "type": "shop",
+   "lat": 22.5405,
+   "lng": 113.9487,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "HAUS NOWHERE 深圳万象天地",
+   "name": {
+    "en": "Haus Nowhere, MixC World",
+    "es": "Haus Nowhere, MixC World",
+    "fr": "Haus Nowhere, MixC World"
+   },
+   "aliases": [],
+   "visitTime": "30–45 min",
+   "summary": {
+    "en": "A multi-floor concept store at MixC World with large animatronic art pieces, eyewear and fragrances.",
+    "es": "Una tienda concepto de varias plantas en MixC World con grandes obras animatrónicas, gafas y perfumes.",
+    "fr": "Un concept store sur plusieurs étages à MixC World, avec de grandes œuvres animatroniques, des lunettes et des parfums."
+   }
+  },
+  {
+   "id": "shenzhen-bay-park",
+   "cityId": "shenzhen",
+   "type": "park",
+   "lat": 22.503,
+   "lng": 113.958,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "深圳湾公园",
+   "name": {
+    "en": "Shenzhen Bay Park",
+    "es": "Parque de la Bahía de Shenzhen",
+    "fr": "Parc de la baie de Shenzhen"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A long seaside park along Shenzhen Bay with views across the water to Hong Kong.",
+    "es": "Un largo parque junto al mar en la bahía de Shenzhen, con vistas a Hong Kong al otro lado del agua.",
+    "fr": "Un long parc en bord de mer le long de la baie de Shenzhen, avec vue sur Hong Kong de l’autre côté de l’eau."
+   }
+  },
+  {
+   "id": "hong-kong-central-harbourfront",
+   "cityId": "hong-kong",
+   "type": "viewpoint",
+   "lat": 22.285,
+   "lng": 114.161,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "中環海濱",
+   "name": {
+    "en": "Central Harbourfront",
+    "es": "Paseo marítimo de Central",
+    "fr": "Front de mer de Central"
+   },
+   "aliases": [],
+   "visitTime": "30–60 min",
+   "summary": {
+    "en": "An open waterfront by the Hong Kong Observation Wheel, used for events and harbour views.",
+    "es": "Un frente marítimo abierto junto a la noria Hong Kong Observation Wheel, con eventos y vistas al puerto.",
+    "fr": "Un front de mer ouvert près de la grande roue de Hong Kong, avec des événements et des vues sur le port."
+   }
+  },
+  {
+   "id": "hong-kong-aqua-luna",
+   "cityId": "hong-kong",
+   "type": "other",
+   "lat": 22.2935,
+   "lng": 114.169,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "張保仔",
+   "name": {
+    "en": "Aqua Luna red-sail junk",
+    "es": "Junco de velas rojas Aqua Luna",
+    "fr": "Jonque à voiles rouges Aqua Luna"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A traditional-style junk boat with red sails that runs harbour cruises on Victoria Harbour.",
+    "es": "Un junco de estilo tradicional con velas rojas que hace paseos por el puerto Victoria.",
+    "fr": "Une jonque de style traditionnel aux voiles rouges qui fait des croisières dans le port Victoria."
+   }
+  },
+  {
+   "id": "hong-kong-to-kwa-wan-market",
+   "cityId": "hong-kong",
+   "type": "market",
+   "lat": 22.317,
+   "lng": 114.188,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "土瓜灣街市",
+   "name": {
+    "en": "To Kwa Wan Market",
+    "es": "Mercado de To Kwa Wan",
+    "fr": "Marché de To Kwa Wan"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A neighbourhood market building in To Kwa Wan, Kowloon, with fresh food stalls.",
+    "es": "Un mercado de barrio en To Kwa Wan, Kowloon, con puestos de comida fresca.",
+    "fr": "Un marché de quartier à To Kwa Wan, Kowloon, avec des étals de produits frais."
+   }
+  },
+  {
+   "id": "hong-kong-yau-ma-tei-police-station",
+   "cityId": "hong-kong",
+   "type": "landmark",
+   "lat": 22.3105,
+   "lng": 114.1705,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "油麻地警署",
+   "name": {
+    "en": "Yau Ma Tei Police Station",
+    "es": "Comisaría de Yau Ma Tei",
+    "fr": "Commissariat de Yau Ma Tei"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A historic police station building from 1922, well known from Hong Kong films.",
+    "es": "Un edificio histórico de comisaría de 1922, muy conocido por el cine de Hong Kong.",
+    "fr": "Un ancien commissariat de 1922, bien connu grâce au cinéma hongkongais."
+   }
+  },
+  {
+   "id": "chongqing-danzishi-ferry",
+   "cityId": "chongqing",
+   "type": "other",
+   "lat": 29.5735,
+   "lng": 106.59,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "弹子石轮渡码头",
+   "name": {
+    "en": "Danzishi Ferry Pier",
+    "es": "Muelle de ferris de Danzishi",
+    "fr": "Embarcadère de Danzishi"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A river ferry pier on the south bank where boats cross the Yangtze toward Chaotianmen.",
+    "es": "Un muelle de ferris en la orilla sur, desde donde los barcos cruzan el Yangtsé hacia Chaotianmen.",
+    "fr": "Un embarcadère sur la rive sud d’où les bateaux traversent le Yangtsé vers Chaotianmen."
+   }
+  },
+  {
+   "id": "chongqing-mingrui-toys",
+   "cityId": "chongqing",
+   "type": "market",
+   "lat": 29.565,
+   "lng": 106.58,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "鸣瑞玩具",
+   "name": {
+    "en": "Mingrui Toys wholesale",
+    "es": "Mayorista de juguetes Mingrui",
+    "fr": "Grossiste en jouets Mingrui"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A large wholesale toy and stationery store on several floors.",
+    "es": "Una gran tienda mayorista de juguetes y papelería de varias plantas.",
+    "fr": "Un grand magasin de gros de jouets et de papeterie sur plusieurs étages."
+   }
+  },
+  {
+   "id": "zhuhai-chimelong-spaceship",
+   "cityId": "zhuhai",
+   "type": "theme-park",
+   "lat": 22.099,
+   "lng": 113.533,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "长隆宇宙飞船",
+   "name": {
+    "en": "Chimelong Spaceship",
+    "es": "Chimelong Spaceship",
+    "fr": "Chimelong Spaceship"
+   },
+   "aliases": [],
+   "visitTime": "Full day",
+   "summary": {
+    "en": "A huge indoor theme park and aquarium in Hengqin, shaped like a spaceship, with a hotel attached.",
+    "es": "Un enorme parque temático cubierto y acuario en Hengqin con forma de nave espacial y hotel propio.",
+    "fr": "Un immense parc à thème couvert et aquarium à Hengqin, en forme de vaisseau spatial, avec un hôtel."
+   }
+  },
+  {
+   "id": "guangzhou-dafo-temple",
+   "cityId": "guangzhou",
+   "type": "temple",
+   "lat": 23.1265,
+   "lng": 113.269,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "大佛古寺",
+   "name": {
+    "en": "Dafo Temple",
+    "es": "Templo Dafo",
+    "fr": "Temple Dafo"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A Buddhist temple near Beijing Road, lit up in the evening.",
+    "es": "Un templo budista cerca de la calle Beijing, iluminado por la noche.",
+    "fr": "Un temple bouddhiste près de la rue Beijing, illuminé le soir."
+   }
+  },
+  {
+   "id": "dongyang-hengdian-qingming-shanghe-tu",
+   "cityId": "dongyang",
+   "type": "theme-park",
+   "lat": 29.156,
+   "lng": 120.308,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "横店影视城 清明上河图",
+   "name": {
+    "en": "Hengdian World Studios: Qingming Shanghe Tu",
+    "es": "Hengdian World Studios: Qingming Shanghe Tu",
+    "fr": "Hengdian World Studios : Qingming Shanghe Tu"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A film studio park in Hengdian with a Song dynasty town set, open to visitors and used for shoots.",
+    "es": "Un parque de estudios de cine en Hengdian con un pueblo de la dinastía Song, abierto al público y usado en rodajes.",
+    "fr": "Un parc de studios de cinéma à Hengdian avec une ville de la dynastie Song, ouvert au public et utilisé pour des tournages."
+   }
+  }
+ ],
+ "videos": [
+  {
+   "id": "flora-and-note-shenzhen-future-city",
+   "youtubeVideoId": "8OZBbgguTTA",
+   "creatorId": "flora-and-note",
+   "language": "en",
+   "title": "First Time in Shenzhen, China 🇨🇳 This City Makes the Rest of the World Feel Behind",
+   "durationSec": 1838,
+   "publishedAt": "2026-12-19T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "ishowspeed-returns-to-hong-kong",
+   "youtubeVideoId": "QtxsYei2NWk",
+   "creatorId": "ishowspeed",
+   "language": "en",
+   "title": "iShowSpeed Returns To HONG KONG!",
+   "durationSec": 4251,
+   "publishedAt": "2026-12-18T00:00:00Z",
+   "cityIds": [
+    "hong-kong"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "seek-more-life-chongqing-chimelong-spaceship",
+   "youtubeVideoId": "_v4aat1q_y4",
+   "creatorId": "seek-more-life",
+   "language": "en",
+   "title": "A Private Pool inside our hotel in Chongqing… Then a Themepark That Looks Like a Spaceship!",
+   "durationSec": 1003,
+   "publishedAt": "2026-12-19T00:00:00Z",
+   "cityIds": [
+    "chongqing",
+    "zhuhai",
+    "guangzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "ludwig-hengdian-movie-star",
+   "youtubeVideoId": "l2JD92z_qyM",
+   "creatorId": "ludwig",
+   "language": "en",
+   "title": "How I Accidentally Became a Chinese Movie Star",
+   "durationSec": 1802,
+   "publishedAt": "2026-08-05T00:00:00Z",
+   "cityIds": [
+    "dongyang"
+   ],
+   "tripId": null,
+   "status": "published"
+  }
+ ],
+ "video_stops": [
+  {
+   "videoId": "flora-and-note-shenzhen-future-city",
+   "poiId": "shenzhen-talent-park",
+   "seq": 1,
+   "startSec": 32,
+   "note": {
+    "en": "Walks the park and orders lunch from a drone delivery station"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "flora-and-note-shenzhen-future-city",
+   "poiId": "shenzhen-bay-culture-square",
+   "seq": 2,
+   "startSec": 815,
+   "note": {
+    "en": "Walks among the curved buildings of the new culture complex"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "flora-and-note-shenzhen-future-city",
+   "poiId": "shenzhen-inno100",
+   "seq": 3,
+   "startSec": 858,
+   "note": {
+    "en": "Tries new gadgets, including a hiking exoskeleton"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "flora-and-note-shenzhen-future-city",
+   "poiId": "shenzhen-pony-ai-robotaxi",
+   "seq": 4,
+   "startSec": 1147,
+   "note": {
+    "en": "Rides a driverless robotaxi through Nanshan"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "flora-and-note-shenzhen-future-city",
+   "poiId": "shenzhen-yili-nutco",
+   "seq": 5,
+   "startSec": 1421,
+   "note": {
+    "en": "Queues for fresh chestnut buns and roasted nuts"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "flora-and-note-shenzhen-future-city",
+   "poiId": "shenzhen-haus-nowhere",
+   "seq": 6,
+   "startSec": 1556,
+   "note": {
+    "en": "Explores the concept store with giant animatronic figures"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "flora-and-note-shenzhen-future-city",
+   "poiId": "shenzhen-bay-park",
+   "seq": 7,
+   "startSec": 1676,
+   "note": {
+    "en": "Eats pastries on the shore with a night view toward Hong Kong"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ishowspeed-returns-to-hong-kong",
+   "poiId": "hong-kong-central-harbourfront",
+   "seq": 1,
+   "startSec": 467,
+   "note": {
+    "en": "Takes on a jump rope challenge beside the Observation Wheel"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ishowspeed-returns-to-hong-kong",
+   "poiId": "hong-kong-aqua-luna",
+   "seq": 2,
+   "startSec": 773,
+   "note": {
+    "en": "Boards a red-sail junk and watches a lion dance on deck"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ishowspeed-returns-to-hong-kong",
+   "poiId": "hongkong-tst-promenade",
+   "seq": 3,
+   "startSec": 1166,
+   "note": {
+    "en": "Poses with the Bruce Lee statue on the waterfront"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ishowspeed-returns-to-hong-kong",
+   "poiId": "hong-kong-to-kwa-wan-market",
+   "seq": 4,
+   "startSec": 1403,
+   "note": {
+    "en": "Jumps off the tour bus roof into a crowd of fans"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ishowspeed-returns-to-hong-kong",
+   "poiId": "hongkong-kowloon-walled-city-park",
+   "seq": 5,
+   "startSec": 3053,
+   "note": {
+    "en": "Explores the Walled City film set and a retro barber shop"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ishowspeed-returns-to-hong-kong",
+   "poiId": "hong-kong-yau-ma-tei-police-station",
+   "seq": 6,
+   "startSec": 3665,
+   "note": {
+    "en": "Plays a police officer in a skit at the old station"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "seek-more-life-chongqing-chimelong-spaceship",
+   "poiId": "chongqing-danzishi-ferry",
+   "seq": 1,
+   "startSec": 232,
+   "note": {
+    "en": "Walks down long steps to catch a ferry across the river"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "seek-more-life-chongqing-chimelong-spaceship",
+   "poiId": "chongqing-mingrui-toys",
+   "seq": 2,
+   "startSec": 340,
+   "note": {
+    "en": "Browses eight floors of wholesale toys and stationery"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "seek-more-life-chongqing-chimelong-spaceship",
+   "poiId": "zhuhai-chimelong-spaceship",
+   "seq": 3,
+   "startSec": 511,
+   "note": {
+    "en": "Stays at the spaceship hotel and spends the day in the indoor park"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "seek-more-life-chongqing-chimelong-spaceship",
+   "poiId": "guangzhou-beijing-road",
+   "seq": 4,
+   "startSec": 948,
+   "note": {
+    "en": "Strolls the pedestrian street and gets haircuts at a barbershop"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "seek-more-life-chongqing-chimelong-spaceship",
+   "poiId": "guangzhou-dafo-temple",
+   "seq": 5,
+   "startSec": 957,
+   "note": {
+    "en": "Sees the temple lit up at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ludwig-hengdian-movie-star",
+   "poiId": "dongyang-hengdian-qingming-shanghe-tu",
+   "seq": 1,
+   "startSec": 557,
+   "note": {
+    "en": "Explores the Song dynasty town set and buys a souvenir medal"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ludwig-hengdian-movie-star",
+   "poiId": "dongyang-hengdian-qingming-shanghe-tu",
+   "seq": 2,
+   "startSec": 968,
+   "note": {
+    "en": "Films his scenes in imperial robes on a closed-off part of the set"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  }
+ ],
+ "cities": [
+  {
+   "id": "zhuhai",
+   "provinceId": "guangdong",
+   "wikidataId": null,
+   "zh": "珠海",
+   "seal": "珠",
+   "lng": 113.577,
+   "lat": 22.271,
+   "zoom": 11,
+   "tint": "#2C5DB5",
+   "name": {
+    "en": "Zhuhai",
+    "es": "Zhuhai",
+    "fr": "Zhuhai"
+   },
+   "tagline": {
+    "en": "Seaside city beside Macau",
+    "es": "Ciudad costera junto a Macao",
+    "fr": "Ville côtière voisine de Macao"
+   },
+   "intro": {
+    "en": "Zhuhai is a coastal city in Guangdong that borders Macau and is linked to Hong Kong by the Hong Kong–Zhuhai–Macau Bridge. Its Hengqin area is home to the large Chimelong resort and theme parks.",
+    "es": "Zhuhai es una ciudad costera de Cantón que limita con Macao y está unida a Hong Kong por el puente Hong Kong–Zhuhai–Macao. En la zona de Hengqin se encuentra el gran complejo turístico de Chimelong con sus parques temáticos.",
+    "fr": "Zhuhai est une ville côtière du Guangdong voisine de Macao, reliée à Hong Kong par le pont Hong Kong–Zhuhai–Macao. Le quartier de Hengqin accueille le grand complexe de loisirs Chimelong et ses parcs à thème."
+   },
+   "bestTime": {
+    "en": "October to December",
+    "es": "De octubre a diciembre",
+    "fr": "D’octobre à décembre"
+   },
+   "daysSuggested": 2
+  }
+ ]
+}
