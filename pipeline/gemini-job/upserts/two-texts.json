@@ -1,0 +1,53 @@
+{
+ "pois": [
+  {
+   "id": "harbin-churin-lidaosi",
+   "cityId": "harbin",
+   "type": "shop",
+   "lat": 45.759,
+   "lng": 126.63999,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "way/1080314916",
+   "zh": "秋林·里道斯",
+   "name": {
+    "en": "Churin Lidaosi Bakery",
+    "es": "Panadería Churin Lidaosi",
+    "fr": "Boulangerie Churin Lidaosi"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A historic Harbin brand known for big Russian-style bread loaves and red sausages, with its flagship store on Dongdazhi Street and another shop on Central Street.",
+    "es": "Una marca histórica de Harbin conocida por sus grandes panes rusos y salchichas rojas, con su tienda insignia en la calle Dongdazhi y otra tienda en la calle Central.",
+    "fr": "Une marque historique de Harbin connue pour ses grosses miches à la russe et ses saucisses rouges, avec sa boutique phare rue Dongdazhi et une autre rue Centrale."
+   }
+  },
+  {
+   "id": "wuhan-cai-lin-ji",
+   "cityId": "wuhan",
+   "type": "restaurant",
+   "lat": 30.5512,
+   "lng": 114.26016,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "node/1459094329",
+   "zh": "蔡林记",
+   "name": {
+    "en": "Cai Lin Ji",
+    "es": "Cai Lin Ji",
+    "fr": "Cai Lin Ji"
+   },
+   "aliases": [
+    "Cai Lin Ji",
+    "蔡林记"
+   ],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A long-running hot dry noodle chain with its flagship store at Zhongjiacun in Hanyang. One of the videos shows a branch near Hankou Railway Station.",
+    "es": "Una cadena veterana de fideos secos calientes, con su local insignia en Zhongjiacun (Hanyang). En uno de los vídeos aparece un local cerca de la estación de tren de Hankou.",
+    "fr": "Une chaîne historique de nouilles sèches chaudes, dont l’adresse phare est à Zhongjiacun (Hanyang). L’une des vidéos montre une adresse près de la gare de Hankou."
+   }
+  }
+ ]
+}
