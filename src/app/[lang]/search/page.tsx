@@ -4,15 +4,17 @@ import { notFound } from 'next/navigation';
 import { SearchResults, type SearchItem } from '@/components/SearchResults';
 import { getCities, getCity, getCreator, getCreators, getPois, getVideos, loadData } from '@/lib/data';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
+import { pageMeta } from '@/lib/seo';
 import { LOCALES } from '@/lib/types';
 
-// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+// Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/search'>): Promise<Metadata> {
   const { lang } = await params;
-  await loadData();
-  return { title: getDict(isLocale(lang) ? lang : 'en').lists.searchTitle };
+  if (!isLocale(lang)) return {};
+  const d = getDict(lang);
+  return pageMeta(lang, '/search', { title: d.lists.searchTitle, description: d.lists.searchHint });
 }
 
 const norm = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();

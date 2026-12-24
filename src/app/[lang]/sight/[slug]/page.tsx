@@ -1,4 +1,4 @@
-import { cityScene, getPoiImage } from '@/lib/cityImages';
+import { cityScene, getCityImage, getPoiImage } from '@/lib/cityImages';
 import { videoCard } from '@/lib/cards';
 import { PhotoCredit } from '@/components/PhotoCredit';
 import { MapView } from '@/components/MapView';
@@ -16,9 +16,10 @@ import { TagIcons } from '@/components/TagIcons';
 import { isApprox, isNear, poiTags, tagsOf } from '@/lib/tags';
 import { getCity, getCreator, getPoi, getPois, getPoisByCity, getRoute, getVideosAtPoi, loadData } from '@/lib/data';
 import { fmt, getDict, href, isFallback, isLocale, mmss, tr, visitTime } from '@/lib/i18n';
+import { pageMeta } from '@/lib/seo';
 import { LOCALES, type Poi } from '@/lib/types';
 
-// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+// Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
 
 export async function generateStaticParams() {
@@ -31,7 +32,12 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/sight/[slu
   await loadData();
   const p = getPoi(slug);
   if (!p || !isLocale(lang)) return {};
-  return { title: tr(p.name, lang), description: tr(p.summary, lang) };
+  const photo = getPoiImage(p.id) ?? getCityImage(p.cityId);
+  return pageMeta(lang, `/sight/${encodeURIComponent(p.id)}`, {
+    title: tr(p.name, lang),
+    description: tr(p.summary, lang),
+    image: photo && { url: photo.src, alt: photo.shows ?? tr(p.name, lang) },
+  });
 }
 
 export default async function SightPage({ params }: PageProps<'/[lang]/sight/[slug]'>) {

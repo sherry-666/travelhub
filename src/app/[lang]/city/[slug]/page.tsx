@@ -10,6 +10,7 @@ import { isApprox, poiTags } from '@/lib/tags';
 import { videoCard } from '@/lib/cards';
 import { getCities, getCity, getCreator, getPoiCreatorCount, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
 import { compactSeason, fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
+import { clip, pageMeta } from '@/lib/seo';
 import { LOCALES } from '@/lib/types';
 import { cityScene, getCityImage, getPoiImage, licenceUrl } from '@/lib/cityImages';
 import { PhotoCredit } from '@/components/PhotoCredit';
@@ -20,7 +21,7 @@ import PROVINCES from '@/lib/provinceNames.json';
 
 const PROV = PROVINCES as Record<string, { zh: string; en: string; es?: string; fr?: string; name: string }>;
 
-// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+// Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
 
 export async function generateStaticParams() {
@@ -33,7 +34,12 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/city/[slug
   await loadData();
   const c = getCity(slug);
   if (!c || !isLocale(lang)) return {};
-  return { title: tr(c.name, lang), description: tr(c.tagline, lang) };
+  const photo = getCityImage(c.id);
+  return pageMeta(lang, `/city/${encodeURIComponent(c.id)}`, {
+    title: tr(c.name, lang),
+    description: clip(`${tr(c.tagline, lang).replace(/[.\s]+$/, '')}. ${tr(c.intro, lang)}`),
+    image: photo && { url: photo.src, alt: photo.shows ?? tr(c.name, lang) },
+  });
 }
 
 export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug]'>) {

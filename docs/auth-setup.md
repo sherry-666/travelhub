@@ -19,11 +19,11 @@ footprints are saved in the visitor's browser only, and the sign-in buttons are 
 Either provider can be left out; only the providers with both an ID and a secret appear.
 Never commit these values. After changing them, redeploy the service.
 
-Callback URLs, for the site's current host `web-production-08827cb8.up.railway.app`
+Callback URLs, for the site's current host `go-china.up.railway.app`
 (add the same paths again for any custom domain, and `http://localhost:3000` for local testing):
 
-- Google: `https://web-production-08827cb8.up.railway.app/api/auth/callback/google`
-- Facebook: `https://web-production-08827cb8.up.railway.app/api/auth/callback/facebook`
+- Google: `https://go-china.up.railway.app/api/auth/callback/google`
+- Facebook: `https://go-china.up.railway.app/api/auth/callback/facebook`
 
 ## 2. Google
 
@@ -32,8 +32,8 @@ Callback URLs, for the site's current host `web-production-08827cb8.up.railway.a
    a privacy policy link. Scopes: `openid`, `email`, `profile` only. Publish the app (testing mode
    only lets listed test users sign in).
 3. APIs & Services → Credentials → Create credentials → OAuth client ID → Web application.
-   - Authorized JavaScript origins: `https://web-production-08827cb8.up.railway.app`
-   - Authorized redirect URIs: `https://web-production-08827cb8.up.railway.app/api/auth/callback/google`
+   - Authorized JavaScript origins: `https://go-china.up.railway.app`
+   - Authorized redirect URIs: `https://go-china.up.railway.app/api/auth/callback/google`
 4. Copy the client ID and secret into `AUTH_GOOGLE_ID` and `AUTH_GOOGLE_SECRET`.
 
 ## 3. Facebook (Meta)
@@ -41,7 +41,7 @@ Callback URLs, for the site's current host `web-production-08827cb8.up.railway.a
 1. developers.facebook.com → My Apps → Create app → use case "Authenticate and request data from
    users with Facebook Login".
 2. Facebook Login → Settings → Valid OAuth Redirect URIs:
-   `https://web-production-08827cb8.up.railway.app/api/auth/callback/facebook`
+   `https://go-china.up.railway.app/api/auth/callback/facebook`
 3. App settings → Basic: add the privacy policy URL, a data deletion instructions URL (the account
    page, `/en/account`, where people delete their account), the app domain and an icon.
 4. Permissions: `public_profile` and `email` only. Switch the app to Live.

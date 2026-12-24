@@ -11,14 +11,17 @@ import { getCities, getCity, getRoute, getVideosByCity, loadData } from '@/lib/d
 import { getTripClips, getTripMusic, getTripVideos } from '@/lib/tripPhotos';
 import Link from 'next/link';
 import { fmt, getDict, href, isLocale, tr } from '@/lib/i18n';
+import { pageMeta } from '@/lib/seo';
 
-// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+// Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/destinations'>): Promise<Metadata> {
   const { lang } = await params;
   await loadData();
-  return { title: getDict(isLocale(lang) ? lang : 'en').lists.destinationsTitle };
+  if (!isLocale(lang)) return {};
+  const d = getDict(lang);
+  return pageMeta(lang, '/destinations', { title: d.lists.destinationsTitle, description: `${d.home.lede} ${fmt(d.lists.destinationsSub, { n: getCities().length })}` });
 }
 
 // Editorial picks in carousel order. Only link to published routes with approved stops.

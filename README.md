@@ -39,7 +39,7 @@ map follows the real playback time.
 ## Project layout
 
 ```
-src/lib/data.ts         data access: reads MongoDB Atlas (database travelhub) and caches it
+src/lib/data.ts         data access: reads MongoDB Atlas (database travelhub) and keeps it in memory
 src/lib/i18n.ts         interface text in en / es / fr
 src/app/[lang]/...      pages
 src/components/         map (MapLibre), video route player, cards

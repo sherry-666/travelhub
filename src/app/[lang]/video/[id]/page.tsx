@@ -15,9 +15,11 @@ import { getCity, getCreator, getRoute, getTrip, getVideo, getVideosAtPoi, getVi
 import { cityScene, getPoiImage, licenceUrl, ownCityScene } from '@/lib/cityImages';
 import { compactSeason, dateFmt, fmt, getDict, href, isLocale, placesLabel, tr } from '@/lib/i18n';
 import { uniquePlaces } from '@/lib/places';
+import { featuredPlaces } from '@/lib/cards';
+import { clip, pageMeta } from '@/lib/seo';
 import type { Locale } from '@/lib/types';
 
-// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+// Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
 
 /** The city page's short season, plus English month ranges joined by "and" ("March–May and
@@ -32,10 +34,22 @@ function cardSeason(value: string, lang: Locale) {
 }
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/video/[id]'>): Promise<Metadata> {
-  const { id } = await params;
+  const { lang, id } = await params;
   await loadData();
   const v = getVideo(id);
-  return v ? { title: v.title } : {};
+  if (!v || !isLocale(lang)) return {};
+  const d = getDict(lang);
+  const cities = [...new Set(v.cityIds)].map((cid) => tr(getCity(cid)?.name, lang)).filter(Boolean).join(', ');
+  const places = featuredPlaces(v.id, lang, 4).map((p) => p.name).join(', ');
+  return pageMeta(lang, `/video/${encodeURIComponent(v.id)}`, {
+    title: v.title,
+    description: clip([
+      fmt(d.seo.videoBy, { creator: getCreator(v.creatorId)?.name ?? '', cities }),
+      places && fmt(d.seo.videoPlaces, { list: places }),
+    ].filter(Boolean).join(' ')),
+    type: 'video.other',
+    image: v.youtubeVideoId ? { url: `https://i.ytimg.com/vi/${encodeURIComponent(v.youtubeVideoId)}/hqdefault.jpg`, alt: v.title } : undefined,
+  });
 }
 
 export default async function VideoPage({ params, searchParams }: PageProps<'/[lang]/video/[id]'>) {

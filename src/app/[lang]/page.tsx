@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { HomeExplorer, type RecentPin } from '@/components/HomeExplorer';
@@ -7,11 +8,19 @@ import { videoCard, videoPlaces } from '@/lib/cards';
 import { getCityImage } from '@/lib/cityImages';
 import { getCity, getVideos, loadData } from '@/lib/data';
 import { getDict, href, isLocale, tr } from '@/lib/i18n';
+import { pageMeta } from '@/lib/seo';
 
 // "Ago" labels and the 30-day map window depend on the current time, so refresh hourly.
 export const revalidate = 3600;
 
 const daysAgo = (n: number) => Date.now() - n * 86400_000;
+
+export async function generateMetadata({ params }: PageProps<'/[lang]'>): Promise<Metadata> {
+  const { lang } = await params;
+  if (!isLocale(lang)) return {};
+  const d = getDict(lang);
+  return pageMeta(lang, '', { title: d.home.title, description: d.home.lede });
+}
 
 export default async function Home({ params }: PageProps<'/[lang]'>) {
   const { lang } = await params;

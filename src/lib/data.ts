@@ -1,6 +1,6 @@
 import 'server-only';
-import { unstable_cache } from 'next/cache';
 import { MongoClient } from 'mongodb';
+import { DB_NAME, mongoClient } from './mongo';
 import type { City, CityImage, Creator, Poi, PoiImage, Province, Trip, TripMusic, TripPhoto, Video, VideoStop } from './types';
 
 // Data access layer.
@@ -12,11 +12,11 @@ import type { City, CityImage, Creator, Poi, PoiImage, Province, Trip, TripMusic
 // service (JOB=upsert, see pipeline/gemini-job/upsert.mjs) or directly in Atlas.
 //
 // Every page, generateMetadata and generateStaticParams calls `await loadData()` first.
-// That fetches all collections through Next's data cache (refreshed at most hourly, tag
-// "site-data") and swaps in a complete new snapshot. The getters below stay synchronous
-// and read the current snapshot, so components and helpers don't need to be async.
+// That keeps one complete snapshot in the server process's memory, shared by all routes, and
+// refreshes it from Mongo (see FRESH_MS below). It doesn't use Next's data cache, which silently
+// drops entries over 2 MB: this data is larger. The getters below stay synchronous and read the
+// current snapshot, so components and helpers don't need to be async.
 
-export const DB_NAME = 'travelhub';
 export const COLLECTIONS = ['provinces', 'cities', 'pois', 'creators', 'trips', 'videos', 'video_stops', 'city_images', 'trip_photos', 'trip_music', 'poi_images'] as const;
 type Raw = {
   provinces: Province[]; cities: City[]; pois: Poi[]; creators: Creator[];
@@ -24,17 +24,11 @@ type Raw = {
   trip_photos: TripPhoto[]; trip_music: TripMusic[]; poi_images: PoiImage[];
 };
 
-const g = globalThis as unknown as { __mongo?: Promise<MongoClient> };
-function client() {
-  g.__mongo ??= new MongoClient(process.env.MONGODB_URI!, { maxPoolSize: 5 }).connect();
-  return g.__mongo;
-}
-
 async function fetchRaw(oneOff = false): Promise<Raw> {
   const uri = process.env.MONGODB_URI;
   if (!uri) throw new Error('MONGODB_URI is not set. The site reads all its data from MongoDB (see .env.example).');
   // At build time use a short-lived connection, so no open socket keeps a build worker alive.
-  const conn = oneOff ? await new MongoClient(uri).connect() : await client();
+  const conn = oneOff ? await new MongoClient(uri).connect() : await mongoClient();
   const db = conn.db(DB_NAME);
   const all = await Promise.all(
     COLLECTIONS.map((name) => db.collection(name).find({}, { projection: { _id: 0 } }).toArray()),
@@ -48,30 +42,49 @@ async function fetchRaw(oneOff = false): Promise<Raw> {
   return Object.fromEntries(COLLECTIONS.map((name, i) => [name, sorted(all[i])])) as unknown as Raw;
 }
 
-export const SITE_DATA_TAG = 'site-data';
-const cachedFetch = unstable_cache(() => fetchRaw(), ['site-data-v1'], { revalidate: 3600, tags: [SITE_DATA_TAG] });
-// `next build` reads Mongo directly (once per build worker), so a deploy always starts
-// from the current data (Next's data cache can be carried over between builds).
-let buildRaw: Promise<Raw> | null = null;
-const cachedRaw = () =>
-  process.env.NEXT_PHASE === 'phase-production-build' ? (buildRaw ??= fetchRaw(true)) : cachedFetch();
-
 type Snapshot = ReturnType<typeof build>;
-let S: Snapshot | null = null;
-let loadedFrom: Raw | null = null;
+type SiteData = { snapshot?: Snapshot; loadedAt: number; retryAt?: number; loading?: Promise<void> };
+// On globalThis, because Next can load this module once per route bundle.
+const g = globalThis as unknown as { __siteData?: SiteData };
+const store: SiteData = (g.__siteData ??= { loadedAt: 0 });
+
+/** Up to this age the snapshot is used as it is. */
+const FRESH_MS = 10 * 60_000;
+/** Up to this age it is still used, while a new one loads in the background. After that, pages wait for the new one. */
+const STALE_MS = 60 * 60_000;
+/** After a failed refresh the old snapshot stays in use, and Mongo is asked again, in the background, after this long. */
+const RETRY_MS = 60_000;
+
+/** Read Mongo and swap in a new snapshot. Calls made meanwhile share the same read. */
+function refresh(): Promise<void> {
+  // `next build` uses a short-lived connection, once per build worker.
+  store.loading ??= fetchRaw(process.env.NEXT_PHASE === 'phase-production-build')
+    .then((raw) => {
+      store.snapshot = build(raw);
+      store.loadedAt = Date.now();
+      store.retryAt = undefined;
+    })
+    .catch((e) => {
+      if (!store.snapshot) throw e;
+      store.retryAt = Date.now() + RETRY_MS;
+      console.error('Site data refresh failed; still serving the previous data.', e);
+    })
+    .finally(() => { store.loading = undefined; });
+  return store.loading;
+}
 
 /** Load (or refresh) the data snapshot. Call this before using any getter. */
 export async function loadData() {
-  const raw = await cachedRaw();
-  if (raw !== loadedFrom) {
-    S = build(raw);
-    loadedFrom = raw;
-  }
+  const now = Date.now();
+  const age = now - store.loadedAt;
+  if (store.snapshot && (age < FRESH_MS || now < (store.retryAt ?? 0))) return;
+  const loading = refresh();
+  if (!store.snapshot || (age >= STALE_MS && !store.retryAt)) await loading;
 }
 
 function snap(): Snapshot {
-  if (!S) throw new Error('Site data not loaded: call `await loadData()` at the start of the page.');
-  return S;
+  if (!store.snapshot) throw new Error('Site data not loaded: call `await loadData()` at the start of the page.');
+  return store.snapshot;
 }
 
 function build(raw: Raw) {
@@ -102,12 +115,30 @@ function build(raw: Raw) {
   const videoMap = byId(videos);
   const tripMap = byId(trips);
 
+  // Lookup tables, so a page doesn't scan every stop and video for each card it shows.
+  const groupBy = <T>(list: T[], keys: (x: T) => string[]) => {
+    const groups = new Map<string, T[]>();
+    for (const x of list) {
+      for (const key of new Set(keys(x))) {
+        const group = groups.get(key);
+        if (group) group.push(x); else groups.set(key, [x]);
+      }
+    }
+    return groups;
+  };
+  const poisByCity = groupBy(pois, (p) => [p.cityId]);
+  const videosByCity = groupBy(videos, (v) => v.cityIds);
+  const videosByCreator = groupBy(videos, (v) => [v.creatorId]);
+  const stopsByPoi = groupBy(stops, (s) => [s.poiId]);
+  const stopsByVideo = groupBy(stops, (s) => [s.videoId]);
+  for (const list of stopsByVideo.values()) list.sort((a, b) => a.seq - b.seq);
+
   const getProvince = (id: string) => provinces.find((p) => p.id === id);
   const getCities = () => cities;
   const getCity = (id: string) => cityMap.get(id);
   const getPoi = (id: string) => poiMap.get(id);
   const getPois = () => pois;
-  const getPoisByCity = (cityId: string) => pois.filter((p) => p.cityId === cityId);
+  const getPoisByCity = (cityId: string) => [...(poisByCity.get(cityId) ?? [])];
   const getCreators = () => creators;
   const getCreator = (id: string) => creatorMap.get(id);
   const getVideos = () => videos;
@@ -118,20 +149,17 @@ function build(raw: Raw) {
 
   /** A video route = its approved stops ordered by seq, joined to their POIs. */
   function getRoute(videoId: string): StopWithPoi[] {
-    return stops
-      .filter((s) => s.videoId === videoId)
-      .sort((a, b) => a.seq - b.seq)
+    return (stopsByVideo.get(videoId) ?? [])
       .map((s) => ({ ...s, poi: poiMap.get(s.poiId)! }))
       .filter((s) => s.poi);
   }
 
-  const getVideosByCity = (cityId: string) => videos.filter((v) => v.cityIds.includes(cityId));
-  const getVideosByCreator = (creatorId: string) => videos.filter((v) => v.creatorId === creatorId);
+  const getVideosByCity = (cityId: string) => [...(videosByCity.get(cityId) ?? [])];
+  const getVideosByCreator = (creatorId: string) => [...(videosByCreator.get(creatorId) ?? [])];
 
   /** Videos that stop at a POI, with the timestamp of that stop. */
   function getVideosAtPoi(poiId: string) {
-    return stops
-      .filter((s) => s.poiId === poiId)
+    return (stopsByPoi.get(poiId) ?? [])
       .map((s) => ({ video: videoMap.get(s.videoId)!, stop: s }))
       .filter((x) => x.video);
   }

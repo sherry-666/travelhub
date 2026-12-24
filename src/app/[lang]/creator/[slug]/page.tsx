@@ -11,16 +11,31 @@ import { getCity, getCreator, getRoute, getTripsByCreator, getVideosByCreator, l
 import { getCityImage } from '@/lib/cityImages';
 import { getTopDestinations } from '@/components/TopDestinations';
 import { isApprox, poiTags } from '@/lib/tags';
-import { getDict, href, isLocale, tr } from '@/lib/i18n';
+import { fmt, getDict, href, isLocale, placesLabel, tr } from '@/lib/i18n';
+import { clip, pageMeta } from '@/lib/seo';
 
-// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+// Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/creator/[slug]'>): Promise<Metadata> {
-  const { slug } = await params;
+  const { lang, slug } = await params;
   await loadData();
   const c = getCreator(slug);
-  return c ? { title: c.name } : {};
+  if (!c || !isLocale(lang)) return {};
+  const d = getDict(lang);
+  const p = creatorProfile(c);
+  const counts = [
+    p.videoCount === 1 ? d.creator.video : fmt(d.common.videos, { n: p.videoCount }),
+    placesLabel(d, p.placeCount),
+    p.cityIds.length === 1 ? d.creator.city : fmt(d.creator.cityCount, { n: p.cityIds.length }),
+  ].join(' · ');
+  return pageMeta(lang, `/creator/${encodeURIComponent(c.id)}`, {
+    title: c.name,
+    // Creator bios exist only in English.
+    description: clip([d.lists.creatorsSub, `${counts}.`, lang === 'en' ? c.bio : ''].filter(Boolean).join(' '), 260),
+    type: 'profile',
+    image: { url: `/creators/covers/${p.cover}.webp`, alt: c.name },
+  });
 }
 
 export default async function CreatorPage({ params, searchParams }: PageProps<'/[lang]/creator/[slug]'>) {

@@ -4,14 +4,17 @@ import { CreatorDirectory } from '@/components/CreatorDirectory';
 import { creatorProfile } from '@/lib/creatorProfiles';
 import { getCreators, getCities, loadData } from '@/lib/data';
 import { getDict, isLocale, tr } from '@/lib/i18n';
+import { clip, pageMeta } from '@/lib/seo';
 
-// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+// Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/creators'>): Promise<Metadata> {
   const { lang } = await params;
   await loadData();
-  return { title: getDict(isLocale(lang) ? lang : 'en').lists.creatorsTitle };
+  if (!isLocale(lang)) return {};
+  const d = getDict(lang);
+  return pageMeta(lang, '/creators', { title: d.lists.creatorsTitle, description: clip(`${d.lists.creatorsSub} ${getCreators().map((c) => c.name).join(', ')}`) });
 }
 
 export default async function CreatorsPage({ params, searchParams }: PageProps<'/[lang]/creators'>) {

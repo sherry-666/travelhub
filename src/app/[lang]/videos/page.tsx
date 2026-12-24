@@ -4,14 +4,16 @@ import { VideoGrid } from '@/components/VideoGrid';
 import { videoCard } from '@/lib/cards';
 import { getVideos, loadData } from '@/lib/data';
 import { getDict, isLocale } from '@/lib/i18n';
+import { pageMeta } from '@/lib/seo';
 
-// Data comes from MongoDB through a cache that refreshes hourly (see src/lib/data.ts).
+// Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/videos'>): Promise<Metadata> {
   const { lang } = await params;
-  await loadData();
-  return { title: getDict(isLocale(lang) ? lang : 'en').home.allVideosTitle };
+  if (!isLocale(lang)) return {};
+  const d = getDict(lang);
+  return pageMeta(lang, '/videos', { title: d.home.allVideosTitle, description: d.home.allVideosSub });
 }
 
 /** Every video, newest first: where "View all videos" on the home page goes. */

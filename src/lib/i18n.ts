@@ -88,6 +88,7 @@ const en = {
     toFill: 'To be added after checking the official site', inVideos: 'Videos featuring this place', jumpAt: 'Jumps to {t}',
     otherSights: 'More in {city}', coords: 'Coordinates (WGS-84)',
   },
+  seo: { videoBy: 'China travel video by {creator}: {cities}.', videoPlaces: 'Places in this video: {list}.' },
   lists: {
     destinationsTitle: 'Explore', allTitle: 'All destinations', kindCity: 'Destination', destinationsSub: '{n} cities so far. More are added as new videos are mapped.',
     provNone: 'No mapped videos here yet.', provAria: 'Map of China’s provinces, each labelled with the meaning of its Chinese name',
@@ -192,6 +193,7 @@ const es: Dict = {
     toFill: 'Se añadirá tras comprobar la web oficial', inVideos: 'Vídeos con este lugar', jumpAt: 'Salta a {t}',
     otherSights: 'Más en {city}', coords: 'Coordenadas (WGS-84)',
   },
+  seo: { videoBy: 'Vídeo de viaje por China de {creator}: {cities}.', videoPlaces: 'Lugares de este vídeo: {list}.' },
   lists: {
     destinationsTitle: 'Explorar', allTitle: 'Todos los destinos', kindCity: 'Destino', destinationsSub: '{n} ciudades por ahora. Se añaden más a medida que se mapean nuevos vídeos.',
     provNone: 'Aún no hay vídeos mapeados aquí.', provAria: 'Mapa de las provincias de China, cada una con el significado de su nombre chino',
@@ -295,6 +297,7 @@ const fr: Dict = {
     toFill: 'À compléter après vérification sur le site officiel', inVideos: 'Vidéos montrant ce lieu', jumpAt: 'Va à {t}',
     otherSights: 'Autres sites à {city}', coords: 'Coordonnées (WGS-84)',
   },
+  seo: { videoBy: 'Vidéo de voyage en Chine de {creator} : {cities}.', videoPlaces: 'Lieux de cette vidéo : {list}.' },
   lists: {
     destinationsTitle: 'Explorer', allTitle: 'Toutes les destinations', kindCity: 'Destination', destinationsSub: '{n} villes pour l’instant. D’autres s’ajoutent au fil des nouvelles vidéos.',
     provNone: 'Pas encore de vidéos cartographiées ici.', provAria: 'Carte des provinces de Chine, chacune avec le sens de son nom chinois',

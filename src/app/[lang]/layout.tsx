@@ -8,6 +8,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { AccountProvider } from '@/components/account/AccountProvider';
 import { getDict, isLocale } from '@/lib/i18n';
+import { siteOrigin } from '@/lib/siteOrigin';
 import { LOCALES } from '@/lib/types';
 
 const sans = DM_Sans({ variable: '--font-dm-sans', subsets: ['latin', 'latin-ext'] });
@@ -23,10 +24,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: LayoutProps<'/[lang]'>): Promise<Metadata> {
   const { lang } = await params;
   const d = getDict(isLocale(lang) ? lang : 'en');
+  // Canonical address, language versions and share preview are per page: see src/lib/seo.ts.
   return {
+    metadataBase: new URL(siteOrigin),
     title: { default: d.home.title, template: '%s · Go China' },
     description: d.home.lede,
-    alternates: { languages: Object.fromEntries(LOCALES.map((l) => [l, `/${l}`])) },
   };
 }
 
