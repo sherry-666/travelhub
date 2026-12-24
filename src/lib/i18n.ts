@@ -82,7 +82,7 @@ const en = {
   },
   poi: {
     approxNote: 'The exact spot isn’t on the map yet, so the map shows {city}.',
-    nearNote: 'Close, not exact: the pin marks the street or area named on its sign or in the video.',
+    nearNote: 'Close, not exact: the pin marks its street or a spot nearby.',
     whoCame: 'Creators who visited', tripPlace: 'See it on Trip.com',
     about: 'About', practical: 'Before you go', hours: 'Opening hours', price: 'Tickets', getting: 'Getting there',
     toFill: 'To be added after checking the official site', inVideos: 'Videos featuring this place', jumpAt: 'Jumps to {t}',
@@ -187,7 +187,7 @@ const es: Dict = {
   },
   poi: {
     approxNote: 'El lugar exacto aún no está en el mapa, así que se muestra {city}.',
-    nearNote: 'Cerca, pero no exacto: el pin marca la calle o la zona que aparece en su letrero o en el vídeo.',
+    nearNote: 'Cerca, pero no exacto: el pin marca su calle o un punto cercano.',
     whoCame: 'Creadores que lo han visitado', tripPlace: 'Ver en Trip.com',
     about: 'Sobre el lugar', practical: 'Antes de ir', hours: 'Horario', price: 'Entradas', getting: 'Cómo llegar',
     toFill: 'Se añadirá tras comprobar la web oficial', inVideos: 'Vídeos con este lugar', jumpAt: 'Salta a {t}',
@@ -291,7 +291,7 @@ const fr: Dict = {
   },
   poi: {
     approxNote: 'L’emplacement exact n’est pas encore sur la carte, qui montre donc {city}.',
-    nearNote: 'Proche mais pas exact : l’épingle marque la rue ou le secteur indiqué sur l’enseigne ou dans la vidéo.',
+    nearNote: 'Proche mais pas exact : l’épingle marque sa rue ou un point tout proche.',
     whoCame: 'Créateurs venus ici', tripPlace: 'Voir sur Trip.com',
     about: 'À propos', practical: 'Avant d’y aller', hours: 'Horaires', price: 'Billets', getting: 'Comment y aller',
     toFill: 'À compléter après vérification sur le site officiel', inVideos: 'Vidéos montrant ce lieu', jumpAt: 'Va à {t}',

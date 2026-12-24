@@ -69,6 +69,8 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
     && Number.isFinite(x.lat) && Number.isFinite(x.lng);
   const precise = exact(p);
   const center = isApprox(p) || !Number.isFinite(p.lat) || !Number.isFinite(p.lng) ? city : p;
+  // "near" places get a pin too; the note under the map says it isn't the exact spot.
+  const pinned = precise || (isNear(p) && center !== city);
   const mapUrl = precise
     ? `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lng}#map=17/${p.lat}/${p.lng}`
     : `https://www.openstreetmap.org/#map=${center === city ? 12 : 15}/${center.lat}/${center.lng}`;
@@ -145,7 +147,7 @@ export default async function SightPage({ params }: PageProps<'/[lang]/sight/[sl
           <h2>{location}</h2>
           {p.address && <p className="mb-3" lang="zh">{p.address}</p>}
           <div className="rounded-2xl overflow-hidden">
-            {precise ? <StaticPinMap lat={p.lat} lng={p.lng} label={name} zoom={15} />
+            {pinned ? <StaticPinMap lat={p.lat} lng={p.lng} label={name} zoom={precise ? 15 : 14} />
               : <MapView points={[]} center={[center.lng, center.lat]} zoom={center === city ? 12 : 14} label={cityName} className="h-[300px]" />}
           </div>
           <p className="text-sm text-muted mt-2">{precise ? `${d.poi.coords}: ${p.lat.toFixed(4)}, ${p.lng.toFixed(4)}`
