@@ -1,0 +1,260 @@
+{
+ "pois": [
+  {
+   "id": "changsha-chayan-yuese",
+   "cityId": "changsha",
+   "type": "cafe",
+   "lat": 28.19729,
+   "lng": 112.96607,
+   "coordSource": "osm",
+   "wikidataId": null,
+   "osmId": "relation/20950759",
+   "zh": "茶颜悦色",
+   "name": {
+    "en": "Cha Yan Yue Se (Sexy Tea)",
+    "es": "Cha Yan Yue Se (Sexy Tea)",
+    "fr": "Cha Yan Yue Se (Sexy Tea)"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "Changsha's own milk-tea brand, known for its Chinese-style packaging and cream-topped teas, with shops all over downtown.",
+    "es": "La marca de té con leche propia de Changsha, conocida por su estética china y sus tés con crema, con tiendas por todo el centro.",
+    "fr": "La marque de thé au lait de Changsha, connue pour son style chinois et ses thés nappés de crème, avec des boutiques partout en ville."
+   }
+  },
+  {
+   "id": "beijing-menkuang-hutong-luzhu",
+   "cityId": "beijing",
+   "type": "restaurant",
+   "lat": 39.93906,
+   "lng": 116.36271,
+   "coordSource": "osm",
+   "wikidataId": null,
+   "osmId": "node/13091772301",
+   "zh": "门框胡同百年卤煮",
+   "name": {
+    "en": "Menkuang Hutong Luzhu",
+    "es": "Luzhu de Menkuang Hutong",
+    "fr": "Luzhu de Menkuang Hutong"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A no-frills eatery serving luzhu, Beijing's stew of pork offal and bread in a rich broth.",
+    "es": "Un local sencillo que sirve luzhu, el guiso pekinés de casquería de cerdo y pan en caldo.",
+    "fr": "Une adresse simple qui sert le luzhu, ragoût pékinois d’abats de porc et de pain dans un bouillon."
+   }
+  },
+  {
+   "id": "hong-kong-hoi-tin-tong",
+   "cityId": "hong-kong",
+   "type": "cafe",
+   "lat": 22.30405,
+   "lng": 114.16825,
+   "coordSource": "osm",
+   "wikidataId": null,
+   "osmId": "way/692719643",
+   "zh": "海天堂",
+   "name": {
+    "en": "Hoi Tin Tong",
+    "es": "Hoi Tin Tong",
+    "fr": "Hoi Tin Tong"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A Hong Kong herbal tea chain known for guilinggao, a bitter turtle-jelly dessert.",
+    "es": "Una cadena de té de hierbas de Hong Kong conocida por el guilinggao, un postre de gelatina amarga.",
+    "fr": "Une chaîne hongkongaise de tisanes connue pour le guilinggao, une gelée amère aux herbes."
+   }
+  },
+  {
+   "id": "hong-kong-mammy-pancake",
+   "cityId": "hong-kong",
+   "type": "restaurant",
+   "lat": 22.29354,
+   "lng": 114.16799,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "relation/14941144",
+   "zh": "媽咪雞蛋仔",
+   "name": {
+    "en": "Mammy Pancake",
+    "es": "Mammy Pancake",
+    "fr": "Mammy Pancake"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A Hong Kong egg waffle shop with a few branches, known for bubble waffles in many flavours.",
+    "es": "Una tienda de gofres de huevo de Hong Kong con varias sucursales, con gofres de burbujas de muchos sabores.",
+    "fr": "Une échoppe hongkongaise de gaufres aux œufs avec quelques adresses, connue pour ses gaufres à bulles de toutes saveurs."
+   }
+  },
+  {
+   "id": "hong-kong-red-tea-cafe",
+   "cityId": "hong-kong",
+   "type": "restaurant",
+   "lat": 22.31683,
+   "lng": 114.17083,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "way/30151257",
+   "zh": "紅茶冰室",
+   "name": {
+    "en": "Red Tea Cafe",
+    "es": "Red Tea Cafe",
+    "fr": "Red Tea Cafe"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A Hong Kong cha chaan teng chain serving pineapple buns, milk tea and classic café dishes.",
+    "es": "Una cadena de cha chaan teng de Hong Kong con bollos de piña, té con leche y platos clásicos de cafetería.",
+    "fr": "Une chaîne de cha chaan teng hongkongais qui sert pains ananas, thé au lait et plats classiques."
+   }
+  },
+  {
+   "id": "nanjing-dapaidang",
+   "cityId": "nanjing",
+   "type": "restaurant",
+   "lat": 32.02289,
+   "lng": 118.78751,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "way/105436070",
+   "zh": "南京大牌档",
+   "name": {
+    "en": "Nanjing Impressions (Nanjing Da Pai Dang)",
+    "es": "Nanjing Impressions (Nanjing Da Pai Dang)",
+    "fr": "Nanjing Impressions (Nanjing Da Pai Dang)"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A popular Nanjing restaurant chain serving local dishes such as salted duck in an old-town style dining hall.",
+    "es": "Popular cadena de restaurantes de Nankín que sirve platos locales como el pato salado en salones de estilo antiguo.",
+    "fr": "Chaîne de restaurants populaire de Nankin qui sert des plats locaux comme le canard salé dans des salles au style d’antan."
+   }
+  },
+  {
+   "id": "chengdu-hes-barbecue",
+   "cityId": "chengdu",
+   "type": "restaurant",
+   "lat": 30.58491,
+   "lng": 104.05297,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "way/471999414",
+   "zh": "何师烧烤",
+   "name": {
+    "en": "He’s Barbecue",
+    "es": "Barbacoa He’s",
+    "fr": "Barbecue He’s"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A popular Chengdu chain for Sichuan-style grilled skewers seasoned with chilli and Sichuan pepper.",
+    "es": "Popular cadena de Chengdu de brochetas a la parrilla al estilo de Sichuan, con chile y pimienta de Sichuan.",
+    "fr": "Chaîne populaire de Chengdu de brochettes grillées à la sichuanaise, au piment et au poivre du Sichuan."
+   }
+  },
+  {
+   "id": "beijing-siji-minfu",
+   "cityId": "beijing",
+   "type": "restaurant",
+   "lat": 39.89209,
+   "lng": 116.45523,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "node/3369459833",
+   "zh": "四季民福烤鸭店",
+   "name": {
+    "en": "Siji Minfu Roast Duck",
+    "es": "Pato asado Siji Minfu",
+    "fr": "Canard laqué Siji Minfu"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A popular Beijing roast duck restaurant chain, with branches near Wangfujing and the Forbidden City.",
+    "es": "Popular cadena pequinesa de pato asado, con locales cerca de Wangfujing y de la Ciudad Prohibida.",
+    "fr": "Chaîne pékinoise de canard laqué très prisée, avec des adresses près de Wangfujing et de la Cité interdite."
+   }
+  },
+  {
+   "id": "shanghai-yuxingji",
+   "cityId": "shanghai",
+   "type": "restaurant",
+   "lat": 31.22669,
+   "lng": 121.45115,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "way/8758061",
+   "zh": "裕兴记",
+   "name": {
+    "en": "Yuxingji Noodles",
+    "es": "Fideos Yuxingji",
+    "fr": "Nouilles Yuxingji"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A Shanghai noodle house known for crab meat noodles and xiaolongbao.",
+    "es": "Una casa de fideos de Shanghái conocida por sus fideos con cangrejo y sus xiaolongbao.",
+    "fr": "Une maison de nouilles shanghaïenne connue pour ses nouilles au crabe et ses xiaolongbao."
+   }
+  },
+  {
+   "id": "harbin-churin-lidaosi",
+   "cityId": "harbin",
+   "type": "shop",
+   "lat": 45.759,
+   "lng": 126.63999,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "way/1080314916",
+   "zh": "秋林·里道斯",
+   "name": {
+    "en": "Churin Lidaosi Bakery",
+    "es": "Panadería Churin Lidaosi",
+    "fr": "Boulangerie Churin Lidaosi"
+   },
+   "aliases": [],
+   "visitTime": "20 min",
+   "summary": {
+    "en": "A historic Harbin brand known for big Russian-style bread loaves and red sausages. This is its flagship store on Dongdazhi Street; there is also a shop on Central Street.",
+    "es": "Una marca histórica de Harbin conocida por sus grandes panes rusos y salchichas rojas. Esta es su tienda insignia, en la calle Dongdazhi; también hay una en la calle Central.",
+    "fr": "Une marque historique de Harbin connue pour ses grosses miches à la russe et ses saucisses rouges. Voici sa boutique phare, rue Dongdazhi ; il y en a aussi une rue Centrale."
+   }
+  },
+  {
+   "id": "wuhan-cai-lin-ji",
+   "cityId": "wuhan",
+   "type": "restaurant",
+   "lat": 30.5512,
+   "lng": 114.26016,
+   "coordSource": "near",
+   "wikidataId": null,
+   "osmId": "node/1459094329",
+   "zh": "蔡林记",
+   "name": {
+    "en": "Cai Lin Ji",
+    "es": "Cai Lin Ji",
+    "fr": "Cai Lin Ji"
+   },
+   "aliases": [
+    "Cai Lin Ji",
+    "蔡林记"
+   ],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A long-running hot dry noodle chain. This is its flagship store at Zhongjiacun in Hanyang; the video visits a branch near Hankou Railway Station.",
+    "es": "Una cadena veterana de fideos secos calientes. Esta es su tienda insignia, en Zhongjiacun (Hanyang); en el vídeo aparece un local cerca de la estación de tren de Hankou.",
+    "fr": "Une chaîne historique de nouilles sèches chaudes. Voici son adresse phare, à Zhongjiacun (Hanyang) ; la vidéo montre une adresse près de la gare de Hankou."
+   }
+  }
+ ]
+}
