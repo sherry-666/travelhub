@@ -84,7 +84,7 @@ All site data (provinces, cities, sights, creators, trips, videos, video stops a
 city photo list) lives only in MongoDB Atlas, database `travelhub`, one collection each;
 there is no JSON copy in the repository. The web service needs `MONGODB_URI` in its
 **Variables** tab, for both the build and the running site. Pages refresh from Mongo
-within about 10 minutes of a change, or right away on the next deploy.
+within about an hour of a change (each page is rebuilt hourly), or right away on the next deploy.
 
 To add or change records, commit `pipeline/gemini-job/upserts/<name>.json`
 (`{"cities": [...], "pois": [...], ...}`, each record with its `id`), set `JOB=upsert` and

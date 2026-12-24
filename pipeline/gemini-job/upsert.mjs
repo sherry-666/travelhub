@@ -11,7 +11,7 @@
 // Optional "_delete": { "<collection>": [ids] } removes records by _id (video_stops ids are
 // "<videoId>#<seq>") after the upserts, e.g. to drop a stop that was wrong.
 // The upserts/ files are one-off inputs, not a copy of the data: delete them once loaded.
-// The site shows the change within about 10 minutes (src/lib/data.ts), or at once after a redeploy.
+// The site shows the change within about an hour (each page is rebuilt hourly), or at once after a redeploy.
 import fs from "node:fs/promises";
 import path from "node:path";
 import { MongoClient } from "mongodb";
