@@ -142,7 +142,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
         </>}
         mapPanel={pois.some(p => !isApprox(p)) ? <>
           <RouteMap label={d.city.mapTitle} allLabel={d.common.viewAll}
-            sights={pois.filter(p => !isApprox(p)).map(p => ({ id: p.id, name: tr(p.name, lang), lng: p.lng, lat: p.lat, href: href(lang, `/sight/${p.id}`) }))}
+            sights={popular.filter(({ p }) => !isApprox(p)).map(({ p }) => ({ id: p.id, name: tr(p.name, lang), lng: p.lng, lat: p.lat, href: href(lang, `/sight/${p.id}`) }))}
             videos={mapVideos} />
           <p className="text-sm text-muted">{d.common.straightLines}</p>
         </> : null}

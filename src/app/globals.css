@@ -81,3 +81,6 @@
 @keyframes lxrise { from { opacity: 0; transform: translateY(10px) } }
 @media (prefers-reduced-motion: reduce) { .lx-kb, .lx-rise { animation: none; } }
 .lx-marker .label { position: absolute; left: 50%; top: 34px; transform: translateX(-50%); font: 600 12px var(--font-sans); color: var(--color-ink); white-space: nowrap; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; pointer-events: none; }
+.lx-marker .label.crowded { visibility: hidden; }
+.lx-marker:hover, .lx-marker:focus-visible { z-index: 3; }
+.lx-marker:is(:hover, :focus-visible) .label { visibility: visible; }

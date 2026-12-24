@@ -144,11 +144,33 @@ function lineFeatures(lines: MapLine[]) {
   };
 }
 
+/**
+ * Hide the names that would overlap another pin or a name already shown, so crowded pins stay readable. Points come
+ * first in the order given (active ones before the rest); zooming in, hovering or focusing a pin
+ * shows its name.
+ */
+function declutter(markers: maplibregl.Marker[]) {
+  const pins = markers.map((mk) => {
+    const el = mk.getElement();
+    const name = el.querySelector<HTMLElement>('.label');
+    return { name, box: name?.getBoundingClientRect(), dot: el.querySelector('.dot')!.getBoundingClientRect(), active: el.hasAttribute('aria-current') };
+  });
+  const shown: DOMRect[] = [];
+  const overlap = (a: DOMRect, b: DOMRect, gap: number) => a.left < b.right + gap && b.left < a.right + gap && a.top < b.bottom && b.top < a.bottom;
+  for (const { name, box, dot, active } of pins.sort((a, b) => Number(b.active) - Number(a.active))) {
+    if (!name || !box) continue;
+    const clash = shown.some((o) => overlap(box, o, 4)) || (!active && pins.some((p) => p.dot !== dot && overlap(box, p.dot, 0)));
+    name.classList.toggle('crowded', clash);
+    if (!clash) shown.push(box);
+  }
+}
+
 export function MapView({
-  points, lines = [], center, zoom, fitKey, onPointClick, className = 'h-[420px]', label, maxFitZoom = 13,
+  points, lines = [], center, zoom, fitKey, fitTo, onPointClick, className = 'h-[420px]', label, maxFitZoom = 13,
 }: {
   points: MapPoint[]; lines?: MapLine[]; center?: [number, number]; zoom?: number;
-  fitKey?: string; onPointClick?: (id: string) => void; className?: string; label: string; maxFitZoom?: number;
+  /** Refit the map when this changes: to `fitTo` if given, else to all its points and lines. */
+  fitKey?: string; fitTo?: [number, number][]; onPointClick?: (id: string) => void; className?: string; label: string; maxFitZoom?: number;
 }) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<maplibregl.Map | null>(null);
@@ -158,9 +180,9 @@ export function MapView({
   const params = useParams<{ lang?: string }>();
   const lang: Locale = (LOCALES as readonly string[]).includes(params?.lang ?? '') ? (params!.lang as Locale) : 'en';
   const clickRef = useRef(onPointClick);
-  const latest = useRef({ points, lines });
+  const latest = useRef({ points, lines, fitTo });
   // Keep the newest props for map callbacks (runs before the effects below).
-  useEffect(() => { clickRef.current = onPointClick; latest.current = { points, lines }; });
+  useEffect(() => { clickRef.current = onPointClick; latest.current = { points, lines, fitTo }; });
 
   // Create the map once.
   useEffect(() => {
@@ -180,6 +202,8 @@ export function MapView({
       ready.current = true;
       m.resize();
     });
+    m.on('zoomend', () => declutter(markers.current));
+    m.on('resize', () => declutter(markers.current));
     map.current = m;
     // Follow the box's size, e.g. when a hidden tab with the map is shown again.
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => m.resize()) : null;
@@ -239,18 +263,19 @@ export function MapView({
       if (p.active) b.style.zIndex = '2';
       return mk;
     });
+    declutter(markers.current);
   }, [points, router]);
 
   // Fit to content when fitKey changes.
   useEffect(() => {
     const m = map.current;
     if (!m || !fitKey) return;
-    const coords: [number, number][] = [
+    const coords: [number, number][] = latest.current.fitTo ?? [
       ...latest.current.points.map((p) => [p.lng, p.lat] as [number, number]),
       ...latest.current.lines.flatMap((l) => l.coords),
     ];
     if (!coords.length) return;
-    const b = coords.reduce((acc, c) => acc.extend(c), new maplibregl.LngLatBounds(coords[0], coords[0]));
+    const b = coords.reduce((acc, c) => acc.extend(c), new maplibregl.LngLatBounds());
     const run = () => m.fitBounds(b, { padding: 56, maxZoom: maxFitZoom, duration: 0 });
     if (ready.current) run(); else m.once('load', run);
   }, [fitKey, maxFitZoom]);
