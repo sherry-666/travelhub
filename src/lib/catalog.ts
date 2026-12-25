@@ -1,7 +1,6 @@
 import 'server-only';
 import { getCities, getCreators, getPois, getVideos } from './data';
 import { getCityImage } from './cityImages';
-import { cityScene } from './creatorProfiles';
 import { tr } from './i18n';
 import { poiTags } from './tags';
 import type { Locale } from './types';
@@ -19,7 +18,7 @@ export function buildCatalog(lang: Locale): Catalog {
   return {
     cities: getCities().map((c) => ({
       id: c.id, name: tr(c.name, lang), zh: c.zh, seal: c.seal, tint: c.tint, prov: c.provinceId, lng: c.lng, lat: c.lat,
-      img: getCityImage(c.id)?.src ?? cityScene(c.id) ?? null,
+      img: getCityImage(c.id)?.src ?? null,
     })),
     places: getPois().map((p) => ({
       id: p.id, name: tr(p.name, lang), zh: p.zh, city: p.cityId, tags: poiTags(p), food: FOOD_TYPES.has(p.type) || (poiTags(p)[0] === 'food'),

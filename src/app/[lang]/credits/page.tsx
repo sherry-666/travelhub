@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import provinces from '@/lib/provinceNames.json';
 import photos from '@/lib/provincePhotos.json';
 import { PhotoCredit } from '@/components/PhotoCredit';
-import { allCityImages, commonsPage, licenceUrl } from '@/lib/cityImages';
+import { allCityImages, commonsPage, getCityImage, licenceUrl } from '@/lib/cityImages';
 import { getCities, loadData } from '@/lib/data';
 import { allTripMusic, allTripPhotos, allTripVideos } from '@/lib/tripPhotos';
 import { TRIPS } from '@/lib/favoritesQuiz';
@@ -49,12 +49,13 @@ export default async function CreditsPage({ params }: PageProps<'/[lang]/credits
       </section>
       <ul className="flex flex-col divide-y divide-line bg-white border border-line rounded-[22px]">
         {getCities().map((c) => {
-          const img = imgs.get(c.id);
+          const own = imgs.get(c.id);
+          const img = own ? { ...own, page: commonsPage(own) } : getCityImage(c.id);
           return (
             <li key={c.id} className="p-4 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
               <Link href={href(lang, `/city/${c.id}`)} className="font-semibold sm:w-44 shrink-0">{tr(c.name, lang)}</Link>
               <span className="text-[14px] text-muted">
-                {img ? <PhotoCredit img={{ ...img, page: commonsPage(img) }} d={d} /> : d.photos.noPhoto}
+                {img ? <PhotoCredit img={img} d={d} /> : d.photos.noPhoto}
               </span>
             </li>
           );

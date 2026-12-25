@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/video/[id]
   const { lang, id } = await params;
   await loadData();
   const v = getVideo(id);
-  if (!v || !isLocale(lang)) return {};
+  if (!v || !isLocale(lang)) notFound();
   const d = getDict(lang);
   const cities = [...new Set(v.cityIds)].map((cid) => tr(getCity(cid)?.name, lang)).filter(Boolean).join(', ');
   const places = featuredPlaces(v.id, lang, 4).map((p) => p.name).join(', ');
@@ -157,7 +157,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
       <VideoExperience d={d} youtubeVideoId={v.youtubeVideoId} durationSec={v.durationSec} initialT={initialT} title={v.title}
         header={header} places={places} clips={clips} areas={areas} videoId={v.id} creatorId={v.creatorId}
         sampleNote={v.sample ? d.video.samplePlayerNote : undefined} />
-      {places.length > 0 && <p className="text-[13px] text-muted mt-4">{d.video.checked}</p>}
+      {places.length > 0 && <p className="text-[13px] text-muted mt-4">{d.video.aiNote}</p>}
       <DiscoverCity d={d} cities={discover} />
     </main>
   );

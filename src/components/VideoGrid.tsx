@@ -4,7 +4,7 @@ import { VideoCard } from './VideoCard';
 import { Pager, usePaged } from './Pager';
 import type { Dict } from '@/lib/i18n';
 import type { VideoCardData } from '@/lib/view';
-import { LOCALES, type Locale } from '@/lib/types';
+import { VIDEO_LANGS, type VideoLang } from '@/lib/types';
 
 /**
  * Video cards with a language filter and, optionally, a city filter.
@@ -13,17 +13,17 @@ import { LOCALES, type Locale } from '@/lib/types';
  */
 export function VideoGrid({ cards, d, cities, initialLang = 'all', cols = 'lg:grid-cols-3', city: cityProp, onCity, rows }: {
   cards: (VideoCardData & { cityIds?: string[] })[]; d: Dict; cities?: { id: string; name: string }[];
-  initialLang?: Locale | 'all'; cols?: string;
+  initialLang?: VideoLang | 'all'; cols?: string;
   /** Pass both to control the city filter from outside (e.g. a map). */
   city?: string; onCity?: (city: string) => void;
   /** Show this many rows at a time, with page buttons under them (needs the default 1/2/3 columns). */
   rows?: number;
 }) {
-  const [langPick, setLang] = useState<Locale | 'all'>(initialLang);
+  const [langPick, setLang] = useState<VideoLang | 'all'>(initialLang);
   const [ownCity, setOwnCity] = useState<string>('all');
   const city = cityProp ?? ownCity;
   const setCity = onCity ?? setOwnCity;
-  const langs = LOCALES.filter((l) => cards.some((c) => c.lang === l));
+  const langs = VIDEO_LANGS.filter((l) => cards.some((c) => c.lang === l));
   // A picked language that none of the current videos have (e.g. after a trip filter) counts as "all".
   const lang = langPick !== 'all' && langs.includes(langPick) ? langPick : 'all';
   const shown = cards.filter((c) => (lang === 'all' || c.lang === lang) && (city === 'all' || c.cityIds?.includes(city)));

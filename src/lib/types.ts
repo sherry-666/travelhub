@@ -1,6 +1,9 @@
 // Shapes mirror the tables in db/schema.sql (see the product plan's data model).
 export const LOCALES = ['en', 'es', 'fr'] as const;
 export type Locale = (typeof LOCALES)[number];
+/** Languages the videos and creators speak: more than the site itself has. */
+export const VIDEO_LANGS = ['en', 'es', 'fr', 'pt', 'zh'] as const;
+export type VideoLang = (typeof VIDEO_LANGS)[number];
 /** Text in several languages. English is required; es/fr fall back to English. */
 export type I18nText = { en: string; es?: string; fr?: string };
 
@@ -33,7 +36,7 @@ export interface Poi {
 }
 
 export interface Creator {
-  id: string; name: string; language: Locale; initials: string; tint: string;
+  id: string; name: string; language: VideoLang; initials: string; tint: string;
   youtubeChannelId: string | null; bio: string; sample?: boolean;
   /** Profile picture from their YouTube channel, served from public/ (e.g. /creators/ludwig.jpg). */
   avatar?: string;
@@ -42,7 +45,7 @@ export interface Creator {
 export interface Trip { id: string; creatorId: string; name: I18nText; inProgress: boolean; color: string }
 
 export interface Video {
-  id: string; youtubeVideoId: string | null; creatorId: string; language: Locale; title: string;
+  id: string; youtubeVideoId: string | null; creatorId: string; language: VideoLang; title: string;
   durationSec: number; publishedAt: string | null; publishedHoursAgo?: number;
   cityIds: string[]; tripId: string | null; status: 'published' | 'pending' | 'hidden'; sample?: boolean;
 }

@@ -5,7 +5,7 @@ import { creatorItem } from '@/components/account/items';
 import { notFound } from 'next/navigation';
 import { CreatorExplorer } from '@/components/CreatorExplorer';
 import { CreatorCover } from '@/components/CreatorCover';
-import { cityScene, creatorProfile, videoCities } from '@/lib/creatorProfiles';
+import { creatorProfile, videoCities } from '@/lib/creatorProfiles';
 import { videoCard } from '@/lib/cards';
 import { getCity, getCreator, getRoute, getTripsByCreator, getVideosByCreator, loadData } from '@/lib/data';
 import { getCityImage } from '@/lib/cityImages';
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/creator/[s
   const { lang, slug } = await params;
   await loadData();
   const c = getCreator(slug);
-  if (!c || !isLocale(lang)) return {};
+  if (!c || !isLocale(lang)) notFound();
   const d = getDict(lang);
   const p = creatorProfile(c);
   const counts = [
@@ -89,7 +89,7 @@ export default async function CreatorPage({ params, searchParams }: PageProps<'/
     const city = getCity(id)!;
     return {
       id, name: tr(city.name, lang), zh: city.zh, tint: city.tint, href: href(lang, `/city/${id}`),
-      intro: tr(city.intro, lang), img: getCityImage(id)?.src ?? cityScene(id),
+      intro: tr(city.intro, lang), img: getCityImage(id)?.small,
     };
   }).sort((a, b) => (rank.get(a.id) ?? Infinity) - (rank.get(b.id) ?? Infinity));
 

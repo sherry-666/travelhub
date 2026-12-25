@@ -24,12 +24,13 @@ Production build: `npm run build && npm start`.
 | Page | Path |
 |---|---|
 | Home: "where people are traveling" map (last 7 days, trips in progress), just uploaded, cities | `/en` |
-| Destinations | `/en/destinations` |
-| City guide: intro, best time, sights map with filmed routes, sights, videos by language | `/en/city/chengdu` |
+| Explore: province map, trip finder, every city by province with a search | `/en/destinations` |
+| City guide: intro, best time, sights map with filmed routes, sights with a search, videos by language | `/en/city/chengdu` |
 | Sight guide: summary, map, videos that stop here (jump to the second) | `/en/sight/panda-base` |
 | Video route: player synced with the map, stop list, previous/next | `/en/video/lena-chengdu-48-hours` |
 | Creator footprint: all places, colored by trip | `/en/creator/lena-on-the-line` |
-| Creators, search (matches English, Spanish, French and Chinese names) | `/en/creators`, `/en/search?q=panda` |
+| Creators | `/en/creators` |
+| Search: names in English, Spanish, French and Chinese, with or without accents and spaces ("xian", "hongkong"); a province lists its cities | `/en/search?q=panda` |
 
 Sample videos have no YouTube id, so the video page runs a simulated timeline (play,
 10× / 30×, scrub) to show the map following along. When a video has a real
@@ -41,8 +42,10 @@ map follows the real playback time.
 ```
 src/lib/data.ts         data access: reads MongoDB Atlas (database travelhub) and keeps it in memory
 src/lib/i18n.ts         interface text in en / es / fr
+src/lib/search.ts       matching and ranking, in the browser; the search page downloads /en/search/data.json (made by searchData.ts)
 src/app/[lang]/...      pages
 src/components/         map (MapLibre), video route player, cards
+scripts/fetch-city-images.mjs  runs before each build: downloads city and sight photos, makes small copies for cards (public/small)
 pipeline/               YouTube fetch + route extraction scripts (Python)
 pipeline/gemini-job/    Railway one-off jobs (Gemini, geocode, avatars; JOB=upsert writes to MongoDB)
 db/schema.sql           Postgres + PostGIS schema for production

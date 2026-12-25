@@ -81,7 +81,7 @@ function DestCard({ x, rank, lang, d }: { x: Dest; rank: number; lang: Locale; d
         {img ? (
           <>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={img.src} alt={img.shows ?? ''} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+            <img src={img.src} alt={img.shows ?? ''} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" style={{ objectPosition: img.position }} />
             <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[rgba(16,34,63,.5)] via-transparent to-transparent" />
           </>
         ) : (

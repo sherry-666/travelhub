@@ -3,6 +3,7 @@
 // - one per place (collection poi_images) to public/places/<poi>.jpg, for the video page's place cards;
 // - four per quiz trip (collection trip_photos) to public/trips/<id>.jpg, for the 10-second reveal clip;
 // - one music recording per quiz trip (collection trip_music) to public/music/, played under that clip.
+// It also makes 560px copies of the city and province photos in public/small/, for cards.
 // Each record holds the Commons file name, author and licence; credits are on /[lang]/credits.
 // Photos are 960px wide and served from this site. A failed download is skipped: a city tile then
 // shows its coloured placeholder, and a trip clip plays without that photo.
@@ -69,6 +70,26 @@ for (const { label, dir, list } of jobs) {
     await sleep(400);
   }
   console.log(`${label}: ${ok} downloaded, ${kept} already there, ${failed} skipped`);
+}
+
+// Small copies for cards: public/cities/dali.jpg becomes public/small/cities/dali.webp. Without sharp, or
+// when a copy fails, the cards use the full photo (getCityImage in src/lib/cityImages.ts).
+if (sharp) {
+  let made = 0, bad = 0;
+  for (const dir of ['cities', 'provinces', 'creators/covers']) {
+    const from = path.join(root, 'public', dir), to = path.join(root, 'public/small', dir);
+    await fs.mkdir(to, { recursive: true });
+    for (const file of (await fs.readdir(from)).filter((f) => /\.(jpg|webp)$/.test(f))) {
+      try {
+        await sharp(path.join(from, file)).resize({ width: 560, withoutEnlargement: true }).webp({ quality: 72 }).toFile(path.join(to, file.replace(/\.\w+$/, '.webp')));
+        made++;
+      } catch (e) {
+        bad++;
+        console.log(`small-photos: ${dir}/${file} skipped (${e.message})`);
+      }
+    }
+  }
+  console.log(`small-photos: ${made} made, ${bad} skipped`);
 }
 
 // Music: a 12-second excerpt per trip. With ffmpeg on the build machine the excerpt is cut here, with

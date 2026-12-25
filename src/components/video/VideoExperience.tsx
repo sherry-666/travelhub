@@ -21,19 +21,34 @@ declare global {
   interface Window { YT?: { Player: new (el: HTMLElement, opts: object) => YTPlayer }; onYouTubeIframeAPIReady?: () => void }
 }
 
-/** Load the official YouTube IFrame API once. */
-function loadYT(): Promise<void> {
+const YT_SCRIPT = 'yt-iframe-api';
+/** Blocked networks often never answer, so the page stops waiting after this long. */
+const YT_WAIT_MS = 8000;
+
+/** Load the official YouTube IFrame API once. Rejects when YouTube refuses or can't be reached. */
+function loadYT(attempt: number): Promise<void> {
   if (window.YT?.Player) return Promise.resolve();
-  return new Promise((resolve) => {
+  return new Promise((resolve, reject) => {
     const prev = window.onYouTubeIframeAPIReady;
     window.onYouTubeIframeAPIReady = () => { prev?.(); resolve(); };
-    if (!document.getElementById('yt-iframe-api')) {
-      const s = document.createElement('script');
-      s.id = 'yt-iframe-api';
-      s.src = 'https://www.youtube.com/iframe_api';
+    let s = document.getElementById(YT_SCRIPT) as HTMLScriptElement | null;
+    if (!s) {
+      s = document.createElement('script');
+      s.id = YT_SCRIPT;
+      // A new address each time: for the same one, the browser goes on waiting for the first request.
+      s.src = `https://www.youtube.com/iframe_api${attempt > 1 ? `?ver=${attempt}` : ''}`;
       document.head.appendChild(s);
     }
+    s.addEventListener('error', reject, { once: true });
   });
+}
+
+/** Forget a load that didn't finish, so the next loadYT() asks YouTube again. */
+function resetYT() {
+  if (window.YT?.Player) return;
+  document.getElementById(YT_SCRIPT)?.remove();
+  // YouTube's script does nothing the second time while its half-loaded object is there.
+  window.YT = undefined;
 }
 
 /**
@@ -57,6 +72,8 @@ export function VideoExperience({ d, youtubeVideoId, durationSec, initialT, titl
   const ytEl = useRef<HTMLDivElement>(null);
   const slotRef = useRef<HTMLDivElement>(null);
   const [ytState, setYtState] = useState<YTState>('idle');
+  const [ytFailed, setYtFailed] = useState(false);
+  const [ytTry, setYtTry] = useState(1);
   const [offscreen, setOffscreen] = useState(false);
   const [dismissed, setDismissed] = useState(false);
   // Paused while out of view, i.e. paused in the mini player: keep the box so it can be resumed there.
@@ -68,8 +85,12 @@ export function VideoExperience({ d, youtubeVideoId, durationSec, initialT, titl
     if (!youtubeVideoId || !ytEl.current) return;
     let alive = true;
     let poll: ReturnType<typeof setInterval> | undefined;
-    loadYT().then(() => {
+    const giveUp = () => { if (alive) setYtFailed(true); };
+    const wait = setTimeout(giveUp, YT_WAIT_MS);
+    loadYT(ytTry).then(() => {
+      clearTimeout(wait);
       if (!alive || !ytEl.current || !window.YT) return;
+      setYtFailed(false); // it may still come after the page stopped waiting
       player.current = new window.YT.Player(ytEl.current, {
         videoId: youtubeVideoId, width: '100%', height: '100%',
         playerVars: { start: Math.floor(initialT), rel: 0, modestbranding: 1, playsinline: 1 },
@@ -84,9 +105,10 @@ export function VideoExperience({ d, youtubeVideoId, durationSec, initialT, titl
       });
       // Polling also catches a drag on YouTube's own progress bar, which fires no event of its own.
       poll = setInterval(() => { const ct = player.current?.getCurrentTime?.(); if (typeof ct === 'number') setT(ct); }, 500);
-    });
-    return () => { alive = false; clearInterval(poll); player.current?.destroy?.(); player.current = null; };
-  }, [youtubeVideoId, initialT]);
+    }, giveUp);
+    return () => { alive = false; clearTimeout(wait); clearInterval(poll); player.current?.destroy?.(); player.current = null; };
+  }, [youtubeVideoId, initialT, ytTry]);
+  const retryYT = () => { resetYT(); setYtFailed(false); setYtTry((n) => n + 1); };
 
   // Watch the video's place on the page; under the sticky header counts as out of view.
   useEffect(() => {
@@ -156,7 +178,22 @@ export function VideoExperience({ d, youtubeVideoId, durationSec, initialT, titl
                   <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
                 </button>
               </div>
-              <div className={floating ? 'aspect-video' : 'flex-1'}><div ref={ytEl} className="w-full h-full" /></div>
+              <div className={`relative isolate ${floating ? 'aspect-video' : 'flex-1'}`}>
+                {/* Behind the player. Always here: YouTube swaps the div below for its iframe, so React must not add anything before it. */}
+                <p aria-hidden="true" className="absolute inset-0 -z-10 grid place-items-center text-[14px] text-white/80">{d.lists.searchLoading}</p>
+                <div ref={ytEl} className="w-full h-full" />
+                {ytFailed && (
+                  <div role="alert" className="absolute inset-0 overflow-y-auto bg-ink text-white p-3 sm:p-4 grid [align-content:safe_center] justify-items-center gap-2 sm:gap-3 text-center">
+                    <p className="font-semibold text-[16px] sm:text-[18px]">{d.video.ytFailed}</p>
+                    <p className="text-[13px] sm:text-[15px] leading-snug text-white/85 max-w-[48ch]">{d.video.ytFailedHint}</p>
+                    <div className="flex flex-wrap justify-center gap-2 mt-1 text-[14px] font-semibold">
+                      <a href={`https://www.youtube.com/watch?v=${youtubeVideoId}&t=${Math.floor(t)}s`} target="_blank" rel="noopener noreferrer"
+                        className="h-10 px-3 sm:px-4 rounded-full bg-white text-cobalt inline-flex items-center no-underline">{d.video.watchOnYt} ↗</a>
+                      <button type="button" onClick={retryYT} className="h-10 px-3 sm:px-4 rounded-full border border-white/70 hover:bg-white/15">{d.common.tryAgain}</button>
+                    </div>
+                  </div>
+                )}
+              </div>
             </div>
           </div>
         ) : (

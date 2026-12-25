@@ -10,6 +10,7 @@ import { isApprox, poiTags } from '@/lib/tags';
 import { videoCard } from '@/lib/cards';
 import { getCities, getCity, getCreator, getPoiCreatorCount, getPoisByCity, getRoute, getVideosAtPoi, getVideosByCity, loadData } from '@/lib/data';
 import { compactSeason, fmt, getDict, href, isLocale, tr, visitTime } from '@/lib/i18n';
+import { allNames } from '@/lib/searchData';
 import { clip, pageMeta } from '@/lib/seo';
 import { LOCALES } from '@/lib/types';
 import { cityScene, getCityImage, getPoiImage, licenceUrl } from '@/lib/cityImages';
@@ -19,7 +20,7 @@ import { CityFootprint } from '@/components/account/CityFootprint';
 import styles from '@/components/CityIntro.module.css';
 import PROVINCES from '@/lib/provinceNames.json';
 
-const PROV = PROVINCES as Record<string, { zh: string; en: string; es?: string; fr?: string; name: string }>;
+const PROV = PROVINCES as Record<string, { zh: string; en: string; es?: string; fr?: string }>;
 
 // Data comes from MongoDB through an in-memory cache (see src/lib/data.ts).
 export const revalidate = 3600;
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/city/[slug
   const { lang, slug } = await params;
   await loadData();
   const c = getCity(slug);
-  if (!c || !isLocale(lang)) return {};
+  if (!c || !isLocale(lang)) notFound();
   const photo = getCityImage(c.id);
   return pageMeta(lang, `/city/${encodeURIComponent(c.id)}`, {
     title: tr(c.name, lang),
@@ -81,7 +82,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
         <figure className="m-0 flex flex-col gap-2">
           <div className="relative h-[220px] sm:h-[320px] rounded-[28px] overflow-hidden border border-line" style={{ background: c.tint }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={img.src} alt={img.shows ?? name} className="absolute inset-0 w-full h-full object-cover" />
+            <img src={img.src} alt={img.shows ?? name} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: img.position }} />
             <svg viewBox="0 0 200 60" preserveAspectRatio="none" className="absolute bottom-0 w-full h-10" aria-hidden="true">
               <path d="M0 42 Q 25 27 50 42 T 100 42 T 150 42 T 200 42" fill="none" stroke="rgba(255,255,255,.5)" strokeWidth="2" />
             </svg>
@@ -95,8 +96,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
           {prov && (
             <Link href={`${href(lang, '/destinations')}#provinces/${c.provinceId}`} className={styles.province}>
               <ProvinceIcon id={c.provinceId} size={32} />
-              <span><span lang="zh" className="font-hanzi">{prov.zh}</span>  {prov[lang] ?? prov.en}</span>
-              <span>·  {fmt(d.city.inProvince, { province: prov.name.replace('\n', ' ') })} <svg aria-hidden="true" className="inline" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M3 13 13 3M4 3h9v9" /></svg></span>
+              <span><span lang="zh" className="font-hanzi">{prov.zh}</span>  {prov[lang] ?? prov.en} <svg aria-hidden="true" className="inline" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M3 13 13 3M4 3h9v9" /></svg></span>
             </Link>
           )}
           <h1 id="city-heading" className={styles.title}>{name} <span lang="zh">{c.zh}</span></h1>
@@ -131,6 +131,7 @@ export default async function CityPage({ params }: PageProps<'/[lang]/city/[slug
           const photo = getPoiImage(p.id);
           return {
             id: p.id, name: tr(p.name, lang), zh: p.zh, summary: tr(p.summary, lang), href: href(lang, `/sight/${p.id}`),
+            also: allNames(lang, p.name, p.aliases).slice(1),
             meta: visitTime(p.visitTime, d), tags: poiTags(p), tripUrl: p.tripUrl,
             mentions: mentions.get(p.id) ?? [],
             photo: photo && { src: photo.src, artist: photo.artist, page: photo.page, licence: photo.licence, licenceUrl: licenceUrl(photo.licence) },

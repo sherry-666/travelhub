@@ -12,6 +12,7 @@ export const isFallback = (text: I18nText | null | undefined, locale: Locale) =>
   !!text && locale !== 'en' && !text[locale];
 
 const en = {
+  notFound: { title: 'Page not found', text: 'This page doesn’t exist, or the link is out of date.', home: 'Back to the home page' },
   nav: { destinations: 'Explore', routes: 'Videos', creators: 'Creators', search: 'Search a city, sight or creator', searchLabel: 'Search' },
   langName: { en: 'English', es: 'Español', fr: 'Français', pt: 'Português', zh: '中文' },
   /** A video's spoken language, named in the site's language. */
@@ -42,19 +43,20 @@ const en = {
     daysValue: '{n} days', visitTime: 'Time to allow', halfDay: 'Half day', fullDay: 'Full day',
     mapCredit: 'Map data © OpenStreetMap contributors. Land outline: Natural Earth.',
     straightLines: 'Pins mark places seen in the videos. They don’t show a travel route.',
-    agoMin: '{n} min ago', agoH: '{n} h ago', agoD: '{n} d ago', viewAll: 'View all', inProgress: 'In progress',
+    agoMin: '{n} min ago', agoH: '{n} h ago', agoD: '{n} d ago', viewAll: 'View all', tryAgain: 'Try again', inProgress: 'In progress',
   },
   tags: { food: 'Food', nature: 'Nature', culture: 'Culture', all: 'All', filter: 'Show places by topic' },
   poiTypes: { restaurant: 'Restaurant', landmark: 'Landmark', shop: 'Shop', nature: 'Nature spot', cafe: 'Café', street: 'Street', market: 'Market', park: 'Park', village: 'Village', museum: 'Museum', viewpoint: 'Viewpoint', temple: 'Temple', other: 'Place', neighborhood: 'Neighbourhood', hotel: 'Hotel', 'theme-park': 'Theme park', mountain: 'Mountain', waterfront: 'Waterfront', lake: 'Lake', transport: 'Transport', venue: 'Venue', 'food-street': 'Food street', bar: 'Bar', beach: 'Beach', show: 'Show', square: 'Square', 'great-wall': 'Great Wall', mosque: 'Mosque', palace: 'Palace', garden: 'Garden', cave: 'Cave', spa: 'Spa', zoo: 'Zoo', 'street-food': 'Street food', clinic: 'Clinic', pagoda: 'Pagoda', wall: 'City wall', 'water-town': 'Water town' } as Record<string, string>,
   city: {
-    whoCame: 'Creators who visited', creatorVideos: '{n} videos', creatorPlaces: '{n} places', tripCity: 'Plan {city} on Trip.com', inProvince: 'In {province}',
+    whoCame: 'Creators who visited', creatorVideos: '{n} videos', creatorPlaces: '{n} places', tripCity: 'Plan {city} on Trip.com',
     sightsTitle: 'Popular places in {city}', routesTitle: 'Videos featuring {city}', mapTitle: 'Places creators visited',
     sightGuide: 'Sight guide', inVideos: 'In {n} videos', noVideos: 'No videos in this language yet.',
   },
   video: {
     by: 'by', watchOnYt: 'Watch on YouTube', stopOf: 'Place {n} of {total}. Tap a place or a time to jump the video there.',
     prev: 'Previous place', next: 'Next place', routeTitle: 'Places in this video', play: 'Play {t}',
-    watched: 'Watched so far', ahead: 'Still ahead', checked: 'Places checked by our editors against the video.',
+    watched: 'Watched so far', ahead: 'Still ahead', aiNote: 'AI found these places in the video, so there may be mistakes.',
+    ytFailed: 'YouTube isn’t loading', ytFailedHint: 'It is blocked in mainland China. The rest of this page still works.',
     orderNote: 'Listed in the order they appear in the video. This isn’t a suggested travel route.', pinsNote: 'Each pin is a place seen in the video. Pins don’t show a travel route.', seenAt: 'Seen at', timesSeen: 'Seen {n} times in the video',
     samplePlayer: 'Sample video', samplePlayerNote: 'This is invented sample data, so there is no YouTube video to play. The timeline below runs on its own so you can see the map follow along.',
     playSim: 'Play', pauseSim: 'Pause', speed: 'Speed', published: 'Published {date}', partOfTrip: 'Part of the trip',
@@ -92,8 +94,11 @@ const en = {
   lists: {
     destinationsTitle: 'Explore', allTitle: 'All destinations', kindCity: 'Destination', destinationsSub: '{n} cities so far. More are added as new videos are mapped.',
     provNone: 'No mapped videos here yet.', provAria: 'Map of China’s provinces, each labelled with the meaning of its Chinese name',
+    searchCities: 'Search a city or province', cityProvinces: 'Municipalities and special regions',
     creatorsTitle: 'Creators', creatorsSub: 'Follow their footsteps in China.',
     searchTitle: 'Search', searchNone: 'Nothing found for “{q}”.', searchHint: 'Try a city, a sight or a creator name.',
+    searchCount: 'Results for “{q}”: {n}', searchClose: 'No exact match for “{q}”. These come closest:',
+    searchLoading: 'Loading…', searchFailed: 'Search didn’t load. Check your connection and try again.',
     filterLang: 'Video language', filterCity: 'City',
   },
   explore: {
@@ -110,14 +115,15 @@ const en = {
   },
   photos: {
     photo: 'Photo:', credits: 'Photo credits', creditsTitle: 'Photo credits',
-    creditsIntro: 'The city photos come from Wikimedia Commons and are used under the free licences shown. Thank you to every photographer.',
-    tilesNote: 'City photos from Wikimedia Commons.', seeCredits: 'See photo credits',
+    creditsIntro: 'The city photos come from Wikimedia Commons, except two from Pexels, and are used under the free licences shown. Thank you to every photographer.',
+    tilesNote: 'City photos from Wikimedia Commons and Pexels.', seeCredits: 'See photo credits',
     noPhoto: 'No free photo yet', city: 'City', author: 'Photographer', licence: 'Licence', tripsTitle: 'Photos in the trip finder clips', tripsIntro: 'Real photos shown in the short clips of the Find my trip results.', musicTitle: 'Music in the trip finder clips', musicIntro: 'Recordings played under the clips, one per trip, all free to use.', composer: 'Music by', videosTitle: 'Video clips in the trip finder', videosIntro: 'Real footage, free to use, cut to music made for Go China.', footage: 'Footage', musicMadeWith: 'music made with',
   },
 };
 export type Dict = typeof en;
 
 const es: Dict = {
+  notFound: { title: 'Página no encontrada', text: 'Esta página no existe o el enlace está desactualizado.', home: 'Volver al inicio' },
   nav: { destinations: 'Explorar', routes: 'Vídeos', creators: 'Creadores', search: 'Busca una ciudad, lugar o creador', searchLabel: 'Buscar' },
   langName: en.langName,
   videoLang: { en: 'Inglés', es: 'Español', fr: 'Francés', pt: 'Portugués', zh: 'Chino' },
@@ -147,19 +153,20 @@ const es: Dict = {
     daysValue: '{n} días', visitTime: 'Tiempo necesario', halfDay: 'Medio día', fullDay: 'Día completo',
     mapCredit: 'Datos del mapa © colaboradores de OpenStreetMap. Contorno terrestre: Natural Earth.',
     straightLines: 'Los puntos marcan lugares que aparecen en los vídeos. No muestran una ruta de viaje.',
-    agoMin: 'hace {n} min', agoH: 'hace {n} h', agoD: 'hace {n} d', viewAll: 'Ver todo', inProgress: 'En curso',
+    agoMin: 'hace {n} min', agoH: 'hace {n} h', agoD: 'hace {n} d', viewAll: 'Ver todo', tryAgain: 'Reintentar', inProgress: 'En curso',
   },
   tags: { food: 'Comida', nature: 'Naturaleza', culture: 'Cultura', all: 'Todo', filter: 'Ver lugares por tema' },
   poiTypes: { restaurant: 'Restaurante', landmark: 'Lugar emblemático', shop: 'Tienda', nature: 'Naturaleza', cafe: 'Café', street: 'Calle', market: 'Mercado', park: 'Parque', village: 'Pueblo', museum: 'Museo', viewpoint: 'Mirador', temple: 'Templo', other: 'Lugar', neighborhood: 'Barrio', hotel: 'Hotel', 'theme-park': 'Parque temático', mountain: 'Montaña', waterfront: 'Paseo junto al agua', lake: 'Lago', transport: 'Transporte', venue: 'Recinto', 'food-street': 'Calle de comida', bar: 'Bar', beach: 'Playa', show: 'Espectáculo', square: 'Plaza', 'great-wall': 'Gran Muralla', mosque: 'Mezquita', palace: 'Palacio', garden: 'Jardín', cave: 'Cueva', spa: 'Spa', zoo: 'Zoo', 'street-food': 'Comida callejera', clinic: 'Clínica', pagoda: 'Pagoda', wall: 'Muralla', 'water-town': 'Pueblo de canales' },
   city: {
-    whoCame: 'Creadores que lo han visitado', creatorVideos: '{n} vídeos', creatorPlaces: '{n} lugares', tripCity: 'Planifica {city} en Trip.com', inProvince: 'En {province}',
+    whoCame: 'Creadores que lo han visitado', creatorVideos: '{n} vídeos', creatorPlaces: '{n} lugares', tripCity: 'Planifica {city} en Trip.com',
     sightsTitle: 'Lugares populares en {city}', routesTitle: 'Vídeos sobre {city}', mapTitle: 'Lugares que visitaron los creadores',
     sightGuide: 'Guía del lugar', inVideos: 'En {n} vídeos', noVideos: 'Aún no hay vídeos en este idioma.',
   },
   video: {
     by: 'de', watchOnYt: 'Ver en YouTube', stopOf: 'Lugar {n} de {total}. Toca un lugar o un tiempo para saltar a ese momento.',
     prev: 'Lugar anterior', next: 'Lugar siguiente', routeTitle: 'Lugares de este vídeo', play: 'Ver {t}',
-    watched: 'Visto', ahead: 'Por ver', checked: 'Lugares revisados por nuestro equipo con el vídeo.',
+    watched: 'Visto', ahead: 'Por ver', aiNote: 'Una IA identificó estos lugares en el vídeo, así que puede haber errores.',
+    ytFailed: 'YouTube no se carga', ytFailedHint: 'Está bloqueado en China continental. El resto de la página sigue funcionando.',
     orderNote: 'Aparecen en el orden en que salen en el vídeo. No es una ruta de viaje recomendada.', pinsNote: 'Cada punto es un lugar que aparece en el vídeo. Los puntos no muestran una ruta de viaje.', seenAt: 'Aparece en', timesSeen: 'Aparece {n} veces en el vídeo',
     samplePlayer: 'Vídeo de ejemplo', samplePlayerNote: 'Son datos de ejemplo inventados, así que no hay vídeo de YouTube. La línea de tiempo avanza sola para que veas cómo el mapa la sigue.',
     playSim: 'Reproducir', pauseSim: 'Pausa', speed: 'Velocidad', published: 'Publicado el {date}', partOfTrip: 'Parte del viaje',
@@ -197,8 +204,11 @@ const es: Dict = {
   lists: {
     destinationsTitle: 'Explorar', allTitle: 'Todos los destinos', kindCity: 'Destino', destinationsSub: '{n} ciudades por ahora. Se añaden más a medida que se mapean nuevos vídeos.',
     provNone: 'Aún no hay vídeos mapeados aquí.', provAria: 'Mapa de las provincias de China, cada una con el significado de su nombre chino',
+    searchCities: 'Busca una ciudad o provincia', cityProvinces: 'Municipios y regiones especiales',
     creatorsTitle: 'Creadores', creatorsSub: 'Sigue sus pasos por China.',
     searchTitle: 'Buscar', searchNone: 'No hay resultados para «{q}».', searchHint: 'Prueba con una ciudad, un lugar o un creador.',
+    searchCount: 'Resultados para «{q}»: {n}', searchClose: 'No hay resultados exactos para «{q}». Esto es lo más parecido:',
+    searchLoading: 'Cargando…', searchFailed: 'La búsqueda no se ha cargado. Comprueba tu conexión e inténtalo de nuevo.',
     filterLang: 'Idioma del vídeo', filterCity: 'Ciudad',
   },
   explore: {
@@ -215,13 +225,14 @@ const es: Dict = {
   },
   photos: {
     photo: 'Foto:', credits: 'Créditos de las fotos', creditsTitle: 'Créditos de las fotos',
-    creditsIntro: 'Las fotos de las ciudades vienen de Wikimedia Commons y se usan con las licencias libres indicadas. Gracias a cada fotógrafo.',
-    tilesNote: 'Fotos de ciudades de Wikimedia Commons.', seeCredits: 'Ver créditos de las fotos',
+    creditsIntro: 'Las fotos de las ciudades vienen de Wikimedia Commons, salvo dos de Pexels, y se usan con las licencias libres indicadas. Gracias a cada fotógrafo.',
+    tilesNote: 'Fotos de ciudades de Wikimedia Commons y Pexels.', seeCredits: 'Ver créditos de las fotos',
     noPhoto: 'Aún sin foto libre', city: 'Ciudad', author: 'Fotógrafo', licence: 'Licencia', tripsTitle: 'Fotos de los clips del buscador de viajes', tripsIntro: 'Fotos reales que aparecen en los clips cortos de los resultados de Encontrar mi viaje.', musicTitle: 'Música de los clips del buscador de viajes', musicIntro: 'Grabaciones que suenan bajo los clips, una por viaje, todas de uso libre.', composer: 'Música de', videosTitle: 'Vídeos del buscador de viajes', videosIntro: 'Imágenes reales de uso libre, montadas con música hecha para Go China.', footage: 'Imágenes', musicMadeWith: 'música hecha con',
   },
 };
 
 const fr: Dict = {
+  notFound: { title: 'Page introuvable', text: 'Cette page n’existe pas, ou le lien n’est plus à jour.', home: 'Retour à l’accueil' },
   nav: { destinations: 'Explorer', routes: 'Vidéos', creators: 'Créateurs', search: 'Chercher une ville, un site ou un créateur', searchLabel: 'Rechercher' },
   langName: en.langName,
   videoLang: { en: 'Anglais', es: 'Espagnol', fr: 'Français', pt: 'Portugais', zh: 'Chinois' },
@@ -251,19 +262,20 @@ const fr: Dict = {
     daysValue: '{n} jours', visitTime: 'Durée de visite', halfDay: 'Demi-journée', fullDay: 'Journée',
     mapCredit: 'Données cartographiques © contributeurs OpenStreetMap. Contour des terres : Natural Earth.',
     straightLines: 'Les points indiquent les lieux vus dans les vidéos. Ils ne montrent pas un itinéraire.',
-    agoMin: 'il y a {n} min', agoH: 'il y a {n} h', agoD: 'il y a {n} j', viewAll: 'Tout voir', inProgress: 'En cours',
+    agoMin: 'il y a {n} min', agoH: 'il y a {n} h', agoD: 'il y a {n} j', viewAll: 'Tout voir', tryAgain: 'Réessayer', inProgress: 'En cours',
   },
   tags: { food: 'Cuisine', nature: 'Nature', culture: 'Culture', all: 'Tout', filter: 'Voir les lieux par thème' },
   poiTypes: { restaurant: 'Restaurant', landmark: 'Site emblématique', shop: 'Boutique', nature: 'Site naturel', cafe: 'Café', street: 'Rue', market: 'Marché', park: 'Parc', village: 'Village', museum: 'Musée', viewpoint: 'Point de vue', temple: 'Temple', other: 'Lieu', neighborhood: 'Quartier', hotel: 'Hôtel', 'theme-park': 'Parc à thème', mountain: 'Montagne', waterfront: 'Bord de l’eau', lake: 'Lac', transport: 'Transport', venue: 'Salle', 'food-street': 'Rue gourmande', bar: 'Bar', beach: 'Plage', show: 'Spectacle', square: 'Place', 'great-wall': 'Grande Muraille', mosque: 'Mosquée', palace: 'Palais', garden: 'Jardin', cave: 'Grotte', spa: 'Spa', zoo: 'Zoo', 'street-food': 'Cuisine de rue', clinic: 'Clinique', pagoda: 'Pagode', wall: 'Muraille', 'water-town': 'Ville d’eau' },
   city: {
-    whoCame: 'Créateurs venus ici', creatorVideos: '{n} vidéos', creatorPlaces: '{n} lieux', tripCity: 'Préparer {city} sur Trip.com', inProvince: 'Dans {province}',
+    whoCame: 'Créateurs venus ici', creatorVideos: '{n} vidéos', creatorPlaces: '{n} lieux', tripCity: 'Préparer {city} sur Trip.com',
     sightsTitle: 'Lieux populaires à {city}', routesTitle: 'Vidéos tournées à {city}', mapTitle: 'Lieux visités par les créateurs',
     sightGuide: 'Fiche du site', inVideos: 'Dans {n} vidéos', noVideos: 'Pas encore de vidéo dans cette langue.',
   },
   video: {
     by: 'par', watchOnYt: 'Voir sur YouTube', stopOf: 'Lieu {n} sur {total}. Touchez un lieu ou un horaire pour y aller dans la vidéo.',
     prev: 'Lieu précédent', next: 'Lieu suivant', routeTitle: 'Lieux de cette vidéo', play: 'Lire {t}',
-    watched: 'Déjà vu', ahead: 'À venir', checked: 'Lieux vérifiés par notre équipe avec la vidéo.',
+    watched: 'Déjà vu', ahead: 'À venir', aiNote: 'Une IA a identifié ces lieux dans la vidéo : il peut y avoir des erreurs.',
+    ytFailed: 'YouTube ne se charge pas', ytFailedHint: 'Il est bloqué en Chine continentale. Le reste de la page fonctionne.',
     orderNote: 'Classés dans l’ordre où ils apparaissent dans la vidéo. Ce n’est pas un itinéraire conseillé.', pinsNote: 'Chaque point est un lieu vu dans la vidéo. Les points ne montrent pas un itinéraire.', seenAt: 'Vu à', timesSeen: 'Vu {n} fois dans la vidéo',
     samplePlayer: 'Vidéo d’exemple', samplePlayerNote: 'Ce sont des données d’exemple inventées : il n’y a pas de vidéo YouTube. La frise avance seule pour montrer la carte qui suit.',
     playSim: 'Lecture', pauseSim: 'Pause', speed: 'Vitesse', published: 'Publiée le {date}', partOfTrip: 'Fait partie du voyage',
@@ -301,8 +313,11 @@ const fr: Dict = {
   lists: {
     destinationsTitle: 'Explorer', allTitle: 'Toutes les destinations', kindCity: 'Destination', destinationsSub: '{n} villes pour l’instant. D’autres s’ajoutent au fil des nouvelles vidéos.',
     provNone: 'Pas encore de vidéos cartographiées ici.', provAria: 'Carte des provinces de Chine, chacune avec le sens de son nom chinois',
+    searchCities: 'Chercher une ville ou une province', cityProvinces: 'Municipalités et régions spéciales',
     creatorsTitle: 'Créateurs', creatorsSub: 'Suivez leurs pas en Chine.',
     searchTitle: 'Recherche', searchNone: 'Aucun résultat pour « {q} ».', searchHint: 'Essayez une ville, un site ou un créateur.',
+    searchCount: 'Résultats pour « {q} » : {n}', searchClose: 'Aucun résultat exact pour « {q} ». Voici les plus proches :',
+    searchLoading: 'Chargement…', searchFailed: 'La recherche ne s’est pas chargée. Vérifiez votre connexion et réessayez.',
     filterLang: 'Langue de la vidéo', filterCity: 'Ville',
   },
   explore: {
@@ -319,8 +334,8 @@ const fr: Dict = {
   },
   photos: {
     photo: 'Photo :', credits: 'Crédits photo', creditsTitle: 'Crédits photo',
-    creditsIntro: 'Les photos des villes viennent de Wikimedia Commons et sont utilisées sous les licences libres indiquées. Merci à chaque photographe.',
-    tilesNote: 'Photos des villes : Wikimedia Commons.', seeCredits: 'Voir les crédits photo',
+    creditsIntro: 'Les photos des villes viennent de Wikimedia Commons, sauf deux de Pexels, et sont utilisées sous les licences libres indiquées. Merci à chaque photographe.',
+    tilesNote: 'Photos des villes : Wikimedia Commons et Pexels.', seeCredits: 'Voir les crédits photo',
     noPhoto: 'Pas encore de photo libre', city: 'Ville', author: 'Photographe', licence: 'Licence', tripsTitle: 'Photos des clips du chercheur de voyage', tripsIntro: 'Photos réelles montrées dans les courts clips des résultats de Trouver mon voyage.', musicTitle: 'Musique des clips du chercheur de voyage', musicIntro: 'Enregistrements joués sous les clips, un par voyage, tous libres d’utilisation.', composer: 'Musique de', videosTitle: 'Vidéos du chercheur de voyage', videosIntro: 'Images réelles libres d’utilisation, montées sur une musique créée pour Go China.', footage: 'Images', musicMadeWith: 'musique créée avec',
   },
 };

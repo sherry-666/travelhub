@@ -1,9 +1,9 @@
 import type { Dict } from '@/lib/i18n';
 import { fmt } from '@/lib/i18n';
-import type { Locale } from '@/lib/types';
+import type { VideoLang } from '@/lib/types';
 
 /** Small tag with the language a video is spoken in, named in the site's language. */
-export function LangTag({ lang, d, className = '' }: { lang: Locale; d: Dict; className?: string }) {
+export function LangTag({ lang, d, className = '' }: { lang: VideoLang; d: Dict; className?: string }) {
   const name = d.videoLang[lang] ?? lang.toUpperCase();
   const label = fmt(d.videoLangLabel, { lang: name });
   return (

@@ -47,15 +47,3 @@ export function creatorProfile(c: Creator) {
 }
 
 export type CreatorProfile = ReturnType<typeof creatorProfile>;
-
-// Only reuse a province photograph if it actually depicts this city.
-const cityScenes = new Map(Object.entries({
-  zhangjiajie: 'hunan', harbin: 'heilongjiang', guangzhou: 'guangdong', huangshan: 'anhui',
-  sanya: 'hainan', lhasa: 'tibet', macau: 'macau', 'hong-kong': 'hong-kong',
-}));
-
-export function cityScene(id: string) {
-  const province = cityScenes.get(id);
-  if (province) return `/provinces/${province}.webp`;
-  if (id === 'xian' || id === 'qingdao') return `/creators/covers/${id}.webp`;
-}

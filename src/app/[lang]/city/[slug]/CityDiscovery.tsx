@@ -3,27 +3,30 @@
 import Link from 'next/link';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Pager } from '@/components/Pager';
+import { SearchBox } from '@/components/SearchBox';
 import { Avatar } from '@/components/VideoCard';
 import { Heart } from '@/components/account/Heart';
 import { useAccount } from '@/components/account/AccountProvider';
 import { placeItem } from '@/components/account/items';
 import type { SightCardData } from '@/components/SightGrid';
-import { mmss, placesLabel, type Dict } from '@/lib/i18n';
+import { fmt, mmss, placesLabel, type Dict } from '@/lib/i18n';
+import { plain, search } from '@/lib/search';
 import { TAGS, type Locale } from '@/lib/types';
 import type { VideoCardData } from '@/lib/view';
 import styles from './discovery.module.css';
 
 type Photo = { src: string; artist: string; page: string; licence: string; licenceUrl?: string };
-type Sight = SightCardData & { photo?: Photo; mentions: { videoId: string; times: number[] }[] };
+/** `also`: its other names, only used to search. */
+type Sight = SightCardData & { also: string[]; photo?: Photo; mentions: { videoId: string; times: number[] }[] };
 type Props = {
   cityId: string; name: string; zh: string; lang: Locale; d: Dict; cards: VideoCardData[];
   sights: Sight[]; videoPanel: ReactNode; mapPanel: ReactNode;
 };
 
 const copy = {
-  en: { only: 'Only in', places: 'Places', map: 'Map', all: 'All places', most: 'Most filmed', saved: 'Saved', clips: 'Watch clips', empty: 'No places here yet.', close: 'Close', captions: ['Hongyadong after dark', 'A train through a building', 'Hotpot in an air-raid shelter'] },
-  es: { only: 'Solo en', places: 'Lugares', map: 'Mapa', all: 'Todos', most: 'Más filmados', saved: 'Guardados', clips: 'Ver clips', empty: 'Aún no hay lugares.', close: 'Cerrar', captions: ['Hongyadong de noche', 'Un tren que atraviesa un edificio', 'Hot pot en un refugio antiaéreo'] },
-  fr: { only: 'Uniquement à', places: 'Lieux', map: 'Carte', all: 'Tous', most: 'Les plus filmés', saved: 'Favoris', clips: 'Voir les extraits', empty: 'Aucun lieu pour le moment.', close: 'Fermer', captions: ['Hongyadong de nuit', 'Un train à travers un immeuble', 'Fondue dans un abri antiaérien'] },
+  en: { only: 'Only in', places: 'Places', map: 'Map', all: 'All places', most: 'Most filmed', saved: 'Saved', clips: 'Watch clips', empty: 'No places here yet.', search: 'Search places', none: 'No matching places.', close: 'Close', captions: ['Hongyadong after dark', 'A train through a building', 'Hotpot in an air-raid shelter'] },
+  es: { only: 'Solo en', places: 'Lugares', map: 'Mapa', all: 'Todos', most: 'Más filmados', saved: 'Guardados', clips: 'Ver clips', empty: 'Aún no hay lugares.', search: 'Buscar lugares', none: 'Ningún lugar coincide.', close: 'Cerrar', captions: ['Hongyadong de noche', 'Un tren que atraviesa un edificio', 'Hot pot en un refugio antiaéreo'] },
+  fr: { only: 'Uniquement à', places: 'Lieux', map: 'Carte', all: 'Tous', most: 'Les plus filmés', saved: 'Favoris', clips: 'Voir les extraits', empty: 'Aucun lieu pour le moment.', search: 'Chercher un lieu', none: 'Aucun lieu correspondant.', close: 'Fermer', captions: ['Hongyadong de nuit', 'Un train à travers un immeuble', 'Fondue dans un abri antiaérien'] },
 };
 const highlights = [
   { id: 'hongyadong', zh: '洪崖洞', file: 'hero.jpg', artist: 'Jonashtand', page: 'https://commons.wikimedia.org/wiki/File:202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg' },
@@ -38,6 +41,7 @@ export function CityDiscovery({ cityId, name, zh, lang, d, sights, cards, videoP
   const { saved } = useAccount();
   const [tab, setTab] = useState(0);
   const [filter, setFilter] = useState('all');
+  const [query, setQuery] = useState('');
   const [index, setIndex] = useState(0);
   const [pageIndex, setPage] = useState(0);
   const [selected, select] = useState<Sight>();
@@ -73,9 +77,12 @@ export function CityDiscovery({ cityId, name, zh, lang, d, sights, cards, videoP
 
   const filters = [['all', t.all], ['most', t.most], ['saved', t.saved],
     ...TAGS.filter(tag => sights.some(p => p.tags.includes(tag))).map(tag => [tag, d.tags[tag]])];
-  const list = creator ? places.map(p => ({ ...p, mentions: p.mentions.filter(m => byVideo.get(m.videoId)?.creatorId === creator.creatorId) }))
+  const inTab = creator ? places.map(p => ({ ...p, mentions: p.mentions.filter(m => byVideo.get(m.videoId)?.creatorId === creator.creatorId) }))
     .filter(p => p.mentions.length) : filter === 'most' ? sights.slice().sort((a,b) => b.mentions.length - a.mentions.length)
     : places.filter(p => filter === 'all' || (filter === 'saved' ? saved('place', p.id) : p.tags.some(tag => tag === filter)));
+  const q = creator || !plain(query) ? '' : query.trim();
+  const found = q ? search(inTab.map(p => ({ p, kind: 'sight' as const, names: [p.name, p.zh, ...p.also].map(plain) })), q) : undefined;
+  const list = found ? found.hits.map(h => h.p) : inTab;
   const pages = Math.ceil(list.length / pageSize);
   const page = Math.max(0, Math.min(pageIndex, pages - 1));
   function open(p: Sight) {
@@ -110,10 +117,16 @@ export function CityDiscovery({ cityId, name, zh, lang, d, sights, cards, videoP
               <Avatar initials={v.initials} tint={v.tint} src={v.avatar} size={56} />{v.creatorName}
             </button>)}</div>
           <p><Link href={creator.creatorHref}>{creator.creatorName} ↗</Link> · {placesLabel(d, list.length)}</p>
-        </> : <div className={styles.filters}>
-          {filters.map(([key,label]) => <button key={key} aria-pressed={key === filter} onClick={() => { setFilter(key); setPage(0); }}>{label}</button>)}
-        </div>}
-        {!list.length && <p className="text-muted">{t.empty}</p>}
+        </> : <>
+          {sights.length > pageSize && <SearchBox label={t.search} value={query} onChange={v => { setQuery(v); setPage(0); }} />}
+          <div className={styles.filters}>
+            {filters.map(([key,label]) => <button key={key} aria-pressed={key === filter} onClick={() => { setFilter(key); setPage(0); }}>{label}</button>)}
+          </div>
+        </>}
+        <p role="status" className={found ? 'text-muted' : 'sr-only'}>
+          {found && (list.length ? fmt(found.close ? d.lists.searchClose : d.lists.searchCount, { q, n: list.length }) : t.none)}
+        </p>
+        {!found && !list.length && <p className="text-muted">{t.empty}</p>}
         <ul className="grid gap-4 md:grid-cols-2">
           {list.slice(page * pageSize, (page + 1) * pageSize).map(p => {
             const count = p.mentions.reduce((n,m) => n + Math.max(1,m.times.length), 0);

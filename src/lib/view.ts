@@ -1,9 +1,9 @@
 // Small view-model helpers shared by server pages and client components.
-import type { Locale, Tag } from './types';
+import type { Tag, VideoLang } from './types';
 
 export type VideoCardData = {
   id: string; title: string; href: string; creatorName: string; creatorHref: string; initials: string; tint: string; avatar?: string;
-  cityLabel: string; lang: Locale; durationSec: number;
+  cityLabel: string; lang: VideoLang; durationSec: number;
   /** Distinct places (POIs) in the video; a place seen twice counts once. */
   placeCount: number; publishedAt: string;
   thumbPts: string; youtubeVideoId: string | null; sample: boolean; tags: Tag[];

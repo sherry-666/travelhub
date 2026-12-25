@@ -1,13 +1,15 @@
 'use client';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { useAccount } from './AccountProvider';
+import { useAccount, type ProviderId } from './AccountProvider';
 import { LineHeartIcon, MapIcon, SignOutIcon } from './icons';
 import { fill } from '@/lib/i18nAccount';
 
+const PROVIDER_NAMES: Record<ProviderId, string> = { google: 'Google', facebook: 'Facebook' };
+
 /** /[lang]/account: who is signed in, sign out, and delete the account with everything saved in it. */
 export function AccountSettings() {
-  const { lang, t, ready, enabled, user, openSignIn, signOut, deleteAccount } = useAccount();
+  const { lang, t, ready, enabled, providers, user, openSignIn, signOut, deleteAccount } = useAccount();
   const [err, setErr] = useState('');
   const [confirming, setConfirming] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -29,6 +31,10 @@ export function AccountSettings() {
     setTimeout(() => { window.location.replace(`${window.location.origin}/${lang}`); }, 2200);
   };
 
+  // Names only the sign-ins that are switched on: "Google", or "Google or Facebook".
+  const from = new Intl.ListFormat(lang, { type: 'disjunction' }).format(providers.map((p) => PROVIDER_NAMES[p]));
+  const privacy = from && <p className="gc-acct-small">{fill(t.privacy, { p: from })}</p>;
+
   if (done) return <div className="gc-acct"><h1>{t.acctTitle}</h1><p role="status">{t.deleted}</p></div>;
 
   return (
@@ -47,7 +53,7 @@ export function AccountSettings() {
           <Link href={`/${lang}/my-footprint`}><MapIcon />{t.myFootprint}</Link>
           <button type="button" onClick={signOut}><SignOutIcon />{t.signOut}</button>
         </div>
-        <p className="gc-acct-small">{t.privacy}</p>
+        {privacy}
         <div className="gc-box gc-danger">
           <h2>{t.deleteTitle}</h2>
           <p>{t.deleteLede}</p>
@@ -67,7 +73,7 @@ export function AccountSettings() {
         {enabled
           ? <button type="button" className="gc-btn gc-pri" onClick={openSignIn}>{t.signIn}</button>
           : <p className="gc-acct-small">{t.unavailable}</p>}
-        <p className="gc-acct-small">{t.privacy}</p>
+        {privacy}
         <div className="gc-box gc-acct-links">
           <Link href={`/${lang}/my-trip`}><LineHeartIcon />{t.myTrip}</Link>
           <Link href={`/${lang}/my-footprint`}><MapIcon />{t.myFootprint}</Link>

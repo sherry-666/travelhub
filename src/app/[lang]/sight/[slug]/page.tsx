@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/sight/[slu
   const { lang, slug } = await params;
   await loadData();
   const p = getPoi(slug);
-  if (!p || !isLocale(lang)) return {};
+  if (!p || !isLocale(lang)) notFound();
   const photo = getPoiImage(p.id) ?? getCityImage(p.cityId);
   return pageMeta(lang, `/sight/${encodeURIComponent(p.id)}`, {
     title: tr(p.name, lang),

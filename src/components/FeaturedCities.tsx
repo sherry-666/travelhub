@@ -43,7 +43,7 @@ export function FeaturedCities({ cities, lang, t }: {
         <Link href={city.guide} className={styles.photo} aria-label={city.name}>
           {city.photo ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={city.photo} alt="" />
+            <img src={city.photo} alt="" fetchPriority="high" />
           ) : <span lang="zh">{city.zh}</span>}
         </Link>
         <div className="min-w-0">
