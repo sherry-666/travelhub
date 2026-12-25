@@ -33,7 +33,7 @@ export function AccountSettings() {
 
   // Names only the sign-ins that are switched on: "Google", or "Google or Facebook".
   const from = new Intl.ListFormat(lang, { type: 'disjunction' }).format(providers.map((p) => PROVIDER_NAMES[p]));
-  const privacy = from && <p className="gc-acct-small">{fill(t.privacy, { p: from })}</p>;
+  const privacy = from && <p className="gc-acct-small">{fill(t.privacy, { p: from })} <Link href={`/${lang}/privacy`}>{t.privacyPolicy}</Link></p>;
 
   if (done) return <div className="gc-acct"><h1>{t.acctTitle}</h1><p role="status">{t.deleted}</p></div>;
 

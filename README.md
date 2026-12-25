@@ -31,6 +31,7 @@ Production build: `npm run build && npm start`.
 | Creator footprint: all places, colored by trip | `/en/creator/lena-on-the-line` |
 | Creators | `/en/creators` |
 | Search: names in English, Spanish, French and Chinese, with or without accents and spaces ("xian", "hongkong"); a province lists its cities | `/en/search?q=panda` |
+| Privacy policy: what is stored, for how long, which companies are involved, how to delete it | `/en/privacy` |
 
 Sample videos have no YouTube id, so the video page runs a simulated timeline (play,
 10× / 30×, scrub) to show the map following along. When a video has a real

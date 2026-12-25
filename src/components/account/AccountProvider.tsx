@@ -202,7 +202,7 @@ export function AccountProvider({ lang, children }: { lang: Locale; children: Re
   return (
     <C.Provider value={value}>
       {children}
-      {modal && <SignInModal t={t} enabled={enabled} providers={providers} onClose={() => setModal(false)} />}
+      {modal && <SignInModal lang={lang} t={t} enabled={enabled} providers={providers} onClose={() => setModal(false)} />}
       {fx && <StampFx city={fx.city} n={fx.n} lang={lang} t={t} onClose={() => setFx(null)} />}
       {toastMsg && (
         <div className="gc-toast" role="status" key={toastMsg.id}>
@@ -231,7 +231,7 @@ function useEscape(onClose: () => void) {
   }, [onClose]);
 }
 
-export function SignInModal({ t, enabled, providers, onClose }: { t: AccountDict; enabled: boolean; providers: ProviderId[]; onClose: () => void }) {
+export function SignInModal({ lang, t, enabled, providers, onClose }: { lang: Locale; t: AccountDict; enabled: boolean; providers: ProviderId[]; onClose: () => void }) {
   const [busy, setBusy] = useState(false);
   useEscape(onClose);
   const first = useRef<HTMLButtonElement>(null);
@@ -258,7 +258,7 @@ export function SignInModal({ t, enabled, providers, onClose }: { t: AccountDict
             {providers.includes('facebook') && <button ref={providers.includes('google') ? undefined : first} type="button" className="gc-oauth gc-fb" onClick={() => go('facebook')}><FacebookIcon />{t.facebook}</button>}
           </>}
         <button type="button" className="gc-later" onClick={onClose}>{t.later}</button>
-        <p className="gc-legal">{t.legal}</p>
+        <p className="gc-legal">{t.legal} <a href={`/${lang}/privacy`} target="_blank">{t.privacyPolicy}</a></p>
       </div>
     </div>
   );

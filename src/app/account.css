@@ -366,6 +366,7 @@ a.gc-btn.gc-sec,a.gc-btn.gc-sec:hover{color:var(--gc-ink)}
 .gc-acct-links a:hover,.gc-acct-links button:hover{background:var(--gc-ground)}
 .gc-acct-links svg{width:20px;height:20px;color:var(--gc-cobalt);flex:none}
 .gc-acct-small{font-size:13px;margin-top:14px}
+.gc-acct-small a,.gc-legal a{text-decoration:underline}
 .gc-btn.gc-del{background:#fff;border:1.5px solid #C9705E;color:#A93A28}
 .gc-btn.gc-del.gc-solid{background:#A93A28;border-color:#A93A28;color:#fff}
 .gc-acct-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}

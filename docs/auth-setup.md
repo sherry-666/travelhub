@@ -29,8 +29,8 @@ Callback URLs, for the site's current host `go-china.up.railway.app`
 
 1. Google Cloud console → create or pick a project.
 2. APIs & Services → OAuth consent screen: app name "Go China", support email, the site's domain,
-   a privacy policy link. Scopes: `openid`, `email`, `profile` only. Publish the app (testing mode
-   only lets listed test users sign in).
+   the privacy policy link (`https://go-china.up.railway.app/en/privacy`). Scopes: `openid`, `email`,
+   `profile` only. Publish the app (testing mode only lets listed test users sign in).
 3. APIs & Services → Credentials → Create credentials → OAuth client ID → Web application.
    - Authorized JavaScript origins: `https://go-china.up.railway.app`
    - Authorized redirect URIs: `https://go-china.up.railway.app/api/auth/callback/google`
@@ -42,10 +42,12 @@ Callback URLs, for the site's current host `go-china.up.railway.app`
    users with Facebook Login".
 2. Facebook Login → Settings → Valid OAuth Redirect URIs:
    `https://go-china.up.railway.app/api/auth/callback/facebook`
-3. App settings → Basic: add the privacy policy URL, a data deletion instructions URL (the account
-   page, `/en/account`, where people delete their account), the app domain and an icon.
+3. App settings → Basic: add the privacy policy URL (`/en/privacy`), a data deletion
+   instructions URL (the account page, `/en/account`, where people delete their account), the app
+   domain and an icon.
 4. Permissions: `public_profile` and `email` only. Switch the app to Live.
 5. Copy the App ID and App Secret into `AUTH_FACEBOOK_ID` and `AUTH_FACEBOOK_SECRET`.
+6. Add Facebook to the privacy policy (`src/app/[lang]/privacy/text.tsx`): it only names Google.
 
 If someone first signs in with Google and later with Facebook using the same email, Auth.js does not
 link the two automatically; the account page shows a message asking them to use the first one.
@@ -67,6 +69,9 @@ MONGODB_URI="mongodb+srv://..." node scripts/init-user-indexes.mjs
 ```
 
 ## 5. How the data is protected
+
+Visitors read what is stored, and for how long, in the privacy policy (`src/app/[lang]/privacy/text.tsx`).
+Update it whenever something here changes.
 
 - Every read and write goes through `/api/me/*`, which takes the user only from the server-side
   session cookie. No request can name a user id.
