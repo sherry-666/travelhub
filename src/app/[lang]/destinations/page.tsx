@@ -76,7 +76,7 @@ function cityGroups(cities: City[], lang: Locale, d: Dict): CityGroup[] {
 const FEW = 3;
 
 /** Every province with its introduction and its own top and full lists, A to Z. */
-function provinceGuides(cities: City[], lang: Locale, d: Dict): (ProvinceInfo & { count: string })[] {
+function provinceGuides(cities: City[], lang: Locale, d: Dict): ProvinceInfo[] {
   const ranked = getTopDestinations(Infinity);
   return Object.entries(NAMES).map(([id, p]) => {
     const own = cities.filter((c) => c.provinceId === id);
@@ -88,7 +88,7 @@ function provinceGuides(cities: City[], lang: Locale, d: Dict): (ProvinceInfo & 
     const cardsFit = few && top.length === own.length;
     return {
       id, name: tr(p, lang), zh: p.zh, meaning: p.name.replaceAll('\n', ' '), intro: p.intro[lang], place: tr(p.place, lang),
-      credit: `${href(lang, '/credits')}#photo-${id}`, count: own.length ? cityCount(d, own.length) : '',
+      credit: `${href(lang, '/credits')}#photo-${id}`,
       stats: own.length ? [cityCount(d, own.length), placesLabel(d, places), videoCount(d, videos)] : [],
       top: few ? [] : top.map((x) => destData(x, lang, d)),
       few: cardsFit ? top.map((x) => destData(x, lang, d)) : [],
@@ -124,7 +124,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
   const cityLinks: CityLinks = Object.fromEntries(getCities().map((c) => [c.id, { href: href(lang, `/city/${c.id}`), name: tr(c.name, lang) }]));
   return (
     <main className="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
-      <ExploreMap cities={cities} provinces={guides.map(({ id, name, zh, count }) => ({ id, name, zh, count }))} lang={lang} d={d} />
+      <ExploreMap cities={cities} provinces={guides.map(({ id, name, zh }) => ({ id, name, zh }))} lang={lang} d={d} />
       <ProvinceGuide provinces={guides} t={{
         allChina: d.explore.allChina, topIn: d.explore.topIn, topSub: d.home.topDestSub, allIn: d.explore.allIn,
         topSights: d.home.topSights, none: d.lists.provNone, credits: d.photos.seeCredits,

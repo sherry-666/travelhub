@@ -264,7 +264,6 @@
   .provinceList button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 5px 8px; border-radius: 11px; text-align: left; font-size: 15px; font-weight: 600; line-height: 1.2; color: var(--color-ink); }
   .provinceList button > span { flex: 1; min-width: 0; }
   .provinceList button > span span { font: 400 13px var(--font-hanzi); color: var(--color-muted-2); white-space: nowrap; }
-  .provinceList small { flex: none; font-size: 12px; font-weight: 400; color: var(--color-muted-2); }
   .provinceList button:hover { background: var(--color-line-soft); }
   .provinceList button[aria-pressed="true"] { background: var(--color-cobalt); }
   .provinceList button[aria-pressed="true"], .provinceList button[aria-pressed="true"] * { color: white; }

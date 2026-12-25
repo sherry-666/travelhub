@@ -11,8 +11,8 @@ import type { Locale } from '@/lib/types';
 
 type Name = { zh: string; name: string; dx?: number; dy?: number };
 const N = NAMES as Record<string, Name>;
-/** One province in the list: `count` is "12 cities", empty when it has none yet. */
-export type ProvinceOption = { id: string; name: string; zh: string; count: string };
+/** One province in the list. */
+export type ProvinceOption = { id: string; name: string; zh: string };
 
 // Bigger provinces get bigger names, in the 600 x 430 frame's units.
 const fontSize = (area: number) => (area > 3000 ? 8 : area > 1200 ? 6.2 : area > 400 ? 5.2 : 4.4);
@@ -101,7 +101,6 @@ export function ProvinceMap({ d, lang, options, province: sel }: { d: Dict; lang
               <button type="button" aria-pressed={sel === o.id} onClick={() => choose(o.id)}>
                 <ProvinceIcon id={o.id} size={30} />
                 <span>{o.name} <span lang="zh">{o.zh}</span></span>
-                <small>{o.count}</small>
               </button>
             </li>
           ))}
