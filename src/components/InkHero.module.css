@@ -237,49 +237,36 @@
   .region { min-height: 32cqw; }
 }
 
-.landscape {
-  position: relative;
-  aspect-ratio: 1.85;
-  border-radius: 16px;
-  overflow: hidden;
-  background: var(--color-line-soft);
-}
-.landscape img { width: 100%; height: 100%; object-fit: cover; }
-.landscape a {
-  position: absolute;
-  right: 7px;
-  bottom: 7px;
-  display: grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  background: #10223fa8;
-  color: white;
-  border-radius: 50%;
-}
 .provinces g[data-selected="false"] text { fill: #354f76; }
 @container (min-width: 740px) {
   .provinceMap { width: 74%; }
   .region { width: 29%; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .landscape img { animation: reveal .55s ease-out; }
   .provinces path[data-province][data-active="true"] { animation: breathe 6s ease-in-out infinite; }
   .map [aria-current="true"] :global(.dot) { animation: halo 5s ease-in-out infinite; }
   .map :global(.lx-ripple) { display: none; }
 }
-@keyframes reveal { from { opacity: .4; transform: scale(1.025); } }
 @keyframes breathe { 0%, 100% { fill-opacity: .24; } 50% { fill-opacity: .4; } }
 @keyframes halo {
   0%, 100% { box-shadow: 0 0 0 4px #bd402b38, 0 0 0 7px #bd402b15; }
   50% { box-shadow: 0 0 0 7px #bd402b2a, 0 0 0 15px #bd402b10; }
 }
-.landscape figcaption {
-  position: absolute;
-  inset: auto 0 0;
-  background: linear-gradient(transparent, #071830cc);
-  padding: 32px 44px 12px 15px;
-  color: white;
-  font-size: 14px;
-  font-weight: 600;
+
+/* Choosing a province: the phone's own picker on narrow screens, the whole list beside the map on wide ones. */
+.provinceSelect { width: 100%; height: 48px; padding: 0 10px; border: 1px solid var(--color-line); border-radius: 12px; background: white; color: var(--color-cobalt); font-size: 16px; font-weight: 600; }
+.provinceList { display: none; }
+.toGuide { margin-top: 10px; min-height: 44px; width: 100%; padding: 0 16px; border-radius: 22px; background: var(--color-cobalt); color: white; font-weight: 600; }
+.toGuide:hover { background: var(--color-ink); }
+@container (min-width: 740px) {
+  .provinceSelect { display: none; }
+  .provinceList { display: block; height: 30cqw; overflow-y: auto; scrollbar-width: thin; padding: 6px; border: 1px solid var(--color-line); border-radius: 16px; background: #ffffffd9; }
+  .provinceList button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 5px 8px; border-radius: 11px; text-align: left; font-size: 15px; font-weight: 600; line-height: 1.2; color: var(--color-ink); }
+  .provinceList button > span { flex: 1; min-width: 0; }
+  .provinceList button > span span { font: 400 13px var(--font-hanzi); color: var(--color-muted-2); white-space: nowrap; }
+  .provinceList small { flex: none; font-size: 12px; font-weight: 400; color: var(--color-muted-2); }
+  .provinceList button:hover { background: var(--color-line-soft); }
+  .provinceList button[aria-pressed="true"] { background: var(--color-cobalt); }
+  .provinceList button[aria-pressed="true"], .provinceList button[aria-pressed="true"] * { color: white; }
+  .provinceList button:focus-visible { outline-offset: -2px; }
 }

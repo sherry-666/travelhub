@@ -103,7 +103,7 @@ const en = {
   },
   explore: {
     provincePhotos: 'Province photos · Resized and cropped for display', tabCities: 'Featured cities',
-    tabProvinces: 'Explore provinces', close: 'Close',
+    tabProvinces: 'Explore provinces', allChina: 'All of China', see: 'See {x}', topIn: 'Top destinations in {x}', allIn: 'All destinations in {x}', close: 'Close',
     findTitle: 'Find my trip', findSub: 'Tell us when you’re going, then pick between two kinds of trip {n} times. Slide toward the one you prefer, or leave it in the middle if you like both. We’ll match you with the places in China that fit you best.',
     start: 'Start', back: 'Back', next: 'Next', seeMatches: 'See my matches', again: 'Start over',
     qOf: 'Question {i} of {n}', seasonQ: 'When are you going?', pairQ: 'Your pick?',
@@ -213,7 +213,7 @@ const es: Dict = {
   },
   explore: {
     provincePhotos: 'Fotos de las provincias · Redimensionadas y recortadas', tabCities: 'Ciudades destacadas',
-    tabProvinces: 'Explorar provincias', close: 'Cerrar',
+    tabProvinces: 'Explorar provincias', allChina: 'Toda China', see: 'Ver {x}', topIn: 'Destinos más populares: {x}', allIn: 'Todos los destinos: {x}', close: 'Cerrar',
     findTitle: 'Encontrar mi viaje', findSub: 'Dinos cuándo vas y elige entre dos tipos de viaje {n} veces. Desliza hacia el que prefieras, o déjalo en el centro si te gustan los dos. Te diremos qué lugares de China encajan mejor contigo.',
     start: 'Empezar', back: 'Atrás', next: 'Siguiente', seeMatches: 'Ver mis resultados', again: 'Empezar de nuevo',
     qOf: 'Pregunta {i} de {n}', seasonQ: '¿Cuándo vas a ir?', pairQ: '¿Cuál?',
@@ -322,7 +322,7 @@ const fr: Dict = {
   },
   explore: {
     provincePhotos: 'Photos des provinces · Redimensionnées et recadrées', tabCities: 'Villes à découvrir',
-    tabProvinces: 'Explorer les provinces', close: 'Fermer',
+    tabProvinces: 'Explorer les provinces', allChina: 'Toute la Chine', see: 'Voir {x}', topIn: 'Destinations phares : {x}', allIn: 'Toutes les destinations : {x}', close: 'Fermer',
     findTitle: 'Trouver mon voyage', findSub: 'Dites-nous quand vous partez, puis choisissez entre deux types de voyage {n} fois. Glissez vers celui que vous préférez, ou laissez au milieu si vous aimez les deux. Nous vous dirons quels endroits de Chine vous correspondent le mieux.',
     start: 'Commencer', back: 'Retour', next: 'Suivant', seeMatches: 'Voir mes résultats', again: 'Recommencer',
     qOf: 'Question {i} sur {n}', seasonQ: 'Quand partez-vous ?', pairQ: 'Votre choix ?',

@@ -24,7 +24,7 @@ Production build: `npm run build && npm start`.
 | Page | Path |
 |---|---|
 | Home: "where people are traveling" map (last 7 days, trips in progress), just uploaded, cities | `/en` |
-| Explore: province map, trip finder, every city by province with a search | `/en/destinations` |
+| Explore: province map with each province's guide, top and full lists; trip finder; every city by province with a search | `/en/destinations` |
 | City guide: intro, best time, sights map with filmed routes, sights with a search, videos by language | `/en/city/chengdu` |
 | Sight guide: summary, map, videos that stop here (jump to the second) | `/en/sight/panda-base` |
 | Video route: player synced with the map, stop list, previous/next | `/en/video/lena-chengdu-48-hours` |

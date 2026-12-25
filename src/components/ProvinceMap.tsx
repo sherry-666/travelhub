@@ -1,32 +1,28 @@
 'use client';
-import { useRef, useState } from 'react';
-import Link from 'next/link';
+import { useEffect, useRef, useState } from 'react';
 import styles from './InkHero.module.css';
 import { InkMap } from './InkMap';
 import { ProvinceIcon } from './ProvinceIcon';
 import { PROVINCE_BORDERS, PROVINCE_SHAPES } from '@/lib/provinceShapes';
 import NAMES from '@/lib/provinceNames.json';
-import { href, tr, type Dict } from '@/lib/i18n';
+import { fmt, type Dict } from '@/lib/i18n';
+import { chooseProvince } from './useProvince';
 import type { Locale } from '@/lib/types';
 
-type Name = { zh: string; en: string; es?: string; fr?: string; name: string; dx?: number; dy?: number; intro: Record<Locale, string>; place: { en: string; es?: string; fr?: string } };
+type Name = { zh: string; name: string; dx?: number; dy?: number };
 const N = NAMES as Record<string, Name>;
-export type ProvinceCities = Record<string, { href: string; name: string }[]>;
+/** One province in the list: `count` is "12 cities", empty when it has none yet. */
+export type ProvinceOption = { id: string; name: string; zh: string; count: string };
 
 // Bigger provinces get bigger names, in the 600 x 430 frame's units.
 const fontSize = (area: number) => (area > 3000 ? 8 : area > 1200 ? 6.2 : area > 400 ? 5.2 : 4.4);
 
-export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Locale; cities: ProvinceCities; initial?: string }) {
-  const [sel, setSel] = useState(initial && Object.hasOwn(N, initial) ? initial : 'yunnan');
+/** The map of provinces with the list of them. The chosen one's guide and cities are below it (ProvinceGuide). */
+export function ProvinceMap({ d, lang, options, province: sel }: { d: Dict; lang: Locale; options: ProvinceOption[]; province?: string }) {
   const [hover, setHover] = useState<string | null>(null);
   const [reset, setReset] = useState(0);
-  function selectProvince(id: string) {
-    setSel(id);
-    window.history.replaceState(null, '', `#provinces/${id}`);
-  }
   // A press that turns into a drag (panning the zoomed map) doesn't pick a province.
   const down = useRef<{ x: number; y: number } | null>(null);
-  const real = (n: Name) => n[lang] ?? n.en;
 
   const overlay = (z: number) => {
     const q = Math.pow(z, 0.75); // names grow a little when zoomed, not with the full zoom
@@ -45,7 +41,7 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
                   e.stopPropagation();
                   const p = down.current;
                   if (p && Math.hypot(e.clientX - p.x, e.clientY - p.y) > 5) return;
-                  selectProvince(id);
+                  chooseProvince(id);
                 }} />
             );
           })}
@@ -76,9 +72,17 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
     );
   };
 
-  const n = N[sel];
-  const list = cities[sel] ?? [];
-  const options = Object.entries(N).sort(([, a], [, b]) => real(a).localeCompare(real(b), lang));
+  // From the list, the map also zooms back out so the province is in view.
+  const choose = (id?: string) => { chooseProvince(id); setReset((k) => k + 1); };
+  const chosen = options.find((o) => o.id === sel);
+  // Picked on the map or from a link: bring it into view inside the list. Only the list scrolls, never the page.
+  const list = useRef<HTMLUListElement>(null);
+  useEffect(() => {
+    const box = list.current, on = box?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (!box || !on) return;
+    const a = box.getBoundingClientRect(), b = on.getBoundingClientRect();
+    if (b.top < a.top || b.bottom > a.bottom) box.scrollTop += b.top - a.top - (a.height - b.height) / 2;
+  }, [sel]);
 
   return (
     <>
@@ -86,36 +90,27 @@ export function ProvinceMap({ d, lang, cities, initial }: { d: Dict; lang: Local
         <InkMap key={reset} points={[]} lang={lang} label={d.lists.provAria} plain overlay={overlay} t={d.home} />
       </div>
       <div className={styles.region}>
-        <div className="flex gap-3 items-center">
-          <ProvinceIcon id={sel} size={52} />
-          <select aria-label={d.explore.tabProvinces} value={sel} className="flex-1 min-w-0 bg-white border border-line rounded-lg h-12 px-2 text-base font-semibold text-cobalt"
-            onChange={(e) => { selectProvince(e.target.value); setReset((k) => k + 1); }}>
-            {options.map(([id, name]) => <option key={id} value={id}>{real(name)} · {name.zh}</option>)}
-          </select>
-        </div>
-        <div aria-live="polite" className="flex flex-col gap-3 mt-3">
-          <h2 className="font-serif text-2xl leading-tight text-ink">
-            <span className="sr-only">{real(n)} · </span>
-            <span lang="en">{n.name.replaceAll('\n', ' ')}</span>
-          </h2>
-          <figure className={styles.landscape}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img key={sel} src={`/provinces/${sel}.webp`} alt={tr(n.place, lang)} />
-            <figcaption>
-              <span>{tr(n.place, lang)}</span>
-              <Link href={`${href(lang, '/credits')}#photo-${sel}`} aria-label={d.photos.seeCredits}>©</Link>
-            </figcaption>
-          </figure>
-          <p>{n.intro[lang]}</p>
-          {list.length > 0 && (
-            <div>
-              <h3 className="text-sm font-bold mb-1">{d.home.modeGuides}</h3>
-              <ul className="flex flex-wrap gap-x-3 gap-y-1 text-sm font-semibold">
-                {list.map((c) => <li key={c.href}><Link className="hover:underline" href={c.href}>{c.name} →</Link></li>)}
-              </ul>
-            </div>
-          )}
-        </div>
+        <select aria-label={d.explore.tabProvinces} value={sel ?? ''} className={styles.provinceSelect} onChange={(e) => choose(e.target.value || undefined)}>
+          <option value="">{d.explore.allChina}</option>
+          {options.map((o) => <option key={o.id} value={o.id}>{o.name} · {o.zh}</option>)}
+        </select>
+        <ul ref={list} className={styles.provinceList} aria-label={d.explore.tabProvinces}>
+          <li><button type="button" aria-pressed={!sel} onClick={() => choose()}><span>{d.explore.allChina}</span></button></li>
+          {options.map((o) => (
+            <li key={o.id}>
+              <button type="button" aria-pressed={sel === o.id} onClick={() => choose(o.id)}>
+                <ProvinceIcon id={o.id} size={30} />
+                <span>{o.name} <span lang="zh">{o.zh}</span></span>
+                <small>{o.count}</small>
+              </button>
+            </li>
+          ))}
+        </ul>
+        {chosen && (
+          <button type="button" className={styles.toGuide} onClick={() => document.getElementById('province-guide')?.scrollIntoView({ block: 'start' })}>
+            {fmt(d.explore.see, { x: chosen.name })} <span aria-hidden="true">↓</span>
+          </button>
+        )}
       </div>
     </>
   );
