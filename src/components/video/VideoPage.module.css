@@ -7,9 +7,11 @@
 @media (min-width: 1024px) {
   .layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 28px; align-items: start; }
 }
-/* The player side stays in view while the places scroll, only when the screen is tall enough to show all of it. */
-@media (min-width: 1024px) and (min-height: 1050px) {
-  .left { position: sticky; top: 88px; }
+/* Beside the player, the places take exactly its height and scroll inside, so a long list never leaves the left side empty. */
+@media (min-width: 1024px) {
+  .right { position: relative; align-self: stretch; min-height: 640px; }
+  .rightInner { position: absolute; inset: 0; display: flex; flex-direction: column; }
+  .placesPanel { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: thin; padding-right: 6px; }
 }
 
 /* Timeline under the player: thin track, a tick where each clip starts. */
@@ -22,7 +24,7 @@
 .tickOff { background: #B9CDEB; }
 
 /* Chinese names: the same brush lettering as the home Recent videos cards. */
-.zhOnImage, .zhOnBand, .zhNow, .zhMap { font-family: var(--font-card-zh), var(--font-brush), var(--font-noto-serif-sc), serif; font-weight: 400; line-height: 1; letter-spacing: .02em; }
+.zhNow, .zhMap { font-family: var(--font-card-zh), var(--font-brush), var(--font-noto-serif-sc), serif; font-weight: 400; line-height: 1; letter-spacing: .02em; }
 
 /* Now watching */
 .now { background: #fff; border: 1px solid #B9CDEB; border-radius: 20px; padding: 14px 16px; box-shadow: 0 2px 10px rgba(16,34,63,.05); }
@@ -48,34 +50,19 @@
 .tab[aria-selected='true']::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; border-radius: 2px; background: #1F4FA8; }
 .tab:hover { color: #1F4FA8; }
 
-/* Place cards */
-.cards { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+/* Place cards: compact rows */
+.cards { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 700px) and (max-width: 1023px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.card { position: relative; background: #fff; border: 1px solid #DCE5F2; border-radius: 20px; overflow: hidden; box-shadow: 0 2px 10px rgba(16,34,63,.05); display: flex; flex-direction: column; }
+.card { background: #fff; border: 1px solid #DCE5F2; border-radius: 16px; padding: 10px 6px 10px 10px; display: flex; gap: 12px; }
 /* The current clip's place: a thin cobalt line drawn inside, so the card keeps its size. */
-.cardOn { border-color: #1F4FA8; box-shadow: inset 0 0 0 1px #1F4FA8, 0 2px 12px rgba(31,79,168,.12); background: #FBFCFF; }
-.media { position: relative; aspect-ratio: 16 / 9; background: #E8EEF7; }
-.mediaLink { position: absolute; inset: 0; display: block; color: #fff; }
-.mediaImg { width: 100%; height: 100%; object-fit: cover; display: block; }
-.mediaArt { object-position: center 40%; }
-.shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,24,51,.72), rgba(7,24,51,.12) 45%, transparent 70%); }
-.zhOnImage { position: absolute; left: 16px; bottom: 14px; right: 110px; color: #fff; font-size: 30px; text-shadow: 0 2px 8px rgba(0,0,0,.35); overflow-wrap: anywhere; }
-.zhLong { font-size: 24px; }
-.timeSlot { position: absolute; right: 12px; bottom: 12px; }
-.timeOnImage { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 9999px; background: rgba(10,22,44,.66); color: #fff; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; backdrop-filter: blur(4px); }
-.timeOnImage:hover { background: rgba(31,79,168,.92); }
+.cardOn { border-color: #1F4FA8; box-shadow: inset 0 0 0 1px #1F4FA8; background: #FBFCFF; }
+.thumb { flex: none; width: 84px; height: 84px; border-radius: 12px; overflow: hidden; display: grid; place-items: center; color: #3F74C0; background: #EEF3FA; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.body { flex: 1; min-width: 0; }
+.zhCard { font-family: var(--font-card-zh), var(--font-brush), var(--font-noto-serif-sc), serif; font-weight: 400; color: #1F4FA8; display: inline-block; }
 .timePill { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 9999px; background: #EEF3FA; color: #1F4FA8; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .timePill:hover { background: #1F4FA8; color: #fff; }
-.artTag { position: absolute; left: 12px; top: 12px; font-size: 11px; font-weight: 600; letter-spacing: .02em; color: #10223F; background: rgba(255,255,255,.86); padding: 4px 8px; border-radius: 9999px; }
-.playingTag { position: absolute; left: 12px; top: 12px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: #1F4FA8; padding: 4px 9px; border-radius: 9999px; }
-.artTag + .playingTag { top: 40px; }
-.band { display: flex; align-items: center; gap: 10px; min-height: 64px; padding: 10px 8px 10px 14px; background: #F3F7FC; border-bottom: 1px solid #E8EEF7; }
-.bandPin { width: 36px; height: 36px; border-radius: 9999px; display: grid; place-items: center; color: #1F4FA8; background: #fff; border: 1px solid #D6E0EE; flex: none; }
-.zhOnBand { font-size: 26px; color: #1F4FA8; min-width: 0; overflow-wrap: anywhere; }
-.playingInline { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: #1F4FA8; padding: 4px 9px; border-radius: 9999px; flex: none; }
-.body { padding: 14px 16px 14px; display: flex; flex-direction: column; }
-.explore { margin-top: 12px; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; font-weight: 600; font-size: 15px; color: #1F4FA8; text-decoration: none; }
-.explore:hover { text-decoration: underline; }
+.playingTag { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: #1F4FA8; padding: 4px 9px; border-radius: 9999px; }
 .exploreSm { display: inline-flex; align-items: center; gap: 5px; min-height: 34px; font-weight: 600; font-size: 14px; color: #1F4FA8; text-decoration: none; }
 .exploreSm:hover { text-decoration: underline; }
 .credit { margin-top: 6px; font-size: 11px; color: #6B7C99; }

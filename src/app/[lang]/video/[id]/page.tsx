@@ -78,10 +78,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
       const src = ownCityScene(poi.cityId);
       if (src) { art = { src }; artUsed.add(poi.cityId); }
     }
-    // Creators who feature this place anywhere on the site (deduplicated), this video's creator first.
-    const ids = [...new Set([v.creatorId, ...getVideosAtPoi(poiId).map((x) => x.video.creatorId)])];
-    const faces = ids.map((cid) => getCreator(cid)).filter((x) => !!x).slice(0, 3)
-      .map((x) => ({ id: x.id, name: x.name, initials: x.initials, tint: x.tint, avatar: x.avatar }));
+    const creators = new Set([v.creatorId, ...getVideosAtPoi(poiId).map((x) => x.video.creatorId)]).size;
     return {
       poiId, name: tr(poi.name, lang), zh: poi.zh, cityId: poi.cityId,
       cityName: tr(getCity(poi.cityId)?.name, lang), typeLabel: d.poiTypes[poi.type] ?? d.poiTypes.other, tags: poiTags(poi),
@@ -90,7 +87,7 @@ export default async function VideoPage({ params, searchParams }: PageProps<'/[l
       times, approx: isApprox(poi), lng: poi.lng, lat: poi.lat,
       photo: photo && { src: photo.src, alt: photo.shows ?? '', artist: photo.artist, licence: photo.licence, page: photo.page, licenceUrl: licenceUrl(photo.licence) },
       art,
-      creators: { count: ids.length, faces },
+      creators,
     };
   });
   // Chapter markers: every stop with a real start time (never an invented 00:00), in time order.

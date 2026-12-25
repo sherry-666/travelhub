@@ -15,8 +15,8 @@ export type VideoPlace = {
   photo?: { src: string; alt: string; artist: string; licence: string; page: string; licenceUrl?: string };
   /** Otherwise, at most once per city in a video: the city's own watercolour, labelled as such. */
   art?: { src: string };
-  /** Creators (deduplicated) who feature this place anywhere on the site, this one first. */
-  creators: { count: number; faces: { id: string; name: string; initials: string; tint: string; avatar?: string }[] };
+  /** How many creators feature this place anywhere on the site, this one included. */
+  creators: number;
 };
 
 /** A moment in the video where a place starts (a chapter marker). Sorted by time. */

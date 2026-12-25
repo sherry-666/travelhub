@@ -229,7 +229,7 @@ export function VideoExperience({ d, youtubeVideoId, durationSec, initialT, titl
       </div>
 
       {places.length > 0 && (
-        <section className={styles.right} aria-label={d.video.routeTitle}>
+        <section className={styles.right} aria-label={d.video.routeTitle}><div className={styles.rightInner}>
           {/* Old links point at #route-h and #places-h; keep both anchors. */}
           <span id="route-h" aria-hidden="true" /><span id="places-h" aria-hidden="true" />
           <div role="tablist" aria-label={d.video.tabsLabel} className={styles.tabs}>
@@ -243,7 +243,7 @@ export function VideoExperience({ d, youtubeVideoId, durationSec, initialT, titl
             </button>
           </div>
 
-          <div id="vp-places" role="tabpanel" aria-labelledby="vt-places" hidden={tab !== 'places'}>
+          <div id="vp-places" role="tabpanel" aria-labelledby="vt-places" className={styles.placesPanel} hidden={tab !== 'places'}>
             <p className="text-[13px] text-muted mb-3">{d.video.orderNote}</p>
             <ul className={styles.cards}>
               {places.map((p) => (
@@ -254,7 +254,7 @@ export function VideoExperience({ d, youtubeVideoId, durationSec, initialT, titl
           <div id="vp-map" role="tabpanel" aria-labelledby="vt-map" hidden={tab !== 'map'}>
             {mapOpened && <PlacesMap d={d} places={places} areas={areas} activeId={activeId} onSeek={seek} />}
           </div>
-        </section>
+        </div></section>
       )}
     </div>
   );
