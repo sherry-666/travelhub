@@ -26,7 +26,8 @@ const jobs = [
 const music = (await read('trip_music')).map(([, m]) => m);
 await mongo.close();
 
-const UA = 'GoChinaSiteBuild/1.0 (photo download at build time; https://commons.wikimedia.org)';
+// Wikimedia asks automatic downloads to say how to reach the site's owner.
+const UA = 'GoChinaSiteBuild/1.0 (https://go-china.up.railway.app; photo download at build time)';
 const WIDTH = 960;
 let sharp = null;
 try { sharp = (await import('sharp')).default; } catch { /* optional: keep Commons' JPEG as is */ }
@@ -34,16 +35,19 @@ try { sharp = (await import('sharp')).default; } catch { /* optional: keep Commo
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function get(url) {
-  for (let attempt = 1; attempt <= 3; attempt++) {
+  for (let attempt = 1; attempt <= 5; attempt++) {
+    let wait = 1500 * attempt;
     try {
       const res = await fetch(url, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
       if (res.ok) return Buffer.from(await res.arrayBuffer());
       if (res.status === 404) throw new Error('404');
-      console.log(`  HTTP ${res.status}, retrying`);
+      // Too many requests: wait as long as Wikimedia says.
+      wait = Math.max(wait, Math.min(Number(res.headers.get('retry-after')) || 0, 60) * 1000);
+      console.log(`  HTTP ${res.status}, retrying in ${wait / 1000}s`);
     } catch (e) {
-      if (String(e.message) === '404' || attempt === 3) throw e;
+      if (String(e.message) === '404' || attempt === 5) throw e;
     }
-    await sleep(1500 * attempt);
+    await sleep(wait);
   }
   throw new Error('failed');
 }
