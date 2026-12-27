@@ -1,0 +1,2093 @@
+{
+ "pois": [
+  {
+   "id": "guangzhou-liuhua-wholesale-market",
+   "cityId": "guangzhou",
+   "type": "market",
+   "lat": 23.1435,
+   "lng": 113.2555,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "流花服装批发市场",
+   "name": {
+    "en": "Liuhua Clothing Wholesale Market",
+    "es": "Mercado mayorista de ropa Liuhua",
+    "fr": "Marché de gros de vêtements Liuhua"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A clothing wholesale area by Guangzhou Railway Station, crowded with buyers from around the world.",
+    "es": "Una zona mayorista de ropa junto a la estación de Cantón, llena de compradores de todo el mundo.",
+    "fr": "Un quartier de vente en gros de vêtements près de la gare de Canton, rempli d’acheteurs du monde entier."
+   }
+  },
+  {
+   "id": "guangzhou-apm-fashion-market",
+   "cityId": "guangzhou",
+   "type": "market",
+   "lat": 23.1448,
+   "lng": 113.2545,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "广州APM时代国际服装城",
+   "name": {
+    "en": "APM Fashion Wholesale Market",
+    "es": "Mercado mayorista de moda APM",
+    "fr": "Marché de gros de mode APM"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A clothing wholesale building in the Zhanxi Road market district.",
+    "es": "Un edificio mayorista de ropa en el distrito comercial de la calle Zhanxi.",
+    "fr": "Un bâtiment de vente en gros de vêtements dans le quartier des marchés de la rue Zhanxi."
+   }
+  },
+  {
+   "id": "guangzhou-southern-watch-trade-centre",
+   "cityId": "guangzhou",
+   "type": "market",
+   "lat": 23.1465,
+   "lng": 113.251,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "南方钟表交易中心",
+   "name": {
+    "en": "Southern Watch Trade Centre",
+    "es": "Centro de comercio de relojes del Sur",
+    "fr": "Centre de commerce horloger du Sud"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A watch wholesale market on Zhanxi Road, part of the large market district near the railway station.",
+    "es": "Un mercado mayorista de relojes en la calle Zhanxi, dentro del gran distrito comercial junto a la estación.",
+    "fr": "Un marché de gros de montres rue Zhanxi, dans le grand quartier des marchés près de la gare."
+   }
+  },
+  {
+   "id": "guangzhou-kindo-fashion-market",
+   "cityId": "guangzhou",
+   "type": "market",
+   "lat": 23.146,
+   "lng": 113.2525,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "金都(国际)服装城",
+   "name": {
+    "en": "Kindo Fashion Market",
+    "es": "Mercado de moda Kindo",
+    "fr": "Marché de mode Kindo"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A multi-floor wholesale market for shoes, bags and clothing in the Zhanxi area.",
+    "es": "Un mercado mayorista de varias plantas de zapatos, bolsos y ropa en la zona de Zhanxi.",
+    "fr": "Un marché de gros sur plusieurs étages pour chaussures, sacs et vêtements, dans le quartier de Zhanxi."
+   }
+  },
+  {
+   "id": "guangzhou-baima-fashion",
+   "cityId": "guangzhou",
+   "type": "market",
+   "lat": 23.1428,
+   "lng": 113.2578,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "白马服装市场",
+   "name": {
+    "en": "Baima Garment Market",
+    "es": "Mercado de ropa Baima",
+    "fr": "Marché de vêtements Baima"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A large, more upmarket clothing wholesale building known for Chinese fashion brands.",
+    "es": "Un gran edificio mayorista de ropa, algo más selecto, conocido por las marcas de moda chinas.",
+    "fr": "Un grand bâtiment de vente en gros de vêtements, plus haut de gamme, connu pour les marques de mode chinoises."
+   }
+  },
+  {
+   "id": "xian-shuyuanmen",
+   "cityId": "xian",
+   "type": "street",
+   "lat": 34.2553,
+   "lng": 108.9465,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "书院门",
+   "name": {
+    "en": "Shuyuanmen Culture Street",
+    "es": "Calle cultural Shuyuanmen",
+    "fr": "Rue culturelle Shuyuanmen"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "An old street inside the south gate lined with shops selling brushes, paper, calligraphy and paintings.",
+    "es": "Una calle antigua junto a la puerta sur con tiendas de pinceles, papel, caligrafía y pinturas.",
+    "fr": "Une vieille rue près de la porte sud bordée de boutiques de pinceaux, de papier, de calligraphies et de peintures."
+   }
+  },
+  {
+   "id": "zigong-aiyetan-douhua",
+   "cityId": "zigong",
+   "type": "restaurant",
+   "lat": 29.33,
+   "lng": 104.7,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "艾叶滩豆花庄",
+   "name": {
+    "en": "Aiyetan Douhua House",
+    "es": "Casa de tofu Aiyetan",
+    "fr": "Maison du tofu Aiyetan"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A long-running restaurant near Aiye ancient town known for silken tofu with a fresh chili dip.",
+    "es": "Un restaurante veterano cerca del pueblo antiguo de Aiye, conocido por su tofu sedoso con salsa de chile fresco.",
+    "fr": "Un restaurant de longue date près du vieux bourg d’Aiye, connu pour son tofu soyeux et sa sauce au piment frais."
+   }
+  },
+  {
+   "id": "zigong-deng-chaoshou",
+   "cityId": "zigong",
+   "type": "restaurant",
+   "lat": 29.345,
+   "lng": 104.77,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "邓抄手",
+   "name": {
+    "en": "Deng Chaoshou",
+    "es": "Deng Chaoshou",
+    "fr": "Deng Chaoshou"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A small old wonton shop on Dagongjing serving chaoshou in chili oil with Sichuan pepper.",
+    "es": "Una pequeña y antigua tienda de wontons en Dagongjing que sirve chaoshou con aceite de chile y pimienta de Sichuan.",
+    "fr": "Une petite et ancienne échoppe de raviolis à Dagongjing qui sert des chaoshou à l’huile pimentée et au poivre du Sichuan."
+   }
+  },
+  {
+   "id": "zigong-laochenjia-rabbit",
+   "cityId": "zigong",
+   "type": "restaurant",
+   "lat": 29.34,
+   "lng": 104.76,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "老陈家兔店",
+   "name": {
+    "en": "Lao Chen Jia Rabbit House",
+    "es": "Casa del conejo Lao Chen Jia",
+    "fr": "Maison du lapin Lao Chen Jia"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A local rabbit restaurant known for very spicy dry-pot rabbit with fresh and dried chilies.",
+    "es": "Un restaurante local de conejo conocido por su conejo en olla seca muy picante, con chiles frescos y secos.",
+    "fr": "Un restaurant local de lapin réputé pour son lapin en marmite sèche très épicé, aux piments frais et séchés."
+   }
+  },
+  {
+   "id": "zigong-dianzichang-niuzhang",
+   "cityId": "zigong",
+   "type": "restaurant",
+   "lat": 29.35,
+   "lng": 104.78,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "电子厂牛掌",
+   "name": {
+    "en": "Dianzichang Cow Hoof",
+    "es": "Pezuña de vaca Dianzichang",
+    "fr": "Pied de bœuf Dianzichang"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A hidden alley eatery serving braised cow hoof and fish with pickled vegetables.",
+    "es": "Un local escondido en un callejón que sirve pezuña de vaca guisada y pescado con verduras encurtidas.",
+    "fr": "Une gargote cachée dans une ruelle qui sert du pied de bœuf braisé et du poisson aux légumes marinés."
+   }
+  },
+  {
+   "id": "zigong-yangba-noodles",
+   "cityId": "zigong",
+   "type": "restaurant",
+   "lat": 29.342,
+   "lng": 104.775,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "杨八面",
+   "name": {
+    "en": "Yangba Noodles",
+    "es": "Fideos Yangba",
+    "fr": "Nouilles Yangba"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A noodle shop serving spicy minced beef noodles topped with green Sichuan pepper.",
+    "es": "Una tienda de fideos con fideos picantes de carne picada y pimienta verde de Sichuan.",
+    "fr": "Une échoppe de nouilles au bœuf haché épicé, saupoudrées de poivre vert du Sichuan."
+   }
+  },
+  {
+   "id": "zigong-huang-jiemei-xiaochi",
+   "cityId": "zigong",
+   "type": "restaurant",
+   "lat": 29.338,
+   "lng": 104.772,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "黄姐妹小吃",
+   "name": {
+    "en": "Huang Sisters Snacks",
+    "es": "Bocados de las hermanas Huang",
+    "fr": "Snacks des sœurs Huang"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A long-running snack shop for guokui flatbread stuffed with spicy jelly noodles.",
+    "es": "Un puesto de bocados de toda la vida para guokui, pan plano relleno de fideos de almidón picantes.",
+    "fr": "Une échoppe de snacks de longue date pour le guokui, galette fourrée de nouilles de fécule épicées."
+   }
+  },
+  {
+   "id": "zigong-gongsan-yexiao",
+   "cityId": "zigong",
+   "type": "restaurant",
+   "lat": 29.336,
+   "lng": 104.78,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "龚三夜宵",
+   "name": {
+    "en": "Gongsan Late-Night Wok",
+    "es": "Wok nocturno Gongsan",
+    "fr": "Wok de nuit Gongsan"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A late-night wok stall for fiery stir-fries of beef and frog with heaps of chili and ginger.",
+    "es": "Un puesto nocturno de wok con salteados muy picantes de ternera y rana con mucho chile y jengibre.",
+    "fr": "Un stand de wok de nuit pour des sautés brûlants de bœuf et de grenouille avec beaucoup de piment et de gingembre."
+   }
+  },
+  {
+   "id": "macau-grand-lisboa-palace",
+   "cityId": "macau",
+   "type": "hotel",
+   "lat": 22.1405,
+   "lng": 113.556,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "上葡京",
+   "name": {
+    "en": "Grand Lisboa Palace",
+    "es": "Grand Lisboa Palace",
+    "fr": "Grand Lisboa Palace"
+   },
+   "aliases": [],
+   "visitTime": "2 h",
+   "summary": {
+    "en": "A large hotel and casino resort in Cotai with restaurants, a big buffet and a shopping mall.",
+    "es": "Un gran complejo de hotel y casino en Cotai con restaurantes, un gran bufé y un centro comercial.",
+    "fr": "Un grand complexe hôtel-casino à Cotai avec restaurants, un grand buffet et une galerie marchande."
+   }
+  },
+  {
+   "id": "macau-na-tcha-temple",
+   "cityId": "macau",
+   "type": "temple",
+   "lat": 22.1975,
+   "lng": 113.5405,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "大三巴哪吒廟",
+   "name": {
+    "en": "Na Tcha Temple",
+    "es": "Templo de Na Tcha",
+    "fr": "Temple de Na Tcha"
+   },
+   "aliases": [],
+   "visitTime": "15 min",
+   "summary": {
+    "en": "A small Chinese temple right beside the Ruins of St. Paul's, part of the Historic Centre of Macau.",
+    "es": "Un pequeño templo chino junto a las Ruinas de San Pablo, parte del Centro Histórico de Macao.",
+    "fr": "Un petit temple chinois juste à côté des ruines de Saint-Paul, dans le centre historique de Macao."
+   }
+  },
+  {
+   "id": "macau-lou-lim-ioc-garden",
+   "cityId": "macau",
+   "type": "park",
+   "lat": 22.2003,
+   "lng": 113.5486,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "盧廉若公園",
+   "name": {
+    "en": "Lou Lim Ioc Garden",
+    "es": "Jardín Lou Lim Ioc",
+    "fr": "Jardin Lou Lim Ioc"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A classical Chinese garden with ponds, pavilions and a rockery, built for a wealthy merchant family.",
+    "es": "Un jardín chino clásico con estanques, pabellones y rocalla, creado para una rica familia de comerciantes.",
+    "fr": "Un jardin chinois classique avec bassins, pavillons et rocaille, créé pour une riche famille de marchands."
+   }
+  },
+  {
+   "id": "macau-iao-hon-market",
+   "cityId": "macau",
+   "type": "market",
+   "lat": 22.2105,
+   "lng": 113.549,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "祐漢街市",
+   "name": {
+    "en": "Iao Hon Market",
+    "es": "Mercado de Iao Hon",
+    "fr": "Marché d’Iao Hon"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A neighbourhood municipal market in northern Macau with a cooked food centre.",
+    "es": "Un mercado municipal de barrio en el norte de Macao con un centro de comidas.",
+    "fr": "Un marché municipal de quartier au nord de Macao, avec un centre de restauration."
+   }
+  },
+  {
+   "id": "macau-san-kam-loi",
+   "cityId": "macau",
+   "type": "restaurant",
+   "lat": 22.1985,
+   "lng": 113.543,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "新金樂麵家",
+   "name": {
+    "en": "San Kam Loi Noodles",
+    "es": "Fideos San Kam Loi",
+    "fr": "Nouilles San Kam Loi"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A popular local noodle shop known for bowls topped with beef brisket and meatballs.",
+    "es": "Una popular tienda de fideos local conocida por sus cuencos con falda de ternera y albóndigas.",
+    "fr": "Une échoppe de nouilles populaire connue pour ses bols garnis de poitrine de bœuf et de boulettes."
+   }
+  },
+  {
+   "id": "macau-lisboa-bistro",
+   "cityId": "macau",
+   "type": "restaurant",
+   "lat": 22.1405,
+   "lng": 113.5565,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "葡京茶室",
+   "name": {
+    "en": "Lisboa Bistro",
+    "es": "Lisboa Bistro",
+    "fr": "Lisboa Bistro"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A Portuguese restaurant at the Grand Lisboa Palace serving seafood and Macanese-Portuguese dishes.",
+    "es": "Un restaurante portugués en el Grand Lisboa Palace con marisco y platos macaenses y portugueses.",
+    "fr": "Un restaurant portugais au Grand Lisboa Palace servant des fruits de mer et des plats portugais et macanais."
+   }
+  },
+  {
+   "id": "macau-galaxy",
+   "cityId": "macau",
+   "type": "shop",
+   "lat": 22.1475,
+   "lng": 113.5545,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "澳門銀河",
+   "name": {
+    "en": "Galaxy Macau",
+    "es": "Galaxy Macau",
+    "fr": "Galaxy Macau"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A large resort complex in Cotai with hotels, a casino, shops and food stalls.",
+    "es": "Un gran complejo turístico en Cotai con hoteles, casino, tiendas y puestos de comida.",
+    "fr": "Un grand complexe à Cotai avec hôtels, casino, boutiques et stands de nourriture."
+   }
+  },
+  {
+   "id": "hong-kong-park",
+   "cityId": "hong-kong",
+   "type": "park",
+   "lat": 22.2776,
+   "lng": 114.1617,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "香港公園",
+   "name": {
+    "en": "Hong Kong Park",
+    "es": "Parque de Hong Kong",
+    "fr": "Parc de Hong Kong"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A city park in Central with ponds, an aviary and paths among the skyscrapers.",
+    "es": "Un parque urbano en Central con estanques, un aviario y senderos entre rascacielos.",
+    "fr": "Un parc urbain à Central avec bassins, volière et allées entre les gratte-ciel."
+   }
+  },
+  {
+   "id": "hong-kong-kis-roasted-goose",
+   "cityId": "hong-kong",
+   "type": "restaurant",
+   "lat": 22.325,
+   "lng": 114.165,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "棋哥燒鵝餐室",
+   "name": {
+    "en": "Ki's Roasted Goose Restaurant",
+    "es": "Restaurante de ganso asado Ki's",
+    "fr": "Restaurant d’oie rôtie Ki’s"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A Cantonese roast meat restaurant serving roast goose, chicken and rice plates.",
+    "es": "Un restaurante cantonés de asados con ganso asado, pollo y platos de arroz.",
+    "fr": "Un restaurant cantonais de rôtis qui sert oie rôtie, poulet et assiettes de riz."
+   }
+  },
+  {
+   "id": "hong-kong-kam-fat-restaurant",
+   "cityId": "hong-kong",
+   "type": "restaurant",
+   "lat": 22.3215,
+   "lng": 114.162,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "金發餐廳",
+   "name": {
+    "en": "Kam Fat Restaurant, Tai Kok Tsui",
+    "es": "Restaurante Kam Fat, Tai Kok Tsui",
+    "fr": "Restaurant Kam Fat, Tai Kok Tsui"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A cash-only local restaurant in Tai Kok Tsui serving roast duck and simple Cantonese dishes.",
+    "es": "Un restaurante local en Tai Kok Tsui, solo en efectivo, con pato asado y platos cantoneses sencillos.",
+    "fr": "Un restaurant local à Tai Kok Tsui, paiement en espèces, qui sert canard rôti et plats cantonais simples."
+   }
+  },
+  {
+   "id": "hong-kong-louis-vuitton-canton-road",
+   "cityId": "hong-kong",
+   "type": "shop",
+   "lat": 22.2965,
+   "lng": 114.1695,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "Louis Vuitton 廣東道",
+   "name": {
+    "en": "Louis Vuitton, Canton Road",
+    "es": "Louis Vuitton, Canton Road",
+    "fr": "Louis Vuitton, Canton Road"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A luxury boutique on Canton Road, Tsim Sha Tsui's street of designer flagships.",
+    "es": "Una boutique de lujo en Canton Road, la calle de las grandes marcas en Tsim Sha Tsui.",
+    "fr": "Une boutique de luxe sur Canton Road, la rue des grandes marques à Tsim Sha Tsui."
+   }
+  },
+  {
+   "id": "shanghai-chaoniushan-hotpot",
+   "cityId": "shanghai",
+   "type": "restaurant",
+   "lat": 31.2365,
+   "lng": 121.4785,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "潮牛山潮汕鲜牛肉火锅(宏伊国际广场)",
+   "name": {
+    "en": "Chaoniushan Chaoshan Beef Hot Pot, Hongyi Plaza",
+    "es": "Chaoniushan, fondue de ternera de Chaoshan, Hongyi Plaza",
+    "fr": "Chaoniushan, fondue de bœuf de Chaoshan, Hongyi Plaza"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A Chaoshan-style fresh beef hot pot restaurant in Hongyi Plaza on Nanjing Road.",
+    "es": "Un restaurante de fondue de ternera fresca al estilo de Chaoshan en Hongyi Plaza, en la calle Nanjing.",
+    "fr": "Un restaurant de fondue de bœuf frais à la mode de Chaoshan, à Hongyi Plaza, rue de Nankin."
+   }
+  },
+  {
+   "id": "shanghai-manner-north-bund",
+   "cityId": "shanghai",
+   "type": "cafe",
+   "lat": 31.2497,
+   "lng": 121.502,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "Manner Coffee(北外滩国客滨江店)",
+   "name": {
+    "en": "Manner Coffee, North Bund riverside",
+    "es": "Manner Coffee, ribera del North Bund",
+    "fr": "Manner Coffee, quai du North Bund"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A riverside branch of the Shanghai coffee chain with views across to the Pudong skyline.",
+    "es": "Una sucursal junto al río de la cadena de café de Shanghái, con vistas al skyline de Pudong.",
+    "fr": "Une adresse au bord du fleuve de la chaîne de cafés shanghaïenne, avec vue sur les tours de Pudong."
+   }
+  },
+  {
+   "id": "shanghai-qiaoming-noodles",
+   "cityId": "shanghai",
+   "type": "restaurant",
+   "lat": 31.23,
+   "lng": 121.47,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "乔明面馆",
+   "name": {
+    "en": "Qiaoming Noodle House",
+    "es": "Casa de fideos Qiaoming",
+    "fr": "Maison de nouilles Qiaoming"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A Shanghai noodle shop serving local noodles in broth with pork toppings.",
+    "es": "Una tienda de fideos de Shanghái con fideos locales en caldo y cerdo.",
+    "fr": "Une échoppe de nouilles shanghaïennes en bouillon garnies de porc."
+   }
+  },
+  {
+   "id": "wuzhou-sanqi-city",
+   "cityId": "wuzhou",
+   "type": "shop",
+   "lat": 23.476,
+   "lng": 111.3,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "三祺城",
+   "name": {
+    "en": "Sanqi City Mall",
+    "es": "Centro comercial Sanqi City",
+    "fr": "Centre commercial Sanqi City"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A shopping mall in central Wuzhou with a rooftop plaza.",
+    "es": "Un centro comercial en el centro de Wuzhou con una plaza en la azotea.",
+    "fr": "Un centre commercial au centre de Wuzhou avec une place sur le toit."
+   }
+  },
+  {
+   "id": "wuzhou-dragon-mother-temple",
+   "cityId": "wuzhou",
+   "type": "temple",
+   "lat": 23.483,
+   "lng": 111.312,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "梧州龙母庙",
+   "name": {
+    "en": "Wuzhou Dragon Mother Temple",
+    "es": "Templo de la Madre Dragón de Wuzhou",
+    "fr": "Temple de la Mère Dragon de Wuzhou"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A historic temple to the Dragon Mother, a river goddess worshipped across the Pearl River region.",
+    "es": "Un templo histórico dedicado a la Madre Dragón, diosa del río venerada en toda la región del río de las Perlas.",
+    "fr": "Un temple historique dédié à la Mère Dragon, déesse du fleuve vénérée dans toute la région de la rivière des Perles."
+   }
+  },
+  {
+   "id": "wuzhou-qilou-city",
+   "cityId": "wuzhou",
+   "type": "street",
+   "lat": 23.477,
+   "lng": 111.307,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "骑楼城",
+   "name": {
+    "en": "Wuzhou Qilou Old Town",
+    "es": "Casco antiguo de Qilou de Wuzhou",
+    "fr": "Vieille ville Qilou de Wuzhou"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "Old streets lined with arcaded shophouses, among the largest groups of qilou buildings in China.",
+    "es": "Calles antiguas con casas-tienda porticadas, uno de los mayores conjuntos de edificios qilou de China.",
+    "fr": "De vieilles rues bordées de maisons-boutiques à arcades, l’un des plus grands ensembles de qilou de Chine."
+   }
+  },
+  {
+   "id": "wuzhou-wangji-beef-offal",
+   "cityId": "wuzhou",
+   "type": "restaurant",
+   "lat": 23.4775,
+   "lng": 111.306,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "旺记牛杂店",
+   "name": {
+    "en": "Wangji Beef Offal",
+    "es": "Callos de ternera Wangji",
+    "fr": "Abats de bœuf Wangji"
+   },
+   "aliases": [],
+   "visitTime": "30 min",
+   "summary": {
+    "en": "A small local shop serving beef offal with rice noodles.",
+    "es": "Un pequeño local que sirve callos de ternera con fideos de arroz.",
+    "fr": "Une petite échoppe locale qui sert des abats de bœuf avec des nouilles de riz."
+   }
+  },
+  {
+   "id": "wuzhou-anchord-live",
+   "cityId": "wuzhou",
+   "type": "bar",
+   "lat": 23.478,
+   "lng": 111.305,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "泊 ANCHOR'D LIVE",
+   "name": {
+    "en": "Anchor'd Live",
+    "es": "Anchor'd Live",
+    "fr": "Anchor'd Live"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A bar with live singers in the evening.",
+    "es": "Un bar con cantantes en directo por la noche.",
+    "fr": "Un bar avec des chanteurs en live le soir."
+   }
+  },
+  {
+   "id": "shenzhen-haomenren-barber",
+   "cityId": "shenzhen",
+   "type": "shop",
+   "lat": 22.543,
+   "lng": 114.058,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "豪门人男士理发馆",
+   "name": {
+    "en": "Haomenren Men's Barbershop",
+    "es": "Barbería masculina Haomenren",
+    "fr": "Barbier pour hommes Haomenren"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A men's barbershop on a high floor offering haircuts, hair washes and hot towel shaves, with a pool table.",
+    "es": "Una barbería masculina en un piso alto con cortes, lavados y afeitado con toalla caliente, y una mesa de billar.",
+    "fr": "Un barbier pour hommes en étage proposant coupes, shampoings et rasage à la serviette chaude, avec un billard."
+   }
+  },
+  {
+   "id": "hong-kong-fn-hair",
+   "cityId": "hong-kong",
+   "type": "shop",
+   "lat": 22.2985,
+   "lng": 114.1725,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "FN Hair",
+   "name": {
+    "en": "FN Hair, Tsim Sha Tsui",
+    "es": "FN Hair, Tsim Sha Tsui",
+    "fr": "FN Hair, Tsim Sha Tsui"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A barbershop in Tsim Sha Tsui offering haircuts, washes and razor shaves.",
+    "es": "Una barbería en Tsim Sha Tsui con cortes, lavados y afeitado a navaja.",
+    "fr": "Un barbier à Tsim Sha Tsui proposant coupes, shampoings et rasage au rasoir."
+   }
+  },
+  {
+   "id": "hong-kong-k11-art-mall",
+   "cityId": "hong-kong",
+   "type": "shop",
+   "lat": 22.2972,
+   "lng": 114.1741,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "K11 購物藝術館",
+   "name": {
+    "en": "K11 Art Mall",
+    "es": "Centro comercial K11 Art Mall",
+    "fr": "Centre commercial K11 Art Mall"
+   },
+   "aliases": [],
+   "visitTime": "1 h",
+   "summary": {
+    "en": "A shopping mall in Tsim Sha Tsui that mixes shops and restaurants with art displays.",
+    "es": "Un centro comercial en Tsim Sha Tsui que combina tiendas y restaurantes con exposiciones de arte.",
+    "fr": "Un centre commercial à Tsim Sha Tsui qui mêle boutiques, restaurants et œuvres d’art."
+   }
+  },
+  {
+   "id": "chongqing-huang-yuming-bbq",
+   "cityId": "chongqing",
+   "type": "restaurant",
+   "lat": 29.553,
+   "lng": 106.575,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "黄玉明烤肉",
+   "name": {
+    "en": "Huang Yuming Barbecue",
+    "es": "Barbacoa Huang Yuming",
+    "fr": "Barbecue Huang Yuming"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A hillside outdoor barbecue restaurant reached by a steep path, with wide views of the city.",
+    "es": "Un restaurante de barbacoa al aire libre en la ladera, al que se llega por un camino empinado, con amplias vistas de la ciudad.",
+    "fr": "Un restaurant de grillades en plein air à flanc de colline, accessible par un chemin raide, avec une large vue sur la ville."
+   }
+  },
+  {
+   "id": "anshun-huajiang-gorge-bridge",
+   "cityId": "anshun",
+   "type": "landmark",
+   "lat": 25.665,
+   "lng": 105.61,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "花江峡谷大桥",
+   "name": {
+    "en": "Huajiang Gorge Bridge",
+    "es": "Puente del cañón de Huajiang",
+    "fr": "Pont des gorges de Huajiang"
+   },
+   "aliases": [],
+   "visitTime": "Half a day",
+   "summary": {
+    "en": "A record-high road bridge over the Huajiang Gorge, with a visitor area, glass lift and walkways for sightseers.",
+    "es": "Un puente de carretera de altura récord sobre el cañón de Huajiang, con zona de visitantes, ascensor de cristal y pasarelas.",
+    "fr": "Un pont routier d’une hauteur record au-dessus des gorges de Huajiang, avec un espace visiteurs, un ascenseur vitré et des passerelles."
+   }
+  }
+ ],
+ "videos": [
+  {
+   "id": "cata-e-davi-guangzhou-counterfeit-market",
+   "youtubeVideoId": "iK2IADwKCx4",
+   "creatorId": "cata-e-davi",
+   "language": "pt",
+   "title": "DENTRO DO MAIOR MERCADO DE FALSIFICADOS DO PLANETA! 🇨🇳",
+   "durationSec": 2334,
+   "publishedAt": "2026-09-26T00:00:00Z",
+   "cityIds": [
+    "guangzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "dana-lucia-xian-very-different",
+   "youtubeVideoId": "Dkb8iSidEQ8",
+   "creatorId": "dana-lucia",
+   "language": "es",
+   "title": "CHINA ES MUY DIFERENTE A LO QUE IMAGINAMOS",
+   "durationSec": 1777,
+   "publishedAt": "2026-12-20T00:00:00Z",
+   "cityIds": [
+    "xian"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "dana-lucia-xian-terracotta-army",
+   "youtubeVideoId": "v0dqIeExEyk",
+   "creatorId": "dana-lucia",
+   "language": "es",
+   "title": "ESTE LUGAR ES TOTALMENTE FALSO Y ESTÁ EN CHINA 🇨🇳",
+   "durationSec": 2257,
+   "publishedAt": "2026-12-25T00:00:00Z",
+   "cityIds": [
+    "xian"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "the-food-ranger-zigong-spiciest-food-city",
+   "youtubeVideoId": "yP9m0Pz9PRA",
+   "creatorId": "the-food-ranger",
+   "language": "en",
+   "title": "Inside China’s Spiciest Food City",
+   "durationSec": 1773,
+   "publishedAt": "2026-12-20T00:00:00Z",
+   "cityIds": [
+    "zigong"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "haruyuki-going-to-china-alone-macau",
+   "youtubeVideoId": "NGlrVD9zrac",
+   "creatorId": "haruyuki",
+   "language": "pt",
+   "title": "INDO SOZINHO PRA CHINA🇨🇳",
+   "durationSec": 1417,
+   "publishedAt": "2026-01-14T00:00:00Z",
+   "cityIds": [
+    "macau"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "haruyuki-everything-i-ate-macau",
+   "youtubeVideoId": "imLTQvaAi54",
+   "creatorId": "haruyuki",
+   "language": "pt",
+   "title": "TUDO QUE COMI NA CHINA🇨🇳",
+   "durationSec": 2462,
+   "publishedAt": "2026-01-22T00:00:00Z",
+   "cityIds": [
+    "macau"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "haruyuki-24h-hong-kong-most-expensive-city",
+   "youtubeVideoId": "r7njDjoOzAU",
+   "creatorId": "haruyuki",
+   "language": "pt",
+   "title": "24H COMENDO NA CIDADE MAIS CARA DO MUNDO🇭🇰",
+   "durationSec": 3610,
+   "publishedAt": "2026-09-02T00:00:00Z",
+   "cityIds": [
+    "hong-kong"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "haruyuki-24h-eating-in-china-shanghai",
+   "youtubeVideoId": "t87wLQgdZMk",
+   "creatorId": "haruyuki",
+   "language": "pt",
+   "title": "24H COMENDO NA CHINA🇨🇳",
+   "durationSec": 4613,
+   "publishedAt": "2026-12-20T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "homeless-pelican-wuzhou-china-vs-india",
+   "youtubeVideoId": "YWqnPoIE6_w",
+   "creatorId": "homeless-pelican",
+   "language": "en",
+   "title": "CHINA vs INDIA – Which is Better in 2026? 🇨🇳 🇮🇳",
+   "durationSec": 2740,
+   "publishedAt": "2026-08-16T00:00:00Z",
+   "cityIds": [
+    "wuzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "ken-abroad-first-arrival-shenzhen",
+   "youtubeVideoId": "BVks46HXgDU",
+   "creatorId": "ken-abroad",
+   "language": "en",
+   "title": "1st Arrival In Shenzhen, China 🇨🇳 (World's Most Futuristic City)",
+   "durationSec": 2522,
+   "publishedAt": "2026-03-13T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "ken-abroad-shenzhen-luxury-hair-treatment",
+   "youtubeVideoId": "iv3gogNYg_w",
+   "creatorId": "ken-abroad",
+   "language": "en",
+   "title": "$37 Luxury Hair Treatment In Shenzhen, China 🇨🇳",
+   "durationSec": 947,
+   "publishedAt": "2026-03-20T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "ken-abroad-hong-kong-luxury-hair-treatment",
+   "youtubeVideoId": "N-du8J6hJ7A",
+   "creatorId": "ken-abroad",
+   "language": "en",
+   "title": "$70 Luxury Hair Treatment In Hong Kong 🇭🇰",
+   "durationSec": 1206,
+   "publishedAt": "2026-06-28T00:00:00Z",
+   "cityIds": [
+    "hong-kong"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "lost-leblanc-china-2050",
+   "youtubeVideoId": "1kyqxCUULwg",
+   "creatorId": "lost-leblanc",
+   "language": "en",
+   "title": "I Went to China to See What 2050 Looks Like.",
+   "durationSec": 1520,
+   "publishedAt": "2026-12-26T00:00:00Z",
+   "cityIds": [
+    "shenzhen",
+    "guangzhou"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "ishowspeed-races-fastest-robot",
+   "youtubeVideoId": "K1U1ATUIqtA",
+   "creatorId": "ishowspeed",
+   "language": "en",
+   "title": "I Raced The World's Fastest Robot..",
+   "durationSec": 882,
+   "publishedAt": "2026-12-10T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "status-viajante-chongqing-8d-city",
+   "youtubeVideoId": "L2I2HYpdq0E",
+   "creatorId": "status-viajante",
+   "language": "pt",
+   "title": "CHONGQING: A impressionante CIDADE 8D da CHINA! 🇨🇳",
+   "durationSec": 2410,
+   "publishedAt": "2026-12-23T00:00:00Z",
+   "cityIds": [
+    "chongqing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "travis-leon-worlds-highest-bridge",
+   "youtubeVideoId": "YhDskhVD4S4",
+   "creatorId": "travis-leon",
+   "language": "en",
+   "title": "I Tried to Cross the World's Highest Bridge (in China) 🇨🇳",
+   "durationSec": 962,
+   "publishedAt": "2026-12-26T00:00:00Z",
+   "cityIds": [
+    "anshun"
+   ],
+   "tripId": null,
+   "status": "published"
+  }
+ ],
+ "video_stops": [
+  {
+   "videoId": "cata-e-davi-guangzhou-counterfeit-market",
+   "poiId": "guangzhou-liuhua-wholesale-market",
+   "seq": 1,
+   "startSec": 76,
+   "note": {
+    "en": "Walks past mannequin and packaging shops near the clothing market"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "cata-e-davi-guangzhou-counterfeit-market",
+   "poiId": "guangzhou-apm-fashion-market",
+   "seq": 2,
+   "startSec": 780,
+   "note": {
+    "en": "Follows touts from outside the building to hidden showrooms of designer copies"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "cata-e-davi-guangzhou-counterfeit-market",
+   "poiId": "guangzhou-southern-watch-trade-centre",
+   "seq": 3,
+   "startSec": 1112,
+   "note": {
+    "en": "Walks Zhanxi Road past the watch market and tries a street massage gadget"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "cata-e-davi-guangzhou-counterfeit-market",
+   "poiId": "guangzhou-kindo-fashion-market",
+   "seq": 4,
+   "startSec": 1230,
+   "note": {
+    "en": "Browses shoes, luggage and clothing with other foreign buyers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "cata-e-davi-guangzhou-counterfeit-market",
+   "poiId": "guangzhou-baima-fashion",
+   "seq": 5,
+   "startSec": 2035,
+   "note": {
+    "en": "Looks at Chinese brand clothing and gets sneakers cleaned"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "cata-e-davi-guangzhou-counterfeit-market",
+   "poiId": "guangzhou-beijing-road",
+   "seq": 6,
+   "startSec": 2276,
+   "note": {
+    "en": "Laughs at off-brand shop signs on the pedestrian street at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-very-different",
+   "poiId": "xian-city-wall",
+   "seq": 1,
+   "startSec": 32,
+   "note": {
+    "en": "Walks along the top of the old city wall"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-very-different",
+   "poiId": "xian-shuyuanmen",
+   "seq": 2,
+   "startSec": 366,
+   "note": {
+    "en": "Tries brush calligraphy with water on the arts street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-very-different",
+   "poiId": "xian-bell-tower",
+   "seq": 3,
+   "startSec": 644,
+   "note": {
+    "en": "Learns what the Bell Tower was used for"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-very-different",
+   "poiId": "xian-muslim-quarter",
+   "seq": 4,
+   "startSec": 862,
+   "note": {
+    "en": "Strolls food stalls selling tea, chili sauce and duck"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-very-different",
+   "poiId": "xian-drum-tower",
+   "seq": 5,
+   "startSec": 1023,
+   "note": {
+    "en": "Hears how the drums once marked dusk"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-very-different",
+   "poiId": "xian-great-mosque",
+   "seq": 6,
+   "startSec": 1242,
+   "note": {
+    "en": "Tours the quiet courtyards of the Chinese-style mosque"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-terracotta-army",
+   "poiId": "xian-terracotta-warriors",
+   "seq": 1,
+   "startSec": 17,
+   "note": {
+    "en": "Views the pits of terracotta warriors and horses"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-terracotta-army",
+   "poiId": "xian-datang-everbright-city",
+   "seq": 2,
+   "startSec": 1427,
+   "note": {
+    "en": "Walks the Tang-themed boulevard and opens China Post souvenirs"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-xian-terracotta-army",
+   "poiId": "xian-giant-wild-goose-pagoda",
+   "seq": 3,
+   "startSec": 1830,
+   "note": {
+    "en": "Tours Da Ci'en Temple and its Giant Wild Goose Pagoda"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "the-food-ranger-zigong-spiciest-food-city",
+   "poiId": "zigong-aiyetan-douhua",
+   "seq": 1,
+   "startSec": 46,
+   "note": {
+    "en": "Eats silken tofu with a fresh chili dip, beef and rabbit stomach"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "the-food-ranger-zigong-spiciest-food-city",
+   "poiId": "zigong-deng-chaoshou",
+   "seq": 2,
+   "startSec": 478,
+   "note": {
+    "en": "Orders dry wontons in chili oil with numbing Sichuan pepper"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "the-food-ranger-zigong-spiciest-food-city",
+   "poiId": "zigong-laochenjia-rabbit",
+   "seq": 3,
+   "startSec": 663,
+   "note": {
+    "en": "Tries an extra-spicy dry-pot rabbit piled with chilies"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "the-food-ranger-zigong-spiciest-food-city",
+   "poiId": "zigong-dianzichang-niuzhang",
+   "seq": 4,
+   "startSec": 954,
+   "note": {
+    "en": "Finds a hidden alley spot for braised cow hoof and fish with pickles"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "the-food-ranger-zigong-spiciest-food-city",
+   "poiId": "zigong-yangba-noodles",
+   "seq": 5,
+   "startSec": 1168,
+   "note": {
+    "en": "Eats spicy minced beef noodles with green Sichuan pepper"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "the-food-ranger-zigong-spiciest-food-city",
+   "poiId": "zigong-huang-jiemei-xiaochi",
+   "seq": 6,
+   "startSec": 1367,
+   "note": {
+    "en": "Has guokui flatbread stuffed with spicy jelly noodles"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "the-food-ranger-zigong-spiciest-food-city",
+   "poiId": "zigong-gongsan-yexiao",
+   "seq": 7,
+   "startSec": 1530,
+   "note": {
+    "en": "Ends at a late-night wok stall for fiery beef and frog"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-grand-lisboa-palace",
+   "seq": 1,
+   "startSec": 530,
+   "note": {
+    "en": "Fills a plate at the hotel's big breakfast buffet"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-ruins-of-st-pauls",
+   "seq": 2,
+   "startSec": 749,
+   "note": {
+    "en": "Starts a city tour at the ruins and gets a mascot gift"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-na-tcha-temple",
+   "seq": 3,
+   "startSec": 878,
+   "note": {
+    "en": "Visits the small temple beside the ruins"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-travessa-da-paixao",
+   "seq": 4,
+   "startSec": 929,
+   "note": {
+    "en": "Walks the colourful lane"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-koi-kei-historic-centre",
+   "seq": 5,
+   "startSec": 971,
+   "note": {
+    "en": "Samples pork jerky at the bakery"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-choi-heong-yuen",
+   "seq": 6,
+   "startSec": 1004,
+   "note": {
+    "en": "Tries a seaweed pork floss roll"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-sao-domingos-market",
+   "seq": 7,
+   "startSec": 1094,
+   "note": {
+    "en": "Looks at fruit, dried seafood and fish stalls"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-sao-domingos-market",
+   "seq": 8,
+   "startSec": 1157,
+   "note": {
+    "en": "Eats beef offal, noodles and dumplings at the food centre upstairs"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-going-to-china-alone-macau",
+   "poiId": "macau-livraria-portuguesa",
+   "seq": 9,
+   "startSec": 1338,
+   "note": {
+    "en": "Buys pastel de nata liqueur gift sets"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-everything-i-ate-macau",
+   "poiId": "macau-grand-lisboa-palace",
+   "seq": 1,
+   "startSec": 0,
+   "note": {
+    "en": "Eats dim sum at the hotel breakfast buffet"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-everything-i-ate-macau",
+   "poiId": "macau-lou-lim-ioc-garden",
+   "seq": 2,
+   "startSec": 313,
+   "note": {
+    "en": "Walks the Chinese garden with a guide"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-everything-i-ate-macau",
+   "poiId": "macau-iao-hon-market",
+   "seq": 3,
+   "startSec": 527,
+   "note": {
+    "en": "Tries a black bean drink and tea at the market food centre"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-everything-i-ate-macau",
+   "poiId": "macau-san-kam-loi",
+   "seq": 4,
+   "startSec": 903,
+   "note": {
+    "en": "Queues for noodles with beef brisket and meatballs"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-everything-i-ate-macau",
+   "poiId": "macau-rua-do-cunha",
+   "seq": 5,
+   "startSec": 990,
+   "note": {
+    "en": "Tries egg tarts and serradura on the food street"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-everything-i-ate-macau",
+   "poiId": "macau-lisboa-bistro",
+   "seq": 6,
+   "startSec": 1161,
+   "note": {
+    "en": "Has a Portuguese seafood dinner with sangria"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-everything-i-ate-macau",
+   "poiId": "macau-galaxy",
+   "seq": 7,
+   "startSec": 1468,
+   "note": {
+    "en": "Walks the Galaxy mall and tries a nori taco at a snack stand"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-everything-i-ate-macau",
+   "poiId": "macau-koi-kei-taipa",
+   "seq": 8,
+   "startSec": 1598,
+   "note": {
+    "en": "Tastes beef jerky at Koi Kei on Rua do Cunha"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-24h-hong-kong-most-expensive-city",
+   "poiId": "hong-kong-park",
+   "seq": 1,
+   "startSec": 1316,
+   "note": {
+    "en": "Walks the park at night and watches the pond wildlife"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-24h-hong-kong-most-expensive-city",
+   "poiId": "hong-kong-kis-roasted-goose",
+   "seq": 2,
+   "startSec": 2464,
+   "note": {
+    "en": "Has roast goose and chicken for a pre-birthday dinner"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-24h-hong-kong-most-expensive-city",
+   "poiId": "hong-kong-kam-fat-restaurant",
+   "seq": 3,
+   "startSec": 2970,
+   "note": {
+    "en": "Eats roast duck and beef coriander soup"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-24h-hong-kong-most-expensive-city",
+   "poiId": "hong-kong-louis-vuitton-canton-road",
+   "seq": 4,
+   "startSec": 3240,
+   "note": {
+    "en": "Buys himself a bag as a birthday present"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-24h-eating-in-china-shanghai",
+   "poiId": "shanghai-chaoniushan-hotpot",
+   "seq": 1,
+   "startSec": 153,
+   "note": {
+    "en": "Eats Chaoshan beef hot pot with his niece"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-24h-eating-in-china-shanghai",
+   "poiId": "shanghai-cr7-museum",
+   "seq": 2,
+   "startSec": 1147,
+   "note": {
+    "en": "Sees the giant Cristiano Ronaldo statue and robot displays"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-24h-eating-in-china-shanghai",
+   "poiId": "shanghai-manner-north-bund",
+   "seq": 3,
+   "startSec": 1701,
+   "note": {
+    "en": "Has coffee by the river facing the Pudong skyline"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-24h-eating-in-china-shanghai",
+   "poiId": "shanghai-qiaoming-noodles",
+   "seq": 4,
+   "startSec": 2267,
+   "note": {
+    "en": "Eats Shanghai noodles in broth with pork"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuzhou-china-vs-india",
+   "poiId": "wuzhou-sanqi-city",
+   "seq": 1,
+   "startSec": 390,
+   "note": {
+    "en": "Tests locals' English on the mall's rooftop plaza"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuzhou-china-vs-india",
+   "poiId": "wuzhou-dragon-mother-temple",
+   "seq": 2,
+   "startSec": 715,
+   "note": {
+    "en": "Buys incense and prays at the Dragon Mother statue"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuzhou-china-vs-india",
+   "poiId": "wuzhou-qilou-city",
+   "seq": 3,
+   "startSec": 1058,
+   "note": {
+    "en": "Walks the arcaded old street and chats with stall owners"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuzhou-china-vs-india",
+   "poiId": "wuzhou-wangji-beef-offal",
+   "seq": 4,
+   "startSec": 1091,
+   "note": {
+    "en": "Eats beef offal rice noodles as the owners call a relative to translate"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "homeless-pelican-wuzhou-china-vs-india",
+   "poiId": "wuzhou-anchord-live",
+   "seq": 5,
+   "startSec": 2071,
+   "note": {
+    "en": "Listens to live singers over a mocktail"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ken-abroad-first-arrival-shenzhen",
+   "poiId": "shenzhen-gangxia-north-station",
+   "seq": 1,
+   "startSec": 1881,
+   "note": {
+    "en": "Buys a pistachio egg tart in the station's underground concourse"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ken-abroad-shenzhen-luxury-hair-treatment",
+   "poiId": "shenzhen-haomenren-barber",
+   "seq": 1,
+   "startSec": 25,
+   "note": {
+    "en": "Gets a haircut, wash and hot towel shave at a barbershop"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ken-abroad-hong-kong-luxury-hair-treatment",
+   "poiId": "hong-kong-k11-art-mall",
+   "seq": 1,
+   "startSec": 126,
+   "note": {
+    "en": "Looks for a barbershop inside the mall"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ken-abroad-hong-kong-luxury-hair-treatment",
+   "poiId": "hong-kong-fn-hair",
+   "seq": 2,
+   "startSec": 202,
+   "note": {
+    "en": "Gets a wash, haircut and dry razor shave"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "lost-leblanc-china-2050",
+   "poiId": "shenzhen-talent-park",
+   "seq": 1,
+   "startSec": 74,
+   "note": {
+    "en": "Walks the park and watches delivery drones land"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "lost-leblanc-china-2050",
+   "poiId": "shenzhen-inno100",
+   "seq": 2,
+   "startSec": 311,
+   "note": {
+    "en": "Tests 3D printers, wearable gadgets and an exoskeleton"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "lost-leblanc-china-2050",
+   "poiId": "shenzhen-ping-an-finance-centre",
+   "seq": 3,
+   "startSec": 615,
+   "note": {
+    "en": "Looks up at one of the world's tallest skyscrapers"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "lost-leblanc-china-2050",
+   "poiId": "shenzhen-seg-electronics-market",
+   "seq": 4,
+   "startSec": 629,
+   "note": {
+    "en": "Browses electronic component stalls in Huaqiangbei"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "lost-leblanc-china-2050",
+   "poiId": "shenzhen-dji-sky-city",
+   "seq": 5,
+   "startSec": 763,
+   "note": {
+    "en": "Looks around a DJI showroom full of drones"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "lost-leblanc-china-2050",
+   "poiId": "guangzhou-canton-fair",
+   "seq": 6,
+   "startSec": 927,
+   "note": {
+    "en": "Sees medical robots and exoskeletons at the trade fair"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "lost-leblanc-china-2050",
+   "poiId": "shenzhen-robot-6s-store",
+   "seq": 7,
+   "startSec": 1284,
+   "note": {
+    "en": "Watches robot dogs and dancing humanoids at a robot store"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "ishowspeed-races-fastest-robot",
+   "poiId": "shenzhen-galaxy-world",
+   "seq": 1,
+   "startSec": 0,
+   "note": {
+    "en": "Races a running robot on a track in front of a crowd of fans"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "chongqing-qiansimen-bridge",
+   "seq": 1,
+   "startSec": 361,
+   "note": {
+    "en": "Crosses the bridge in the rain for a view of Hongyadong"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "hongyadong",
+   "seq": 2,
+   "startSec": 437,
+   "note": {
+    "en": "Watches the lights come on and explores the stilt-house alleys"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "chongqing-dixia-zhicheng-hotpot",
+   "seq": 3,
+   "startSec": 706,
+   "note": {
+    "en": "Eats hotpot inside a huge former bomb shelter"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "liziba",
+   "seq": 4,
+   "startSec": 1068,
+   "note": {
+    "en": "Watches the monorail pull into the station inside a building"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "liziba",
+   "seq": 5,
+   "startSec": 1218,
+   "note": {
+    "en": "Films the 'eating the train' trick from the platform below"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "chongqing-kuixinglou-square",
+   "seq": 6,
+   "startSec": 1353,
+   "note": {
+    "en": "Walks onto the plaza that sits on the 22nd floor"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "chongqing-huang-yuming-bbq",
+   "seq": 7,
+   "startSec": 1746,
+   "note": {
+    "en": "Climbs a steep path to a hillside barbecue with skyline views"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "chongqing-exploration-deck",
+   "seq": 8,
+   "startSec": 1963,
+   "note": {
+    "en": "Rides the cliff swing and walks the glass deck at Raffles City"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "status-viajante-chongqing-8d-city",
+   "poiId": "chongqing-deyi-world",
+   "seq": 9,
+   "startSec": 2339,
+   "note": {
+    "en": "Strolls the neon square and snack street at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-worlds-highest-bridge",
+   "poiId": "anshun-huajiang-gorge-bridge",
+   "seq": 1,
+   "startSec": 264,
+   "note": {
+    "en": "Buys tickets at the visitor centre and rides the shuttle up"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "travis-leon-worlds-highest-bridge",
+   "poiId": "anshun-huajiang-gorge-bridge",
+   "seq": 2,
+   "startSec": 371,
+   "note": {
+    "en": "Takes the glass lift and walks the walkways across the bridge"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  }
+ ],
+ "cities": [
+  {
+   "id": "zigong",
+   "provinceId": "sichuan",
+   "wikidataId": null,
+   "zh": "自贡",
+   "seal": "自",
+   "lng": 104.778,
+   "lat": 29.339,
+   "zoom": 11,
+   "tint": "#24539F",
+   "name": {
+    "en": "Zigong",
+    "es": "Zigong",
+    "fr": "Zigong"
+   },
+   "tagline": {
+    "en": "Salt, dinosaurs and fiery food",
+    "es": "Sal, dinosaurios y comida muy picante",
+    "fr": "Sel, dinosaures et cuisine très épicée"
+   },
+   "intro": {
+    "en": "Zigong is a city in southern Sichuan that grew rich on salt from deep brine wells. It is known for its dinosaur museum, its lantern festival and its very spicy local cooking, often called salt-merchant cuisine.",
+    "es": "Zigong es una ciudad del sur de Sichuan que se enriqueció con la sal de sus pozos de salmuera. Es conocida por su museo de dinosaurios, su festival de linternas y su cocina local muy picante, llamada a menudo cocina de los mercaderes de sal.",
+    "fr": "Zigong est une ville du sud du Sichuan enrichie par le sel de ses puits de saumure. Elle est connue pour son musée des dinosaures, sa fête des lanternes et sa cuisine locale très épicée, souvent appelée cuisine des marchands de sel."
+   },
+   "bestTime": {
+    "en": "April to May, September to October",
+    "es": "De abril a mayo y de septiembre a octubre",
+    "fr": "D’avril à mai et de septembre à octobre"
+   },
+   "daysSuggested": 2
+  }
+ ]
+}
