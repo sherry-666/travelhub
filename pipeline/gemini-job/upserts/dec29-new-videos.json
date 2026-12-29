@@ -1,0 +1,428 @@
+{
+ "pois": [
+  {
+   "id": "lijiang-laidoulai-viewing-cafe",
+   "cityId": "lijiang",
+   "type": "cafe",
+   "lat": 26.873,
+   "lng": 100.236,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "来都来了·观景台·咖啡",
+   "name": {
+    "en": "Laidoulai Viewpoint Café",
+    "es": "Café mirador Laidoulai",
+    "fr": "Café belvédère Laidoulai"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "A café in the old town with open windows looking out over the tiled rooftops.",
+    "es": "Un café en el casco antiguo con ventanas abiertas a los tejados de teja.",
+    "fr": "Un café de la vieille ville aux fenêtres ouvertes sur les toits de tuiles."
+   }
+  },
+  {
+   "id": "shanghai-luone-mall",
+   "cityId": "shanghai",
+   "type": "shop",
+   "lat": 31.2045,
+   "lng": 121.4705,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "凯德晶萃广场",
+   "name": {
+    "en": "LuOne Mall",
+    "es": "Centro comercial LuOne",
+    "fr": "Centre commercial LuOne"
+   },
+   "aliases": [],
+   "visitTime": "1–2 h",
+   "summary": {
+    "en": "A large shopping mall in Huangpu with fashion shops, a bookstore and many places to eat.",
+    "es": "Un gran centro comercial en Huangpu con tiendas de moda, una librería y muchos sitios para comer.",
+    "fr": "Un grand centre commercial à Huangpu avec boutiques de mode, une librairie et de nombreux restaurants."
+   }
+  },
+  {
+   "id": "shanghai-yuanju-dexingguan",
+   "cityId": "shanghai",
+   "type": "restaurant",
+   "lat": 31.2275,
+   "lng": 121.4905,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "缘聚德兴馆",
+   "name": {
+    "en": "Yuanju Dexing Guan",
+    "es": "Yuanju Dexing Guan",
+    "fr": "Yuanju Dexing Guan"
+   },
+   "aliases": [],
+   "visitTime": "30–45 min",
+   "summary": {
+    "en": "A local Shanghai eatery near Yu Garden serving chicken and duck blood soup and fried dumplings.",
+    "es": "Un local de comida de Shanghái cerca del Jardín Yu con sopa de sangre de pollo y pato y empanadillas fritas.",
+    "fr": "Une gargote shanghaïenne près du jardin Yu qui sert une soupe au sang de poulet et de canard et des raviolis frits."
+   }
+  },
+  {
+   "id": "shanghai-guilin-park",
+   "cityId": "shanghai",
+   "type": "park",
+   "lat": 31.1715,
+   "lng": 121.4285,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "桂林公园",
+   "name": {
+    "en": "Guilin Park",
+    "es": "Parque Guilin",
+    "fr": "Parc Guilin"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A classical Chinese garden in Xuhui with pavilions, rockeries and osmanthus trees, once a private estate.",
+    "es": "Un jardín chino clásico en Xuhui con pabellones, rocallas y osmantos, antigua finca privada.",
+    "fr": "Un jardin chinois classique à Xuhui avec pavillons, rocailles et osmanthes, ancien domaine privé."
+   }
+  },
+  {
+   "id": "shanghai-latina-brazilian-steakhouse",
+   "cityId": "shanghai",
+   "type": "restaurant",
+   "lat": 31.23,
+   "lng": 121.47,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "拉蒂娜巴西牛排馆",
+   "name": {
+    "en": "Latina Brazilian Steakhouse",
+    "es": "Churrasquería brasileña Latina",
+    "fr": "Grill brésilien Latina"
+   },
+   "aliases": [],
+   "visitTime": "1–1.5 h",
+   "summary": {
+    "en": "A Brazilian churrascaria with grilled meats carved at the table, plus rice and beans.",
+    "es": "Una churrasquería brasileña con carnes a la parrilla cortadas en la mesa, arroz y frijoles.",
+    "fr": "Une churrascaria brésilienne avec viandes grillées découpées à table, riz et haricots."
+   }
+  }
+ ],
+ "videos": [
+  {
+   "id": "blondie-in-china-forbidden-mushroom-mountain-lijiang",
+   "youtubeVideoId": "GjRSNfLSAz8",
+   "creatorId": "blondie-in-china",
+   "language": "en",
+   "title": "Inside China's FORBIDDEN mushroom mountain...",
+   "durationSec": 1241,
+   "publishedAt": "2026-12-28T00:00:00Z",
+   "cityIds": [
+    "lijiang"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "dana-lucia-chongqing-street-food",
+   "youtubeVideoId": "TiVNr20xIBs",
+   "creatorId": "dana-lucia",
+   "language": "es",
+   "title": "PROBÉ LA VERDADERA COMIDA CALLEJERA CHINA 🇨🇳",
+   "durationSec": 1770,
+   "publishedAt": "2026-12-27T00:00:00Z",
+   "cityIds": [
+    "chongqing"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "haruyuki-daily-routine-shanghai",
+   "youtubeVideoId": "vjV2uyNHV1g",
+   "creatorId": "haruyuki",
+   "language": "pt",
+   "title": "ROTINA NA CHINA🇨🇳",
+   "durationSec": 2541,
+   "publishedAt": "2026-12-27T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "haruyuki-street-food-yuyuan-shanghai",
+   "youtubeVideoId": "TjyWMDw9Osc",
+   "creatorId": "haruyuki",
+   "language": "pt",
+   "title": "PROVANDO COMIDAS DE RUA NA CHINA🇨🇳 com @ainaozawaa",
+   "durationSec": 2506,
+   "publishedAt": "2026-12-28T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "haruyuki-hospital-in-china-shanghai",
+   "youtubeVideoId": "uP7RFmId1wU",
+   "creatorId": "haruyuki",
+   "language": "pt",
+   "title": "ACABEI NO HOSPITAL NA CHINA 🇨🇳",
+   "durationSec": 3689,
+   "publishedAt": "2026-12-29T00:00:00Z",
+   "cityIds": [
+    "shanghai"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "small-brained-american-shenzhen-peptides-factory",
+   "youtubeVideoId": "mCISeslN6Dw",
+   "creatorId": "small-brained-american",
+   "language": "en",
+   "title": "Inside an Illegal Chinese Peptides Factory",
+   "durationSec": 1818,
+   "publishedAt": "2026-12-29T00:00:00Z",
+   "cityIds": [
+    "shenzhen"
+   ],
+   "tripId": null,
+   "status": "published"
+  }
+ ],
+ "video_stops": [
+  {
+   "videoId": "blondie-in-china-forbidden-mushroom-mountain-lijiang",
+   "poiId": "lijiang-xueshan-yunduo-mushroom-hotpot",
+   "seq": 1,
+   "startSec": 71,
+   "note": {
+    "en": "Eats wild mushroom hotpot and truffle fried rice with a local friend"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "blondie-in-china-forbidden-mushroom-mountain-lijiang",
+   "poiId": "lijiang-old-town",
+   "seq": 2,
+   "startSec": 186,
+   "note": {
+    "en": "Strolls the old town streets with her parents"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "blondie-in-china-forbidden-mushroom-mountain-lijiang",
+   "poiId": "lijiang-laidoulai-viewing-cafe",
+   "seq": 3,
+   "startSec": 187,
+   "note": {
+    "en": "Has coffee by a window over the old town rooftops"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-chongqing-street-food",
+   "poiId": "chongqing-bayi-food-street",
+   "seq": 1,
+   "startSec": 168,
+   "note": {
+    "en": "Samples dried pork and a fried centipede skewer at the underground food court"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-chongqing-street-food",
+   "poiId": "chongqing-jiefangbei",
+   "seq": 2,
+   "startSec": 551,
+   "note": {
+    "en": "Walks the pedestrian square around the Liberation Monument"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-chongqing-street-food",
+   "poiId": "chongqing-luohan-temple",
+   "seq": 3,
+   "startSec": 602,
+   "note": {
+    "en": "Buys tickets and lights incense in the old Buddhist temple"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-chongqing-street-food",
+   "poiId": "chongqing-guotai-arts-center",
+   "seq": 4,
+   "startSec": 1215,
+   "note": {
+    "en": "Admires the red arts centre and crosses the footbridge"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "dana-lucia-chongqing-street-food",
+   "poiId": "hongyadong",
+   "seq": 5,
+   "startSec": 1608,
+   "note": {
+    "en": "Looks out over the Jialing River from the top level"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-daily-routine-shanghai",
+   "poiId": "shanghai-luone-mall",
+   "seq": 1,
+   "startSec": 522,
+   "note": {
+    "en": "Browses the shops of the mall and a bookstore full of DIY models"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-daily-routine-shanghai",
+   "poiId": "shanghai-yuyuan-old-street",
+   "seq": 2,
+   "startSec": 1183,
+   "note": {
+    "en": "Walks Fuyou Road into the old street and buys souvenirs"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-daily-routine-shanghai",
+   "poiId": "shanghai-yu-garden",
+   "seq": 3,
+   "startSec": 1773,
+   "note": {
+    "en": "Crosses the lit-up Nine-Turn Bridge at night"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-street-food-yuyuan-shanghai",
+   "poiId": "shanghai-yuyuan-old-street",
+   "seq": 1,
+   "startSec": 258,
+   "note": {
+    "en": "Tries pan-fried soup buns and sweet white fungus soup"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-street-food-yuyuan-shanghai",
+   "poiId": "shanghai-yuanju-dexingguan",
+   "seq": 2,
+   "startSec": 1187,
+   "note": {
+    "en": "Eats chicken and duck blood soup with fried dumplings"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-hospital-in-china-shanghai",
+   "poiId": "shanghai-guilin-park",
+   "seq": 1,
+   "startSec": 2020,
+   "note": {
+    "en": "Walks among the pavilions and rockeries of the old garden"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-hospital-in-china-shanghai",
+   "poiId": "shanghai-guilin-park",
+   "seq": 2,
+   "startSec": 2360,
+   "note": {
+    "en": "Has osmanthus tea and lotus root pudding in Yichun Pavilion"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "haruyuki-hospital-in-china-shanghai",
+   "poiId": "shanghai-latina-brazilian-steakhouse",
+   "seq": 3,
+   "startSec": 2841,
+   "note": {
+    "en": "Has a Brazilian Christmas dinner of grilled meats, rice and beans"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "small-brained-american-shenzhen-peptides-factory",
+   "poiId": "shenzhen-window-of-the-world",
+   "seq": 1,
+   "startSec": 583,
+   "note": {
+    "en": "Walks past the Eiffel Tower and Louvre replicas, asking guides for directions"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  }
+ ]
+}
