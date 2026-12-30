@@ -32,6 +32,7 @@ const LIST = {
   "haruyuki": { channel: "@imharuyuki", video: "Y8nP9J-H5g0" },
   "small-brained-american": { channel: "@SmallBrainedAmerican", video: "CQ2V7K9PuxM" },
   "homeless-pelican": { channel: "@HomelessPelican", video: "SpU63CE0JAc" },
+  "livingbobby": { channel: "@LivingBobby", video: "V1mmGVLP8Io" },
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = async (s) => { console.log(s); await sleep(30); };

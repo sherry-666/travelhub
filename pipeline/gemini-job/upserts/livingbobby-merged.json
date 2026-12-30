@@ -1,0 +1,160 @@
+{
+ "pois": [
+  {
+   "id": "yangshuo-ls-hotel",
+   "cityId": "yangshuo",
+   "type": "hotel",
+   "lat": 24.735,
+   "lng": 110.455,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "良宿·奢网红旅拍酒店(阳朔十里画廊遇龙河店)",
+   "name": {
+    "en": "LS Hotel (Guilin Liangsu)",
+    "es": "Hotel LS (Guilin Liangsu)",
+    "fr": "Hôtel LS (Guilin Liangsu)"
+   },
+   "aliases": [],
+   "visitTime": "1 night",
+   "summary": {
+    "en": "A viral hotel by the Ten-Mile Gallery in Yangshuo with rooms facing the karst peaks, including one with a rotating round bed.",
+    "es": "Un hotel viral junto a la Galería de las Diez Millas en Yangshuo, con habitaciones frente a los picos kársticos, una de ellas con cama redonda giratoria.",
+    "fr": "Un hôtel devenu viral près de la Galerie des Dix Lis à Yangshuo, avec des chambres face aux pics karstiques, dont une avec un lit rond tournant."
+   },
+   "tripUrl": "https://www.trip.com/hotels/yangshuo-hotel-detail-67310293/liang-su-she-wang-hong-lv-pai-jiu-dian/"
+  },
+  {
+   "id": "shangri-la-moye-cliff-hotel",
+   "cityId": "shangri-la",
+   "type": "hotel",
+   "lat": 27.205,
+   "lng": 100.105,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "墨野·雪山悬崖酒店(香格里拉虎跳峡店)",
+   "name": {
+    "en": "MoYe Snow Mountain Cliff Hotel",
+    "es": "Hotel del acantilado MoYe",
+    "fr": "Hôtel de la falaise MoYe"
+   },
+   "aliases": [],
+   "visitTime": "1 night",
+   "summary": {
+    "en": "A hotel built on the cliff edge above Tiger Leaping Gorge, with a glass skywalk and views of the snow mountains.",
+    "es": "Un hotel construido al borde del acantilado sobre la Garganta del Salto del Tigre, con pasarela de cristal y vistas a las montañas nevadas.",
+    "fr": "Un hôtel bâti au bord de la falaise au-dessus des gorges du Saut du Tigre, avec une passerelle en verre et vue sur les montagnes enneigées."
+   },
+   "tripUrl": "https://www.trip.com/hotels/shangri-la-hotel-detail-124373464/mo-ye-xue-shan-xuan-ya-jiu-dian/"
+  },
+  {
+   "id": "hong-kong-mcdonalds-next-admiralty",
+   "cityId": "hong-kong",
+   "type": "restaurant",
+   "lat": 22.2793,
+   "lng": 114.1652,
+   "coordSource": "city-approx",
+   "wikidataId": null,
+   "osmId": null,
+   "zh": "麥當勞 Next (海富中心)",
+   "name": {
+    "en": "McDonald's Next, Admiralty",
+    "es": "McDonald's Next, Admiralty",
+    "fr": "McDonald's Next, Admiralty"
+   },
+   "aliases": [],
+   "visitTime": "45 min",
+   "summary": {
+    "en": "McDonald's concept restaurant in Admiralty Centre with table service and a McCafé counter.",
+    "es": "Restaurante concepto de McDonald's en el Admiralty Centre, con servicio de mesa y un mostrador McCafé.",
+    "fr": "Restaurant concept de McDonald's à l'Admiralty Centre, avec service à table et un comptoir McCafé."
+   }
+  }
+ ],
+ "videos": [
+  {
+   "id": "livingbobby-viral-hotels-yangshuo-tiger-leaping-gorge",
+   "youtubeVideoId": "V1mmGVLP8Io",
+   "creatorId": "livingbobby",
+   "language": "en",
+   "title": "I Tested TikTok's Most Overhyped Hotels",
+   "durationSec": 1601,
+   "publishedAt": "2026-12-18T00:00:00Z",
+   "cityIds": [
+    "yangshuo",
+    "shangri-la"
+   ],
+   "tripId": null,
+   "status": "published"
+  },
+  {
+   "id": "livingbobby-unbelievable-mcdonalds-hong-kong",
+   "youtubeVideoId": "PFD7duvrrSc",
+   "creatorId": "livingbobby",
+   "language": "en",
+   "title": "I Visited Unbelievable McDonald’s Locations That Actually Exist",
+   "durationSec": 1075,
+   "publishedAt": "2025-06-30T00:00:00Z",
+   "cityIds": [
+    "hong-kong"
+   ],
+   "tripId": null,
+   "status": "published"
+  }
+ ],
+ "video_stops": [
+  {
+   "videoId": "livingbobby-viral-hotels-yangshuo-tiger-leaping-gorge",
+   "poiId": "yangshuo-ls-hotel",
+   "seq": 1,
+   "startSec": 39,
+   "note": {
+    "en": "Checks into the viral hotel and sleeps in a rotating bed facing the karst peaks"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "livingbobby-viral-hotels-yangshuo-tiger-leaping-gorge",
+   "poiId": "shangri-la-moye-cliff-hotel",
+   "seq": 2,
+   "startSec": 1020,
+   "note": {
+    "en": "Walks the glass skywalk over Tiger Leaping Gorge and visits the cliffside café"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  },
+  {
+   "videoId": "livingbobby-unbelievable-mcdonalds-hong-kong",
+   "poiId": "hong-kong-mcdonalds-next-admiralty",
+   "seq": 1,
+   "startSec": 328,
+   "note": {
+    "en": "Orders drinks, desserts and mains at the table-service McDonald's Next"
+   },
+   "legToNext": null,
+   "source": "gemini",
+   "confidence": 0.8,
+   "reviewStatus": "approved"
+  }
+ ],
+ "creators": [
+  {
+   "id": "livingbobby",
+   "avatar": "/creators/livingbobby.jpg",
+   "name": "LivingBobby",
+   "language": "en",
+   "initials": "LB",
+   "tint": "#1D4ED8",
+   "youtubeChannelId": "UCJnih3sPUFF4BvAD08CMRJw",
+   "bio": "A Chicago-born travel creator known for first-class flights, luxury hotels and budget challenges around the world; his China stops include a Yangshuo hotel among the karst peaks, a cliffside hotel at Tiger Leaping Gorge and Hong Kong's concept McDonald's.",
+   "order": 28
+  }
+ ]
+}
