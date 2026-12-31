@@ -33,6 +33,7 @@ const LIST = {
   "small-brained-american": { channel: "@SmallBrainedAmerican", video: "CQ2V7K9PuxM" },
   "homeless-pelican": { channel: "@HomelessPelican", video: "SpU63CE0JAc" },
   "livingbobby": { channel: "@LivingBobby", video: "V1mmGVLP8Io" },
+  "expat-joel": { channel: "@ExpatJoel", video: "KqTuCxYQhhw" },
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = async (s) => { console.log(s); await sleep(30); };
